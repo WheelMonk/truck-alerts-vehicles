@@ -1,0 +1,11 @@
+{
+  "comment": "Makes to publish, same list as the app's make dropdown. A file data/<slug>.json is built for each.",
+  "makes": [
+    "Acura", "Audi", "BMW", "Buick", "Cadillac", "Chevrolet", "Chrysler", "Dodge", "Ford", "Genesis",
+    "GMC", "Honda", "Hummer", "Hyundai", "Infiniti", "International", "Isuzu", "Jeep", "Kia",
+    "Land Rover", "Lexus", "Lincoln", "Mazda", "Mercedes-Benz", "Mercury", "Mitsubishi", "Nissan",
+    "Oldsmobile", "Pontiac", "Porsche", "Ram", "Rivian", "Saturn", "Scout", "Subaru", "Suzuki",
+    "Tesla", "Toyota", "Volkswagen", "Volvo"
+  ],
+  "first_year": 1981
+}
