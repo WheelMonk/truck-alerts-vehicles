@@ -1,7 +1,8 @@
 name: Vehicle data
 
 # Rebuilds data/<make>.json once a month from EPA fueleconomy.gov (mpg), Transport Canada's
-# vehicle specs via NHTSA vPIC (curb weight) and manual/specs.csv (tank size, GVWR), then commits
+# vehicle specs via NHTSA vPIC (curb weight), NHTSA owner complaints (complaint counts per part),
+# manual/specs.csv (tank size, GVWR) and manual/failures.csv (known failures), then commits
 # the result to main. The app reads the files from
 #   https://raw.githubusercontent.com/<repo>/main/data/<make>.json
 # If a source is down, the files keep their previous values.
@@ -15,10 +16,10 @@ on:
       makes:
         description: "Makes to rebuild (blank = all), e.g. Toyota,Ford"
         default: ""
-  # Hand edits to tank sizes or GVWR publish right away (no new downloads needed).
+  # Hand edits to tank sizes, GVWR or known failures publish right away (no new downloads needed).
   push:
     branches: [main]
-    paths: [manual/specs.csv]
+    paths: [manual/specs.csv, manual/failures.csv]
 
 permissions:
   contents: write
@@ -43,8 +44,8 @@ jobs:
         run: |
           args=()
           if [ -n "$MAKES" ]; then args+=(--makes "$MAKES"); fi
-          # A specs.csv edit only needs the hand-entered fields merged in, if data was built before.
-          if [ "$EVENT" = "push" ] && [ -f data/index.json ]; then args+=(--skip-canada --epa-csv /dev/null); fi
+          # A manual/ edit only needs the hand-entered fields merged in, if data was built before.
+          if [ "$EVENT" = "push" ] && [ -f data/index.json ]; then args+=(--skip-canada --skip-complaints --epa-csv /dev/null); fi
           python3 scripts/build.py "${args[@]}"
       - name: Commit if changed
         run: |

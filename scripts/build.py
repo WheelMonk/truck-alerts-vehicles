@@ -5,11 +5,15 @@ Sources (all public domain or government open data):
   * EPA / DOE fueleconomy.gov bulk file vehicles.csv: combined mpg (comb08) per version.
   * Transport Canada's Canadian Vehicle Specifications, served by NHTSA vPIC: curb weight (CW, kg).
   * manual/specs.csv in this repo: fuel tank size and GVWR typed in by hand.
+  * manual/failures.csv in this repo: known common part failures, typed in by hand from web searches.
+  * NHTSA's owner complaints flat file (FLAT_CMPL.zip): complaint counts per component, the
+    fallback for vehicles without hand-entered failures.
 
 If a source can't be reached, the values already in data/ are kept, so an outage never
 empties the published files. Standard library only.
 
 Usage: python3 scripts/build.py [--makes Toyota,Ford] [--years 2005-2007] [--epa-csv path]
+                                [--complaints-file path] [--skip-canada] [--skip-complaints]
 """
 import argparse
 import csv
@@ -18,7 +22,9 @@ import io
 import json
 import os
 import re
+import shutil
 import sys
+import tempfile
 import time
 import urllib.parse
 import urllib.request
@@ -28,6 +34,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 EPA_ZIP = "https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
 VPIC = "https://vpic.nhtsa.dot.gov/api/vehicles/GetCanadianVehicleSpecifications/"
+NHTSA_CMPL_ZIP = "https://static.nhtsa.gov/odi/ffdd/cmpl/FLAT_CMPL.zip"
 UA = "TruckAlertsVehicleData/1.0 (+https://github.com/WheelMonk/truck-alerts-vehicles)"
 LB_PER_KG = 2.2046226
 SCHEMA = 1
@@ -47,6 +54,23 @@ def get(url, tries=4, timeout=120):
         except Exception as e:  # network errors, 5xx
             last = e
             time.sleep(5 * (i + 1))
+    raise last
+
+
+def download(url, tries=4, timeout=300):
+    """Streams a large file to a temp file and returns its path (the caller deletes it)."""
+    last = None
+    for i in range(tries):
+        fd, path = tempfile.mkstemp(suffix=".download")
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=timeout) as r, os.fdopen(fd, "wb") as f:
+                shutil.copyfileobj(r, f, 1 << 20)
+            return path
+        except Exception as e:
+            last = e
+            os.unlink(path)
+            time.sleep(10 * (i + 1))
     raise last
 
 
@@ -137,6 +161,86 @@ def canadian_specs(make, year):
     return sorted(out, key=lambda v: (v["label"], v["lb"]))
 
 
+# ---------- NHTSA owner complaints ----------
+
+# Field positions in NHTSA's tab-separated complaints file (static.nhtsa.gov/odi/ffdd/cmpl/CMPL.txt).
+C_ODINO, C_MAKE, C_MODEL, C_YEAR, C_COMP, C_PROD = 1, 3, 4, 5, 11, 45
+COMPLAINT_TOP = 5     # components kept per model and year
+COMPLAINT_MIN = 3     # a component needs at least this many complaints to be listed
+SKIP_COMPONENTS = {"UNKNOWN OR OTHER", ""}
+
+
+def component_label(comp):
+    """'POWER TRAIN:AUTOMATIC TRANSMISSION' -> 'Automatic transmission (power train)'."""
+    parts = [p.strip() for p in comp.split(":") if p.strip()]
+    if not parts:
+        return ""
+    last, first = parts[-1].capitalize(), parts[0].lower()
+    return last if len(parts) == 1 or first == last.lower() else f"{last} ({first})"
+
+
+def count_complaints(lines, makes, y0, y1):
+    """{(make_lower, year): {MODEL: [{part, count}]}} from the complaints file's lines.
+
+    A complaint (ODINO) can name several components; each counts once per component.
+    Only vehicle complaints (product type V) for [makes] in [y0, y1] are counted.
+    """
+    seen = {}
+    for line in lines:
+        f = line.rstrip("\r\n").split("\t")
+        if len(f) <= C_COMP:
+            continue
+        if len(f) > C_PROD and f[C_PROD].strip() not in ("V", ""):
+            continue
+        make = f[C_MAKE].strip().lower()
+        if make not in makes:
+            continue
+        try:
+            year = int(f[C_YEAR])
+        except ValueError:
+            continue
+        if not y0 <= year <= y1:
+            continue
+        comp = f[C_COMP].strip().upper()
+        model = f[C_MODEL].strip().upper()
+        if comp in SKIP_COMPONENTS or not model:
+            continue
+        seen.setdefault((make, year, model, comp), set()).add(f[C_ODINO].strip())
+    out = {}
+    for (make, year, model, comp), ids in seen.items():
+        if len(ids) >= COMPLAINT_MIN:
+            out.setdefault((make, year), {}).setdefault(model, []).append((comp, len(ids)))
+    for models in out.values():
+        for model, comps in models.items():
+            comps.sort(key=lambda c: (-c[1], c[0]))
+            models[model] = [{"part": component_label(c), "count": n} for c, n in comps[:COMPLAINT_TOP]]
+    return {k: dict(sorted(v.items())) for k, v in out.items()}
+
+
+def load_complaints(makes, y0, y1, path=None):
+    """Counts from a local FLAT_CMPL.zip / .txt, or downloads NHTSA's (large: hundreds of MB)."""
+    tmp = None
+    if not path:
+        path = tmp = download(NHTSA_CMPL_ZIP)
+    try:
+        with open(path, "rb") as f:
+            is_zip = f.read(2) == b"PK"
+        if is_zip:
+            with zipfile.ZipFile(path) as z:
+                name = next(n for n in z.namelist() if n.lower().endswith(".txt"))
+                with z.open(name) as raw:
+                    out = count_complaints(io.TextIOWrapper(raw, encoding="latin-1", newline=""), makes, y0, y1)
+        else:
+            with open(path, encoding="latin-1", newline="") as f:
+                out = count_complaints(f, makes, y0, y1)
+    finally:
+        if tmp:
+            os.unlink(tmp)
+    if not out:
+        raise ValueError("no complaints counted; the file doesn't look like NHTSA's FLAT_CMPL")
+    return out
+
+
 # ---------- hand-entered ----------
 
 def load_manual():
@@ -169,6 +273,32 @@ def load_manual():
     return out
 
 
+def load_failures():
+    """{(make_lower, year): [{model, part, note?, source}]} from manual/failures.csv, in file order."""
+    out = {}
+    path = os.path.join(ROOT, "manual", "failures.csv")
+    if not os.path.exists(path):
+        return out
+    with open(path, newline="", encoding="utf-8") as f:
+        for n, row in enumerate(csv.DictReader(f), start=2):
+            try:
+                y0 = int(row["year_from"])
+                y1 = int(row.get("year_to") or y0)
+            except (ValueError, TypeError):
+                sys.exit(f"manual/failures.csv line {n}: year_from/year_to must be years")
+            part = (row.get("part") or "").strip()
+            if not part:
+                sys.exit(f"manual/failures.csv line {n}: part is empty")
+            item = {"model": row["model"].strip(), "part": part}
+            if (row.get("note") or "").strip():
+                item["note"] = row["note"].strip()
+            if (row.get("source") or "").strip():
+                item["source"] = row["source"].strip()
+            for y in range(y0, y1 + 1):
+                out.setdefault((row["make"].strip().lower(), y), []).append(item)
+    return out
+
+
 # ---------- assemble ----------
 
 def previous(make):
@@ -185,6 +315,8 @@ def main():
     ap.add_argument("--years", help="range like 2005-2007 (default: first_year to next year)")
     ap.add_argument("--epa-csv", help="use a local vehicles.csv or vehicles.csv.zip instead of downloading")
     ap.add_argument("--skip-canada", action="store_true", help="keep the curb weights already in data/")
+    ap.add_argument("--complaints-file", help="use a local FLAT_CMPL.zip or its .txt instead of downloading")
+    ap.add_argument("--skip-complaints", action="store_true", help="keep the complaint counts already in data/")
     a = ap.parse_args()
 
     cfg = json.load(open(os.path.join(ROOT, "makes.json"), encoding="utf-8"))
@@ -205,6 +337,14 @@ def main():
         epa, epa_ok = {}, False
         notes.append(f"EPA download failed, kept previous mpg: {e}")
     manual = load_manual()
+    failures = load_failures()
+    complaints, complaints_ok = {}, False
+    if not a.skip_complaints:
+        try:
+            complaints = load_complaints({m.lower() for m in makes}, y0, y1, a.complaints_file)
+            complaints_ok = True
+        except Exception as e:
+            notes.append(f"NHTSA complaints failed, kept previous counts: {e}")
 
     os.makedirs(DATA, exist_ok=True)
     index = []
@@ -233,6 +373,12 @@ def main():
             specs = manual.get((make.lower(), year))
             if specs:
                 entry["specs"] = specs
+            fails = failures.get((make.lower(), year))
+            if fails:
+                entry["failures"] = fails
+            counts = complaints.get((make.lower(), year)) if complaints_ok else prev.get("complaints")
+            if counts:
+                entry["complaints"] = counts
             if entry:
                 years[ys] = entry
         # Keep years outside the range asked for (a partial run must not drop them).
@@ -266,6 +412,8 @@ def main():
                 "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08), public domain",
                 "curb": "Transport Canada Canadian Vehicle Specifications via NHTSA vPIC (CW, kg to lb)",
                 "specs": "Hand-entered in manual/specs.csv",
+                "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
+                "complaints": "NHTSA Office of Defects Investigation owner complaints flat file, public domain",
             },
             "makes": sorted(old_idx.values(), key=lambda m: m["make"]),
         }, f, indent=1, ensure_ascii=False)
