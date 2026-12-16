@@ -4,7 +4,9 @@
  "sources": {
   "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08), public domain",
   "curb": "Transport Canada Canadian Vehicle Specifications via NHTSA vPIC (CW, kg to lb)",
-  "specs": "Hand-entered in manual/specs.csv"
+  "specs": "Hand-entered in manual/specs.csv",
+  "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
+  "complaints": "NHTSA Office of Defects Investigation owner complaints flat file, public domain"
  },
  "makes": [
   {
@@ -232,7 +234,7 @@
   {
    "make": "Toyota",
    "file": "toyota.json",
-   "bytes": 89597,
+   "bytes": 94206,
    "years": 47
   },
   {
