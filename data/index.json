@@ -2,7 +2,7 @@
  "schema": 1,
  "updated": "2026-12-17",
  "sources": {
-  "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08), public domain",
+  "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08; fuel from fuelType1), public domain",
   "curb": "Transport Canada Canadian Vehicle Specifications via NHTSA vPIC (CW, kg to lb)",
   "specs": "Hand-entered in manual/specs.csv",
   "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
