@@ -37,6 +37,10 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
+        with:
+          # A manual run is pinned to the commit main was at when it was started; another run can
+          # commit data while this one waits its turn, so always build on the newest main.
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -67,4 +71,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Update vehicle data $(date -u +%Y-%m-%d)"
+          # If main moved during the build (a manual/ edit published meanwhile), replay this
+          # commit on top; this run's freshly built files win any conflict.
+          git pull --rebase -X theirs origin main
           git push
