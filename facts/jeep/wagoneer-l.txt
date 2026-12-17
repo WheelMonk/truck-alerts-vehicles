@@ -1,0 +1,27 @@
+# Jeep Wagoneer L fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Jeep Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16.
+
+### 1990 Jeep Wagoneer L
+- Curb weight: 3,459 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Jeep Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20.
+- Curb weight: 6,069-6,296 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Jeep Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20.
+- Curb weight: 6,069-6,296 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Engine 6; Power train 5.
+
+### 2025 Jeep Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20.
+- Curb weight: 6,069-6,296 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Jeep Wagoneer L
+- Curb weight: 6,069-6,296 lb (Transport Canada, across cab, bed and drive versions).

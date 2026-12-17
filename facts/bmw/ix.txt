@@ -1,0 +1,29 @@
+# BMW iX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 BMW iX
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-86.
+- Curb weight: 5,379-5,862 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Fuel/propulsion system 5; Power train 5.
+
+### 2023 BMW iX
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 77-86.
+- Curb weight: 5,379-5,862 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 8; Power train 5.
+
+### 2024 BMW iX
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-86.
+- Curb weight: 5,379-5,862 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Service brakes 8; Warnings (forward collision avoidance) 6.
+
+### 2025 BMW iX
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 76-87.
+- Curb weight: 5,379-5,862 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 4; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2026 BMW iX
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 75-97.
+- Curb weight: 5,401-5,688 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,83 @@
+# Suzuki Swift fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 24-28; Man 5-spd, 4 cyl, 1.3 L: 28-36; Auto 3-spd, 3 cyl, 1.0 L: 34; Man 5-spd, 3 cyl, 1.0 L: 41.
+- Curb weight: 1,664 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 24-28; Man 5-spd, 4 cyl, 1.3 L: 28-36; Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 41.
+- Curb weight: 1,709-1,863 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 27; Man 5-spd, 4 cyl, 1.3 L: 27-35; Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 40.
+- Curb weight: 1,709-1,863 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 27; Man 5-spd, 4 cyl, 1.3 L: 27-35; Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 40.
+- Curb weight: 1,709-1,863 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 27; Man 5-spd, 4 cyl, 1.3 L: 27-35; Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 41.
+- Curb weight: 1,651-1,863 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 27; Man 5-spd, 4 cyl, 1.3 L: 27-34.
+- Curb weight: 1,651-2,028 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 32; Man 5-spd, 3 cyl, 1.0 L: 40.
+- Curb weight: 1,872 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 35.
+- Curb weight: 1,872 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 35.
+- Curb weight: 1,872 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 35.
+- Curb weight: 1,896 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Suzuki Swift
+- Curb weight: 1,896 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2000 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 34.
+- Curb weight: 1,896 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 34.
+- Curb weight: 1,896 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,348 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,348 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,348 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Suzuki Swift
+- Curb weight: 2,348 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Suzuki Swift
+- Curb weight: 2,348 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Suzuki Swift
+- Curb weight: 2,348 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 30.
+
+### 2011 Suzuki Swift
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.

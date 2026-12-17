@@ -1,0 +1,11 @@
+# Chrysler Concorde/LHS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Chrysler Concorde/LHS
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 22.
+
+### 2004 Chrysler Concorde/LHS
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 22.

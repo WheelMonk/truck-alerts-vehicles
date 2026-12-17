@@ -1,0 +1,40 @@
+# Oldsmobile Achieva fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1992 Oldsmobile Achieva
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20-26; Auto 3-spd, 4 cyl, 2.3 L: 22-23.
+- Curb weight: 2,778 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 8; Automatic transmission (power train) 7; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6.
+
+### 1993 Oldsmobile Achieva
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 20-24; Auto 3-spd, 6 cyl, 3.3 L: 21; Auto 3-spd, 4 cyl, 2.3 L: 22-23.
+- Curb weight: 2,778 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Engine (engine and engine cooling) 4; Rotor (service brakes, hydraulic) 4.
+
+### 1994 Oldsmobile Achieva
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Man 5-spd, 4 cyl, 2.3 L: 21-24; Auto 4-spd, 4 cyl, 2.3 L: 22; Auto 3-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 2,716-2,780 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering wheel/handle bar (steering) 9; Engine (engine and engine cooling) 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6.
+
+### 1995 Oldsmobile Achieva
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 22; Auto 4-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 2,716-2,780 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Frontal (air bags) 6; Door (structure) 4.
+
+### 1996 Oldsmobile Achieva
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,751-2,754 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 9; Switch (electrical system) 8; Gasoline (engine and engine cooling) 7.
+
+### 1997 Oldsmobile Achieva
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,751-2,754 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 7; Cooling system (engine and engine cooling) 6; Switch (electrical system) 6.
+
+### 1998 Oldsmobile Achieva
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,754 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 4; Alternator/generator/regulator (electrical system) 3; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.

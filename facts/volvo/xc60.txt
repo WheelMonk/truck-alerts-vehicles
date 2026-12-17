@@ -1,0 +1,96 @@
+# Volvo XC60 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2009 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 18.
+
+### 2010 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 18; Auto (S6), 6 cyl, 3.2 L: 18-21.
+- Curb weight: 4,127-4,251 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Visibility/wiper 7; Body (structure) 6.
+
+### 2011 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.2 L: 20-21.
+- Curb weight: 4,127-4,251 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 8; Electrical system 6; Visibility/wiper 6.
+
+### 2012 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.2 L: 20-21.
+- Curb weight: 4,127-4,251 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 19; Body (structure) 4; Electrical system 3.
+
+### 2013 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.2 L: 20-21.
+- Curb weight: 3,948-4,251 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 27; Electrical system 9; Air bags 7.
+
+### 2014 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.2 L: 20-21.
+- Curb weight: 3,948-4,251 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Engine 4; Vehicle speed control 3.
+
+### 2015 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.2 L: 20; Auto (S6), 5 cyl, 2.5 L: 21; Auto (S8), 4 cyl, 2.0 L: 25-27.
+- Curb weight: 3,948-4,251 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 13; Electrical system 11; Fuel/propulsion system 4.
+
+### 2016 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 5 cyl, 2.5 L: 21; Auto (S8), 4 cyl, 2.0 L: 22-26.
+- Curb weight: 4,012-4,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 16; Seat belts 6; Electrical system 3.
+
+### 2017 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-26.
+- Curb weight: 4,012-4,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Fuel/propulsion system 3.
+
+### 2018 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 26.
+- Curb weight: 4,114-4,647 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Service brakes 7; Air bags 3.
+
+### 2019 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 26.
+- Curb weight: 4,114 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Service brakes 8; Steering 5.
+
+### 2020 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
+- Curb weight: 4,114 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Service brakes 4; Engine 3.
+
+### 2021 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
+- Curb weight: 4,120-4,751 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 16; Service brakes 9; Engine 7.
+
+### 2022 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-26; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25-28.
+- Curb weight: 4,120-4,751 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 32; Warnings (forward collision avoidance) 7; Automatic emergency braking (forward collision avoidance) 6.
+
+### 2023 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-26; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 28.
+- Curb weight: 4,120-4,683 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 21; Service brakes 9; Automatic emergency braking (forward collision avoidance) 7.
+
+### 2024 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 28.
+- Curb weight: 4,120-4,683 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Fuel/propulsion system 3; Rearview system braking (back over prevention) 3.
+
+### 2025 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 28.
+- Curb weight: 4,120-4,683 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Visibility/wiper 7; Camera (back over prevention) 5.
+
+### 2026 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 28.
+- Curb weight: 4,120-4,683 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Visibility/wiper 4; Engine 3.
+
+### 2027 Volvo XC60
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26.

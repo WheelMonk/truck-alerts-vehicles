@@ -1,0 +1,34 @@
+# Volkswagen ID.4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2021 Volkswagen ID.4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 93-99.
+- Curb weight: 4,339-4,828 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 179; Vehicle speed control 36; Service brakes 35.
+
+### 2022 Volkswagen ID.4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-107.
+- Curb weight: 4,339-4,828 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 54; Vehicle speed control 20; Adaptive cruise control (forward collision avoidance) 16.
+
+### 2023 Volkswagen ID.4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 99-107.
+- Curb weight: 4,339-4,828 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 237; Vehicle speed control 58; Body (structure) 41.
+
+### 2024 Volkswagen ID.4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-113.
+- Curb weight: 4,339-4,828 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 32; Fuel/propulsion system 7; Service brakes 6.
+
+### 2025 Volkswagen ID.4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-113.
+- Curb weight: 4,339-4,828 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Vehicle speed control 7; Warnings (back over prevention) 5.
+
+### 2026 Volkswagen ID.4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-113.
+- Curb weight: 4,339-4,828 lb (Transport Canada, across cab, bed and drive versions).

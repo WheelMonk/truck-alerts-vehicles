@@ -1,0 +1,91 @@
+# Ford F-450 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1999 Ford F-450
+- Most-reported owner complaints (NHTSA): Clutch assembly (power train) 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Diesel (engine and engine cooling) 4.
+
+### 2000 Ford F-450
+- Most-reported owner complaints (NHTSA): Valve (tires) 9; Tires 7; Manual transmission (power train) 4.
+
+### 2001 Ford F-450
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 5; Clutch assembly (power train) 3; Tires 3.
+
+### 2003 Ford F-450
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 6.
+
+### 2004 Ford F-450
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 12; Diesel (engine and engine cooling) 4; Fuel injection system (fuel system, other) 3.
+
+### 2005 Ford F-450
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 11; Fuel/propulsion system 7; Engine 4.
+
+### 2006 Ford F-450
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 12; Diesel (engine and engine cooling) 7; Fuel/propulsion system 6.
+
+### 2007 Ford F-450
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 7; Fuel system, gasoline 3.
+
+### 2008 Ford F-450
+- Most-reported owner complaints (NHTSA): Engine 11; Engine and engine cooling 11; Fuel system, diesel 8.
+
+### 2011 Ford F-450
+- Curb weight: 8,100 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2012 Ford F-450
+- Curb weight: 8,100 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5; Steering 3; Suspension 3.
+
+### 2013 Ford F-450
+- Curb weight: 8,100 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Ford F-450
+- Curb weight: 8,100 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Ford F-450
+- Curb weight: 8,611 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4.
+
+### 2016 Ford F-450
+- Curb weight: 8,611 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Ford F-450
+- Curb weight: 8,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6; Body (structure) 5; Electrical system 3.
+
+### 2018 Ford F-450
+- Curb weight: 8,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2019 Ford F-450
+- Curb weight: 8,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 9; Suspension 5; Engine 4.
+
+### 2020 Ford F-450
+- Curb weight: 8,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 8; Power train 4; Electrical system 3.
+
+### 2021 Ford F-450
+- Curb weight: 8,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Power train 5; Body (structure) 3.
+
+### 2022 Ford F-450
+- Curb weight: 8,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 7; Electrical system 5; Engine 4.
+
+### 2023 Ford F-450
+- Curb weight: 7,657-8,311 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2024 Ford F-450
+- Curb weight: 7,657-8,311 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 3; Vehicle speed control 3; Warnings (forward collision avoidance) 3.
+
+### 2025 Ford F-450
+- Curb weight: 7,657-8,311 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Ford F-450
+- Curb weight: 7,657-8,311 lb (Transport Canada, across cab, bed and drive versions).

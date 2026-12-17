@@ -1,0 +1,47 @@
+# Pontiac Montana fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1997 Pontiac Montana
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 3.
+
+### 1998 Pontiac Montana
+- Most-reported owner complaints (NHTSA): Door (structure) 4; Engine and engine cooling 4; Headlights (exterior lighting) 4.
+
+### 1999 Pontiac Montana
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 31; Engine and engine cooling 29; Automatic transmission (power train) 25.
+
+### 2000 Pontiac Montana
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
+- Curb weight: 3,803-3,942 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 24; Engine and engine cooling 20; Cooling system (engine and engine cooling) 15.
+
+### 2001 Pontiac Montana
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 20.
+- Curb weight: 3,803-3,942 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 15; Electrical system 12; Cooling system (engine and engine cooling) 10.
+
+### 2002 Pontiac Montana
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
+- Curb weight: 3,827-3,942 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 10; Fuel system, gasoline 9; Brake lights (exterior lighting) 8.
+
+### 2003 Pontiac Montana
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
+- Curb weight: 3,827-4,215 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Exterior lighting 11; Air bags 7.
+
+### 2004 Pontiac Montana
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
+- Curb weight: 3,803-4,215 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Latch (latches/locks/linkages) 5; Electrical system 3; Engine and engine cooling 3.
+
+### 2005 Pontiac Montana
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-18.
+- Curb weight: 3,942 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 14; Electrical system 13; Latch (latches/locks/linkages) 11.
+
+### 2006 Pontiac Montana
+- Most-reported owner complaints (NHTSA): Electrical system 8; Electronic stability control (esc) 5; Engine 5.

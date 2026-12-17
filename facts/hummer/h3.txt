@@ -1,0 +1,33 @@
+# Hummer H3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Hummer H3
+- Curb weight: 4,700 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Hummer H3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 3.5 L: 16; Man 5-spd, 5 cyl, 3.5 L: 16.
+- Curb weight: 4,700 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 91; Engine 52; Visibility/wiper 29.
+
+### 2007 Hummer H3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 3.7 L: 15; Man 5-spd, 5 cyl, 3.7 L: 15.
+- Curb weight: 4,700 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 69; Engine 44; Visibility/wiper 24.
+
+### 2008 Hummer H3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14; Auto 4-spd, 5 cyl, 3.7 L: 15; Man 5-spd, 5 cyl, 3.7 L: 15.
+- Curb weight: 4,700-4,863 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 31; Engine 18; Air bags 13.
+
+### 2009 Hummer H3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14; Auto 4-spd, 5 cyl, 3.7 L: 16; Man 5-spd, 5 cyl, 3.7 L: 16.
+- Curb weight: 4,700-4,863 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 35; Air bags 11; Engine 9.
+
+### 2010 Hummer H3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14; Man 5-spd, 5 cyl, 3.7 L: 15; Auto 4-spd, 5 cyl, 3.7 L: 16.
+- Curb weight: 4,700-4,863 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4.

@@ -1,0 +1,80 @@
+# Kia Forte fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Kia Forte
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.4 L: 26; Auto 4-spd, 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 28; Auto 5-spd, 4 cyl, 2.0 L: 30.
+- Curb weight: 2,707-2,853 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 74; Air bags 40; Power train 21.
+
+### 2011 Kia Forte
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.0 L: 28; Auto 6-spd, 4 cyl, 2.0 L: 29-30.
+- Curb weight: 2,707-2,853 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 45; Air bags 34; Service brakes, hydraulic 18.
+
+### 2012 Kia Forte
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.0 L: 28; Auto 6-spd, 4 cyl, 2.0 L: 29-30.
+- Curb weight: 2,707-2,972 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 162; Air bags 37; Electrical system 32.
+
+### 2013 Kia Forte
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.0 L: 28; Auto 6-spd, 4 cyl, 2.0 L: 29-30.
+- Curb weight: 2,707-2,972 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 107; Electrical system 24; Service brakes 24.
+
+### 2014 Kia Forte
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 24; Man 6-spd, 4 cyl, 1.6 L: 24; Auto 6-spd, 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 27-28; Auto 6-spd, 4 cyl, 1.8 L: 28-29; Man 6-spd, 4 cyl, 1.8 L: 29.
+- Curb weight: 2,840-3,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 216; Steering 64; Air bags 63.
+
+### 2015 Kia Forte
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 24; Man 6-spd, 4 cyl, 1.6 L: 24; Auto (S6), 4 cyl, 2.0 L: 28-29; Man 6-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.8 L: 30.
+- Curb weight: 2,804-3,025 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 161; Electrical system 24; Air bags 23.
+
+### 2016 Kia Forte
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 24; Man 6-spd, 4 cyl, 1.6 L: 24; Auto (S6), 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.8 L: 30.
+- Curb weight: 2,804-3,025 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 67; Electrical system 22; Power train 16.
+
+### 2017 Kia Forte
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 25; Auto (AM7), 4 cyl, 1.6 L: 27; Auto (S6), 4 cyl, 2.0 L: 28-32; Man 6-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,804-3,025 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 146; Electrical system 45; Exterior lighting 40.
+
+### 2018 Kia Forte
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 25; Auto (AM7), 4 cyl, 1.6 L: 27; Auto (S6), 4 cyl, 2.0 L: 28-32; Man 6-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,804-3,025 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 57; Air bags 16; Electrical system 14.
+
+### 2019 Kia Forte
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 31; Auto (variable gear ratios), 4 cyl, 2.0 L: 34-35.
+- Curb weight: 2,762-2,864 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 48; Engine 39; Electrical system 21.
+
+### 2020 Kia Forte
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 28; Auto (AM7), 4 cyl, 1.6 L: 30; Man 6-spd, 4 cyl, 2.0 L: 31; Auto (variable gear ratios), 4 cyl, 2.0 L: 33-35.
+- Curb weight: 2,769-3,095 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 21; Power train 16; Electrical system 10.
+
+### 2021 Kia Forte
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 28; Auto (AM-S7), 4 cyl, 1.6 L: 30; Man 6-spd, 4 cyl, 2.0 L: 31; Auto (variable gear ratios), 4 cyl, 2.0 L: 33-35.
+- Curb weight: 2,769-3,095 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 22; Electrical system 8; Steering 8.
+
+### 2022 Kia Forte
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 26; Auto (AM-S7), 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 2.0 L: 33-35.
+- Curb weight: 2,769-3,095 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Steering 4; Electrical system 3.
+
+### 2023 Kia Forte
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 26; Auto (AM-S7), 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 2.0 L: 32-34.
+- Curb weight: 2,769-3,095 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 15; Electrical system 11; Engine 9.
+
+### 2024 Kia Forte
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 26; Auto (AM-S7), 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 2.0 L: 32-34.
+- Curb weight: 2,769-3,095 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 8; Air bags 7; Electrical system 7.

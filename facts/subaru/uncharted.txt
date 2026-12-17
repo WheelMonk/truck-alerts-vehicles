@@ -1,0 +1,14 @@
+# Subaru Uncharted fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2026 Subaru Uncharted
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112-129.
+- Curb weight: 3,979-4,475 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 31; Electrical system 7.
+
+### 2027 Subaru Uncharted
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112-129.
+- Curb weight: 3,979-4,475 lb (Transport Canada, across cab, bed and drive versions).

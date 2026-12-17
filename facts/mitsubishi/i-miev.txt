@@ -1,0 +1,32 @@
+# Mitsubishi i-MiEV fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2012 Mitsubishi i-MiEV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.
+- Curb weight: 2,582 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 8; Electrical system 3.
+
+### 2013 Mitsubishi i-MiEV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.
+- Curb weight: 2,582 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Mitsubishi i-MiEV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.
+- Curb weight: 2,526 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Mitsubishi i-MiEV
+- Curb weight: 2,526 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Mitsubishi i-MiEV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.
+- Curb weight: 2,526 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Mitsubishi i-MiEV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.
+- Curb weight: 2,526 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Mitsubishi i-MiEV
+- Curb weight: 2,526 lb (Transport Canada, across cab, bed and drive versions).

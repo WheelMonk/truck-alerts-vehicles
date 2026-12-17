@@ -1,0 +1,33 @@
+# Ford Festiva fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1988 Ford Festiva
+- Fuel economy, EPA combined mpg: Man 4-spd, 4 cyl, 1.3 L: 34; Man 5-spd, 4 cyl, 1.3 L: 35.
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 19; Anchorage (seat belts) 5; Retractor (seat belts) 4.
+
+### 1989 Ford Festiva
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 27; Man 4-spd, 4 cyl, 1.3 L: 34; Man 5-spd, 4 cyl, 1.3 L: 35.
+- Curb weight: 1,713 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 31; Switch (electrical system) 4; Anchorage (seat belts) 3.
+
+### 1990 Ford Festiva
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 33.
+- Curb weight: 1,713 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 5; Lugs/nuts/bolts/studs (wheels) 3.
+
+### 1991 Ford Festiva
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 33.
+- Curb weight: 1,713 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 5.
+
+### 1992 Ford Festiva
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 33.
+- Curb weight: 1,713 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Ford Festiva
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 33.
+- Curb weight: 1,713 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 5.

@@ -1,0 +1,43 @@
+# Suzuki XL7 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Suzuki XL7
+- Curb weight: 3,704 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air conditioner (equipment) 3.
+
+### 2002 Suzuki XL7
+- Curb weight: 3,726 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 4; Steering 4; Accelerator pedal (vehicle speed control) 3.
+
+### 2003 Suzuki XL7
+- Curb weight: 3,726 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2004 Suzuki XL7
+- Curb weight: 3,704-3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 25; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Vehicle speed control 5.
+
+### 2005 Suzuki XL7
+- Curb weight: 3,704-3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 4; Seat belts 3.
+
+### 2006 Suzuki XL7
+- Curb weight: 3,759-3,825 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Electrical system 3; Steering 3.
+
+### 2007 Suzuki XL7
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 3,909-4,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 28; Fuel/propulsion system 23; Air bags 21.
+
+### 2008 Suzuki XL7
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 3,909-4,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 24; Engine 19; Electronic stability control (esc) 14.
+
+### 2009 Suzuki XL7
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 18-19.
+- Curb weight: 3,909-4,050 lb (Transport Canada, across cab, bed and drive versions).

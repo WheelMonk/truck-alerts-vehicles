@@ -1,0 +1,123 @@
+# Kia Sorento fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 15.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 46; Engine 43; Fuel/propulsion system 34.
+
+### 2004 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 15-16; Man 5-spd, 6 cyl, 3.5 L: 15-16.
+- Curb weight: 4,255-4,299 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 46; Suspension 28; Engine and engine cooling 26.
+
+### 2005 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 15-16; Man 5-spd, 6 cyl, 3.5 L: 16.
+- Curb weight: 4,255-4,299 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 63; Electrical system 46; Exterior lighting 44.
+
+### 2006 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 15-16; Man 5-spd, 6 cyl, 3.5 L: 16.
+- Curb weight: 4,345-4,387 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 67; Electrical system 52; Exterior lighting 49.
+
+### 2007 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 17-18; Auto 5-spd, 6 cyl, 3.8 L: 17.
+- Curb weight: 4,462 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 31; Electrical system 19; Electronic stability control (esc) 18.
+
+### 2008 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 17-18; Auto 5-spd, 6 cyl, 3.8 L: 17.
+- Curb weight: 4,462 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 48; Electronic stability control (esc) 44; Engine 36.
+
+### 2009 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 17-18; Auto 5-spd, 6 cyl, 3.8 L: 17.
+- Curb weight: 4,462 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 14; Electrical system 12; Electronic stability control (esc) 8.
+
+### 2011 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20-22; Man 6-spd, 4 cyl, 2.4 L: 22; Auto 6-spd, 4 cyl, 2.4 L: 23-24.
+- Curb weight: 3,605-4,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 285; Electrical system 242; Body (structure) 234.
+
+### 2012 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20-22; Auto 6-spd, 4 cyl, 2.4 L: 22-24; Man 6-spd, 4 cyl, 2.4 L: 22.
+- Curb weight: 3,605-4,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 462; Electrical system 127; Air bags 81.
+
+### 2013 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20-22; Auto 6-spd, 4 cyl, 2.4 L: 22-24; Man 6-spd, 4 cyl, 2.4 L: 22.
+- Curb weight: 3,796-4,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 503; Electrical system 114; Body (structure) 85.
+
+### 2014 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.3 L: 20-21; Auto 6-spd, 4 cyl, 2.4 L: 21-22; Man 6-spd, 4 cyl, 2.4 L: 21.
+- Curb weight: 3,796-4,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 389; Body (structure) 153; Electrical system 147.
+
+### 2015 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.3 L: 20-21; Auto 6-spd, 4 cyl, 2.4 L: 21-23.
+- Curb weight: 3,796-4,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 364; Body (structure) 95; Exterior lighting 86.
+
+### 2016 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21; Auto (S6), 4 cyl, 2.0 L: 21-23; Auto (S6), 4 cyl, 2.4 L: 22-24.
+- Curb weight: 3,704-4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 702; Power train 124; Body (structure) 108.
+
+### 2017 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21; Auto (S6), 4 cyl, 2.0 L: 22-23; Auto (S6), 4 cyl, 2.4 L: 22-24.
+- Curb weight: 3,704-4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 389; Exterior lighting 119; Steering 97.
+
+### 2018 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21; Auto (S6), 4 cyl, 2.0 L: 22-23; Auto (S6), 4 cyl, 2.4 L: 22-24.
+- Curb weight: 3,704-4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 108; Exterior lighting 38; Electrical system 29.
+
+### 2019 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 21-22; Auto (S6), 4 cyl, 2.4 L: 23-25.
+- Curb weight: 3,810-4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 163; Electrical system 70; Body (structure) 55.
+
+### 2020 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20-22; Auto (S6), 4 cyl, 2.4 L: 23-25.
+- Curb weight: 3,953-4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 69; Electrical system 18; Power train 18.
+
+### 2021 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 24-25; Auto (S8), 4 cyl, 2.5 L: 24-26; Auto (AM-S6), 4 cyl, 1.6 L: 37.
+- Curb weight: 3,825-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 147; Engine 78; Electrical system 56.
+
+### 2022 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 24-25; Auto (S8), 4 cyl, 2.5 L: 24-26; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 34; Auto (AM-S6), 4 cyl, 1.6 L: 35-37.
+- Curb weight: 3,825-4,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 80; Engine 59; Electrical system 41.
+
+### 2023 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 24-25; Auto (S8), 4 cyl, 2.5 L: 24-26; Auto (AM-S6), 4 cyl, 1.6 L: 34-37; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 34.
+- Curb weight: 3,825-4,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 53; Engine 51; Power train 33.
+
+### 2024 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.5 L: 25-26; Auto (AM-S6), 4 cyl, 1.6 L: 34-37; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 34.
+- Curb weight: 3,825-4,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 8; Service brakes 8.
+
+### 2025 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.5 L: 25-26; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 33; Auto (AM-S6), 4 cyl, 1.6 L: 34-36.
+- Curb weight: 3,825-4,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 55; Power train 48; Electrical system 40.
+
+### 2026 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.5 L: 25-26; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 33; Auto (AM-S6), 4 cyl, 1.6 L: 34-37.
+- Curb weight: 3,825-4,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5.
+
+### 2027 Kia Sorento
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.5 L: 25-26; Auto (AM-S6), 4 cyl, 1.6 L: 34-37.

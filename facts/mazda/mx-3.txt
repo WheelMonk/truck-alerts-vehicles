@@ -1,0 +1,29 @@
+# Mazda MX-3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1992 Mazda MX-3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 1.9 L: 20; Man 5-spd, 6 cyl, 1.9 L: 22; Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,341 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 15; Retractor (seat belts) 7; Webbing (seat belts) 5.
+
+### 1993 Mazda MX-3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 1.9 L: 20; Man 5-spd, 6 cyl, 1.9 L: 22; Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,341 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 17; Automatic transmission (power train) 6; Webbing (seat belts) 5.
+
+### 1994 Mazda MX-3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 1.9 L: 20; Man 5-spd, 6 cyl, 1.9 L: 22; Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,414-2,582 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Coil springs (suspension) 7; Frontal (air bags) 5.
+
+### 1995 Mazda MX-3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 1.9 L: 20; Man 5-spd, 6 cyl, 1.9 L: 22; Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,414-2,582 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 4.
+
+### 1996 Mazda MX-3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 1.8 L: 20; Man 5-spd, 6 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 29.
+- Curb weight: 2,414-2,582 lb (Transport Canada, across cab, bed and drive versions).

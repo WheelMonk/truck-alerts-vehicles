@@ -1,0 +1,23 @@
+# Subaru GLF fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Subaru GLF
+- Curb weight: 2,123 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Subaru GLF
+- Curb weight: 2,110 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Subaru GLF
+- Curb weight: 2,180 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Subaru GLF
+- Curb weight: 2,180 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Subaru GLF
+- Curb weight: 2,260-2,394 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Subaru GLF
+- Curb weight: 2,121 lb (Transport Canada, across cab, bed and drive versions).

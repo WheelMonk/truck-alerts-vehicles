@@ -1,0 +1,11 @@
+# BMW 533i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1983 BMW 533i
+- Curb weight: 3,131 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 BMW 533i
+- Curb weight: 3,131 lb (Transport Canada, across cab, bed and drive versions).

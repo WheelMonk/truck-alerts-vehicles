@@ -1,0 +1,60 @@
+# Tesla Model X fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2016 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-93.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 149; Electrical system 94; Steering 61.
+
+### 2017 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-93.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 71; Suspension 60; Steering 50.
+
+### 2018 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 85-93.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 37; Electrical system 34; Adaptive cruise control (forward collision avoidance) 20.
+
+### 2019 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 79-96.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 28; Electrical system 18; Adaptive cruise control (forward collision avoidance) 13.
+
+### 2020 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 79-105.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 38; Electrical system 23; Steering 18.
+
+### 2021 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-105.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 12; Electrical system 7; Suspension 6.
+
+### 2022 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 91-102.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 45; Adaptive cruise control (forward collision avoidance) 17; Electrical system 17.
+
+### 2023 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 91-102.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 46; Electrical system 22; Adaptive cruise control (forward collision avoidance) 15.
+
+### 2024 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 90-100.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 6; Adaptive cruise control (forward collision avoidance) 5; Electrical system 4.
+
+### 2025 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 88-98.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 3; Automatic emergency braking (forward collision avoidance) 3; Electrical system 3.
+
+### 2026 Tesla Model X
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 100-105.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 3.

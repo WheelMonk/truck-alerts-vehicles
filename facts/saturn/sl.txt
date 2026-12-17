@@ -1,0 +1,64 @@
+# Saturn SL fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1991 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 24-26; Man 5-spd, 4 cyl, 1.9 L: 25-27.
+- Most-reported owner complaints (NHTSA): Seat belts 6; Webbing (seat belts) 3.
+
+### 1992 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 24-26; Man 5-spd, 4 cyl, 1.9 L: 25-28.
+- Curb weight: 2,407 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 17; Seat belts 15; Seats 12.
+
+### 1993 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 24-26; Man 5-spd, 4 cyl, 1.9 L: 25-28.
+- Curb weight: 2,407 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 17; Engine (engine and engine cooling) 16; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13.
+
+### 1994 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 24-26; Man 5-spd, 4 cyl, 1.9 L: 25-28.
+- Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 33; Recliner (seats) 29; Engine (engine and engine cooling) 25.
+
+### 1995 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 25-27; Man 5-spd, 4 cyl, 1.9 L: 26-28.
+- Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Recliner (seats) 38; Engine (engine and engine cooling) 33; Seats 32.
+
+### 1996 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 25-27; Man 5-spd, 4 cyl, 1.9 L: 26-29.
+- Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 31; Gasoline (engine and engine cooling) 18; Horn (electrical system) 16.
+
+### 1997 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 25-27; Man 5-spd, 4 cyl, 1.9 L: 27-28.
+- Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 17; Tires 13; Frontal (air bags) 12.
+
+### 1998 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 25-27; Man 5-spd, 4 cyl, 1.9 L: 26-28.
+- Curb weight: 2,326 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 18; Engine (engine and engine cooling) 14; Power window devices and controls (visibility) 9.
+
+### 1999 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 26-27; Man 5-spd, 4 cyl, 1.9 L: 27-29.
+- Curb weight: 2,326 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 17; Frontal (air bags) 12; Automatic transmission (power train) 9.
+
+### 2000 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 26-27; Man 5-spd, 4 cyl, 1.9 L: 27-29.
+- Curb weight: 2,332 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 22; Engine and engine cooling 11; Electrical system 10.
+
+### 2001 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 26-27; Man 5-spd, 4 cyl, 1.9 L: 27-29.
+- Curb weight: 2,352 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 14; Electrical system 10; Engine (engine and engine cooling) 7.
+
+### 2002 Saturn SL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 26-27; Man 5-spd, 4 cyl, 1.9 L: 27-29.
+- Curb weight: 2,352 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 21; Automatic transmission (power train) 14; Ignition (electrical system) 11.

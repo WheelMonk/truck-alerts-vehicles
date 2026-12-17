@@ -1,0 +1,9 @@
+# Chrysler E-CLASS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Chrysler E-CLASS
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Auto 3-spd, 4 cyl, 2.6 L: 19-20.
+- Curb weight: 2,588 lb (Transport Canada, across cab, bed and drive versions).

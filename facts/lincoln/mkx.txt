@@ -1,0 +1,65 @@
+# Lincoln MKX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,418 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 154; Fuel/propulsion system 32; Power train 30.
+
+### 2008 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,418 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 157; Power train 27; Service brakes 17.
+
+### 2009 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,418 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 35; Service brakes 10; Electrical system 7.
+
+### 2010 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 19-20.
+- Curb weight: 4,418 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 54; Service brakes 22; Seats 6.
+
+### 2011 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-21.
+- Curb weight: 4,427 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 41; Engine 24; Service brakes 19.
+
+### 2012 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-21.
+- Curb weight: 4,427 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 26; Electrical system 17; Power train 11.
+
+### 2013 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-21.
+- Curb weight: 4,427 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 60; Electrical system 30; Power train 16.
+
+### 2014 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-21.
+- Curb weight: 4,427 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 10; Engine 7; Power train 7.
+
+### 2015 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-20.
+- Curb weight: 4,427 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 6; Power train 5.
+
+### 2016 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 2.7 L: 19-20; Auto (S6), 6 cyl, 3.7 L: 19-20.
+- Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 40; Engine 34; Electrical system 26.
+
+### 2017 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 2.7 L: 19-20; Auto (S6), 6 cyl, 3.7 L: 19-20.
+- Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes, hydraulic 13; Electrical system 12; Engine 7.
+
+### 2018 Lincoln MKX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 2.7 L: 19-20; Auto (S6), 6 cyl, 3.7 L: 19-20.
+- Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 5; Service brakes, hydraulic 4.

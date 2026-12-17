@@ -1,0 +1,26 @@
+# Audi Coupe fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Audi Coupe
+- Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.1 L: 17; Auto 3-spd, 5 cyl, 2.2 L: 18; Man 5-spd, 5 cyl, 2.2 L: 19; Man 5-spd, 5 cyl, 2.1 L: 20.
+
+### 1985 Audi Coupe
+- Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 18; Man 5-spd, 5 cyl, 2.2 L: 19.
+- Curb weight: 2,507 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Audi Coupe
+- Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 18; Man 5-spd, 5 cyl, 2.2 L: 19.
+- Curb weight: 2,507-3,053 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Audi Coupe
+- Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 5 cyl, 2.3 L: 18; Man 5-spd, 5 cyl, 2.2 L: 19; Man 5-spd, 5 cyl, 2.3 L: 19.
+- Curb weight: 2,520 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Audi Coupe
+- Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.3 L: 18.
+
+### 1991 Audi Coupe
+- Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.3 L: 18.

@@ -1,0 +1,42 @@
+# Buick Encore GX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2020 Buick Encore GX
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.2 L: 28; Auto 9-spd, 3 cyl, 1.3 L: 28; Auto (variable gear ratios), 3 cyl, 1.3 L: 31.
+- Curb weight: 3,025-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 20; Service brakes 19; Electrical system 17.
+
+### 2021 Buick Encore GX
+- Fuel economy, EPA combined mpg: Auto 9-spd, 3 cyl, 1.3 L: 28; Auto (variable gear ratios), 3 cyl, 1.2 L: 29; Auto (variable gear ratios), 3 cyl, 1.3 L: 31.
+- Curb weight: 3,025-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 15; Power train 13; Fuel/propulsion system 7.
+
+### 2022 Buick Encore GX
+- Fuel economy, EPA combined mpg: Auto 9-spd, 3 cyl, 1.3 L: 27; Auto (variable gear ratios), 3 cyl, 1.2 L: 30; Auto (variable gear ratios), 3 cyl, 1.3 L: 30.
+- Curb weight: 3,025-3,256 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Buick Encore GX
+- Fuel economy, EPA combined mpg: Auto 9-spd, 3 cyl, 1.3 L: 27; Auto (variable gear ratios), 3 cyl, 1.2 L: 30; Auto (variable gear ratios), 3 cyl, 1.3 L: 30.
+- Curb weight: 3,025-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6; Electrical system 5; Service brakes 5.
+
+### 2024 Buick Encore GX
+- Fuel economy, EPA combined mpg: Auto 9-spd, 3 cyl, 1.3 L: 27; Auto (variable gear ratios), 3 cyl, 1.2 L: 30; Auto (variable gear ratios), 3 cyl, 1.3 L: 30.
+- Curb weight: 3,025-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Exterior lighting 4; Engine 3.
+
+### 2025 Buick Encore GX
+- Fuel economy, EPA combined mpg: Auto 9-spd, 3 cyl, 1.3 L: 27; Auto (variable gear ratios), 3 cyl, 1.2 L, Gasoline or E85: 30; Auto (variable gear ratios), 3 cyl, 1.3 L: 30.
+- Curb weight: 3,025-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Back over prevention 3; Power train 3.
+
+### 2026 Buick Encore GX
+- Fuel economy, EPA combined mpg: Auto 9-spd, 3 cyl, 1.3 L: 27; Auto (variable gear ratios), 3 cyl, 1.2 L, Gasoline or E85: 30; Auto (variable gear ratios), 3 cyl, 1.3 L: 30.
+- Curb weight: 3,025-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 5; Engine 5; Electrical system 3.
+
+### 2027 Buick Encore GX
+- Fuel economy, EPA combined mpg: Auto 9-spd, 3 cyl, 1.3 L: 27; Auto (variable gear ratios), 3 cyl, 1.3 L: 30.

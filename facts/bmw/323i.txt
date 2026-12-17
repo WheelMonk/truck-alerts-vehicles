@@ -1,0 +1,36 @@
+# BMW 323i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1998 BMW 323i
+- Most-reported owner complaints (NHTSA): Air bags 7; Frontal (air bags) 3.
+
+### 1999 BMW 323i
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21.
+- Curb weight: 3,153 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 29; Automatic transmission (power train) 28; Side/window (air bags) 8.
+
+### 2000 BMW 323i
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 19-20; Man 5-spd, 6 cyl, 2.5 L: 21.
+- Curb weight: 3,153 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 193; Air bags 46; Power train 33.
+
+### 2006 BMW 323i
+- Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 BMW 323i
+- Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 BMW 323i
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 BMW 323i
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 BMW 323i
+- Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 BMW 323i
+- Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).

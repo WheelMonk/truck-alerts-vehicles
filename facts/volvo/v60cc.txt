@@ -1,0 +1,42 @@
+# Volvo V60CC fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2015 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 27.
+
+### 2016 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 23.
+- Most-reported owner complaints (NHTSA): Engine 7.
+
+### 2017 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
+
+### 2018 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
+
+### 2019 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
+
+### 2020 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
+
+### 2021 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
+
+### 2022 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
+
+### 2023 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26.
+
+### 2024 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27.
+
+### 2025 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27.
+
+### 2026 Volvo V60CC
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26.

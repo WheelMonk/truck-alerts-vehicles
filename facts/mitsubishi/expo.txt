@@ -1,0 +1,23 @@
+# Mitsubishi Expo fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1992 Mitsubishi Expo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 19-20; Man 5-spd, 4 cyl, 2.4 L: 19-21; Auto 4-spd, 4 cyl, 1.8 L: 20-22; Man 5-spd, 4 cyl, 1.8 L: 21-23.
+- Most-reported owner complaints (NHTSA): Seat belts 11; Anchorage (seat belts) 7; Automatic transmission (power train) 4.
+
+### 1993 Mitsubishi Expo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 19-20; Man 5-spd, 4 cyl, 2.4 L: 19-21; Auto 4-spd, 4 cyl, 1.8 L: 20-23; Man 5-spd, 4 cyl, 1.8 L: 21-23.
+
+### 1994 Mitsubishi Expo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 18-20; Man 5-spd, 4 cyl, 2.4 L: 20-22; Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 23.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7.
+
+### 1995 Mitsubishi Expo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 18-20; Man 5-spd, 4 cyl, 2.4 L: 20-22.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
+
+### 1996 Mitsubishi Expo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20.

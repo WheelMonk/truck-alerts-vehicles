@@ -1,0 +1,46 @@
+# BMW 330e fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2016 BMW 330e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 31.
+
+### 2017 BMW 330e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 30.
+- Curb weight: 3,909 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 6; Power train 3.
+
+### 2018 BMW 330e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 30.
+- Curb weight: 3,924 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Engine 4.
+
+### 2019 BMW 330e
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 BMW 330e
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW 330e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25-28.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2022 BMW 330e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25-28.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 BMW 330e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 26-27.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2024 BMW 330e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 26-27.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2025 BMW 330e
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).

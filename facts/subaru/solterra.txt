@@ -1,0 +1,27 @@
+# Subaru Solterra fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2023 Subaru Solterra
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-104.
+- Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 15; Service brakes 7; Automatic emergency braking (forward collision avoidance) 6.
+
+### 2024 Subaru Solterra
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-104.
+- Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Assist (lane departure) 3; Vehicle speed control 3.
+
+### 2025 Subaru Solterra
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-104.
+- Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Subaru Solterra
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 117-120.
+- Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Exterior lighting 3.
+
+### 2027 Subaru Solterra
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 117-120.

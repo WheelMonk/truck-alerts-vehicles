@@ -1,0 +1,70 @@
+# Ram 2500 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2009 Ram 2500
+- Most-reported owner complaints (NHTSA): Steering 4; Suspension 4.
+
+### 2011 Ram 2500
+- Curb weight: 5,492-6,682 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Ram 2500
+- Curb weight: 5,492-6,682 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Ram 2500
+- Curb weight: 5,476-6,684 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 43; Electrical system 41; Steering 31.
+
+### 2014 Ram 2500
+- Curb weight: 5,966-7,079 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 88; Engine 63; Power train 59.
+
+### 2015 Ram 2500
+- Curb weight: 5,966-7,055 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 44; Steering 42; Engine 34.
+
+### 2016 Ram 2500
+- Curb weight: 5,966-7,055 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 65; Engine 54; Steering 43.
+
+### 2017 Ram 2500
+- Curb weight: 5,966-7,055 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 415; Electrical system 119; Service brakes, hydraulic 87.
+
+### 2018 Ram 2500
+- Curb weight: 5,966-7,055 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 1843; Electrical system 470; Service brakes, hydraulic 423.
+
+### 2019 Ram 2500
+- Curb weight: 5,966-7,055 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 40; Engine 32; Power train 31.
+
+### 2020 Ram 2500
+- Curb weight: 6,001-7,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 42; Engine 34; Fuel system, diesel 29.
+
+### 2021 Ram 2500
+- Curb weight: 6,001-7,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 35; Engine 26; Power train 26.
+
+### 2022 Ram 2500
+- Curb weight: 6,001-7,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 59; Power train 50; Engine 30.
+
+### 2023 Ram 2500
+- Curb weight: 6,001-7,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 11; Exterior lighting 9.
+
+### 2024 Ram 2500
+- Curb weight: 6,001-7,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 13; Electrical system 12; Engine 9.
+
+### 2025 Ram 2500
+- Curb weight: 6,001-7,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 40; Exterior lighting 15; Engine 9.
+
+### 2026 Ram 2500
+- Curb weight: 6,001-7,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 16; Service brakes 14; Engine 5.

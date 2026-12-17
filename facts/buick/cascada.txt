@@ -1,0 +1,23 @@
+# Buick Cascada fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2016 Buick Cascada
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 23.
+- Curb weight: 3,748 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 9; Engine 4; Electrical system 3.
+
+### 2017 Buick Cascada
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 23.
+- Curb weight: 3,979 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 7; Visibility/wiper 3.
+
+### 2018 Buick Cascada
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 24.
+- Most-reported owner complaints (NHTSA): Engine 4.
+
+### 2019 Buick Cascada
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 24.
+- Most-reported owner complaints (NHTSA): Structure 3.

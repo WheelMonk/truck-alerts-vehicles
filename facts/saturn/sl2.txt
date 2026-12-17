@@ -1,0 +1,29 @@
+# Saturn SL2 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1992 Saturn SL2
+- Curb weight: 2,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Saturn SL2
+- Curb weight: 2,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 Saturn SL2
+- Curb weight: 2,405 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Saturn SL2
+- Curb weight: 2,405 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 Saturn SL2
+- Curb weight: 2,405 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 Saturn SL2
+- Curb weight: 2,405 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 Saturn SL2
+- Curb weight: 2,392 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Saturn SL2
+- Curb weight: 2,390 lb (Transport Canada, across cab, bed and drive versions).

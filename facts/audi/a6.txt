@@ -1,0 +1,166 @@
+# Audi A6 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1995 Audi A6
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 18-19.
+- Curb weight: 3,413 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 4; Electrical system 3; Ignition (electrical system) 3.
+
+### 1996 Audi A6
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 3,428-3,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 25; Electrical system 5; Ignition (electrical system) 5.
+
+### 1997 Audi A6
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 3,697-3,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 8; 12v/24v/48v battery (electrical system) 3; Electrical system 3.
+
+### 1998 Audi A6
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 3,472-3,704 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 15; Vehicle speed control 11; Control arm (suspension) 7.
+
+### 1999 Audi A6
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 18-19.
+- Curb weight: 3,560-3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 17; Tank assembly (fuel system, gasoline) 17; Vehicle speed control 14.
+
+### 2000 Audi A6
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 18; Auto 5-spd, 6 cyl, 2.8 L: 18; Auto 5-spd, 8 cyl, 4.2 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18; Man 6-spd, 6 cyl, 2.7 L: 18.
+- Curb weight: 3,560-4,023 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Control unit/module (service brakes, hydraulic) 10; Tires 10.
+
+### 2001 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.7 L: 18; Auto (S5), 6 cyl, 2.8 L: 18; Auto (S5), 8 cyl, 4.2 L: 18; Man 6-spd, 6 cyl, 2.7 L: 18.
+- Curb weight: 3,638-4,023 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 10; Tires 10; Air bags 9.
+
+### 2002 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.7 L: 18; Auto (S5), 8 cyl, 4.2 L: 18; Auto 5-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 2.7 L: 18; Auto (variable gear ratios), 6 cyl, 3.0 L: 19.
+- Curb weight: 3,516-4,023 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7; Electrical system 7; Engine and engine cooling 7.
+
+### 2003 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 18; Auto (S5), 6 cyl, 2.7 L: 19; Auto (S5), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 2.7 L: 19; Auto (variable gear ratios), 6 cyl, 3.0 L: 21.
+- Curb weight: 3,516-4,023 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Fuel system, gasoline 10; Automatic transmission (power train) 5.
+
+### 2004 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 18; Auto (S5), 6 cyl, 2.7 L: 19; Auto (S5), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 2.7 L: 19; Auto (variable gear ratios), 6 cyl, 3.0 L: 21.
+- Curb weight: 3,516-4,023 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 4; Electrical system 3; Fuel/propulsion system 3.
+
+### 2005 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.1 L: 19.
+- Curb weight: 3,957-4,145 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 43; Electrical system 16; Steering 8.
+
+### 2006 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.2 L: 18; Auto (S6), 6 cyl, 3.1 L: 19-20; Auto (variable gear ratios), 6 cyl, 3.1 L: 21.
+- Curb weight: 4,012-4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 39; Electrical system 12; Engine 4.
+
+### 2007 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.2 L: 18; Auto (S6), 6 cyl, 3.1 L: 20; Auto (variable gear ratios), 6 cyl, 3.1 L: 21.
+- Curb weight: 4,034-4,222 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 32; Electrical system 5; Automatic transmission (power train) 3.
+
+### 2008 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.2 L: 18; Auto (S6), 6 cyl, 3.1 L: 20; Auto (variable gear ratios), 6 cyl, 3.1 L: 21.
+- Curb weight: 4,034-4,354 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 49; Electrical system 6; Exterior lighting 6.
+
+### 2009 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.2 L: 18; Auto (S6), 6 cyl, 3.0 L: 21; Auto (variable gear ratios), 6 cyl, 3.1 L: 21.
+- Curb weight: 4,034-4,354 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 17.
+
+### 2010 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.2 L: 18; Auto (S6), 6 cyl, 3.0 L: 21; Auto (variable gear ratios), 6 cyl, 3.2 L: 22.
+- Curb weight: 3,858-4,222 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 11; Seat belts 3.
+
+### 2011 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.2 L: 19; Auto (S6), 6 cyl, 3.0 L: 21; Auto (variable gear ratios), 6 cyl, 3.2 L: 24.
+- Curb weight: 4,123-4,222 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 3; Seats 3.
+
+### 2012 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 22; Auto (variable gear ratios), 4 cyl, 2.0 L: 28.
+- Curb weight: 4,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 15; Engine 13; Electrical system 11.
+
+### 2013 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 24; Auto (AV-S8), 4 cyl, 2.0 L: 28.
+- Curb weight: 3,891-4,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 17; Engine 15; Electrical system 7.
+
+### 2014 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 23; Auto (AV-S8), 4 cyl, 2.0 L: 28; Auto (S8), 6 cyl, 3.0 L, Diesel: 29.
+- Curb weight: 3,957-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 8; Air bags 6; Fuel/propulsion system 6.
+
+### 2015 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 23; Auto (AV-S8), 4 cyl, 2.0 L: 28; Auto (S8), 6 cyl, 3.0 L, Diesel: 29.
+- Curb weight: 3,957-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6; Air bags 4; Electrical system 3.
+
+### 2016 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24; Auto (S8), 4 cyl, 2.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L: 28; Auto (S8), 6 cyl, 3.0 L, Diesel: 30.
+- Curb weight: 3,957-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 17; Air bags 8; Electrical system 7.
+
+### 2017 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24; Auto (S8), 4 cyl, 2.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L: 28.
+- Curb weight: 3,957-4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5; Steering 5; Engine 4.
+
+### 2018 Audi A6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 26; Auto (AM-S7), 4 cyl, 2.0 L: 28.
+- Curb weight: 3,957-4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 7; Fuel/propulsion system 4.
+
+### 2019 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L: 27.
+- Curb weight: 4,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 86; Engine 33; Power train 16.
+
+### 2020 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 27.
+- Curb weight: 4,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2021 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 26.
+- Curb weight: 4,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 3.
+
+### 2022 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 26.
+- Curb weight: 4,266 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 27.
+- Curb weight: 4,266 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L: 26.
+- Curb weight: 4,266 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L: 26.
+- Curb weight: 4,266-5,203 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2026 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 23.
+- Curb weight: 4,319-5,203 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2027 Audi A6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 23; Auto (A1), Electricity: 105-127.
+- Curb weight: 4,319 lb (Transport Canada, across cab, bed and drive versions).

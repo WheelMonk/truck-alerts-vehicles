@@ -1,0 +1,33 @@
+# Kia Carnival fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Kia Carnival
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 22.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 22; Body (structure) 21; Engine 17.
+
+### 2023 Kia Carnival
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 22.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 10; Electrical system 6; Engine 5.
+
+### 2024 Kia Carnival
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 22.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 17; Engine 9; Steering 7.
+
+### 2025 Kia Carnival
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21; Auto (AM-S6), 4 cyl, 1.6 L: 33.
+- Curb weight: 4,630-4,852 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 111; Engine 38; Vehicle speed control 31.
+
+### 2026 Kia Carnival
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21; Auto (AM-S6), 4 cyl, 1.6 L: 32.
+- Curb weight: 4,630-4,852 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 23; Power train 15; Vehicle speed control 9.
+
+### 2027 Kia Carnival
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21; Auto (AM-S6), 4 cyl, 1.6 L: 33.

@@ -1,0 +1,20 @@
+# BMW 635CSi fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 BMW 635CSi
+- Curb weight: 3,391 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 BMW 635CSi
+- Curb weight: 3,391 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 BMW 635CSi
+- Curb weight: 3,391 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 BMW 635CSi
+- Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 BMW 635CSi
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 15; Man 5-spd, 6 cyl, 3.4 L: 16.

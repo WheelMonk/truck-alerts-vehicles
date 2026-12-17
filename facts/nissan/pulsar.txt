@@ -1,0 +1,32 @@
+# Nissan PULSAR fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Nissan PULSAR
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 30.
+
+### 1985 Nissan PULSAR
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24-25; Man 5-spd, 4 cyl, 1.6 L: 29-30.
+- Curb weight: 1,830 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Nissan PULSAR
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Curb weight: 1,830 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Nissan PULSAR
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 23-25.
+- Curb weight: 2,370 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Nissan PULSAR
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 22; Auto 3-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,388 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Nissan PULSAR
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 22; Auto 3-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,388 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Nissan PULSAR
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 23; Auto 3-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,388 lb (Transport Canada, across cab, bed and drive versions).

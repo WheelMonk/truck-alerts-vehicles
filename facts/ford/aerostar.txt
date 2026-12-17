@@ -1,0 +1,65 @@
+# Ford Aerostar fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1986 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 4 cyl, 2.3 L: 19; Man 5-spd, 4 cyl, 2.3 L: 22-24.
+- Curb weight: 3,250 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 9; Front underhood (electrical system) 7; Switch (electrical system) 7.
+
+### 1987 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 17-19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21-24.
+- Curb weight: 3,250 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 15; Automatic transmission (power train) 14; Buckle assembly (seat belts) 14.
+
+### 1988 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 6 cyl, 3.0 L: 17-18.
+- Curb weight: 3,109-3,366 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 38; Buckle assembly (seat belts) 18; Switch (electrical system) 15.
+
+### 1989 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 6 cyl, 3.0 L: 17-18.
+- Curb weight: 3,102-3,503 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 46; Switch (electrical system) 38; Buckle assembly (seat belts) 20.
+
+### 1990 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 17-18.
+- Curb weight: 3,102-3,739 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 21; Automatic transmission (power train) 18; Tank assembly (fuel system, gasoline) 18.
+
+### 1991 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 18-19.
+- Curb weight: 3,206-3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 29; Automatic transmission (power train) 21; Vehicle speed control 18.
+
+### 1992 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 15-16; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 18-20.
+- Curb weight: 3,206-3,761 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 33; Automatic transmission (power train) 27; Column shift (power train) 21.
+
+### 1993 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 17-19.
+- Curb weight: 3,206-3,763 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 46; Air conditioner (equipment) 22; Frontal (air bags) 21.
+
+### 1994 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 15-16; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 17-19.
+- Curb weight: 3,206-3,763 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 28; Switch (electrical system) 22; Automatic transmission (power train) 15.
+
+### 1995 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 15-17; Auto 4-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,439-4,076 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 18; Automatic transmission (power train) 8; Frontal (air bags) 8.
+
+### 1996 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 15-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18.
+- Curb weight: 3,439-4,076 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Wheels 15; Rim (wheels) 8; Latch (latches/locks/linkages) 6.
+
+### 1997 Ford Aerostar
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Auto 4-spd, 6 cyl, 3.0 L: 17.
+- Curb weight: 3,439-4,076 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 7; Vehicle speed control 6; Rim (wheels) 4.

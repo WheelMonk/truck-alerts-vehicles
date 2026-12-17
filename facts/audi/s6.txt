@@ -1,0 +1,104 @@
+# Audi S6 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1995 Audi S6
+- Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 18.
+- Most-reported owner complaints (NHTSA): Delivery (fuel system, gasoline) 12; Hoses, lines/piping, and fittings (fuel system, gasoline) 4.
+
+### 1996 Audi S6
+- Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 Audi S6
+- Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 15.
+
+### 2003 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 15.
+- Curb weight: 4,023 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 5.2 L: 16.
+
+### 2008 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 5.2 L: 16.
+- Curb weight: 4,530 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 5.2 L: 16.
+- Curb weight: 4,530 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 5.2 L: 16.
+- Curb weight: 4,486 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 5.2 L: 16.
+- Curb weight: 4,486 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Audi S6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 20.
+- Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 33; Power train 8; Electrical system 3.
+
+### 2014 Audi S6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 20.
+- Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Fuel/propulsion system 3; Suspension 3.
+
+### 2015 Audi S6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 20.
+- Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2016 Audi S6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 21.
+- Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 13; Power train 3.
+
+### 2017 Audi S6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 21.
+- Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4.
+
+### 2018 Audi S6
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 18.
+- Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Audi S6
+- Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2023 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi S6
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,495-5,291 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Audi S6
+- Curb weight: 5,291 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Audi S6
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 100-103.

@@ -1,0 +1,76 @@
+# BMW 528i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 BMW 528i
+- Curb weight: 3,212 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 BMW 528i
+- Curb weight: 3,483 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 BMW 528i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 21.
+- Curb weight: 3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Macpherson strut (suspension) 6; Air bags 3; Front (suspension) 3.
+
+### 1998 BMW 528i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 20.
+- Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Steering 3.
+
+### 1999 BMW 528i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 19-21.
+- Curb weight: 3,450-3,726 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 6; Air bags 5; Automatic transmission (power train) 3.
+
+### 2000 BMW 528i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Auto 5-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 19-21.
+- Curb weight: 3,494-3,726 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Tires 4; Engine (engine and engine cooling) 3.
+
+### 2008 BMW 528i
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Man 6-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 30; Exterior lighting 30; Engine 20.
+
+### 2009 BMW 528i
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 20-21.
+- Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 8; Electrical system 5; Engine and engine cooling 5.
+
+### 2010 BMW 528i
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 20-22.
+- Curb weight: 3,505-3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 16; Engine and engine cooling 16; Electrical system 11.
+
+### 2011 BMW 528i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25.
+- Curb weight: 3,792 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 34; Engine and engine cooling 31; Power train 25.
+
+### 2012 BMW 528i
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,792 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 43; Fuel/propulsion system 26; Power train 19.
+
+### 2013 BMW 528i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,792-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 37; Air bags 14; Electrical system 14.
+
+### 2014 BMW 528i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,814-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 26; Engine and engine cooling 20; Engine 15.
+
+### 2015 BMW 528i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,814-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 36; Engine and engine cooling 34; Engine 14.
+
+### 2016 BMW 528i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 33; Engine and engine cooling 27; Engine 17.

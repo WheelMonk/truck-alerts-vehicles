@@ -1,0 +1,46 @@
+# Dodge RAM 50 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 17-20; Man 5-spd, 4 cyl, 2.6 L: 18-20; Auto 3-spd, 4 cyl, 2.0 L: 19-20; Man 4-spd, 4 cyl, 2.0 L: 19-22; Man 5-spd, 4 cyl, 2.0 L: 23-24; Man 5-spd, 4 cyl, 2.3 L, Diesel: 23-28.
+
+### 1985 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 17; Man 5-spd, 4 cyl, 2.6 L: 18-19; Auto 3-spd, 4 cyl, 2.0 L: 19-21; Man 4-spd, 4 cyl, 2.0 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.3 L, Diesel: 23-26.
+- Curb weight: 2,436-2,438 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 17-19; Man 5-spd, 4 cyl, 2.6 L: 18-20; Auto 3-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 2,443-2,932 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 18-20; Man 5-spd, 4 cyl, 2.6 L: 18-20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,560-3,131 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 9.
+
+### 1988 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 17-19; Man 5-spd, 4 cyl, 2.6 L: 18-20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,560-3,232 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 5.
+
+### 1989 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 16-19; Man 5-spd, 4 cyl, 2.6 L: 17-20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,560-3,201 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16; Auto 4-spd, 4 cyl, 2.4 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18-19.
+- Curb weight: 2,560-3,201 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16; Auto 4-spd, 4 cyl, 2.4 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18-19.
+- Curb weight: 2,586-2,696 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16; Auto 4-spd, 4 cyl, 2.4 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18-19.
+- Curb weight: 2,586-2,696 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Dodge RAM 50
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17-19; Man 5-spd, 4 cyl, 2.4 L: 18-19.
+- Curb weight: 2,590-2,701 lb (Transport Canada, across cab, bed and drive versions).

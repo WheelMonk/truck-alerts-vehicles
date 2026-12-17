@@ -1,0 +1,225 @@
+# Toyota Camry fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1983 Toyota Camry
+- Curb weight: 2,370-2,414 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 1.8 L, Diesel: 32.
+- Curb weight: 2,370-2,414 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
+
+### 1985 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Auto 4-spd, 4 cyl, 1.8 L, Diesel: 27; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,381-2,425 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 27; Auto 4-spd, 4 cyl, 2.0 L, Diesel: 29.
+- Curb weight: 2,381-2,425 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 8; Tires 3; Vehicle speed control 3.
+
+### 1987 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,712-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 11; Tank assembly (fuel system, gasoline) 7; Buckle assembly (seat belts) 3.
+
+### 1988 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.0 L: 21-25; Auto 4-spd, 4 cyl, 2.0 L: 24-25.
+- Curb weight: 2,712-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 7; Door (structure) 5; Seat belts 5.
+
+### 1989 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 21-25; Man 5-spd, 4 cyl, 2.0 L: 21-25.
+- Curb weight: 2,712-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 13; Latch (latches/locks/linkages) 12; Vehicle speed control 12.
+
+### 1990 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 20-24; Man 5-spd, 4 cyl, 2.0 L: 21-26.
+- Curb weight: 2,712-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Latch (latches/locks/linkages) 18; Door (structure) 14; Seat belts 14.
+
+### 1991 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 20-24; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,712-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Radio/tape deck/cd etc. (equipment) 16; Seat belts 12; Tires 9.
+
+### 1992 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 198; Hood (structure) 93; Latch (latches/locks/linkages) 83.
+
+### 1993 Toyota Camry
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 3,009-3,175 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 33; Automatic transmission (power train) 23; Engine (engine and engine cooling) 17.
+
+### 1994 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 2,910-3,362 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 27; Vehicle speed control 23; Gasoline (engine and engine cooling) 21.
+
+### 1995 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 21; Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 2,910-3,362 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 34; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 21; Vehicle speed control 16.
+
+### 1996 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 21; Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 3,009-3,362 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 36; Frontal (air bags) 28; Gasoline (engine and engine cooling) 25.
+
+### 1997 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 2,976-3,153 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 40; Frontal (air bags) 34; Gasoline (engine and engine cooling) 30.
+
+### 1998 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 24.
+- Curb weight: 2,998-3,252 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 60; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 48; Front (suspension) 31.
+
+### 1999 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.2 L, CNG: 23; Man 5-spd, 4 cyl, 2.2 L: 24.
+- Curb weight: 2,998-3,252 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 52; Vehicle speed control 52; Engine (engine and engine cooling) 35.
+
+### 2000 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.2 L, CNG: 22; Auto 4-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 24.
+- Curb weight: 2,998-3,252 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 87; Frontal (air bags) 32; Air bags 27.
+
+### 2001 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L, CNG: 22; Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24.
+- Curb weight: 2,965-3,230 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 39; Air bags 18; Engine and engine cooling 18.
+
+### 2002 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,164-3,406 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 243; Service brakes, hydraulic 61; Engine 58.
+
+### 2003 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,164-3,406 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 232; Air bags 52; Engine 52.
+
+### 2004 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 6 cyl, 3.3 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,164-3,395 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 211; Steering 62; Air bags 57.
+
+### 2005 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 6 cyl, 3.3 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 5-spd, 4 cyl, 2.4 L: 25.
+- Curb weight: 3,164-3,395 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 248; Steering 66; Automatic transmission (power train) 55.
+
+### 2006 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 6 cyl, 3.3 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 5-spd, 4 cyl, 2.4 L: 25.
+- Curb weight: 3,164-3,395 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 101; Air bags 47; Steering 27.
+
+### 2007 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23; Auto 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 25; Auto (variable gear ratios), 4 cyl, 2.4 L: 34.
+- Curb weight: 3,285-3,680 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 619; Vehicle speed control 569; Engine 407.
+
+### 2008 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25; Auto (variable gear ratios), 4 cyl, 2.4 L: 34.
+- Curb weight: 3,307-3,680 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility 197; Vehicle speed control 136; Engine 131.
+
+### 2009 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25; Auto (variable gear ratios), 4 cyl, 2.4 L: 34.
+- Curb weight: 3,307-3,680 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 220; Vehicle speed control 220; Structure 122.
+
+### 2010 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23; Auto (S6), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.5 L: 26; Auto (variable gear ratios), 4 cyl, 2.4 L: 34.
+- Curb weight: 3,307-3,638 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 136; Visibility/wiper 60; Air bags 47.
+
+### 2011 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23; Auto (S6), 4 cyl, 2.5 L: 25; Man 6-spd, 4 cyl, 2.5 L: 26; Auto (variable gear ratios), 4 cyl, 2.4 L: 33.
+- Curb weight: 3,307-3,638 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 92; Vehicle speed control 72; Air bags 70.
+
+### 2012 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (S6), 4 cyl, 2.5 L: 28; Auto (variable gear ratios), 4 cyl, 2.5 L: 39-40.
+- Curb weight: 3,177-3,417 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 129; Air bags 83; Electrical system 67.
+
+### 2013 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 25; Auto (S6), 4 cyl, 2.5 L: 28; Auto (variable gear ratios), 4 cyl, 2.5 L: 39-40.
+- Curb weight: 3,177-3,417 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 67; Air bags 36; Vehicle speed control 35.
+
+### 2014 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 25; Auto (S6), 4 cyl, 2.5 L: 28; Auto (variable gear ratios), 4 cyl, 2.5 L: 39-40.
+- Curb weight: 3,177-3,441 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 119; Vehicle speed control 63; Engine 57.
+
+### 2015 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 25; Auto (S6), 4 cyl, 2.5 L: 28; Auto (variable gear ratios), 4 cyl, 2.5 L: 39-40.
+- Curb weight: 3,234-3,477 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 104; Service brakes 37; Power train 35.
+
+### 2016 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 25; Auto (S6), 4 cyl, 2.5 L: 28; Auto (variable gear ratios), 4 cyl, 2.5 L: 39-40.
+- Curb weight: 3,234-3,422 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 29; Steering 25; Vehicle speed control 22.
+
+### 2017 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (S6), 4 cyl, 2.5 L: 27; Auto (variable gear ratios), 4 cyl, 2.5 L: 38-40.
+- Curb weight: 3,234-3,422 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Electrical system 21; Service brakes 21.
+
+### 2018 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 26; Auto (S8), 4 cyl, 2.5 L: 32-34; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
+- Curb weight: 3,241-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 211; Service brakes 143; Engine 140.
+
+### 2019 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 26; Auto (S8), 4 cyl, 2.5 L: 32-34; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
+- Curb weight: 3,296-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 125; Engine 82; Fuel/propulsion system 65.
+
+### 2020 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28-34; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
+- Curb weight: 3,296-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 68; Engine 60; Air bags 58.
+
+### 2021 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28-32; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
+- Curb weight: 3,296-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 86; Service brakes 13; Power train 12.
+
+### 2022 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28-32; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
+- Curb weight: 3,296-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 11; Power train 9.
+
+### 2023 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28-32; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
+- Curb weight: 3,296-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 10; Electrical system 8; Fuel/propulsion system 8.
+
+### 2024 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28-32; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
+- Curb weight: 3,296-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 8; Air bags 6; Steering 5.
+
+### 2025 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 44-51.
+- Curb weight: 3,494-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 26; Body (structure) 25; Visibility/wiper 21.
+
+### 2026 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 43-51.
+- Curb weight: 3,494-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hybrid propulsion system 42; Power train 21; Seats 19.
+
+### 2027 Toyota Camry
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 43-51.

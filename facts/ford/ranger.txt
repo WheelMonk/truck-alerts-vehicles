@@ -1,0 +1,209 @@
+# Ford Ranger fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## 2021 Ford Ranger: specifications
+
+Q: What engine oil does it take and how much? (2.3 L EcoBoost)
+A: SAE 5W-30. 6.2 qt with filter. Oil drain plug 20 ft-lb. [Source: AMSOIL vehicle lookup, 2021 Ranger 2.3L EcoBoost]
+
+Q: What automatic transmission fluid does it take? (2.3 L EcoBoost)
+A: Ford ULV fluid in the 10-speed 10R80, about 12.5 qt total. [Source: AMSOIL vehicle lookup, 2021 Ranger 2.3L EcoBoost]
+
+Q: What gear oil do the differentials and transfer case take? (2.3 L EcoBoost)
+A: GL-5 80W-90. Front 2.1 pt; rear 3.8 pt (3.4 pt limited slip). Transfer case: Motorcraft MLV fluid, 2.5 pt. [Source: AMSOIL vehicle lookup, 2021 Ranger 2.3L EcoBoost]
+
+Q: How much coolant does it hold? (2.3 L EcoBoost)
+A: About 11.6 qt. Brake fluid is DOT 4 LV (Motorcraft PM-20 or equal). [Source: AMSOIL vehicle lookup, 2021 Ranger 2.3L EcoBoost]
+
+## By model year
+
+### 1983 Ford Ranger
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
+
+### 1984 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 14-18; Man 4-spd, 6 cyl, 2.8 L: 14-20; Man 4-spd, 4 cyl, 2.3 L: 17-21; Man 5-spd, 6 cyl, 2.8 L: 17-19; Man 5-spd, 4 cyl, 2.3 L: 18-21; Auto 3-spd, 4 cyl, 2.3 L: 19; Man 5-spd, 4 cyl, 2.0 L: 22; Man 4-spd, 4 cyl, 2.0 L: 24; Man 4-spd, 4 cyl, 2.2 L, Diesel: 26.
+- Curb weight: 2,533-2,776 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 15-18; Man 5-spd, 6 cyl, 2.8 L: 15-18; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20-25; Man 5-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.3 L, Diesel: 25-27.
+- Curb weight: 2,533-2,776 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 5; Ignition (electrical system) 3.
+
+### 1986 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 17-18; Man 5-spd, 6 cyl, 2.9 L: 17-19; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23-24; Man 5-spd, 4 cyl, 2.3 L, Diesel: 26-27.
+- Curb weight: 2,643-2,842 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 9; Buckle assembly (seat belts) 6; Gasoline (engine and engine cooling) 6.
+
+### 1987 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 17-18; Man 5-spd, 6 cyl, 2.9 L: 18-19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.3 L: 22-24; Man 5-spd, 4 cyl, 2.3 L, Diesel: 24-26.
+- Curb weight: 2,643-3,071 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 8; Gasoline (engine and engine cooling) 5; Ignition (electrical system) 5.
+
+### 1988 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 17-18; Man 5-spd, 6 cyl, 2.9 L: 18-19; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.3 L: 21-23.
+- Curb weight: 2,705-3,247 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 11; Buckle assembly (seat belts) 6; Gasoline (engine and engine cooling) 6.
+
+### 1989 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 16-17; Man 5-spd, 6 cyl, 2.9 L: 17-18; Auto 4-spd, 4 cyl, 2.3 L: 19; Man 5-spd, 4 cyl, 2.3 L: 20-22.
+- Curb weight: 2,809-3,247 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Switch (electrical system) 4.
+
+### 1990 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 16-17; Auto 4-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 2.9 L: 18; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20-23.
+- Curb weight: 2,809-3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior (visibility) 8; Switch (electrical system) 8; Vehicle speed control 8.
+
+### 1991 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 2.9 L: 17; Man 5-spd, 6 cyl, 4.0 L: 17-18; Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 2.9 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21-23.
+- Curb weight: 2,826-3,486 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior (visibility) 11; Engine (engine and engine cooling) 9; Tread/belt (tires) 8.
+
+### 1992 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 2.9 L: 17; Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 2.9 L: 18; Man 5-spd, 6 cyl, 4.0 L: 18; Auto 4-spd, 4 cyl, 2.3 L: 19; Man 5-spd, 4 cyl, 2.3 L: 20-22; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 2,826-3,486 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior (visibility) 16; Front (suspension) 16; Switch (electrical system) 13.
+
+### 1993 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 17; Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 4.0 L: 18; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21-22.
+- Curb weight: 2,923-3,214 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 17; Vehicle speed control 17; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 16.
+
+### 1994 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 4.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20-21.
+- Curb weight: 2,923-3,214 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Conventional (parking brake) 34; Tires 26; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 24.
+
+### 1995 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 4.0 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21-22.
+- Curb weight: 2,970-3,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 43; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 34; Interior lighting 29.
+
+### 1996 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 4.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20-21.
+- Curb weight: 2,970-3,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 33; Windshield wiper/washer (visibility) 27; Tread/belt (tires) 20.
+
+### 1997 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16-17; Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-18; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 22.
+- Curb weight: 2,970-3,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Interior lighting 34; Tread/belt (tires) 31; Tires 25.
+
+### 1998 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16-17; Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
+- Curb weight: 2,970-3,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 76; Vehicle speed control 50; Tread/belt (tires) 46.
+
+### 1999 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15-17; Auto 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21; Auto (A1), Electricity: 47-58.
+- Curb weight: 2,970-3,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 91; Tread/belt (tires) 68; Frontal (air bags) 54.
+
+### 2000 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L, Gasoline or E85: 15-17; Auto 5-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 16-18; Man 5-spd, 6 cyl, 3.0 L, Gasoline or E85: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22; Auto (A1), Electricity: 56-58.
+- Curb weight: 3,029-3,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 77; Body (structure) 49; Suspension 47.
+
+### 2001 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 15-17; Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 3.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-18; Auto 5-spd, 6 cyl, 3.0 L, Gasoline or E85: 17; Auto 4-spd, 4 cyl, 2.5 L: 19; Auto 5-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23; Auto (A1), Electricity: 58.
+- Curb weight: 3,084-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 73; Body (structure) 54; Vehicle speed control 47.
+
+### 2002 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 16-17; Auto 5-spd, 6 cyl, 3.0 L, Gasoline or E85: 17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 45; Suspension 28; Body (structure) 23.
+
+### 2003 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 16-17; Auto 5-spd, 6 cyl, 3.0 L, Gasoline or E85: 17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 31; Body (structure) 25; Suspension 21.
+
+### 2004 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 16-18; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 186; Body (structure) 35; Suspension 24.
+
+### 2005 Ford Ranger
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.0 L: 15-18; Auto 5-spd, 6 cyl, 3.0 L: 16-18; Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 131; Fuel system, gasoline 24; Body (structure) 23.
+
+### 2006 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-18; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 173; Body (structure) 20; Suspension 18.
+
+### 2007 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 234; Body (structure) 7; Electrical system 5.
+
+### 2008 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 293; Body (structure) 7; Electrical system 7.
+
+### 2009 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-18; Man 5-spd, 6 cyl, 4.0 L: 16-17; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 144; Engine 3; Service brakes 3.
+
+### 2010 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-18; Man 5-spd, 6 cyl, 4.0 L: 17; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 24.
+- Curb weight: 3,069-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 128; Engine 5; Body (structure) 3.
+
+### 2011 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 24.
+- Curb weight: 3,069-3,600 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 194; Exterior lighting 8; Service brakes 8.
+
+### 2019 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.3 L: 18-23.
+- Curb weight: 4,352-4,440 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 18 gal.
+- Most-reported owner complaints (NHTSA): Power train 89; Electrical system 39; Engine 28.
+
+### 2020 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.3 L: 18-23.
+- Curb weight: 4,352-4,440 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 18 gal.
+- Most-reported owner complaints (NHTSA): Power train 50; Engine 16; Electrical system 12.
+
+### 2021 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.3 L: 18-23.
+- Curb weight: 4,352-4,440 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 18 gal.
+- Most-reported owner complaints (NHTSA): Power train 63; Service brakes 14; Engine 13.
+
+### 2022 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.3 L: 19-23.
+- Curb weight: 4,352-4,440 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 18 gal.
+- Most-reported owner complaints (NHTSA): Power train 18; Electrical system 9; Engine 6.
+
+### 2023 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.3 L: 19-23.
+- Curb weight: 4,352-4,440 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 18 gal.
+- Most-reported owner complaints (NHTSA): Power train 4; Engine 3.
+
+### 2024 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 17; Auto (S10), 6 cyl, 2.7 L: 20; Auto (S10), 4 cyl, 2.3 L: 22.
+- Curb weight: 4,414-5,324 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 18.7 gal, GVWR 6,050 lb.
+- Most-reported owner complaints (NHTSA): Power train 41; Electrical system 32; Engine 10.
+
+### 2025 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 17; Auto (S10), 6 cyl, 2.7 L: 20; Auto (S10), 4 cyl, 2.3 L: 22-23.
+- Curb weight: 4,414-5,324 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 18.7 gal, GVWR 6,050 lb.
+- Most-reported owner complaints (NHTSA): Power train 19; Engine 13; Electrical system 12.
+
+### 2026 Ford Ranger
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 17; Auto (S10), 6 cyl, 2.7 L: 20; Auto (S10), 4 cyl, 2.3 L: 21-23.
+- Curb weight: 4,414-5,324 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 18.7 gal, GVWR 6,050 lb.
+- Most-reported owner complaints (NHTSA): Power train 3.

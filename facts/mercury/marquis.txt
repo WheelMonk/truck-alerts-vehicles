@@ -1,0 +1,69 @@
+# Mercury MARQUIS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Mercury MARQUIS
+- Curb weight: 3,702 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Mercury MARQUIS
+- Curb weight: 3,702-3,920 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Mercury MARQUIS
+- Curb weight: 2,928-3,135 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Mercury MARQUIS
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16-17; Auto 3-spd, 6 cyl, 3.8 L: 17-18; Auto 3-spd, 4 cyl, 2.3 L: 19-20; Auto 4-spd, 6 cyl, 3.8 L: 19.
+- Curb weight: 2,928-3,135 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 5.
+
+### 1985 Mercury MARQUIS
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.3 L: 20.
+- Curb weight: 3,000-3,298 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Mercury MARQUIS
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.3 L: 20.
+- Curb weight: 2,930-3,115 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
+
+### 1989 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
+
+### 1993 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 1994 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 6; Cruise control (vehicle speed control) 4; Vehicle speed control 4.
+
+### 1995 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Tank assembly (fuel system, gasoline) 3.
+
+### 1996 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 4; Engine (engine and engine cooling) 3; Power window devices and controls (visibility) 3.
+
+### 1997 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 11; Engine and engine cooling 5; Vehicle speed control 4.
+
+### 1998 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Suspension 4; Automatic transmission (power train) 3.
+
+### 1999 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Vehicle speed control 3.
+
+### 2000 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Body (structure) 3.
+
+### 2001 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 3.
+
+### 2002 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Pedals and linkages (service brakes, hydraulic) 3.
+
+### 2003 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Exterior lighting 7; Electrical system 3; Vehicle speed control 3.
+
+### 2004 Mercury MARQUIS
+- Most-reported owner complaints (NHTSA): Exterior lighting 5; Steering 4; Electrical system 3.

@@ -1,0 +1,85 @@
+# Honda Passport fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1994 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 15-16; Man 5-spd, 4 cyl, 2.6 L: 16; Man 5-spd, 6 cyl, 3.2 L: 16.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Rotor (service brakes, hydraulic) 3.
+
+### 1995 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 15-16; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.6 L: 18.
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 8; Engine (engine and engine cooling) 7; Frame and members (structure) 5.
+
+### 1996 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 15; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.6 L: 18.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 5; Frame and members (structure) 4; Suspension 4.
+
+### 1997 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 15; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.6 L: 18.
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 7; Engine (engine and engine cooling) 5; Suspension 5.
+
+### 1998 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 6 cyl, 3.2 L: 17.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 42; Suspension 23; Frame and members (structure) 22.
+
+### 1999 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 6 cyl, 3.2 L: 17.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 43; Suspension 27; Frame and members (structure) 22.
+
+### 2000 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 6 cyl, 3.2 L: 16.
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 18; Rear (suspension) 11; Suspension 11.
+
+### 2001 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16-17; Man 5-spd, 6 cyl, 3.2 L: 17.
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 54; Rear (suspension) 24; Vehicle speed control 8.
+
+### 2002 Honda Passport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16-17; Man 5-spd, 6 cyl, 3.2 L: 17.
+- Most-reported owner complaints (NHTSA): Suspension 6; Body (structure) 4.
+
+### 2019 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-22.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 85; Engine 54; Automatic emergency braking (forward collision avoidance) 35.
+
+### 2020 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-22.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 32; Automatic emergency braking (forward collision avoidance) 23; Engine 18.
+
+### 2021 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-22.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 37; Engine 31; Electrical system 29.
+
+### 2022 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-22.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 15; Engine 13; Power train 11.
+
+### 2023 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 10; Automatic emergency braking (forward collision avoidance) 9; Electrical system 6.
+
+### 2024 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 9; Engine 8; Electrical system 6.
+
+### 2025 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 29; Electrical system 26; Power train 8.
+
+### 2026 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 20-21.
+- Curb weight: 4,486-4,685 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Steering 18; Seats 11.
+
+### 2027 Honda Passport
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 20-21.
+- Curb weight: 4,486-4,685 lb (Transport Canada, across cab, bed and drive versions).

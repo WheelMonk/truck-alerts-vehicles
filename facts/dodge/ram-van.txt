@@ -1,0 +1,32 @@
+# Dodge Ram Van fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Dodge Ram Van
+- Curb weight: 3,598-4,101 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 Dodge Ram Van
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
+
+### 1998 Dodge Ram Van
+- Most-reported owner complaints (NHTSA): Electrical system 3; Front underhood (electrical system) 3; Steering 3.
+
+### 1999 Dodge Ram Van
+- Most-reported owner complaints (NHTSA): Front underhood (electrical system) 6; Electrical system 5; Frontal (air bags) 4.
+
+### 2000 Dodge Ram Van
+- Most-reported owner complaints (NHTSA): Body (structure) 5; Electrical system 4.
+
+### 2001 Dodge Ram Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L, CNG: 12; Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 8 cyl, 5.2 L: 14.
+- Most-reported owner complaints (NHTSA): Defroster/defogger/hvac system (visibility) 3; Electrical system 3; Steering 3.
+
+### 2002 Dodge Ram Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.2 L, CNG: 13; Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14.
+- Most-reported owner complaints (NHTSA): Electrical system 3; Steering 3.
+
+### 2003 Dodge Ram Van
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.9 L: 13-14; Auto 4-spd, 8 cyl, 5.2 L, CNG: 13; Auto 4-spd, 8 cyl, 5.9 L: 13-14; Auto 4-spd, 8 cyl, 5.2 L: 14.
+- Most-reported owner complaints (NHTSA): Electrical system 5; Defroster/defogger/hvac system (visibility) 3.

@@ -1,0 +1,53 @@
+# Cadillac Limousine fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 6.0 L: 9.
+
+### 1985 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 17.
+
+### 1986 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
+
+### 1987 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
+
+### 1998 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 15.
+
+### 1999 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+
+### 2002 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 15.
+
+### 2003 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 15.
+
+### 2004 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 16.
+
+### 2005 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 16.
+
+### 2006 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 14.
+
+### 2007 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 15.
+
+### 2008 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 15.
+
+### 2009 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 14.
+
+### 2010 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 14.
+
+### 2011 Cadillac Limousine
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 14.

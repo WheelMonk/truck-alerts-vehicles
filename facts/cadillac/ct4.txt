@@ -1,0 +1,36 @@
+# Cadillac CT4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2020 Cadillac CT4
+- Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.7 L: 23-24; Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,422-3,732 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3; Power train 3.
+
+### 2021 Cadillac CT4
+- Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.7 L: 23-25; Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,422-3,732 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2022 Cadillac CT4
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 18; Auto (S10), 6 cyl, 3.6 L: 19; Auto (S10), 4 cyl, 2.7 L: 23-25; Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,422-3,860 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 4; Steering 4.
+
+### 2023 Cadillac CT4
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 18; Auto (S10), 6 cyl, 3.6 L: 19; Auto (S10), 4 cyl, 2.7 L: 23-25; Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,422-3,860 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Cadillac CT4
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 18; Auto (S10), 6 cyl, 3.6 L: 19; Auto (S10), 4 cyl, 2.7 L: 23-25; Auto (S8), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,422-3,860 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Cadillac CT4
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 18; Auto (S10), 6 cyl, 3.6 L: 19; Auto (S10), 4 cyl, 2.7 L: 23-25; Auto (S8), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,422-3,860 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Cadillac CT4
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 18; Auto (S10), 6 cyl, 3.6 L: 19; Auto (S10), 4 cyl, 2.7 L: 23-25; Auto (S8), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,422-3,860 lb (Transport Canada, across cab, bed and drive versions).

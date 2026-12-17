@@ -1,0 +1,12 @@
+# Volkswagen R32 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Volkswagen R32
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 19.
+
+### 2008 Volkswagen R32
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 20.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 60; Fuel system, gasoline 19; Power train 17.

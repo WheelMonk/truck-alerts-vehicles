@@ -1,0 +1,58 @@
+# Mercury Tracer fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Mercury Tracer
+- Curb weight: 2,105 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,158-2,231 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 5.
+
+### 1989 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,158-2,231 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3.
+
+### 1990 Mercury Tracer
+- Curb weight: 2,271 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.9 L: 28.
+- Curb weight: 2,271 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 7; Switch (electrical system) 6; Ignition (electrical system) 5.
+
+### 1992 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.9 L: 26; Man 5-spd, 4 cyl, 1.9 L: 29.
+- Curb weight: 2,271 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.9 L: 28.
+- Curb weight: 2,271 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 8; Foundation components (service brakes, hydraulic) 6; Tank assembly (fuel system, gasoline) 5.
+
+### 1994 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.9 L: 26; Man 5-spd, 4 cyl, 1.9 L: 29.
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 7; Foundation components (service brakes, hydraulic) 5; Vehicle speed control 5.
+
+### 1995 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.9 L: 26; Man 5-spd, 4 cyl, 1.9 L: 29.
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 28; Seat belts 8; Fuel system, gasoline 6.
+
+### 1996 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.9 L: 30.
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 3.
+
+### 1997 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Most-reported owner complaints (NHTSA): Air bags 20; Frontal (air bags) 14; Sensor/control module (air bags) 10.
+
+### 1998 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 5; Gasoline (engine and engine cooling) 5; Horn (electrical system) 4.
+
+### 1999 Mercury Tracer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 28.

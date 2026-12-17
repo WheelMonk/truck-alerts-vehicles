@@ -1,0 +1,27 @@
+# Subaru XV CrossTrek fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Subaru XV CrossTrek
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 2.0 L: 28.
+- Curb weight: 3,142 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 35; Power train 22; Electrical system 14.
+
+### 2014 Subaru XV CrossTrek
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 2.0 L: 28-30.
+- Curb weight: 3,142-3,472 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Power train 13; Engine 11.
+
+### 2015 Subaru XV CrossTrek
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 26; Auto (AV-S6), 4 cyl, 2.0 L: 29-31.
+- Curb weight: 3,109-3,516 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 18; Power train 18; Engine 14.
+
+### 2016 Subaru XV CrossTrek
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 26; Auto (AV-S6), 4 cyl, 2.0 L: 29-31.
+- Curb weight: 3,208-3,516 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Subaru XV CrossTrek
+- Curb weight: 3,208-3,516 lb (Transport Canada, across cab, bed and drive versions).

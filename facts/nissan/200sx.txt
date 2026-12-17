@@ -1,0 +1,42 @@
+# Nissan 200SX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Nissan 200SX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 24-26; Man 5-spd, 4 cyl, 2.0 L: 25.
+
+### 1985 Nissan 200SX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 1.8 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 21-22.
+- Curb weight: 2,513-2,535 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Nissan 200SX
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 2,601-2,767 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Nissan 200SX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 2,734-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Injectors (fuel system, gasoline) 4; Fuel injection system (fuel system, gasoline) 3.
+
+### 1988 Nissan 200SX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 2,734-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 3.
+
+### 1995 Nissan 200SX
+- Curb weight: 2,330 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 19; Air bags 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 1996 Nissan 200SX
+- Curb weight: 2,330 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 9; Linkages (visibility) 5; Air bags 3.
+
+### 1997 Nissan 200SX
+- Curb weight: 2,330 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Linkages (visibility) 4.
+
+### 1998 Nissan 200SX
+- Curb weight: 2,348-2,524 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air conditioner (equipment) 3; Gasoline (engine and engine cooling) 3.

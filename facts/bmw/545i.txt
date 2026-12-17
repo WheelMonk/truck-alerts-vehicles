@@ -1,0 +1,15 @@
+# BMW 545i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 BMW 545i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 17-19; Man 6-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 18; Electrical system 12; Engine 10.
+
+### 2005 BMW 545i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 17-19; Man 6-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 31; Electrical system 14; Seat belts 9.

@@ -1,0 +1,28 @@
+# BMW i4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 BMW i4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-109.
+- Curb weight: 4,685-5,049 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4.
+
+### 2023 BMW i4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-113.
+- Curb weight: 4,685-5,049 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Power train 12; Fuel/propulsion system 8.
+
+### 2024 BMW i4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-120.
+- Curb weight: 4,685-5,049 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 5; Vehicle speed control 4; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2025 BMW i4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-116.
+- Curb weight: 4,685-5,049 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 BMW i4
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 81-118.
+- Curb weight: 4,762-5,066 lb (Transport Canada, across cab, bed and drive versions).

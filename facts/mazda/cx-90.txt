@@ -1,0 +1,24 @@
+# Mazda CX-90 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 Mazda CX-90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L, Premium and Electricity: 25; Auto (S8), 6 cyl, 3.3 L: 25.
+- Curb weight: 4,786-5,176 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 238; Engine 88; Electrical system 74.
+
+### 2025 Mazda CX-90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L, Premium and Electricity: 25; Auto (S8), 6 cyl, 3.3 L: 25.
+- Curb weight: 4,786-5,176 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 11; Electrical system 10; Service brakes 9.
+
+### 2026 Mazda CX-90
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 25; Auto (S8), 4 cyl, 2.5 L, Premium and Electricity: 26.
+- Curb weight: 4,786-5,176 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Steering 3.
+
+### 2027 Mazda CX-90
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 25.
+- Curb weight: 4,786-5,176 lb (Transport Canada, across cab, bed and drive versions).

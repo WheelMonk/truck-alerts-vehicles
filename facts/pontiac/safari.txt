@@ -1,0 +1,17 @@
+# Pontiac Safari fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Pontiac Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
+- Curb weight: 4,072 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Pontiac Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
+- Curb weight: 4,076 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Pontiac Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
+- Curb weight: 4,076 lb (Transport Canada, across cab, bed and drive versions).

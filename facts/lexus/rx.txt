@@ -1,0 +1,151 @@
+# Lexus RX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1998 Lexus RX
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Lexus RX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 133; Power train 17; Vehicle speed control 8.
+
+### 2000 Lexus RX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 132; Power train 32; Vehicle speed control 13.
+
+### 2001 Lexus RX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,924 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 96; Power train 39; Vehicle speed control 16.
+
+### 2002 Lexus RX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,924 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 21; Power train 17; Vehicle speed control 12.
+
+### 2003 Lexus RX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,924 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Vehicle speed control 5; Air bags 3.
+
+### 2004 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.3 L: 19-20; Auto 5-spd, 6 cyl, 3.3 L: 19-20.
+- Curb weight: 4,065 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 58; Vehicle speed control 30; Structure 28.
+
+### 2005 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.3 L: 18-19; Auto 5-spd, 6 cyl, 3.3 L: 19-20.
+- Curb weight: 4,065 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 29; Exterior lighting 22; Structure 22.
+
+### 2006 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.3 L: 18-19; Auto 5-spd, 6 cyl, 3.3 L: 19-20; Auto (variable gear ratios), 6 cyl, 3.3 L: 26-27.
+- Curb weight: 4,065-4,367 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 37; Vehicle speed control 28; Service brakes 26.
+
+### 2007 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 19-20; Auto 5-spd, 6 cyl, 3.5 L: 19-20; Auto (variable gear ratios), 6 cyl, 3.3 L: 26.
+- Curb weight: 4,090-4,367 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 48; Steering 32; Vehicle speed control 29.
+
+### 2008 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 19-20; Auto 5-spd, 6 cyl, 3.5 L: 19-20; Auto (variable gear ratios), 6 cyl, 3.3 L: 25.
+- Curb weight: 4,090-4,367 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 33; Steering 28; Engine 27.
+
+### 2009 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 19-20; Auto 5-spd, 6 cyl, 3.5 L: 19-20.
+- Curb weight: 4,090-4,367 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 33; Engine 21; Electrical system 7.
+
+### 2010 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (AV-S6), 6 cyl, 3.5 L: 29-30.
+- Curb weight: 4,343-4,652 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 47; Engine 32; Electrical system 14.
+
+### 2011 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (AV-S6), 6 cyl, 3.5 L: 28-29.
+- Curb weight: 4,343-4,652 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 20; Service brakes 13; Air bags 10.
+
+### 2012 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (AV-S6), 6 cyl, 3.5 L: 28-29.
+- Curb weight: 4,343-4,652 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 10; Engine 7; Service brakes 5.
+
+### 2013 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (S8), 6 cyl, 3.5 L: 21; Auto (AV-S6), 6 cyl, 3.5 L: 28-29.
+- Curb weight: 4,343-4,652 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 17; Electrical system 11; Vehicle speed control 9.
+
+### 2014 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (S8), 6 cyl, 3.5 L: 21; Auto (AV-S6), 6 cyl, 3.5 L: 28-29.
+- Curb weight: 4,343-4,652 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Power train 3.
+
+### 2015 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (S8), 6 cyl, 3.5 L: 21; Auto (AV-S6), 6 cyl, 3.5 L: 28-29.
+- Curb weight: 4,343-4,652 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Fuel/propulsion system 7; Vehicle speed control 7.
+
+### 2016 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (AV-S6), 6 cyl, 3.5 L: 30.
+- Curb weight: 4,453-4,740 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 14; Power train 11; Engine 10.
+
+### 2017 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (AV-S6), 6 cyl, 3.5 L: 30.
+- Curb weight: 4,453-4,740 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 17; Engine 16; Fuel/propulsion system 11.
+
+### 2018 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21-23; Auto (AV-S6), 6 cyl, 3.5 L: 29-30.
+- Curb weight: 4,453-4,740 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 9; Engine 7; Fuel/propulsion system 6.
+
+### 2019 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21-23; Auto (AV-S6), 6 cyl, 3.5 L: 29-30.
+- Curb weight: 4,453-4,905 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 25; Engine 11; Service brakes 9.
+
+### 2020 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21-23; Auto (AV-S6), 6 cyl, 3.5 L: 29-30.
+- Curb weight: 4,453-4,905 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 21; Engine 5; Electrical system 4.
+
+### 2021 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21-23; Auto (AV-S6), 6 cyl, 3.5 L: 29-30.
+- Curb weight: 4,453-4,905 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 47; Automatic emergency braking (forward collision avoidance) 4; Electrical system 4.
+
+### 2022 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21-23; Auto (AV-S6), 6 cyl, 3.5 L: 29-30.
+- Curb weight: 4,453-4,905 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Fuel/propulsion system 4; Power train 4.
+
+### 2023 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 24-25; Auto (AV-S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 36.
+- Curb weight: 4,288-4,751 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 13; Engine 12; Electrical system 9.
+
+### 2024 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 24-25; Auto (AV-S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 36.
+- Curb weight: 4,288-4,751 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 18; Engine 8; Service brakes 7.
+
+### 2025 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 24-25; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L, Premium and Electricity: 35; Auto (AV-S6), 4 cyl, 2.5 L: 36.
+- Curb weight: 4,288-4,751 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 4; Air bags 3.
+
+### 2026 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 24-25; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 36.
+- Curb weight: 4,288-4,751 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 4; Fuel/propulsion system 3.
+
+### 2027 Lexus RX
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 24-25; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 36.

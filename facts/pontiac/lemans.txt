@@ -1,0 +1,33 @@
+# Pontiac Lemans fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Pontiac Lemans
+- Curb weight: 3,109-3,461 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Pontiac Lemans
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 24; Auto 3-spd, 4 cyl, 1.6 L: 26; Man 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Most-reported owner complaints (NHTSA): Webbing (seat belts) 3.
+
+### 1989 Pontiac Lemans
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 3-spd, 4 cyl, 1.6 L: 26; Man 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4; Disc (service brakes, hydraulic) 4.
+
+### 1990 Pontiac Lemans
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25; Auto 3-spd, 4 cyl, 1.6 L: 26; Man 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Most-reported owner complaints (NHTSA): Seat belts 4; Buckle assembly (seat belts) 3.
+
+### 1991 Pontiac Lemans
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25; Auto 3-spd, 4 cyl, 1.6 L: 26; Man 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Most-reported owner complaints (NHTSA): Seat belts 5; Foundation components (service brakes, hydraulic) 4; Retractor (seat belts) 4.
+
+### 1992 Pontiac Lemans
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25; Man 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Curb weight: 2,127-2,240 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 8.
+
+### 1993 Pontiac Lemans
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25; Man 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Most-reported owner complaints (NHTSA): Anchorage (seat belts) 4; Caliper (service brakes, hydraulic) 3.

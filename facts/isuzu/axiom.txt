@@ -1,0 +1,17 @@
+# Isuzu Axiom fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2002 Isuzu Axiom
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 16.
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 21; Automatic transmission (power train) 20; Suspension 14.
+
+### 2003 Isuzu Axiom
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 16.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Fuel/propulsion system 3.
+
+### 2004 Isuzu Axiom
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-18.
+- Most-reported owner complaints (NHTSA): Engine 4; Engine and engine cooling 4; Engine (engine and engine cooling) 3.

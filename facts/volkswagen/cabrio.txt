@@ -1,0 +1,39 @@
+# Volkswagen Cabrio fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1991 Volkswagen Cabrio
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 4.
+
+### 1995 Volkswagen Cabrio
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 4.
+
+### 1996 Volkswagen Cabrio
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+
+### 1997 Volkswagen Cabrio
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+
+### 1998 Volkswagen Cabrio
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Most-reported owner complaints (NHTSA): Roof and pillars (structure) 4.
+
+### 1999 Volkswagen Cabrio
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Most-reported owner complaints (NHTSA): Electrical system 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Vehicle speed control 3.
+
+### 2000 Volkswagen Cabrio
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Most-reported owner complaints (NHTSA): Manual transmission (power train) 3.
+
+### 2001 Volkswagen Cabrio
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 6; Electrical system 3; Frontal (air bags) 3.
+
+### 2002 Volkswagen Cabrio
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 2,831 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8.

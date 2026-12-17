@@ -1,0 +1,47 @@
+# Mercedes-Benz 560 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1986 Mercedes-Benz 560
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.5 L: 13; Auto 4-spd, 8 cyl, 5.6 L: 13-14.
+- Curb weight: 3,781-4,123 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Mercedes-Benz 560
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.6 L: 13-14.
+- Curb weight: 3,483-4,034 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Mercedes-Benz 560
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.6 L: 13-14.
+- Curb weight: 3,704-4,079 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Mercedes-Benz 560
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.6 L: 13-14.
+- Curb weight: 3,704-3,913 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Mercedes-Benz 560
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.6 L: 13-14.
+- Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Mercedes-Benz 560
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 3,913-4,101 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Mercedes-Benz 560
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.6 L: 11.
+
+### 2019 Mercedes-Benz 560
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Mercedes-Benz 560
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Mercedes-Benz 560
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Mercedes-Benz 560
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Mercedes-Benz 560
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,85 @@
+# Kia Soul fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Kia Soul
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 26; Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,624-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 24; Air bags 17; Steering 12.
+
+### 2011 Kia Soul
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 26; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,624-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes, hydraulic 32; Electrical system 28; Air bags 25.
+
+### 2012 Kia Soul
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 25-26; Man 6-spd, 4 cyl, 2.0 L: 26; Auto 6-spd, 4 cyl, 1.6 L: 27-28; Man 6-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,624-2,778 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 210; Steering 164; Electrical system 37.
+
+### 2013 Kia Soul
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 25-26; Man 6-spd, 4 cyl, 2.0 L: 26; Auto 6-spd, 4 cyl, 1.6 L: 27-28; Man 6-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,690-2,778 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 289; Steering 154; Electrical system 70.
+
+### 2014 Kia Soul
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 26; Auto 6-spd, 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,798-2,970 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 556; Exterior lighting 124; Electrical system 94.
+
+### 2015 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 26; Auto (S6), 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 1.6 L: 26; Auto (A1), Electricity: 105.
+- Curb weight: 2,714-2,837 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 634; Fuel/propulsion system 77; Electrical system 74.
+
+### 2016 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 26; Auto (S6), 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 1.6 L: 26; Auto (A1), Electricity: 105.
+- Curb weight: 2,714-3,289 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 573; Fuel/propulsion system 87; Engine and engine cooling 68.
+
+### 2017 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 27; Auto (S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 1.6 L: 27; Auto (AM7), 4 cyl, 1.6 L: 28; Auto (A1), Electricity: 105.
+- Curb weight: 2,714-3,289 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 193; Electrical system 30; Power train 19.
+
+### 2018 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 27; Auto (S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 1.6 L: 27; Auto (AM7), 4 cyl, 1.6 L: 28; Auto (A1), Electricity: 108.
+- Curb weight: 2,714-3,289 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 147; Power train 32; Electrical system 19.
+
+### 2019 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 1.6 L: 27; Auto (AM7), 4 cyl, 1.6 L: 28; Auto (S6), 4 cyl, 1.6 L: 28; Auto (A1), Electricity: 108.
+- Curb weight: 2,873-3,325 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 92; Air bags 15; Fuel/propulsion system 13.
+
+### 2020 Kia Soul
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 27; Auto (AM-S7), 4 cyl, 1.6 L: 29; Auto (variable gear ratios), 4 cyl, 2.0 L: 30-31; Auto (A1), Electricity: 114.
+- Curb weight: 2,844-3,715 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 253; Power train 88; Electrical system 29.
+
+### 2021 Kia Soul
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 27; Auto (AM-S7), 4 cyl, 1.6 L: 29; Auto (variable gear ratios), 4 cyl, 2.0 L: 30-31.
+- Curb weight: 2,844-3,715 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 148; Engine and engine cooling 50; Power train 27.
+
+### 2022 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.6 L: 29; Auto (variable gear ratios), 4 cyl, 2.0 L: 30-31.
+- Curb weight: 2,844-3,715 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 56; Engine and engine cooling 23; Power train 12.
+
+### 2023 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 30-31.
+- Curb weight: 2,844-3,715 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 15; Electrical system 14; Service brakes 8.
+
+### 2024 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 30-31.
+- Curb weight: 2,844-3,715 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Engine 5; Assist (lane departure) 3.
+
+### 2025 Kia Soul
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 30-31.
+- Curb weight: 2,844-3,715 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 4.

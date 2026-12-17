@@ -1,0 +1,32 @@
+# Mercedes-Benz GL-Class fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2008 Mercedes-Benz GL-Class
+- Curb weight: 5,280-5,434 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Mercedes-Benz GL-Class
+- Curb weight: 5,280-5,434 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Mercedes-Benz GL-Class
+- Curb weight: 5,346-5,545 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Mercedes-Benz GL-Class
+- Curb weight: 5,434-5,611 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Mercedes-Benz GL-Class
+- Curb weight: 5,467-5,611 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Mercedes-Benz GL-Class
+- Curb weight: 5,467-5,611 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Mercedes-Benz GL-Class
+- Curb weight: 5,390 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Mercedes-Benz GL-Class
+- Curb weight: 5,370-5,688 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Mercedes-Benz GL-Class
+- Curb weight: 5,390-5,688 lb (Transport Canada, across cab, bed and drive versions).

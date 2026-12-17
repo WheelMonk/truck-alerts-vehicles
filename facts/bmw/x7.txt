@@ -1,0 +1,47 @@
+# BMW X7 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2019 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 5,280-5,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 23; Engine 11; Engine and engine cooling 5.
+
+### 2020 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 5,379-5,672 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 18; Engine 13; Electrical system 12.
+
+### 2021 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 6 cyl, 3.0 L: 21.
+- Curb weight: 5,379-5,672 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 12; Power train 12; Electrical system 9.
+
+### 2022 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 6 cyl, 3.0 L: 21.
+- Curb weight: 5,379-5,672 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Steering 4; Rearview system braking (back over prevention) 3.
+
+### 2023 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18; Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 5,417-5,895 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 20; Electronic stability control (esc) 13; Electrical system 6.
+
+### 2024 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18; Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 5,417-5,895 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 30; Electronic stability control (esc) 22; Service brakes, hydraulic 14.
+
+### 2025 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18; Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 5,417-5,895 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 6; Service brakes 6; Service brakes, hydraulic 6.
+
+### 2026 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18; Auto (S8), 6 cyl, 3.0 L: 23.
+- Curb weight: 5,772-6,089 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 BMW X7
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19; Auto (S8), 6 cyl, 3.0 L: 22.

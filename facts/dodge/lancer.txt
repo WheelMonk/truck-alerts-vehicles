@@ -1,0 +1,26 @@
+# Dodge LANCER fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 Dodge LANCER
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-21; Man 5-spd, 4 cyl, 2.2 L: 20-24.
+- Curb weight: 2,599-2,668 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Dodge LANCER
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Man 5-spd, 4 cyl, 2.2 L: 20-26; Auto 3-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 24.
+- Curb weight: 2,646-2,703 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
+
+### 1987 Dodge LANCER
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 17-21; Man 5-spd, 4 cyl, 2.2 L: 20-24; Auto 3-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,665 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Dodge LANCER
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 20-23; Man 5-spd, 4 cyl, 2.2 L: 21-25; Auto 3-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,646-2,921 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Dodge LANCER
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Man 5-spd, 4 cyl, 2.2 L: 21-25; Man 5-spd, 4 cyl, 2.5 L: 21-24; Auto 3-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 2,712 lb (Transport Canada, across cab, bed and drive versions).

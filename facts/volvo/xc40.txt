@@ -1,0 +1,44 @@
+# Volvo XC40 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2019 Volvo XC40
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,708 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5; Service brakes 5; Air bags 3.
+
+### 2020 Volvo XC40
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27.
+- Curb weight: 3,708 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Electrical system 3; Power train 3.
+
+### 2021 Volvo XC40
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26; Auto (A1), Electricity: 79.
+- Curb weight: 3,721-4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Fuel/propulsion system 10; Automatic emergency braking (forward collision avoidance) 5.
+
+### 2022 Volvo XC40
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26; Auto (A1), Electricity: 85.
+- Curb weight: 3,721-4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Camera (back over prevention) 12; Automatic emergency braking (forward collision avoidance) 4; Electrical system 4.
+
+### 2023 Volvo XC40
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27; Auto (A1), Electricity: 85.
+- Curb weight: 3,721-4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Camera (back over prevention) 10; Service brakes 9.
+
+### 2024 Volvo XC40
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto (A1), Electricity: 98-106.
+- Curb weight: 3,721-4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 8; Electrical system 7; Exterior lighting 4.
+
+### 2025 Volvo XC40
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,721-4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Engine 3.
+
+### 2026 Volvo XC40
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,721 lb (Transport Canada, across cab, bed and drive versions).

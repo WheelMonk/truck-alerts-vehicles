@@ -1,0 +1,60 @@
+# Ford Flex fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2009 Ford Flex
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,469-4,641 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 36; Electrical system 30; Power train 19.
+
+### 2010 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18; Auto 6-spd, 6 cyl, 3.5 L: 18-20.
+- Curb weight: 4,469-4,641 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 31; Engine 30; Electrical system 13.
+
+### 2011 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18; Auto 6-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,469-4,641 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 56; Engine 25; Power train 16.
+
+### 2012 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18; Auto 6-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,469-4,641 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 25; Engine 11; Electrical system 10.
+
+### 2013 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18-20.
+- Curb weight: 4,469-4,839 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 200; Steering 147; Fuel/propulsion system 59.
+
+### 2014 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18-20.
+- Curb weight: 4,469-4,839 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 64; Electrical system 55; Fuel/propulsion system 46.
+
+### 2015 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18-20.
+- Curb weight: 4,469-4,839 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 37; Steering 19; Fuel/propulsion system 18.
+
+### 2016 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-19.
+- Curb weight: 4,469-4,839 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 24; Electrical system 24; Suspension 11.
+
+### 2017 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-19.
+- Curb weight: 4,469-4,839 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 13; Back over prevention 8; Visibility/wiper 4.
+
+### 2018 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-19.
+- Curb weight: 4,469-4,839 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 11; Electrical system 11; Structure 11.
+
+### 2019 Ford Flex
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-19.
+- Curb weight: 4,469-4,839 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 129; Structure 44; Electrical system 23.

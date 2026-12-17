@@ -1,0 +1,56 @@
+# Chevrolet Spark fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.2 L: 31; Man 5-spd, 4 cyl, 1.2 L: 34.
+- Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 35; Power train 34; Electrical system 33.
+
+### 2014 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.2 L: 33; Man 5-spd, 4 cyl, 1.2 L: 34; Auto (A1), Electricity: 119.
+- Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 51; Power train 48; Electrical system 38.
+
+### 2015 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.2 L: 33; Man 5-spd, 4 cyl, 1.2 L: 34; Auto (A1), Electricity: 119.
+- Curb weight: 2,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 25; Engine 11; Electrical system 9.
+
+### 2016 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.4 L: 33; Auto (variable gear ratios), 4 cyl, 1.4 L: 34; Auto (A1), Electricity: 119.
+- Curb weight: 2,247-2,866 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 20; Electrical system 6; Air bags 3.
+
+### 2017 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.4 L: 32-33; Auto (variable gear ratios), 4 cyl, 1.4 L: 33.
+- Curb weight: 2,247-2,866 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 9; Service brakes 8; Air bags 5.
+
+### 2018 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.4 L: 32-33; Auto (variable gear ratios), 4 cyl, 1.4 L: 33.
+- Curb weight: 2,247-2,866 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3; Vehicle speed control 3.
+
+### 2019 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.4 L: 32-33; Auto (variable gear ratios), 4 cyl, 1.4 L: 33.
+- Curb weight: 2,247-2,866 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7.
+
+### 2020 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.4 L: 32-33; Auto (variable gear ratios), 4 cyl, 1.4 L: 33.
+- Curb weight: 2,247-2,866 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7; Electrical system 4; Engine 3.
+
+### 2021 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.4 L: 32-33; Auto (variable gear ratios), 4 cyl, 1.4 L: 33.
+- Curb weight: 2,247 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Chevrolet Spark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.4 L: 32-33; Auto (variable gear ratios), 4 cyl, 1.4 L: 33.
+- Curb weight: 2,247 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Chevrolet Spark
+- Curb weight: 2,247 lb (Transport Canada, across cab, bed and drive versions).

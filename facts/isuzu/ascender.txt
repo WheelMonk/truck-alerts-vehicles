@@ -1,0 +1,32 @@
+# Isuzu Ascender fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Isuzu Ascender
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 6 cyl, 4.2 L: 15-16.
+- Curb weight: 4,837 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Headlights (exterior lighting) 5.
+
+### 2004 Isuzu Ascender
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-16; Auto 4-spd, 6 cyl, 4.2 L: 15-16.
+- Most-reported owner complaints (NHTSA): Electrical system 23; Instrument cluster/panel (electrical system) 11; Fuel system, gasoline 8.
+
+### 2005 Isuzu Ascender
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 15.
+- Most-reported owner complaints (NHTSA): Electrical system 22; Fuel system, gasoline 14; Fuel/propulsion system 6.
+
+### 2006 Isuzu Ascender
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 15-16.
+- Most-reported owner complaints (NHTSA): Electrical system 9; Fuel system, gasoline 6; Fuel/propulsion system 6.
+
+### 2007 Isuzu Ascender
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16.
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 5; Electrical system 3.
+
+### 2008 Isuzu Ascender
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16.
+
+### 2009 Isuzu Ascender
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16.

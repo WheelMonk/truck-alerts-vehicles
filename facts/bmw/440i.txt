@@ -1,0 +1,22 @@
+# BMW 440i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 BMW 440i
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 23; Auto (S8), 6 cyl, 3.0 L: 24-25.
+
+### 2018 BMW 440i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25; Man 6-spd, 6 cyl, 3.0 L: 23.
+- Curb weight: 3,721-4,330 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Body (structure) 3.
+
+### 2019 BMW 440i
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21-22; Auto (S8), 6 cyl, 3.0 L: 23-25.
+- Curb weight: 3,721-4,330 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2020 BMW 440i
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21-22; Auto (S8), 6 cyl, 3.0 L: 23-25.
+- Curb weight: 3,721-4,330 lb (Transport Canada, across cab, bed and drive versions).

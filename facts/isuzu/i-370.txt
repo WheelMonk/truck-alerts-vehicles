@@ -1,0 +1,12 @@
+# Isuzu i-370 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Isuzu i-370
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 3.7 L: 17-18.
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2008 Isuzu i-370
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 3.7 L: 17-18.

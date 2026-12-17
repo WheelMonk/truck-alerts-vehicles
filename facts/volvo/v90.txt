@@ -1,0 +1,37 @@
+# Volvo V90 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1998 Volvo V90
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 18.
+- Curb weight: 3,547 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Volvo V90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27.
+- Curb weight: 4,026-4,118 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Volvo V90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27.
+- Curb weight: 4,026-4,118 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Volvo V90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 4,026-4,118 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Volvo V90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 4,145-4,156 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Volvo V90
+- Curb weight: 4,145-4,156 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Volvo V90
+- Curb weight: 4,270 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Volvo V90
+- Curb weight: 4,270 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Volvo V90
+- Curb weight: 4,270 lb (Transport Canada, across cab, bed and drive versions).

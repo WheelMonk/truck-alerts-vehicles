@@ -1,0 +1,17 @@
+# Volkswagen Golf Alltrack fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Volkswagen Golf Alltrack
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.8 L: 25; Man 6-spd, 4 cyl, 1.8 L: 26.
+- Most-reported owner complaints (NHTSA): Body (structure) 15; Electrical system 15; Air bags 10.
+
+### 2018 Volkswagen Golf Alltrack
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 24; Auto (AM-S6), 4 cyl, 1.8 L: 25.
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 3.
+
+### 2019 Volkswagen Golf Alltrack
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 24; Auto (AM-S6), 4 cyl, 1.8 L: 25.
+- Most-reported owner complaints (NHTSA): Electrical system 6; Power train 4; Body (structure) 3.

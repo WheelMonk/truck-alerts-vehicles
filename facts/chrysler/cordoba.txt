@@ -1,0 +1,11 @@
+# Chrysler Cordoba fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Chrysler Cordoba
+- Curb weight: 3,400-3,466 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Chrysler Cordoba
+- Curb weight: 3,404-3,461 lb (Transport Canada, across cab, bed and drive versions).

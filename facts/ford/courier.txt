@@ -1,0 +1,20 @@
+# Ford Courier fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Ford Courier
+- Fuel economy, EPA combined mpg: Man 4-spd, 4 cyl, 2.0 L: 22.
+
+### 1986 Ford Courier
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 21.
+
+### 1987 Ford Courier
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 16; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21.
+
+### 1988 Ford Courier
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 17; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20.
+
+### 1989 Ford Courier
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20.

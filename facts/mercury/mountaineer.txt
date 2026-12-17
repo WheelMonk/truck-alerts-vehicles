@@ -1,0 +1,59 @@
+# Mercury Mountaineer fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1997 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14.
+- Most-reported owner complaints (NHTSA): Tread/belt (tires) 74; Tires 62; Vehicle speed control 36.
+
+### 1998 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 5-spd, 6 cyl, 4.0 L: 15-16.
+- Most-reported owner complaints (NHTSA): Tires 47; Tread/belt (tires) 44; Vehicle speed control 17.
+
+### 1999 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 5-spd, 6 cyl, 4.0 L: 15-16.
+- Most-reported owner complaints (NHTSA): Tires 29; Windshield wiper/washer (visibility) 18; Tread/belt (tires) 17.
+
+### 2000 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 15; Auto 5-spd, 6 cyl, 4.0 L: 16.
+- Most-reported owner complaints (NHTSA): Vehicle speed control 21; Tires 15; Electrical system 14.
+
+### 2001 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 15; Auto 5-spd, 6 cyl, 4.0 L: 15-17.
+
+### 2002 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.6 L: 14-15; Auto 5-spd, 6 cyl, 4.0 L: 15-16; Auto 5-spd, 6 cyl, 4.0 L, Gasoline or E85: 15-16.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 89; Power train 38; Hinge and attachments (structure) 23.
+
+### 2003 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.6 L: 15; Auto 5-spd, 6 cyl, 4.0 L, Gasoline or E85: 16.
+- Most-reported owner complaints (NHTSA): Body (structure) 26; Automatic transmission (power train) 19; Hatchback/liftgate (structure) 15.
+
+### 2004 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-16; Auto 5-spd, 6 cyl, 4.0 L, Gasoline or E85: 15-16; Auto 5-spd, 8 cyl, 4.6 L: 15.
+- Most-reported owner complaints (NHTSA): Body (structure) 39; Automatic transmission (power train) 36; Power train 21.
+
+### 2005 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 14-16; Auto 5-spd, 6 cyl, 4.0 L, Gasoline or E85: 14-15; Auto 5-spd, 8 cyl, 4.6 L: 14-15.
+- Most-reported owner complaints (NHTSA): Body (structure) 19; Automatic transmission (power train) 11; Vehicle speed control 9.
+
+### 2006 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-16; Auto 6-spd, 8 cyl, 4.6 L: 15.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 23; Cooling system (engine and engine cooling) 19; Engine and engine cooling 17.
+
+### 2007 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15; Auto 6-spd, 8 cyl, 4.6 L: 15-16.
+- Most-reported owner complaints (NHTSA): Seats 24; Power train 21; Electrical system 16.
+
+### 2008 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-16; Auto 6-spd, 8 cyl, 4.6 L: 15-16.
+- Most-reported owner complaints (NHTSA): Seats 52; Electrical system 36; Power train 7.
+
+### 2009 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-16; Auto 6-spd, 8 cyl, 4.6 L: 16-17.
+
+### 2010 Mercury Mountaineer
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-16; Auto 6-spd, 8 cyl, 4.6 L: 16-17.
+- Most-reported owner complaints (NHTSA): Service brakes 5; Vehicle speed control 4; Engine 3.

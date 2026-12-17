@@ -1,0 +1,30 @@
+# Honda Clarity fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Honda Clarity
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 68; Auto (A1), Electricity: 114.
+
+### 2018 Honda Clarity
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L, Regular Gas and Electricity: 42; Auto (A1), Hydrogen: 68; Auto (A1), Electricity: 114.
+- Curb weight: 4,063 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 29; Fuel/propulsion system 27; Electrical system 24.
+
+### 2019 Honda Clarity
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L, Regular Gas and Electricity: 42; Auto (A1), Hydrogen: 68; Auto (A1), Electricity: 114.
+- Curb weight: 4,063 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 10; Vehicle speed control 9; Electrical system 7.
+
+### 2020 Honda Clarity
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L, Regular Gas and Electricity: 42; Auto (A1), Hydrogen: 68.
+- Curb weight: 4,063 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Assist (lane departure) 3; Electrical system 3.
+
+### 2021 Honda Clarity
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L, Regular Gas and Electricity: 42; Auto (A1), Hydrogen: 68.
+- Curb weight: 4,063 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Honda Clarity
+- Curb weight: 4,063 lb (Transport Canada, across cab, bed and drive versions).

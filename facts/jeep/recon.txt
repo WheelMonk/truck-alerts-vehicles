@@ -1,0 +1,12 @@
+# Jeep Recon fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2026 Jeep Recon
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 71.
+- Curb weight: 6,111 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Jeep Recon
+- Curb weight: 6,111 lb (Transport Canada, across cab, bed and drive versions).

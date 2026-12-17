@@ -1,0 +1,146 @@
+# Cadillac Escalade fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1999 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13.
+- Curb weight: 5,611 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Front (suspension) 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Seat heater/cooler (seats) 3.
+
+### 2000 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13.
+- Curb weight: 5,578 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Air bags 6; Tank assembly (fuel system, gasoline) 5.
+
+### 2001 Cadillac Escalade
+- Curb weight: 5,809 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 12; Auto 4-spd, 8 cyl, 5.3 L: 14.
+- Curb weight: 5,553-5,809 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 15; Electrical system 14; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10.
+
+### 2003 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.3 L: 14.
+- Curb weight: 5,752-5,809 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 17; Service brakes 12; Electronic stability control (esc) 6.
+
+### 2004 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.3 L: 14.
+- Curb weight: 5,571-5,752 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 20; Electrical system 15; Air bags 7.
+
+### 2005 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13-14; Auto 4-spd, 8 cyl, 5.3 L: 15.
+- Curb weight: 5,571-5,752 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Air bags 9; Service brakes 7.
+
+### 2006 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13-14.
+- Curb weight: 5,571-5,814 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Air bags 3; Engine 3.
+
+### 2007 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L: 14.
+- Curb weight: 5,571-5,756 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 120; Engine 33; Electrical system 30.
+
+### 2008 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L: 14.
+- Curb weight: 5,666-6,016 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 83; Electrical system 26; Engine 13.
+
+### 2009 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-15; Auto (variable gear ratios), 8 cyl, 6.0 L: 20.
+- Curb weight: 5,666-6,016 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Electrical system 18; Engine 13.
+
+### 2010 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 15-16; Auto (variable gear ratios), 8 cyl, 6.0 L: 22.
+- Curb weight: 5,690-6,016 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 21; Electrical system 4; Engine 3.
+
+### 2011 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
+- Curb weight: 5,690-6,016 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 37.
+
+### 2012 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
+- Curb weight: 5,690-6,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Engine 3; Service brakes 3.
+
+### 2013 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
+- Curb weight: 5,690-6,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 5; Electrical system 4; Air bags 3.
+
+### 2014 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 15-16.
+- Curb weight: 5,690 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Air bags 5; Engine 3.
+
+### 2015 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L: 16-17; Auto 8-spd, 8 cyl, 6.2 L: 17.
+- Curb weight: 5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 28; Power train 27; Electrical system 14.
+
+### 2016 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 17.
+- Curb weight: 5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 32; Power train 17; Electrical system 15.
+
+### 2017 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 17.
+- Curb weight: 5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 23; Power train 13; Service brakes 9.
+
+### 2018 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 17.
+- Curb weight: 5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 10; Electrical system 3; Power train 3.
+
+### 2019 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 17.
+- Curb weight: 5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 17; Suspension 3.
+
+### 2020 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 17.
+- Curb weight: 5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6; Power train 3.
+
+### 2021 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,721-5,972 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 56; Electrical system 14; Engine and engine cooling 10.
+
+### 2022 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,721-5,972 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 72; Power train 17; Engine and engine cooling 9.
+
+### 2023 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 13; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,721-5,972 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 115; Power train 22; Electrical system 17.
+
+### 2024 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 13; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,721-5,972 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 39; Power train 9; Electrical system 8.
+
+### 2025 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 13; Auto 10-spd, 8 cyl, 6.2 L: 16-17.
+- Curb weight: 5,721-5,972 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Electrical system 7; Power train 3.
+
+### 2026 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 13; Auto 10-spd, 8 cyl, 6.2 L: 16-17.
+- Curb weight: 5,721-5,972 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 40; Fuel/propulsion system 7; Electrical system 5.
+
+### 2027 Cadillac Escalade
+- Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 13; Auto 10-spd, 8 cyl, 6.2 L: 16-17.

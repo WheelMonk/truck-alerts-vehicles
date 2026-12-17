@@ -1,0 +1,66 @@
+# Mazda Protege fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Mazda Protege
+- Most-reported owner complaints (NHTSA): Seat belts 11; Retractor (seat belts) 5; Buckle assembly (seat belts) 4.
+
+### 1991 Mazda Protege
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 10; Seat belts 8; Anchorage (seat belts) 4.
+
+### 1992 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23-24; Man 5-spd, 4 cyl, 1.8 L: 24-27.
+- Most-reported owner complaints (NHTSA): Seat belts 14; Warning light/devices (seat belts) 7; Retractor (seat belts) 5.
+
+### 1993 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23-24; Man 5-spd, 4 cyl, 1.8 L: 24-27.
+- Most-reported owner complaints (NHTSA): Seat belts 10; Retractor (seat belts) 5; Anchorage (seat belts) 3.
+
+### 1994 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22-24; Man 5-spd, 4 cyl, 1.8 L: 24-27.
+- Most-reported owner complaints (NHTSA): Seat belts 22; Retractor (seat belts) 4; Webbing (seat belts) 4.
+
+### 1995 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22-24; Man 5-spd, 4 cyl, 1.8 L: 25-27; Auto 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 30.
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 29; Headlights (exterior lighting) 14; Air bags 11.
+
+### 1996 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 30.
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 17; Air bags 5; Air conditioner (equipment) 5.
+
+### 1997 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.5 L: 29.
+- Curb weight: 2,385 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 11; Automatic transmission (power train) 5; Engine (engine and engine cooling) 5.
+
+### 1998 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.5 L: 29.
+- Curb weight: 2,377-2,469 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 12; Manifold/header/muffler/tail pipe (engine and engine cooling) 5.
+
+### 1999 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,436-2,518 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 16; Frontal (air bags) 14; Air bags 7.
+
+### 2000 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,436-2,518 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 24; Frontal (air bags) 17; Air bags 8.
+
+### 2001 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,493-2,632 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Frontal (air bags) 4; Automatic transmission (power train) 3.
+
+### 2002 Mazda Protege
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 2,493-2,714 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 14; Automatic transmission (power train) 13; Tires 8.
+
+### 2003 Mazda Protege
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23-24; Auto (S4), 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 2,493-2,714 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 15; Engine (engine and engine cooling) 13; Engine and engine cooling 13.

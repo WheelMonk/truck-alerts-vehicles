@@ -1,0 +1,151 @@
+# Lincoln Navigator fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1998 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 12-13.
+- Curb weight: 5,176-5,584 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 22; Tread/belt (tires) 19; Electrical system 12.
+
+### 1999 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 12-13.
+- Curb weight: 5,584 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tread/belt (tires) 14; Tires 13; Electrical system 9.
+
+### 2000 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13.
+- Curb weight: 5,721 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 19; Tread/belt (tires) 17; Electrical system 9.
+
+### 2001 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 12.
+- Curb weight: 5,745 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 15; Electrical system 12; Vehicle speed control 9.
+
+### 2002 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 12-13.
+- Curb weight: 5,774 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 7; Electrical system 6; Engine and engine cooling 4.
+
+### 2003 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13.
+- Curb weight: 5,774 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 28; Electrical system 19; Air bags 9.
+
+### 2004 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13.
+- Curb weight: 5,774 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 21; Air bags 10; Electrical system 10.
+
+### 2005 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L: 13.
+- Curb weight: 5,774 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 12; Air bags 5; Engine 5.
+
+### 2006 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L: 13.
+- Curb weight: 5,842 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 13; Engine 9; Engine and engine cooling 8.
+
+### 2007 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L: 14.
+- Curb weight: 6,069 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 7; Body (structure) 5; Electrical system 5.
+
+### 2008 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L: 14.
+- Curb weight: 6,069 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Service brakes 5; Body (structure) 3.
+
+### 2009 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 16.
+- Curb weight: 6,069 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2010 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 16.
+- Curb weight: 6,005 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Service brakes 4.
+
+### 2011 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 15-16.
+- Curb weight: 6,005 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 15-16.
+- Curb weight: 6,005 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 5.
+
+### 2013 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 15-16.
+- Curb weight: 6,005 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6; Electrical system 3.
+
+### 2014 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 15-16.
+- Curb weight: 6,005 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 7; Electrical system 3.
+
+### 2015 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-18.
+- Curb weight: 6,069 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Power train 5; Engine 4.
+
+### 2016 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-18.
+- Curb weight: 6,069 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility 6; Back over prevention 4; Service brakes 4.
+
+### 2017 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17.
+- Curb weight: 6,069 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 5; Electrical system 4; Service brakes, hydraulic 4.
+
+### 2018 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 5,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 20; Engine 12; Electrical system 7.
+
+### 2019 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 5,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 26; Power train 24; Engine 11.
+
+### 2020 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 5,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 19; Electrical system 4; Engine 3.
+
+### 2021 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17-18.
+- Curb weight: 5,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 8; Power train 8; Electrical system 4.
+
+### 2022 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 5,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Service brakes 5; Engine 3.
+
+### 2023 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17-19.
+- Curb weight: 5,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4.
+
+### 2024 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 18.
+- Curb weight: 5,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 5; Power train 4; Electrical system 3.
+
+### 2025 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17.
+- Curb weight: 5,928 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Service brakes 3.
+
+### 2026 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17.
+- Curb weight: 5,928 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Lincoln Navigator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17-18.

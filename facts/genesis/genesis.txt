@@ -1,0 +1,20 @@
+# Genesis Genesis fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2023 Genesis Genesis
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 97.
+
+### 2024 Genesis Genesis
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 91-97.
+
+### 2025 Genesis Genesis
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 91-97.
+
+### 2026 Genesis Genesis
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 88-96.
+
+### 2027 Genesis Genesis
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 90.

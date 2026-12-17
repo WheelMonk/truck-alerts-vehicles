@@ -1,0 +1,28 @@
+# BMW 328Ci fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 BMW 328Ci
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 21.
+- Curb weight: 3,197 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 7; Body (structure) 5; Power train 5.
+
+### 2007 BMW 328Ci
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21-22; Man 6-spd, 6 cyl, 3.0 L: 21.
+
+### 2008 BMW 328Ci
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20-21; Auto (S6), 6 cyl, 3.0 L: 21-22.
+
+### 2009 BMW 328Ci
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-22; Man 6-spd, 6 cyl, 3.0 L: 20-21.
+
+### 2010 BMW 328Ci
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-22; Man 6-spd, 6 cyl, 3.0 L: 20-22.
+
+### 2011 BMW 328Ci
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-22; Man 6-spd, 6 cyl, 3.0 L: 20-22.
+
+### 2012 BMW 328Ci
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.0 L: 21.

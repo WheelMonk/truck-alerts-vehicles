@@ -1,0 +1,55 @@
+# Genesis G80 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S8), 6 cyl, 3.8 L: 19-22.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Engine 17; Power train 9.
+
+### 2018 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 6 cyl, 3.8 L: 20-22.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 23; Steering 16; Engine 15.
+
+### 2019 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 6 cyl, 3.8 L: 20-21.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 5; Service brakes 4.
+
+### 2020 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 6 cyl, 3.8 L: 20-21.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2021 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21-22; Auto (S8), 4 cyl, 2.5 L: 25-26.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2022 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20; Auto (S8), 4 cyl, 2.5 L: 25-26.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 19; Auto (S8), 4 cyl, 2.5 L: 25-26.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 3.
+
+### 2024 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 19; Auto (S8), 4 cyl, 2.5 L: 25.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 19; Auto (S8), 4 cyl, 2.5 L: 24.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 18; Auto (S8), 4 cyl, 2.5 L: 23.
+- Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 4.
+
+### 2027 Genesis G80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 18; Auto (S8), 4 cyl, 2.5 L: 23.

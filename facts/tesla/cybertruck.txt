@@ -1,0 +1,22 @@
+# Tesla Cybertruck fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 Tesla Cybertruck
+- Curb weight: 6,603-6,843 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 52; Body (structure) 26; Visibility/wiper 17.
+
+### 2025 Tesla Cybertruck
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 78-82.
+- Curb weight: 6,603-6,843 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Assist (lane departure) 5; Steering 5.
+
+### 2026 Tesla Cybertruck
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 78-79.
+- Curb weight: 6,603-6,843 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Assist (lane departure) 4; Electrical system 4; Steering 4.
+
+### 2027 Tesla Cybertruck
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 75.

@@ -1,0 +1,134 @@
+# Chrysler Town and Country fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 19-20; Auto 3-spd, 4 cyl, 2.2 L: 21.
+
+### 1985 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19; Auto 3-spd, 4 cyl, 2.6 L: 19.
+
+### 1986 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 21.
+
+### 1987 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 21.
+
+### 1988 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 18; Auto 3-spd, 4 cyl, 2.2 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 22.
+
+### 1989 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17.
+
+### 1990 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18.
+- Curb weight: 3,816 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
+
+### 1991 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18.
+- Curb weight: 3,816 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8.
+
+### 1992 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15-18.
+- Curb weight: 3,964 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 57; Automatic transmission (power train) 15; Service brakes 8.
+
+### 1993 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 17-18.
+- Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 101; Automatic transmission (power train) 19; Engine (engine and engine cooling) 9.
+
+### 1994 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 16-17.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 24; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 17; Lock (latches/locks/linkages) 11.
+
+### 1995 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 11; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Frontal (air bags) 3.
+
+### 1996 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 16-18; Auto 4-spd, 6 cyl, 3.3 L: 18.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 115; Air bags 102; Gasoline (engine and engine cooling) 72.
+
+### 1997 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 16-18; Auto 4-spd, 6 cyl, 3.3 L: 18.
+- Most-reported owner complaints (NHTSA): Air bags 68; Vehicle speed control 37; Automatic transmission (power train) 30.
+
+### 1998 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L: 18.
+- Most-reported owner complaints (NHTSA): Air bags 35; Electrical system 28; Belts and associated pulleys (engine and engine cooling) 24.
+
+### 1999 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L: 18.
+- Most-reported owner complaints (NHTSA): Seat heater/cooler (seats) 42; Air bags 37; Automatic transmission (power train) 23.
+
+### 2000 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 18.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 29; Air bags 22; Seat heater/cooler (seats) 22.
+
+### 2001 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 18; Auto 3-spd, 4 cyl, 2.4 L: 19.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 54; Electrical system 50; Air bags 46.
+
+### 2002 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 18; Auto 3-spd, 4 cyl, 2.4 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 20.
+- Most-reported owner complaints (NHTSA): Air bags 46; Electrical system 38; Automatic transmission (power train) 28.
+
+### 2003 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-19; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19-20; Auto 4-spd, 4 cyl, 2.4 L: 21.
+- Most-reported owner complaints (NHTSA): Electrical system 29; Steering 23; Air bags 18.
+
+### 2004 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 20.
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 33; Fuel system, gasoline 24; Electrical system 22.
+
+### 2005 Chrysler Town and Country
+- Most-reported owner complaints (NHTSA): Electrical system 146; Exterior lighting 95; Air bags 89.
+
+### 2006 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L: 19.
+- Most-reported owner complaints (NHTSA): Steering 115; Electrical system 68; Exterior lighting 60.
+
+### 2007 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L: 19.
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 51; Electrical system 41; Engine 27.
+
+### 2008 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18; Auto 6-spd, 6 cyl, 4.0 L: 18; Auto 4-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19.
+- Most-reported owner complaints (NHTSA): Electrical system 1218; Air bags 371; Engine 204.
+
+### 2009 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19; Auto 6-spd, 6 cyl, 4.0 L: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 448; Air bags 187; Engine 96.
+
+### 2010 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19; Auto 6-spd, 6 cyl, 4.0 L: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 960; Engine 303; Air bags 268.
+
+### 2011 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 519; Engine 107; Fuel/propulsion system 106.
+
+### 2012 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 393; Engine 100; Fuel/propulsion system 56.
+
+### 2013 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 390; Engine 108; Seats 51.
+
+### 2014 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 214; Engine 151; Seats 88.
+
+### 2015 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Most-reported owner complaints (NHTSA): Power train 114; Seats 72; Engine 63.
+
+### 2016 Chrysler Town and Country
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Most-reported owner complaints (NHTSA): Power train 185; Electrical system 107; Engine 69.

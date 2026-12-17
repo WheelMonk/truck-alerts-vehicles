@@ -1,0 +1,30 @@
+# Oldsmobile Intrigue fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1998 Oldsmobile Intrigue
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21.
+- Curb weight: 3,468 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 68; Steering 42; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 35.
+
+### 1999 Oldsmobile Intrigue
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 21.
+- Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 31; Headlights (exterior lighting) 22; Rack and pinion (steering) 22.
+
+### 2000 Oldsmobile Intrigue
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 20.
+- Curb weight: 3,428 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 52; Headlights (exterior lighting) 27; Steering 16.
+
+### 2001 Oldsmobile Intrigue
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 20.
+- Curb weight: 3,393 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 22; Headlights (exterior lighting) 19; Automatic transmission (power train) 11.
+
+### 2002 Oldsmobile Intrigue
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 21.
+- Curb weight: 3,433 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 23; Steering 7; Engine 5.

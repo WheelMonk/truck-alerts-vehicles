@@ -1,0 +1,43 @@
+# Tesla Model Y fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2020 Tesla Model Y
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 111-121.
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 73; Automatic emergency braking (forward collision avoidance) 48; Service brakes 37.
+
+### 2021 Tesla Model Y
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 111-129.
+- Curb weight: 3,924-4,416 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 412; Automatic emergency braking (forward collision avoidance) 334; Service brakes 178.
+
+### 2022 Tesla Model Y
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 111-129.
+- Curb weight: 3,924-4,416 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 342; Automatic emergency braking (forward collision avoidance) 277; Vehicle speed control 138.
+
+### 2023 Tesla Model Y
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 111-123.
+- Curb weight: 3,924-4,416 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 311; Automatic emergency braking (forward collision avoidance) 237; Steering 227.
+
+### 2024 Tesla Model Y
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 105-120.
+- Curb weight: 3,924-4,416 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 79; Automatic emergency braking (forward collision avoidance) 64; Electrical system 59.
+
+### 2025 Tesla Model Y
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 104-125.
+- Curb weight: 4,363 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 29; Adaptive cruise control (forward collision avoidance) 27; Electrical system 19.
+
+### 2026 Tesla Model Y
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 105-138.
+- Curb weight: 4,363 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 83; Automatic emergency braking (forward collision avoidance) 71; Steering 63.
+
+### 2027 Tesla Model Y
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 105-137.
+- Most-reported owner complaints (NHTSA): Wheels 3.

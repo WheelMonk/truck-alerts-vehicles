@@ -1,0 +1,207 @@
+# Jeep Wrangler fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## 2020 Jeep Wrangler: specifications
+
+Q: What engine oil does it take and how much? (3.6 L V6)
+A: SAE 0W-20. 5 qt with filter. Oil drain plug 20 ft-lb. [Source: AMSOIL vehicle lookup, 2020 Wrangler 3.6L]
+
+Q: What transmission fluid does it take? (3.6 L V6)
+A: 8-speed automatic (850RE), about 9.5 qt total. 6-speed manual: 4.6 pt. Use the fluids named in the owner's manual. [Source: AMSOIL vehicle lookup, 2020 Wrangler 3.6L]
+
+Q: What gear oil do the differentials and transfer case take? (3.6 L V6)
+A: Front: GL-5 75W-85, 1.8 pt (186 axle) or 2.2 pt (210 axle). Rear: 2.4 pt (200 axle, 75W-140) or about 2.9 to 3.1 pt (220 axle, 75W-85). Transfer case: 3.4 pt (MP1622) or 3.6 pt (MP3022), filled to the bottom of the fill hole. [Source: AMSOIL vehicle lookup, 2020 Wrangler 3.6L]
+
+Q: How much coolant does it hold? (3.6 L V6)
+A: About 11.2 qt. Brake fluid is DOT 3 (DOT 4 acceptable). [Source: AMSOIL vehicle lookup, 2020 Wrangler 3.6L]
+
+## By model year
+
+### 1987 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 15; Man 5-spd, 4 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 4.2 L: 17.
+- Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 5; Gasoline (engine and engine cooling) 4; Buckle assembly (seat belts) 3.
+
+### 1988 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 14; Man 5-spd, 4 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 4.2 L: 17.
+- Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 9; Conventional (parking brake) 5; Buckle assembly (seat belts) 4.
+
+### 1989 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 14; Man 5-spd, 4 cyl, 2.5 L: 16-17; Man 5-spd, 6 cyl, 4.2 L: 16.
+- Most-reported owner complaints (NHTSA): Carburetor system (fuel system, gasoline) 6; Conventional (parking brake) 5; Ignition (electrical system) 5.
+
+### 1990 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 14; Man 5-spd, 4 cyl, 2.5 L: 16-17; Man 5-spd, 6 cyl, 4.2 L: 16.
+- Most-reported owner complaints (NHTSA): Conventional (parking brake) 8; Parking brake 7; Recliner (seats) 6.
+
+### 1991 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 4 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 4.0 L: 17.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 8; Tank assembly (fuel system, gasoline) 8; Conventional (parking brake) 7.
+
+### 1992 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 4 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 4.0 L: 17.
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 11; Fuel pump (fuel system, gasoline) 8; Buckle assembly (seat belts) 4.
+
+### 1993 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 13; Tank assembly (fuel system, gasoline) 10; Catalytic convertor (engine and engine cooling) 7.
+
+### 1994 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 6 cyl, 4.0 L: 15; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 13; Tank assembly (fuel system, gasoline) 12; Conventional (parking brake) 10.
+
+### 1995 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 6 cyl, 4.0 L: 15; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Most-reported owner complaints (NHTSA): Conventional (parking brake) 26; Parking brake 26; Manual transmission (power train) 13.
+
+### 1997 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto (L3), 6 cyl, 4.0 L: 15; Auto (L3), 4 cyl, 2.5 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 18.
+- Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 42; Air bags 23; Exhaust system (engine and engine cooling) 23.
+
+### 1998 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Most-reported owner complaints (NHTSA): Air bags 28; Interior/under dash (electrical system) 23; Electrical system 21.
+
+### 1999 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 15; Auto 3-spd, 6 cyl, 4.0 L: 15; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 34; Electrical system 26; Air bags 16.
+
+### 2000 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 15; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Most-reported owner complaints (NHTSA): Manual transmission (power train) 49; Body (structure) 27; Suspension 20.
+
+### 2001 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 15; Auto 3-spd, 6 cyl, 4.0 L: 15; Man 5-spd, 6 cyl, 4.0 L: 15; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Most-reported owner complaints (NHTSA): Body (structure) 24; Electrical system 15; Suspension 14.
+
+### 2002 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 6 cyl, 4.0 L: 15; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Most-reported owner complaints (NHTSA): Body (structure) 22; Suspension 16; Frontal (air bags) 10.
+
+### 2003 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 17.
+- Most-reported owner complaints (NHTSA): Steering 12; Suspension 12; Fuel system, gasoline 8.
+
+### 2004 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 17.
+- Most-reported owner complaints (NHTSA): Steering 66; Suspension 50; Electrical system 10.
+
+### 2005 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 14; Man 6-spd, 6 cyl, 4.0 L: 15; Man 6-spd, 4 cyl, 2.4 L: 17.
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 337; Fuel/propulsion system 99; Steering 57.
+
+### 2006 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 14; Man 6-spd, 6 cyl, 4.0 L: 15; Man 6-spd, 4 cyl, 2.4 L: 17.
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 355; Fuel/propulsion system 118; Steering 83.
+
+### 2007 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 16-17; Man 6-spd, 6 cyl, 3.8 L: 16-18.
+- Curb weight: 3,761-4,268 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 433; Steering 297; Electrical system 262.
+
+### 2008 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.8 L: 16-18; Auto 4-spd, 6 cyl, 3.8 L: 17.
+- Curb weight: 4,087-4,268 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 548; Fuel system, gasoline 352; Electrical system 331.
+
+### 2009 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.8 L: 16; Auto 4-spd, 6 cyl, 3.8 L: 17.
+- Curb weight: 4,087-4,268 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 173; Fuel/propulsion system 104; Steering 102.
+
+### 2010 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17; Man 6-spd, 6 cyl, 3.8 L: 17.
+- Curb weight: 3,849-4,546 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 159; Air bags 158; Electrical system 80.
+
+### 2011 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17; Man 6-spd, 6 cyl, 3.8 L: 17.
+- Curb weight: 3,849-4,546 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 145; Fuel/propulsion system 88; Electrical system 82.
+
+### 2012 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18.
+- Curb weight: 3,878-4,522 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 278; Steering 203; Engine 173.
+
+### 2013 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18.
+- Curb weight: 3,878-4,522 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 230; Steering 165; Engine 140.
+
+### 2014 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18.
+- Curb weight: 3,878-4,522 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 322; Power train 87; Electrical system 82.
+
+### 2015 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18.
+- Curb weight: 3,878-4,522 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 129; Service brakes 122; Electrical system 78.
+
+### 2016 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18.
+- Curb weight: 3,785-4,341 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 122; Engine 88; Air bags 77.
+
+### 2017 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18.
+- Curb weight: 3,785-4,341 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 78; Engine 62; Power train 49.
+
+### 2018 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18-20; Auto 8-spd, 6 cyl, 3.6 L: 20; Auto 8-spd, 4 cyl, 2.0 L: 22-24.
+- Curb weight: 3,955-4,456 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Steering 1118; Suspension 343; Electrical system 263.
+
+### 2019 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 19-20; Auto 8-spd, 6 cyl, 3.6 L: 20; Auto 8-spd, 4 cyl, 2.0 L: 22-24.
+- Curb weight: 3,920-4,478 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Steering 448; Electrical system 143; Suspension 134.
+
+### 2020 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 19-20; Auto 8-spd, 6 cyl, 3.6 L: 20; Auto 8-spd, 4 cyl, 2.0 L: 21-23; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 25.
+- Curb weight: 3,920-4,478 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Steering 242; Electrical system 174; Engine 57.
+
+### 2021 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 14; Man 6-spd, 6 cyl, 3.6 L: 19-20; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 20; Auto 8-spd, 6 cyl, 3.6 L: 20-21; Auto 8-spd, 4 cyl, 2.0 L: 22-23; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 23-25.
+- Curb weight: 3,920-5,223 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 315; Steering 255; Engine 229.
+
+### 2022 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 14; Man 6-spd, 6 cyl, 3.6 L: 19-20; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 20; Auto 8-spd, 6 cyl, 3.6 L: 20-21; Auto 8-spd, 4 cyl, 2.0 L: 22-23; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 23-25.
+- Curb weight: 3,920-5,223 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 181; Engine 97; Steering 94.
+
+### 2023 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 14; Man 6-spd, 6 cyl, 3.6 L: 19-20; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 20; Auto 8-spd, 6 cyl, 3.6 L: 20-21; Auto 8-spd, 4 cyl, 2.0 L: 22-23; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 23-25.
+- Curb weight: 3,920-5,223 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 202; Engine 109; Fuel/propulsion system 67.
+
+### 2024 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 14; Auto 8-spd, 6 cyl, 3.6 L: 17-20; Man 6-spd, 6 cyl, 3.6 L: 19; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 20; Auto 8-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 3,920-5,223 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 581; Engine 564; Fuel/propulsion system 225.
+
+### 2025 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 14; Man 6-spd, 6 cyl, 3.6 L: 19; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 20; Auto 8-spd, 6 cyl, 3.6 L: 20; Auto 8-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 3,920-5,223 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 50; Engine 31; Fuel/propulsion system 27.
+
+### 2026 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 14; Man 6-spd, 6 cyl, 3.6 L: 19; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 20; Auto 8-spd, 6 cyl, 3.6 L: 20; Auto 8-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 3,920-5,223 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 17.5 gal, GVWR 5,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 4; Fuel/propulsion system 3; Service brakes 3.
+
+### 2027 Jeep Wrangler
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 14; Auto 8-spd, 6 cyl, 3.6 L: 18-19; Man 6-spd, 6 cyl, 3.6 L: 18-19; Auto 8-spd, 4 cyl, 2.0 L: 21.

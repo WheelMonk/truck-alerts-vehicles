@@ -1,0 +1,16 @@
+# Acura ADX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2025 Acura ADX
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.5 L: 27-28.
+- Curb weight: 3,525 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Acura ADX
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.5 L: 27-28.
+- Curb weight: 3,525 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Acura ADX
+- Curb weight: 3,525 lb (Transport Canada, across cab, bed and drive versions).

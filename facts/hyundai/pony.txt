@@ -1,0 +1,18 @@
+# Hyundai Pony fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Hyundai Pony
+- Curb weight: 2,150 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Hyundai Pony
+- Curb weight: 2,150-2,183 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Hyundai Pony
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 24; Man 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 27.
+- Curb weight: 2,161-2,183 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Hyundai Pony
+- Curb weight: 2,161 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,25 @@
+# Jeep Grand Wagoneer L fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2023 Jeep Grand Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 16.
+- Curb weight: 6,620 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Jeep Grand Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 17.
+- Curb weight: 6,620 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Electrical system 3.
+
+### 2025 Jeep Grand Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 17.
+- Curb weight: 6,620 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Jeep Grand Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 18-19.
+- Curb weight: 6,620 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Jeep Grand Wagoneer L
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 18-19.

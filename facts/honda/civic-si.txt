@@ -1,0 +1,56 @@
+# Honda Civic Si fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Honda Civic Si
+- Curb weight: 2,161 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Honda Civic Si
+- Curb weight: 2,161 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Honda Civic Si
+- Curb weight: 2,220 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Honda Civic Si
+- Curb weight: 2,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Honda Civic Si
+- Curb weight: 2,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Honda Civic Si
+- Curb weight: 2,760 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Honda Civic Si
+- Curb weight: 2,760 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Honda Civic Si
+- Curb weight: 2,760 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Honda Civic Si
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2015 Honda Civic Si
+- Most-reported owner complaints (NHTSA): Power train 3; Suspension 3.
+
+### 2017 Honda Civic Si
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 32.
+
+### 2018 Honda Civic Si
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 32.
+
+### 2019 Honda Civic Si
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 5.
+
+### 2022 Honda Civic Si
+- Most-reported owner complaints (NHTSA): Steering 68; Assist (lane departure) 4; Adaptive cruise control (forward collision avoidance) 3.
+
+### 2023 Honda Civic Si
+- Most-reported owner complaints (NHTSA): Steering 60; Assist (lane departure) 5.
+
+### 2024 Honda Civic Si
+- Most-reported owner complaints (NHTSA): Steering 5.
+
+### 2025 Honda Civic Si
+- Most-reported owner complaints (NHTSA): Steering 7.

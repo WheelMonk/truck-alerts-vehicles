@@ -1,0 +1,35 @@
+# Subaru GL fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Subaru GL
+- Curb weight: 2,101 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Subaru GL
+- Curb weight: 2,114-2,315 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Subaru GL
+- Curb weight: 2,116-2,515 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Subaru GL
+- Curb weight: 2,116-2,515 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Subaru GL
+- Curb weight: 2,116-2,454 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Subaru GL
+- Curb weight: 2,330-2,493 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Control arm (suspension) 3.
+
+### 1987 Subaru GL
+- Curb weight: 2,260-2,394 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Subaru GL
+- Curb weight: 2,220-2,524 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 7.
+
+### 1989 Subaru GL
+- Curb weight: 2,224-2,599 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.

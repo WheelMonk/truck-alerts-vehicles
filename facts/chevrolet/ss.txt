@@ -1,0 +1,21 @@
+# Chevrolet SS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2014 Chevrolet SS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 17.
+- Most-reported owner complaints (NHTSA): Steering 40; Seat belts 4; Air bags 3.
+
+### 2015 Chevrolet SS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 17; Man 6-spd, 8 cyl, 6.2 L: 17.
+- Most-reported owner complaints (NHTSA): Steering 6.
+
+### 2016 Chevrolet SS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 16; Man 6-spd, 8 cyl, 6.2 L: 17.
+- Most-reported owner complaints (NHTSA): Steering 12; Seat belts 6; Electrical system 4.
+
+### 2017 Chevrolet SS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 16; Man 6-spd, 8 cyl, 6.2 L: 17.
+- Most-reported owner complaints (NHTSA): Steering 3.

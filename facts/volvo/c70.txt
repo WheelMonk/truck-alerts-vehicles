@@ -1,0 +1,79 @@
+# Volvo C70 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1997 Volvo C70
+- Curb weight: 3,126 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 Volvo C70
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19; Auto 4-spd, 5 cyl, 2.4 L: 19-20; Man 5-spd, 5 cyl, 2.3 L: 19.
+- Curb weight: 3,197 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Volvo C70
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 20; Auto 4-spd, 5 cyl, 2.4 L: 20; Man 5-spd, 5 cyl, 2.3 L: 20.
+- Curb weight: 3,203 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 8.
+
+### 2000 Volvo C70
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19-20; Auto 4-spd, 5 cyl, 2.4 L: 19-20; Man 5-spd, 5 cyl, 2.3 L: 20-21.
+- Curb weight: 3,203-3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Vehicle speed control 9; Engine (engine and engine cooling) 3.
+
+### 2001 Volvo C70
+- Fuel economy, EPA combined mpg: Auto 5-spd, 5 cyl, 2.3 L: 20; Auto 5-spd, 5 cyl, 2.4 L: 20-21; Man 5-spd, 5 cyl, 2.3 L: 21.
+- Curb weight: 3,199-3,448 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 8.
+
+### 2002 Volvo C70
+- Fuel economy, EPA combined mpg: Auto 5-spd, 5 cyl, 2.3 L: 20-21; Man 5-spd, 5 cyl, 2.3 L: 20-21; Auto 5-spd, 5 cyl, 2.4 L: 21.
+- Curb weight: 3,199-3,448 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Volvo C70
+- Fuel economy, EPA combined mpg: Auto 5-spd, 5 cyl, 2.3 L: 20; Auto 5-spd, 5 cyl, 2.4 L: 20; Man 5-spd, 5 cyl, 2.3 L: 20.
+- Curb weight: 3,448 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2004 Volvo C70
+- Fuel economy, EPA combined mpg: Auto 5-spd, 5 cyl, 2.3 L: 19; Auto 5-spd, 5 cyl, 2.4 L: 19; Man 5-spd, 5 cyl, 2.3 L: 20.
+- Curb weight: 3,448 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Power train 4; Air bags 3.
+
+### 2006 Volvo C70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 21; Man 6-spd, 5 cyl, 2.5 L: 21.
+- Curb weight: 3,772 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Volvo C70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 21; Man 6-spd, 5 cyl, 2.5 L: 21.
+- Curb weight: 3,772 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 6; Electrical system 4.
+
+### 2008 Volvo C70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 21; Man 6-spd, 5 cyl, 2.5 L: 21.
+- Curb weight: 3,772 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 10; Steering 3.
+
+### 2009 Volvo C70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 21; Man 6-spd, 5 cyl, 2.5 L: 21.
+- Curb weight: 3,772 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 4.
+
+### 2010 Volvo C70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 22; Man 6-spd, 5 cyl, 2.5 L: 23.
+- Curb weight: 3,827 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Volvo C70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 23; Man 6-spd, 5 cyl, 2.5 L: 23.
+- Curb weight: 3,827 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 5; Air bags 3; Electrical system 3.
+
+### 2012 Volvo C70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 21.
+- Curb weight: 3,827 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 7.
+
+### 2013 Volvo C70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 22.
+- Curb weight: 3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 4; Electrical system 3.

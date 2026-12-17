@@ -1,0 +1,21 @@
+# Mercury Monterey fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Mercury Monterey
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 17.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 130; Power train 70; Seats 15.
+
+### 2005 Mercury Monterey
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 18.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 50; Power train 38; Electrical system 6.
+
+### 2006 Mercury Monterey
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 17.
+- Most-reported owner complaints (NHTSA): Power train 30; Service brakes, hydraulic 3; Torque converter (power train) 3.
+
+### 2007 Mercury Monterey
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 17.
+- Most-reported owner complaints (NHTSA): Power train 4.

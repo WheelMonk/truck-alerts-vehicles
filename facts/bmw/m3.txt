@@ -1,0 +1,151 @@
+# BMW M3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1988 BMW M3
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 BMW M3
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 18.
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 BMW M3
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 18.
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 BMW M3
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 18.
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 BMW M3
+- Curb weight: 3,219 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 BMW M3
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20.
+
+### 1996 BMW M3
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.2 L: 21.
+
+### 1997 BMW M3
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 20; Man 5-spd, 6 cyl, 3.2 L: 21.
+- Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 3.
+
+### 1998 BMW M3
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 18-20; Man 5-spd, 6 cyl, 3.2 L: 21.
+- Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 BMW M3
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 18; Man 5-spd, 6 cyl, 3.2 L: 20.
+- Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5.
+
+### 2001 BMW M3
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 17.
+- Curb weight: 3,417 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 16-17.
+- Curb weight: 3,417 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Engine (engine and engine cooling) 5; Gasoline (engine and engine cooling) 5.
+
+### 2003 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 16-17; Man 6-spd, 6 cyl, 3.2 L: 17.
+- Curb weight: 3,481-3,781 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 14; Manual transmission (power train) 5; Power train 5.
+
+### 2004 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 16-17; Man 6-spd, 6 cyl, 3.2 L: 17.
+- Curb weight: 3,481-3,781 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9; Power train 4; Visibility 4.
+
+### 2005 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 16-17; Man 6-spd, 6 cyl, 3.2 L: 17.
+- Curb weight: 3,481-3,781 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2006 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 16-17; Man 6-spd, 6 cyl, 3.2 L: 17.
+- Curb weight: 3,481-3,781 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9.
+
+### 2008 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 4.0 L: 16; Man 6-spd, 8 cyl, 4.0 L: 16.
+- Curb weight: 3,640-3,649 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 28; Engine 20; Air bags 9.
+
+### 2009 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 4.0 L: 16; Man 6-spd, 8 cyl, 4.0 L: 16.
+- Curb weight: 3,640-3,649 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 20; Air bags 8; Electrical system 5.
+
+### 2010 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 4.0 L: 16; Man 6-spd, 8 cyl, 4.0 L: 16.
+- Curb weight: 3,704-4,145 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Engine 4.
+
+### 2011 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 4.0 L: 16; Man 6-spd, 8 cyl, 4.0 L: 16.
+- Curb weight: 3,704-4,145 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 20; Air bags 9; Electrical system 7.
+
+### 2012 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 4.0 L: 16; Man 6-spd, 8 cyl, 4.0 L: 16.
+- Curb weight: 3,704-4,145 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2013 BMW M3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 16; Man 6-spd, 8 cyl, 4.0 L: 16.
+- Curb weight: 3,704-4,145 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7; Engine 4; Power train 3.
+
+### 2015 BMW M3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,541 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 BMW M3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,541 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2017 BMW M3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,541 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 BMW M3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19-20; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,516 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 6.
+
+### 2019 BMW M3
+- Curb weight: 3,516 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 BMW M3
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 19.
+- Most-reported owner complaints (NHTSA): Body (structure) 3; Engine 3.

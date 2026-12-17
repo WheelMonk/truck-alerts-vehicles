@@ -1,0 +1,135 @@
+# Chevrolet Colorado fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## 2018 Chevrolet Colorado: specifications
+
+Q: What engine oil does it take and how much? (3.6 L V6)
+A: SAE 5W-30 (0W-30 below -20 F). 6 qt with filter. Oil drain plug 18 ft-lb. [Source: AMSOIL vehicle lookup, 2018 Colorado 3.6L]
+
+Q: What automatic transmission fluid does it take? (3.6 L V6)
+A: 8-speed 8L45: about 10.9 to 11.4 qt total. 6-speed 6L50 (earlier trucks): about 11.2 qt. Use the fluid named in the owner's manual. [Source: AMSOIL vehicle lookup, 2018 Colorado 3.6L]
+
+Q: What gear oil do the differentials and transfer case take? (3.6 L V6)
+A: Front: 2.7 pt (1.9 pt on ZR2). Rear: about 3 to 3.2 pt. Transfer case: 4 pt. [Source: AMSOIL vehicle lookup, 2018 Colorado 3.6L]
+
+Q: How much coolant does it hold? (3.6 L V6)
+A: About 13.1 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2018 Colorado 3.6L]
+
+## By model year
+
+### 2004 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 3.5 L: 17-18; Auto 4-spd, 4 cyl, 2.8 L: 18; Man 5-spd, 5 cyl, 3.5 L: 18-19; Man 5-spd, 4 cyl, 2.8 L: 19-21.
+- Curb weight: 3,351-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 80; Body (structure) 40; Switch (exterior lighting) 25.
+
+### 2005 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.8 L: 17-18; Auto 4-spd, 5 cyl, 3.5 L: 18; Man 5-spd, 4 cyl, 2.8 L: 19-21; Man 5-spd, 5 cyl, 3.5 L: 19.
+- Curb weight: 3,351-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 68; Service brakes, hydraulic 42; Air bags 27.
+
+### 2006 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.8 L: 17-18; Auto 4-spd, 5 cyl, 3.5 L: 17-19; Man 5-spd, 5 cyl, 3.5 L: 17-19; Man 5-spd, 4 cyl, 2.8 L: 18-21.
+- Curb weight: 3,459-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 68; Engine and engine cooling 20; Exterior lighting 20.
+
+### 2007 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 3.7 L: 15-18; Auto 4-spd, 4 cyl, 2.9 L: 17-18; Man 5-spd, 4 cyl, 2.9 L: 18-20.
+- Curb weight: 3,459-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 41; Engine 18; Exterior lighting 13.
+
+### 2008 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 3.7 L: 15-18; Man 5-spd, 4 cyl, 2.9 L: 18-20; Auto 4-spd, 4 cyl, 2.9 L: 19-20.
+- Curb weight: 3,459-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 31; Air bags 13; Engine 8.
+
+### 2009 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 16-17; Auto 4-spd, 5 cyl, 3.7 L: 17-19; Auto 4-spd, 4 cyl, 2.9 L: 20; Man 5-spd, 4 cyl, 2.9 L: 20.
+- Curb weight: 3,459-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 33; Engine 10; Fuel/propulsion system 9.
+
+### 2010 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 16-17; Auto 4-spd, 5 cyl, 3.7 L: 17-19; Auto 4-spd, 4 cyl, 2.9 L: 20-21; Man 5-spd, 4 cyl, 2.9 L: 20-21.
+- Curb weight: 3,459-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Engine 5; Air bags 4.
+
+### 2011 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 5 cyl, 3.7 L: 17-19; Auto 4-spd, 4 cyl, 2.9 L: 20-21; Man 5-spd, 4 cyl, 2.9 L: 20-21.
+- Curb weight: 3,459-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Air bags 9; Engine 3.
+
+### 2012 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 5 cyl, 3.7 L: 17-19; Auto 4-spd, 4 cyl, 2.9 L: 20-21; Man 5-spd, 4 cyl, 2.9 L: 20-21.
+- Curb weight: 3,459-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9; Engine 9; Electrical system 7.
+
+### 2015 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 16-21; Auto 6-spd, 4 cyl, 2.5 L: 21-22; Man 6-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 3,948-4,480 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 21 gal, GVWR 4,850 lb.
+- Most-reported owner complaints (NHTSA): Steering 364; Electronic stability control (esc) 56; Electrical system 53.
+
+### 2016 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 16-21; Auto 6-spd, 4 cyl, 2.5 L: 21-22; Man 6-spd, 4 cyl, 2.5 L: 22; Auto 6-spd, 4 cyl, 2.8 L, Diesel: 23-25.
+- Curb weight: 3,948-4,480 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 21 gal, GVWR 4,850 lb.
+- Most-reported owner complaints (NHTSA): Steering 465; Electrical system 118; Power train 96.
+
+### 2017 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 15-20; Auto 6-spd, 4 cyl, 2.8 L, Diesel: 20-25; Auto 6-spd, 4 cyl, 2.5 L: 21-22; Man 6-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 3,948-4,480 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 21 gal, GVWR 4,850 lb.
+- Most-reported owner complaints (NHTSA): Power train 106; Electrical system 41; Engine 27.
+
+### 2018 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 15-20; Auto 6-spd, 4 cyl, 2.8 L, Diesel: 20-25; Auto 6-spd, 4 cyl, 2.5 L: 21-22; Man 6-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 3,948-4,480 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 21 gal, GVWR 4,850 lb.
+- Most-reported owner complaints (NHTSA): Power train 78; Electrical system 33; Engine 24.
+
+### 2019 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 15-20; Auto 6-spd, 4 cyl, 2.8 L, Diesel: 19-23; Auto 6-spd, 4 cyl, 2.5 L: 21-22; Man 6-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 3,948-4,480 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 21 gal, GVWR 4,850 lb.
+- Most-reported owner complaints (NHTSA): Power train 68; Electrical system 23; Steering 22.
+
+### 2020 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 17-20; Auto 6-spd, 4 cyl, 2.8 L, Diesel: 19-23; Auto 6-spd, 4 cyl, 2.5 L: 21-22.
+- Curb weight: 3,948-4,480 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 21 gal, GVWR 4,850 lb.
+- Most-reported owner complaints (NHTSA): Power train 32; Engine 21; Service brakes 12.
+
+### 2021 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 17-21; Auto 6-spd, 4 cyl, 2.8 L, Diesel: 19-23; Auto 6-spd, 4 cyl, 2.5 L: 21-22.
+- Curb weight: 3,948-4,480 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 21 gal, GVWR 4,850 lb.
+- Most-reported owner complaints (NHTSA): Engine 22; Service brakes 20; Power train 13.
+
+### 2022 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 17-21; Auto 6-spd, 4 cyl, 2.8 L, Diesel: 19-23; Auto 6-spd, 4 cyl, 2.5 L: 21-22.
+- Curb weight: 3,948-4,480 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 21 gal, GVWR 4,850 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 17; Steering 12; Service brakes 9.
+
+### 2023 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.7 L: 16-22.
+- Curb weight: 4,716-5,298 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 47; Automatic emergency braking (forward collision avoidance) 40; Service brakes 35.
+
+### 2024 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.7 L: 16-22.
+- Curb weight: 4,716-5,298 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 35; Service brakes 31; Engine 22.
+
+### 2025 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.7 L: 16-20.
+- Curb weight: 4,716-5,298 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 10; Electrical system 6; Adaptive cruise control (forward collision avoidance) 4.
+
+### 2026 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.7 L: 16-21.
+- Curb weight: 4,716-5,298 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 4; Steering 4.
+
+### 2027 Chevrolet Colorado
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.7 L: 15-21.

@@ -1,0 +1,25 @@
+# BMW i7 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2023 BMW i7
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-89.
+- Curb weight: 5,917 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 BMW i7
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 77-90.
+- Curb weight: 5,917 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Automatic emergency braking (forward collision avoidance) 5; Service brakes 5.
+
+### 2025 BMW i7
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 75-88.
+- Curb weight: 5,917 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 BMW i7
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 75-88.
+- Curb weight: 6,243-6,343 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 BMW i7
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 88-95.

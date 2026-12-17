@@ -1,0 +1,66 @@
+# Chevrolet Lumina fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Chevrolet Lumina
+- Curb weight: 3,122 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21.
+- Curb weight: 3,042-3,122 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 71; Disc (service brakes, hydraulic) 65; Drum (service brakes, hydraulic) 36.
+
+### 1991 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21.
+- Curb weight: 3,042-3,122 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 57; Disc (service brakes, hydraulic) 36; Foundation components (service brakes, hydraulic) 33.
+
+### 1992 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21.
+- Curb weight: 3,042-3,122 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 48; Caliper (service brakes, hydraulic) 29; Disc (service brakes, hydraulic) 27.
+
+### 1993 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 21.
+- Curb weight: 3,122-3,402 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 46; Disc (service brakes, hydraulic) 28; Foundation components (service brakes, hydraulic) 24.
+
+### 1994 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 20.
+- Curb weight: 3,269-3,510 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 12; Foundation components (service brakes, hydraulic) 12; Rotor (service brakes, hydraulic) 12.
+
+### 1995 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 20.
+- Curb weight: 3,336-3,391 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 40; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 34; Windshield wiper/washer (visibility) 32.
+
+### 1996 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-19; Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Curb weight: 3,252-3,426 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 18; Automatic transmission (power train) 17; Air bags 16.
+
+### 1997 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Curb weight: 3,377 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 38; Steering 20; Air bags 17.
+
+### 1998 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21; Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 20; Steering 20; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13.
+
+### 1999 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21; Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 11; Cooling system (engine and engine cooling) 9; Engine and engine cooling 9.
+
+### 2000 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 6 cyl, 3.8 L: 21.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6; Engine (engine and engine cooling) 3.
+
+### 2001 Chevrolet Lumina
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.

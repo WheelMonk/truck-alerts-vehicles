@@ -2,9 +2,11 @@ name: Vehicle data
 
 # Rebuilds data/<make>.json once a month from EPA fueleconomy.gov (mpg), Transport Canada's
 # vehicle specs via NHTSA vPIC (curb weight), NHTSA owner complaints (complaint counts per part),
-# manual/specs.csv (tank size, GVWR) and manual/failures.csv (known failures), then commits
-# the result to main. The app reads the files from
+# manual/specs.csv (tank size, GVWR) and manual/failures.csv (known failures), then builds the
+# chatbot fact sheets in facts/ from that data plus manual/facts.csv and manual/general.md, and
+# commits the result to main. The app reads the files from
 #   https://raw.githubusercontent.com/<repo>/main/data/<make>.json
+#   https://raw.githubusercontent.com/<repo>/main/facts/<make>/<model>.txt (list: facts/index.json)
 # If a source is down, the files keep their previous values.
 # Run it any time from Actions -> Vehicle data -> Run workflow.
 
@@ -16,10 +18,11 @@ on:
       makes:
         description: "Makes to rebuild (blank = all), e.g. Toyota,Ford"
         default: ""
-  # Hand edits to tank sizes, GVWR or known failures publish right away (no new downloads needed).
+  # Hand edits to tank sizes, GVWR, known failures or fact sheets publish right away
+  # (no new downloads needed).
   push:
     branches: [main]
-    paths: [manual/specs.csv, manual/failures.csv]
+    paths: [manual/specs.csv, manual/failures.csv, manual/facts.csv, manual/general.md]
 
 permissions:
   contents: write
@@ -47,9 +50,19 @@ jobs:
           # A manual/ edit only needs the hand-entered fields merged in, if data was built before.
           if [ "$EVENT" = "push" ] && [ -f data/index.json ]; then args+=(--skip-canada --skip-complaints --epa-csv /dev/null); fi
           python3 scripts/build.py "${args[@]}"
+      - name: Build fact sheets
+        env:
+          MAKES: ${{ inputs.makes }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          args=()
+          if [ -n "$MAKES" ]; then args+=(--makes "$MAKES"); fi
+          # A manual/ edit reuses the saved vPIC model names.
+          if [ "$EVENT" = "push" ] && [ -f facts/models.json ]; then args+=(--offline); fi
+          python3 scripts/build_facts.py "${args[@]}"
       - name: Commit if changed
         run: |
-          git add data
+          git add data facts
           if git diff --cached --quiet; then echo "No changes."; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

@@ -1,0 +1,30 @@
+# Saturn Ion fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Saturn Ion
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.2 L: 24; Auto 5-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,692-2,751 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 230; Steering 129; Switch (electrical system) 68.
+
+### 2004 Saturn Ion
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23; Auto (variable gear ratios), 4 cyl, 2.2 L: 24; Auto 5-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 26.
+- Curb weight: 2,692-2,751 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 323; Electrical system 233; Ignition (electrical system) 47.
+
+### 2005 Saturn Ion
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 26.
+- Curb weight: 2,692-2,930 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 255; Electrical system 173; Ignition (electrical system) 38.
+
+### 2006 Saturn Ion
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.2 L: 26.
+- Curb weight: 2,692-2,945 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 524; Electrical system 310; Fuel/propulsion system 111.
+
+### 2007 Saturn Ion
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.2 L: 26.
+- Curb weight: 2,692-2,945 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 397; Electrical system 169; Fuel/propulsion system 130.

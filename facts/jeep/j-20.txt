@@ -1,0 +1,17 @@
+# Jeep J-20 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 Jeep J-20
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11.
+
+### 1986 Jeep J-20
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11.
+
+### 1987 Jeep J-20
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11.
+
+### 1988 Jeep J-20
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11.

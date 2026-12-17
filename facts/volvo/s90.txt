@@ -1,0 +1,50 @@
+# Volvo S90 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1998 Volvo S90
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 18.
+- Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 3; Pads (service brakes, hydraulic) 3; Sun/moon roof assembly (visibility) 3.
+
+### 2017 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27.
+- Curb weight: 3,878-4,588 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 29.
+- Curb weight: 3,878-4,588 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4.
+
+### 2019 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 29.
+- Curb weight: 3,878-4,588 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 30.
+- Curb weight: 3,878-4,588 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 30.
+- Curb weight: 4,297-4,698 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 29-30.
+- Curb weight: 4,297-4,698 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 30.
+- Curb weight: 4,297-4,698 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 4,297-4,698 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 29.
+- Curb weight: 4,297-4,698 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Volvo S90
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28.

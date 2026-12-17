@@ -1,0 +1,22 @@
+# Infiniti QX30 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Infiniti QX30
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 25-27.
+- Curb weight: 3,287-3,417 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 11; Steering 7; Electrical system 6.
+
+### 2018 Infiniti QX30
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 25-27.
+- Curb weight: 3,287-3,417 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Air bags 5; Steering 5.
+
+### 2019 Infiniti QX30
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 25-27.
+- Curb weight: 3,287-3,417 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Infiniti QX30
+- Curb weight: 3,287-3,417 lb (Transport Canada, across cab, bed and drive versions).

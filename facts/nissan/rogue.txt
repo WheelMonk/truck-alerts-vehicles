@@ -1,0 +1,103 @@
+# Nissan Rogue fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2008 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 23-24.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 129; Air bags 122; Vehicle speed control 50.
+
+### 2009 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 23-24.
+- Curb weight: 3,274-3,448 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 99; Power train 98; Engine 30.
+
+### 2010 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 23-24.
+- Curb weight: 3,274-3,448 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 114; Vehicle speed control 65; Engine 46.
+
+### 2011 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 24.
+- Curb weight: 3,296-3,470 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 188; Vehicle speed control 61; Electrical system 53.
+
+### 2012 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 23-25.
+- Curb weight: 3,296-3,470 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 134; Electrical system 44; Engine 43.
+
+### 2013 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 24-25.
+- Curb weight: 3,296-3,470 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 308; Engine 104; Air bags 89.
+
+### 2014 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 27-28.
+- Curb weight: 3,455-3,613 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 114; Air bags 75; Electrical system 65.
+
+### 2015 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 27-28.
+- Curb weight: 3,417-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 136; Air bags 98; Electrical system 81.
+
+### 2016 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 27-28.
+- Curb weight: 3,417-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 169; Electrical system 124; Engine 65.
+
+### 2017 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 27-29; Auto (AV-S7), 4 cyl, 2.0 L: 33-34.
+- Curb weight: 3,417-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 119; Service brakes 111; Electrical system 74.
+
+### 2018 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 27-29; Auto (AV-S7), 4 cyl, 2.0 L: 33-34.
+- Curb weight: 3,417-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 261; Automatic emergency braking (forward collision avoidance) 118; Electrical system 92.
+
+### 2019 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 27-29; Auto (AV-S7), 4 cyl, 2.0 L: 33-34.
+- Curb weight: 3,417-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 124; Automatic emergency braking (forward collision avoidance) 85; Electrical system 60.
+
+### 2020 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 27-29.
+- Curb weight: 3,417-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 45; Electrical system 33; Service brakes 32.
+
+### 2021 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.5 L: 28-30; Auto (AV-S8), 3 cyl, 1.5 L: 32-33.
+- Curb weight: 3,386-3,545 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 65; Engine 61; Fuel/propulsion system 35.
+
+### 2022 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 3 cyl, 1.5 L: 31-33.
+- Curb weight: 3,386-3,545 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 158; Fuel/propulsion system 49; Engine and engine cooling 43.
+
+### 2023 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 3 cyl, 1.5 L: 31-33.
+- Curb weight: 3,386-3,545 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 329; Engine and engine cooling 124; Fuel/propulsion system 102.
+
+### 2024 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 3 cyl, 1.5 L: 31-33.
+- Curb weight: 3,386-3,545 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 76; Power train 47; Glass, side/rear (visibility) 31.
+
+### 2025 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 3 cyl, 1.5 L: 29-33.
+- Curb weight: 3,386-3,545 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 51; Glass, side/rear (visibility) 40; Engine 19.
+
+### 2026 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 3 cyl, 1.5 L: 29-32.
+- Curb weight: 3,386-3,545 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Glass, side/rear (visibility) 11; Electrical system 10; Engine 10.
+
+### 2027 Nissan Rogue
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 3 cyl, 1.5 L: 28-30.

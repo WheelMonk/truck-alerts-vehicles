@@ -1,0 +1,27 @@
+# BMW 840i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2020 BMW 840i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25.
+
+### 2021 BMW 840i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25.
+
+### 2022 BMW 840i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25.
+- Most-reported owner complaints (NHTSA): Electrical system 6.
+
+### 2023 BMW 840i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
+
+### 2024 BMW 840i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
+
+### 2025 BMW 840i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
+
+### 2026 BMW 840i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.

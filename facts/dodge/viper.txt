@@ -1,0 +1,97 @@
+# Dodge Viper fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1992 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 14.
+
+### 1993 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 15.
+- Curb weight: 3,477 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 15.
+- Curb weight: 3,477 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Roof and pillars (structure) 3.
+
+### 1995 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 14.
+- Curb weight: 3,477 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 14.
+- Curb weight: 3,477 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 Dodge Viper
+- Curb weight: 3,415-3,446 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 13.
+- Curb weight: 3,415-3,446 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 13.
+- Curb weight: 3,415-3,446 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2000 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 14.
+- Curb weight: 3,459 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 13.
+- Curb weight: 3,424-3,448 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.0 L: 13.
+- Curb weight: 3,424-3,459 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.3 L: 14.
+- Curb weight: 3,386 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.3 L: 13.
+- Curb weight: 3,408 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2005 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.3 L: 13.
+- Curb weight: 3,408 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2006 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.3 L: 13.
+- Curb weight: 3,408 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Dodge Viper
+- Curb weight: 3,408-3,437 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.4 L: 16.
+- Curb weight: 3,439-3,448 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.4 L: 16.
+- Curb weight: 3,439-3,448 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.4 L: 16.
+- Curb weight: 3,439-3,448 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Dodge Viper
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2015 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.4 L: 15.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2016 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.4 L: 15.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Dodge Viper
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.4 L: 14.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).

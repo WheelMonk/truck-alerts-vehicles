@@ -1,0 +1,29 @@
+# Mercedes-Benz M-Class fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2008 Mercedes-Benz M-Class
+- Curb weight: 4,729-5,225 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Mercedes-Benz M-Class
+- Curb weight: 4,729-5,225 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Mercedes-Benz M-Class
+- Curb weight: 4,729-5,225 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Mercedes-Benz M-Class
+- Curb weight: 4,729-5,225 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Mercedes-Benz M-Class
+- Curb weight: 4,696-5,170 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Mercedes-Benz M-Class
+- Curb weight: 4,696-5,170 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Mercedes-Benz M-Class
+- Curb weight: 4,696-5,170 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Mercedes-Benz M-Class
+- Curb weight: 4,850-5,238 lb (Transport Canada, across cab, bed and drive versions).

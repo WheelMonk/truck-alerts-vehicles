@@ -1,0 +1,46 @@
+# BMW i3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2014 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 39; Auto (A1), Electricity: 124.
+- Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 25; Engine 16; Steering 10.
+
+### 2015 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 39; Auto (A1), Electricity: 124.
+- Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 15; Air bags 7; Body (structure) 7.
+
+### 2016 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 39; Auto (A1), Electricity: 124.
+- Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 10; Steering 8; Air bags 5.
+
+### 2017 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 35; Auto (A1), Electricity: 118-124.
+- Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 11; Body (structure) 10; Electrical system 8.
+
+### 2018 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 35; Auto (A1), Electricity: 118.
+- Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 3; Fuel/propulsion system 3; Steering 3.
+
+### 2019 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 31; Auto (A1), Electricity: 113.
+- Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Power train 4; Steering 4.
+
+### 2020 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 31; Auto (A1), Electricity: 113.
+- Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 31; Auto (A1), Electricity: 113.
+- Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 BMW i3
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 118-124.

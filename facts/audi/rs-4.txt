@@ -1,0 +1,11 @@
+# Audi RS 4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Audi RS 4
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.2 L: 15.
+
+### 2008 Audi RS 4
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.2 L: 14-15.

@@ -1,0 +1,53 @@
+# Mercedes-Benz AMG GT fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 8 cyl, 6.2 L: 15.
+
+### 2014 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 8 cyl, 6.2 L: 15.
+
+### 2015 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 8 cyl, 6.2 L: 15.
+
+### 2016 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 8 cyl, 4.0 L: 18.
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2017 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 8 cyl, 4.0 L: 18.
+
+### 2018 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 17; Auto (AM7), 8 cyl, 4.0 L: 17-18.
+- Curb weight: 3,627-3,682 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 8 cyl, 4.0 L: 17-18; Auto 9-spd, 8 cyl, 4.0 L: 17; Auto 9-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,627-3,682 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 8 cyl, 4.0 L: 17-18; Auto 9-spd, 8 cyl, 4.0 L: 17; Auto 9-spd, 6 cyl, 3.0 L: 21.
+
+### 2021 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 8 cyl, 4.0 L: 16-17; Auto 9-spd, 8 cyl, 4.0 L: 18; Auto 9-spd, 6 cyl, 3.0 L: 22.
+
+### 2022 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 21.
+
+### 2023 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 17; Auto 9-spd, 6 cyl, 3.0 L: 21.
+
+### 2024 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-17; Auto 9-spd, 6 cyl, 3.0 L: 21.
+
+### 2025 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 14-17; Auto 9-spd, 8 cyl, 4.0 L, Premium and Electricity: 18-19; Auto 9-spd, 6 cyl, 3.0 L: 21; Auto 9-spd, 4 cyl, 2.0 L: 22.
+
+### 2026 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-17; Auto 9-spd, 6 cyl, 3.0 L: 21; Auto 9-spd, 4 cyl, 2.0 L: 22.
+
+### 2027 Mercedes-Benz AMG GT
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16; Auto 9-spd, 4 cyl, 2.0 L: 22; Auto (A1), Electricity: 100.

@@ -1,0 +1,54 @@
+# Acura ILX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Acura ILX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Auto (AV-S7), 4 cyl, 1.5 L: 38.
+- Curb weight: 2,989 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 25; Electrical system 15; Power train 9.
+
+### 2014 Acura ILX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Auto (AV-S7), 4 cyl, 1.5 L: 38.
+- Curb weight: 2,989 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 20; Electrical system 3; Engine 3.
+
+### 2015 Acura ILX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 25; Auto (S5), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,989 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 3.
+
+### 2016 Acura ILX
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.4 L: 29.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 17; Service brakes 13; Power train 8.
+
+### 2017 Acura ILX
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.4 L: 29.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 4; Service brakes 4.
+
+### 2018 Acura ILX
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.4 L: 29.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 12; Fuel system, gasoline 7.
+
+### 2019 Acura ILX
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 13; Service brakes 9; Service brakes, hydraulic 4.
+
+### 2020 Acura ILX
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 3.
+
+### 2021 Acura ILX
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Blind spot detection (lane departure) 3; Warning (lane departure) 3.
+
+### 2022 Acura ILX
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,84 @@
+# BMW 750i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1991 BMW 750i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 12.
+
+### 2006 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 18.
+- Curb weight: 4,486 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 20; Air bags 14; Engine 5.
+
+### 2007 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 18.
+- Curb weight: 4,486 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Latches/locks/linkages 6; Electrical system 5.
+
+### 2008 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 18.
+- Curb weight: 4,486 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Latches/locks/linkages 6; Electrical system 5; Power train 5.
+
+### 2009 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 17.
+- Curb weight: 4,564 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 7; Power train 4.
+
+### 2010 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16-17.
+- Curb weight: 4,564-4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4.
+
+### 2011 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16-17.
+- Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5; Power train 3.
+
+### 2012 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16-17.
+- Curb weight: 4,564-4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 10; Power train 4.
+
+### 2013 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+- Curb weight: 4,744 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 4.
+
+### 2014 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
+- Curb weight: 4,744 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
+- Curb weight: 4,744 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
+- Curb weight: 4,500 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
+- Curb weight: 4,500 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
+- Curb weight: 4,522 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20-21.
+- Curb weight: 4,522 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
+- Curb weight: 4,667 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+- Curb weight: 4,667 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 BMW 750i
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+- Curb weight: 4,667 lb (Transport Canada, across cab, bed and drive versions).

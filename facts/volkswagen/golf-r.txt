@@ -1,0 +1,57 @@
+# Volkswagen Golf R fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2012 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 22.
+
+### 2013 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 3,325 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2014 Volkswagen Golf R
+- Curb weight: 3,325 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26.
+
+### 2016 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25.
+
+### 2017 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25.
+- Most-reported owner complaints (NHTSA): Engine 6.
+
+### 2018 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 25.
+- Most-reported owner complaints (NHTSA): Power train 3; Service brakes 3.
+
+### 2019 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 26.
+
+### 2022 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23; Auto (AM7), 4 cyl, 2.0 L: 26.
+- Most-reported owner complaints (NHTSA): Electrical system 4; Warnings (forward collision avoidance) 4; Steering 3.
+
+### 2023 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23; Auto (AM-S7), 4 cyl, 2.0 L: 26.
+
+### 2024 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23; Auto (AM-S7), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,430 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 6; Power train 4; Electrical system 3.
+
+### 2025 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,430 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,430 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 5; Service brakes 3.
+
+### 2027 Volkswagen Golf R
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.

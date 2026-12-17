@@ -1,0 +1,30 @@
+# Dodge Nitro fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Dodge Nitro
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 17-18; Auto 4-spd, 6 cyl, 3.7 L: 18; Man 6-spd, 6 cyl, 3.7 L: 18-19.
+- Curb weight: 3,933-3,971 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 238; Fuel system, gasoline 139; Fuel/propulsion system 82.
+
+### 2008 Dodge Nitro
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18; Auto 5-spd, 6 cyl, 4.0 L: 17-18; Man 6-spd, 6 cyl, 3.7 L: 18-19.
+- Curb weight: 3,933-3,971 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 195; Fuel system, gasoline 65; Fuel/propulsion system 46.
+
+### 2009 Dodge Nitro
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 3,933-3,971 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Air bags 4; Latches/locks/linkages 4.
+
+### 2010 Dodge Nitro
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,105 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 24; Air bags 12; Fuel/propulsion system 10.
+
+### 2011 Dodge Nitro
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,105 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 53; Air bags 23; Engine 16.

@@ -1,0 +1,28 @@
+# Ford Ecosport fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2018 Ford Ecosport
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Auto (S6), 3 cyl, 1.0 L: 28.
+- Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 358; Engine and engine cooling 300; Power train 67.
+
+### 2019 Ford Ecosport
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Auto (S6), 3 cyl, 1.0 L: 28.
+- Curb weight: 3,020-3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 211; Engine 199; Power train 54.
+
+### 2020 Ford Ecosport
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Auto (S6), 3 cyl, 1.0 L: 28.
+- Curb weight: 3,020-3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 177; Engine 175; Power train 53.
+
+### 2021 Ford Ecosport
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Auto (S6), 3 cyl, 1.0 L: 28.
+- Curb weight: 3,020-3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 135; Engine 88; Power train 51.
+
+### 2022 Ford Ecosport
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25.

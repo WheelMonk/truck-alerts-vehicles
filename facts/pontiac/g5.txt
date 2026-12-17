@@ -1,0 +1,24 @@
+# Pontiac G5 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Pontiac G5
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 24; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
+- Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 58; Fuel/propulsion system 41; Electrical system 29.
+
+### 2008 Pontiac G5
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 25; Auto 4-spd, 4 cyl, 2.2 L: 26; Man 5-spd, 4 cyl, 2.4 L: 26; Man 5-spd, 4 cyl, 2.2 L: 27-29.
+- Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 29; Steering 23; Air bags 22.
+
+### 2009 Pontiac G5
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 26-27; Man 5-spd, 4 cyl, 2.2 L: 29-30.
+- Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 27; Electrical system 20; Steering 12.
+
+### 2010 Pontiac G5
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 26-27; Man 5-spd, 4 cyl, 2.2 L: 29-30.
+- Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,36 @@
+# Honda CR-Z fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2011 Honda CR-Z
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (AV-S7), 4 cyl, 1.5 L: 36.
+- Curb weight: 2,657 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 16; Body (structure) 4; Electrical system 4.
+
+### 2012 Honda CR-Z
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (AV-S7), 4 cyl, 1.5 L: 36.
+- Curb weight: 2,657 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6.
+
+### 2013 Honda CR-Z
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 33; Auto (AV-S7), 4 cyl, 1.5 L: 36.
+- Curb weight: 2,657 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9.
+
+### 2014 Honda CR-Z
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 33; Auto (AV-S7), 4 cyl, 1.5 L: 36.
+- Curb weight: 2,709 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2015 Honda CR-Z
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 33; Auto (AV-S7), 4 cyl, 1.5 L: 36.
+- Curb weight: 2,657 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Honda CR-Z
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 33; Auto (AV-S7), 4 cyl, 1.5 L: 36.
+- Curb weight: 2,657 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Honda CR-Z
+- Curb weight: 2,657 lb (Transport Canada, across cab, bed and drive versions).

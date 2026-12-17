@@ -1,0 +1,21 @@
+# Suzuki Reno fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Suzuki Reno
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 22.
+- Most-reported owner complaints (NHTSA): Air bags 13; Exterior lighting 5; Frontal (air bags) 4.
+
+### 2006 Suzuki Reno
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Most-reported owner complaints (NHTSA): Power train 16; Electrical system 13; Air bags 12.
+
+### 2007 Suzuki Reno
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Most-reported owner complaints (NHTSA): Power train 16; Electrical system 12; Automatic transmission (power train) 9.
+
+### 2008 Suzuki Reno
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Most-reported owner complaints (NHTSA): Power train 12; Vehicle speed control 6; Engine 5.

@@ -1,0 +1,55 @@
+# Mazda Tribute fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 4 cyl, 2.0 L: 21-23.
+- Curb weight: 3,091-3,455 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 95; Ignition (electrical system) 35; Automatic transmission (power train) 33.
+
+### 2002 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 4 cyl, 2.0 L: 21-22.
+- Curb weight: 3,091-3,455 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 67; Engine (engine and engine cooling) 33; Air bags 32.
+
+### 2003 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 4 cyl, 2.0 L: 21-22.
+- Curb weight: 3,091-3,455 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 30; Vehicle speed control 23; Body (structure) 18.
+
+### 2004 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 4 cyl, 2.0 L: 21-22.
+- Curb weight: 2,985-3,311 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 48; Body (structure) 36; Vehicle speed control 24.
+
+### 2005 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17-19; Auto 4-spd, 4 cyl, 2.3 L: 18-21; Man 5-spd, 4 cyl, 2.3 L: 21-24.
+- Curb weight: 2,985-3,311 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 134; Body (structure) 107; Vehicle speed control 75.
+
+### 2006 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 4 cyl, 2.3 L: 20-21; Man 5-spd, 4 cyl, 2.3 L: 21-23; Auto (variable gear ratios), 4 cyl, 2.3 L: 27.
+- Curb weight: 3,194-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 44; Engine 16; Power train 16.
+
+### 2008 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 4 cyl, 2.3 L: 21-22; Man 5-spd, 4 cyl, 2.3 L: 24; Auto (variable gear ratios), 4 cyl, 2.3 L: 28-32.
+- Curb weight: 3,232-3,503 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 92; Vehicle speed control 47; Power train 19.
+
+### 2009 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 21-23; Man 5-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L: 28-32.
+- Curb weight: 3,232-3,503 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 19; Electrical system 3; Engine 3.
+
+### 2010 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,274-3,556 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 11; Power train 10; Engine 7.
+
+### 2011 Mazda Tribute
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 22-23; Man 5-spd, 4 cyl, 2.5 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,274-3,556 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 4.

@@ -1,0 +1,32 @@
+# Kia EV6 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Kia EV6
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 105-117.
+- Curb weight: 4,017-4,546 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 212; Fuel/propulsion system 43; Power train 41.
+
+### 2023 Kia EV6
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 79-117.
+- Curb weight: 4,017-4,546 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 104; Fuel/propulsion system 30; Power train 26.
+
+### 2024 Kia EV6
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-117.
+- Curb weight: 4,017-4,546 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 56; Power train 17; Fuel/propulsion system 15.
+
+### 2025 Kia EV6
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-115.
+- Curb weight: 4,131-4,639 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 41; Power train 13; Fuel/propulsion system 11.
+
+### 2026 Kia EV6
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-115.
+- Curb weight: 4,131-4,639 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Kia EV6
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 97-115.

@@ -1,0 +1,108 @@
+# Nissan Titan fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 4,786-5,302 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 178; Driveline (power train) 123; Differential unit (power train) 80.
+
+### 2005 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14.
+- Curb weight: 4,786-5,302 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 193; Driveline (power train) 134; Differential unit (power train) 82.
+
+### 2006 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14.
+- Curb weight: 4,786-5,324 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 105; Driveline (power train) 50; Electrical system 40.
+
+### 2007 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14.
+- Curb weight: 4,786-5,324 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 46; Driveline (power train) 16; Service brakes 11.
+
+### 2008 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14.
+- Curb weight: 4,786-5,324 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 23; Engine 18; Air bags 14.
+
+### 2009 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,786-5,324 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Fuel/propulsion system 8; Electrical system 6.
+
+### 2010 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,881-5,558 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7; Service brakes 7; Electrical system 5.
+
+### 2011 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,881-5,558 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3; Electrical system 3; Engine 3.
+
+### 2012 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,881-5,721 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7; Body (structure) 4; Engine 4.
+
+### 2013 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,881-5,721 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,881-5,721 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2015 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,881-5,721 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2016 Nissan Titan
+- Curb weight: 4,881-6,709 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 132; Power train 42; Fuel/propulsion system 32.
+
+### 2017 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 17-18.
+- Curb weight: 5,668-7,403 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 98; Electrical system 32; Power train 26.
+
+### 2018 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 17-18.
+- Curb weight: 5,668-7,403 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 45; Fuel/propulsion system 16; Power train 16.
+
+### 2019 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 17-18.
+- Curb weight: 5,668-7,403 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 17; Electrical system 11; Power train 9.
+
+### 2020 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto (S9), 8 cyl, 5.6 L: 17-18.
+- Curb weight: 5,668-6,667 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Power train 8; Engine 4.
+
+### 2021 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto (S9), 8 cyl, 5.6 L: 17-18.
+- Curb weight: 5,668-6,667 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 26; Electrical system 11; Automatic emergency braking (forward collision avoidance) 5.
+
+### 2022 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto (S9), 8 cyl, 5.6 L: 17-18.
+- Curb weight: 5,668-6,667 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 7; Steering 3.
+
+### 2023 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto (S9), 8 cyl, 5.6 L: 17-18.
+- Curb weight: 5,668-5,935 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 11; Automatic emergency braking (forward collision avoidance) 3; Engine 3.
+
+### 2024 Nissan Titan
+- Fuel economy, EPA combined mpg: Auto (S9), 8 cyl, 5.6 L: 16-17.
+- Curb weight: 5,668-7,403 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 9.

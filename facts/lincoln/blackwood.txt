@@ -1,0 +1,11 @@
+# Lincoln Blackwood fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2002 Lincoln Blackwood
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13.
+
+### 2003 Lincoln Blackwood
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13.

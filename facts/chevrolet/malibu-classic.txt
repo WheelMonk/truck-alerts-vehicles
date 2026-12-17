@@ -1,0 +1,35 @@
+# Chevrolet Malibu Classic fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1982 Chevrolet Malibu Classic
+- Curb weight: 3,190-3,468 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2000 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Electrical system 9.
+
+### 2001 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Electrical system 11; Exterior lighting 3.
+
+### 2002 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Electrical system 11.
+
+### 2003 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Electrical system 9.
+
+### 2004 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Electrical system 51; Steering 23; Exterior lighting 8.
+
+### 2005 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Electrical system 34; Steering 20; Engine 8.
+
+### 2007 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Steering 8; Fuel/propulsion system 3.
+
+### 2008 Chevrolet Malibu Classic
+- Most-reported owner complaints (NHTSA): Electrical system 10; Steering 6; Latches/locks/linkages 4.

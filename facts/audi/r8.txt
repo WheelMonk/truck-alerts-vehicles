@@ -1,0 +1,76 @@
+# Audi R8 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Audi R8
+- Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Audi R8
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.2 L: 15; Man 6-spd, 8 cyl, 4.2 L: 15.
+- Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 4.
+
+### 2009 Audi R8
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.2 L: 15; Man 6-spd, 8 cyl, 4.2 L: 15.
+- Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Audi R8
+- Fuel economy, EPA combined mpg: Auto (AM6), 8 cyl, 4.2 L: 15; Man 6-spd, 10 cyl, 5.2 L: 15; Man 6-spd, 8 cyl, 4.2 L: 15; Auto (AM6), 10 cyl, 5.2 L: 16.
+- Curb weight: 3,439-3,571 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Audi R8
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 5.2 L: 14; Man 6-spd, 8 cyl, 4.2 L: 14; Auto (AM6), 10 cyl, 5.2 L: 15; Auto (AM6), 8 cyl, 4.2 L: 16.
+- Curb weight: 3,439-3,957 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Audi R8
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 5.2 L: 14; Man 6-spd, 8 cyl, 4.2 L: 14; Auto (AM6), 10 cyl, 5.2 L: 15; Auto (AM6), 8 cyl, 4.2 L: 16.
+- Curb weight: 3,362-3,957 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Audi R8
+- Curb weight: 3,362-3,957 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Audi R8
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 5.2 L: 14; Man 6-spd, 8 cyl, 4.2 L: 14; Auto (AM-S7), 10 cyl, 5.2 L: 16; Auto (AM-S7), 8 cyl, 4.2 L: 17.
+- Curb weight: 3,605-3,957 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Audi R8
+- Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 5.2 L: 14; Man 6-spd, 8 cyl, 4.2 L: 14; Auto (AM-S7), 10 cyl, 5.2 L: 16; Auto (AM-S7), 8 cyl, 4.2 L: 17.
+- Curb weight: 3,583-3,911 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Audi R8
+- Curb weight: 3,583-3,911 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Audi R8
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 10 cyl, 5.2 L: 17.
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Audi R8
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 10 cyl, 5.2 L: 17-18.
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Audi R8
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Audi R8
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 10 cyl, 5.2 L: 16.
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Audi R8
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 10 cyl, 5.2 L: 16-17.
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Audi R8
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 10 cyl, 5.2 L: 15-17.
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Audi R8
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 10 cyl, 5.2 L: 15-17.
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Audi R8
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi R8
+- Curb weight: 3,649-3,743 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,41 @@
+# Genesis GV80 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2020 Genesis GV80
+- Curb weight: 4,707-5,104 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Genesis GV80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20; Auto (S8), 4 cyl, 2.5 L: 22-23.
+- Curb weight: 4,707-5,104 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Exterior lighting 13; Fuel/propulsion system 12.
+
+### 2022 Genesis GV80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20; Auto (S8), 4 cyl, 2.5 L: 22-23.
+- Curb weight: 4,707-5,104 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Fuel/propulsion system 13; Electrical system 8.
+
+### 2023 Genesis GV80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20; Auto (S8), 4 cyl, 2.5 L: 22.
+- Curb weight: 4,707-5,104 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Fuel/propulsion system 7; Power train 6.
+
+### 2024 Genesis GV80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20; Auto (S8), 4 cyl, 2.5 L: 22.
+- Curb weight: 4,707-5,104 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Engine 5; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2025 Genesis GV80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 19-20; Auto (S8), 4 cyl, 2.5 L: 21.
+- Curb weight: 4,707-5,104 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2026 Genesis GV80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 19; Auto (S8), 4 cyl, 2.5 L: 21-22.
+- Curb weight: 4,707-5,104 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2027 Genesis GV80
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 19; Auto (S8), 4 cyl, 2.5 L: 21-22.

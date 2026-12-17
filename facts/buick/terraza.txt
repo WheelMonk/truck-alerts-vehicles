@@ -1,0 +1,23 @@
+# Buick Terraza fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Buick Terraza
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-18.
+- Curb weight: 4,389 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 23; Electronic stability control (esc) 22; Service brakes 11.
+
+### 2006 Buick Terraza
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-19; Auto 4-spd, 6 cyl, 3.9 L: 19.
+- Curb weight: 4,427 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 11; Electrical system 10; Door (structure) 6.
+
+### 2007 Buick Terraza
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L: 19; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 19.
+- Curb weight: 4,427 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 9; Electrical system 4; Latches/locks/linkages 4.
+
+### 2008 Buick Terraza
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L: 19.

@@ -1,0 +1,63 @@
+# Chrysler Concorde fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1993 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 21.
+- Curb weight: 3,250 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 35; Air conditioner (equipment) 29; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 24.
+
+### 1994 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 19-21; Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Curb weight: 3,309 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 46; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 30; Fuel injection system (fuel system, gasoline) 19.
+
+### 1995 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 19-21; Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Curb weight: 3,309 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 32; Cooling system (engine and engine cooling) 14; Fuel injection system (fuel system, gasoline) 13.
+
+### 1996 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18; Auto 4-spd, 6 cyl, 3.3 L: 20.
+- Curb weight: 3,492 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 29; Tie rod assembly (steering) 15; Steering 13.
+
+### 1997 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 20.
+- Curb weight: 3,492 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 8; Engine (engine and engine cooling) 8; Frontal (air bags) 8.
+
+### 1998 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 22.
+- Curb weight: 3,424 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 34; Engine and engine cooling 19; Gasoline (engine and engine cooling) 11.
+
+### 1999 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 22.
+- Curb weight: 3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 90; Engine and engine cooling 54; Vehicle speed control 23.
+
+### 2000 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 97; Engine and engine cooling 64; Latch (latches/locks/linkages) 15.
+
+### 2001 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 6 cyl, 3.2 L: 20.
+- Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 52; Engine and engine cooling 24; Gasoline (engine and engine cooling) 7.
+
+### 2002 Chrysler Concorde
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,479 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 14; Engine and engine cooling 8; Automatic transmission (power train) 4.
+
+### 2003 Chrysler Concorde
+- Curb weight: 3,479-3,567 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Engine (engine and engine cooling) 6; Automatic transmission (power train) 3.
+
+### 2004 Chrysler Concorde
+- Curb weight: 3,479-3,567 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine and engine cooling 6; Air bags 5.

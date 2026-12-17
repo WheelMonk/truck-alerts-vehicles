@@ -1,0 +1,20 @@
+# Honda Prologue fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 Honda Prologue
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 92-99.
+- Curb weight: 4,932-5,207 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 273; Suspension 224; Electrical system 171.
+
+### 2025 Honda Prologue
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-104.
+- Curb weight: 4,932-5,207 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 44; Electrical system 30; Power train 30.
+
+### 2026 Honda Prologue
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-104.
+- Curb weight: 4,932-5,207 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 5; Service brakes 4; Electrical system 3.

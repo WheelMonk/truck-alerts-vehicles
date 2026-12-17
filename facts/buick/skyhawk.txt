@@ -1,0 +1,31 @@
+# Buick Skyhawk fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1983 Buick Skyhawk
+- Curb weight: 2,434-2,881 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Buick Skyhawk
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-24; Auto 3-spd, 4 cyl, 2.0 L: 21-25; Man 4-spd, 4 cyl, 1.8 L: 22; Man 4-spd, 4 cyl, 2.0 L: 23-25; Man 5-spd, 4 cyl, 1.8 L: 26.
+- Curb weight: 2,434-2,881 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Buick Skyhawk
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 19-24; Man 4-spd, 4 cyl, 1.8 L: 21-22; Auto 3-spd, 4 cyl, 2.0 L: 22-24; Man 4-spd, 4 cyl, 2.0 L: 25-26; Man 5-spd, 4 cyl, 1.8 L: 26.
+- Curb weight: 2,361-2,496 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Buick Skyhawk
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-24; Man 4-spd, 4 cyl, 1.8 L: 21; Auto 3-spd, 4 cyl, 2.0 L: 22; Man 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 1.8 L: 27.
+- Curb weight: 2,341-2,496 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Buick Skyhawk
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 21-25; Man 5-spd, 4 cyl, 2.0 L: 22-26; Man 4-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 2,352-2,476 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Buick Skyhawk
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 24-25; Man 5-spd, 4 cyl, 2.0 L: 26-27.
+- Curb weight: 2,317-2,443 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Buick Skyhawk
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.

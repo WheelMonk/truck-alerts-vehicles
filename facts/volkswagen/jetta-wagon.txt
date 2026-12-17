@@ -1,0 +1,22 @@
+# Volkswagen Jetta Wagon fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Volkswagen Jetta Wagon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+
+### 2002 Volkswagen Jetta Wagon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 20; Auto (S5), 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.9 L, Diesel: 33; Man 5-spd, 4 cyl, 1.9 L, Diesel: 39.
+- Curb weight: 2,945 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Volkswagen Jetta Wagon
+- Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.9 L, Diesel: 33; Man 5-spd, 4 cyl, 1.9 L, Diesel: 39.
+- Curb weight: 3,034-3,122 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Volkswagen Jetta Wagon
+- Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto (S5), 4 cyl, 1.9 L, Diesel: 32; Man 5-spd, 4 cyl, 1.9 L, Diesel: 35.
+
+### 2005 Volkswagen Jetta Wagon
+- Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto (S5), 4 cyl, 1.9 L, Diesel: 32; Man 5-spd, 4 cyl, 1.9 L, Diesel: 34.

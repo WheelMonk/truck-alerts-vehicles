@@ -1,0 +1,25 @@
+# Buick Rainier fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Buick Rainier
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 15-16; Auto 4-spd, 6 cyl, 4.2 L: 16.
+- Curb weight: 4,628 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 52; Instrument cluster/panel (electrical system) 27; Exterior lighting 14.
+
+### 2005 Buick Rainier
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 15-16; Auto 4-spd, 6 cyl, 4.2 L: 16.
+- Curb weight: 4,628 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 32; Fuel system, gasoline 20; Exterior lighting 12.
+
+### 2006 Buick Rainier
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16-17.
+- Curb weight: 4,628 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 25; Electrical system 15; Exterior lighting 11.
+
+### 2007 Buick Rainier
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16-17.
+- Curb weight: 4,628 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 8; Electrical system 7; Exterior lighting 6.

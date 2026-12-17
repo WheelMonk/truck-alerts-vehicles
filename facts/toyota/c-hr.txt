@@ -1,0 +1,45 @@
+# Toyota C-HR fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2018 Toyota C-HR
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 29.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 216; Engine 39; Electrical system 28.
+
+### 2019 Toyota C-HR
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 29.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 68; Engine 10; Electrical system 6.
+
+### 2020 Toyota C-HR
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 29.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 53; Electrical system 5; Engine 5.
+
+### 2021 Toyota C-HR
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 29.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 21; Electrical system 5; Engine 3.
+
+### 2022 Toyota C-HR
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 29.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2023 Toyota C-HR
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Toyota C-HR
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Toyota C-HR
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112-117.
+- Curb weight: 4,189-4,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Exterior lighting 3.
+
+### 2027 Toyota C-HR
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 117.
+- Curb weight: 4,189-4,409 lb (Transport Canada, across cab, bed and drive versions).

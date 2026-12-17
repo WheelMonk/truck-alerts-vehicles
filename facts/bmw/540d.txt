@@ -1,0 +1,8 @@
+# BMW 540d fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2018 BMW 540d
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Diesel: 30.

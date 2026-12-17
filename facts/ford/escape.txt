@@ -1,0 +1,134 @@
+# Ford Escape fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 4 cyl, 2.0 L: 21-23.
+- Curb weight: 2,989-3,329 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 151; Vehicle speed control 78; Electrical system 66.
+
+### 2002 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 4 cyl, 2.0 L: 21-22.
+- Curb weight: 2,992-3,133 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 133; Engine (engine and engine cooling) 76; Vehicle speed control 74.
+
+### 2003 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 4 cyl, 2.0 L: 21-22.
+- Curb weight: 2,992-3,133 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 79; Vehicle speed control 65; Body (structure) 50.
+
+### 2004 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 3,018-3,347 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 148; Body (structure) 111; Vehicle speed control 76.
+
+### 2005 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17-19; Auto 4-spd, 4 cyl, 2.3 L: 18-21; Man 5-spd, 4 cyl, 2.3 L: 21-24; Auto (variable gear ratios), 4 cyl, 2.3 L: 27-29.
+- Curb weight: 3,177-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 471; Body (structure) 380; Electrical system 142.
+
+### 2006 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 4 cyl, 2.3 L: 20-21; Man 5-spd, 4 cyl, 2.3 L: 21-23; Auto (variable gear ratios), 4 cyl, 2.3 L: 27-29.
+- Curb weight: 3,177-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 92; Engine 90; Service brakes 64.
+
+### 2007 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 4 cyl, 2.3 L: 20-21; Man 5-spd, 4 cyl, 2.3 L: 22-23; Auto (variable gear ratios), 4 cyl, 2.3 L: 27-30.
+- Curb weight: 3,272-3,638 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 61; Engine 52; Power train 48.
+
+### 2008 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 4 cyl, 2.3 L: 21-22; Man 5-spd, 4 cyl, 2.3 L: 24; Auto (variable gear ratios), 4 cyl, 2.3 L: 28-32.
+- Curb weight: 3,272-3,638 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 1218; Power train 265; Service brakes 249.
+
+### 2009 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 21-23; Man 5-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L: 28-32.
+- Curb weight: 3,272-3,638 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 891; Power train 294; Vehicle speed control 294.
+
+### 2010 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 22-23; Man 5-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,395-3,794 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 565; Engine 505; Power train 492.
+
+### 2011 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 22-23; Man 5-spd, 4 cyl, 2.5 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,395-3,794 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 427; Power train 268; Fuel/propulsion system 253.
+
+### 2012 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,296-3,810 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 139; Fuel/propulsion system 137; Engine 73.
+
+### 2013 Ford Escape
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 1.6 L: 25-26; Auto (S6), 4 cyl, 2.5 L: 25.
+- Curb weight: 3,501-3,732 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 1271; Power train 392; Electrical system 331.
+
+### 2014 Ford Escape
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 1.6 L: 25-26; Auto (S6), 4 cyl, 2.5 L: 25.
+- Curb weight: 3,605-3,777 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 731; Power train 452; Electrical system 201.
+
+### 2015 Ford Escape
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (S6), 4 cyl, 1.6 L: 25-26; Auto (S6), 4 cyl, 2.5 L: 25.
+- Curb weight: 3,605-3,777 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 272; Engine 240; Back over prevention 178.
+
+### 2016 Ford Escape
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (S6), 4 cyl, 1.6 L: 25-26; Auto (S6), 4 cyl, 2.5 L: 25.
+- Curb weight: 3,605-3,777 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 311; Back over prevention 256; Engine 203.
+
+### 2017 Ford Escape
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-25; Auto (S6), 4 cyl, 1.5 L: 24-26; Auto (S6), 4 cyl, 2.5 L: 24; Auto (S6), 4 cyl, 2.5 L, Gasoline or E85: 24.
+- Curb weight: 3,552-3,677 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 1603; Engine and engine cooling 496; Power train 380.
+
+### 2018 Ford Escape
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (S6), 4 cyl, 1.5 L: 24-26; Auto (S6), 4 cyl, 2.5 L: 24; Auto (S6), 4 cyl, 2.5 L, Gasoline or E85: 24.
+- Curb weight: 3,552-3,677 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 1187; Engine and engine cooling 338; Power train 269.
+
+### 2019 Ford Escape
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-25; Auto (S6), 4 cyl, 1.5 L: 24-26; Auto (S6), 4 cyl, 2.5 L: 24; Auto (S6), 4 cyl, 2.5 L, Gasoline or E85: 24.
+- Curb weight: 3,552-3,677 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 334; Power train 126; Engine and engine cooling 92.
+
+### 2020 Ford Escape
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 40-41; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 41.
+- Curb weight: 3,298-3,885 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 579; Power train 265; Engine 218.
+
+### 2021 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 40-41; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
+- Curb weight: 3,298-3,885 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 106; Body (structure) 91; Power train 62.
+
+### 2022 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 40-41; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
+- Curb weight: 3,298-3,885 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 114; Fuel system, gasoline 65; Power train 50.
+
+### 2023 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 39; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
+- Curb weight: 3,283-3,904 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 60; Engine 33; Power train 25.
+
+### 2024 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 39.
+- Curb weight: 3,283-3,904 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 36; Blind spot detection (lane departure) 17; Engine 17.
+
+### 2025 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 39; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
+- Curb weight: 3,283-3,904 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 6; Engine and engine cooling 4.
+
+### 2026 Ford Escape
+- Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 39; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
+- Curb weight: 3,283-3,904 lb (Transport Canada, across cab, bed and drive versions).

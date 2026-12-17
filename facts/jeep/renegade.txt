@@ -1,0 +1,62 @@
+# Jeep Renegade fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1991 Jeep Renegade
+- Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Jeep Renegade
+- Curb weight: 3,183 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Jeep Renegade
+- Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24; Auto 9-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 6-spd, 4 cyl, 1.4 L: 26-27.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 170; Engine 161; Electrical system 126.
+
+### 2016 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24; Auto 9-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 6-spd, 4 cyl, 1.4 L: 26-27.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 174; Electrical system 116; Power train 74.
+
+### 2017 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24; Auto 9-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 6-spd, 4 cyl, 1.4 L: 26.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 270; Electrical system 147; Fuel/propulsion system 120.
+
+### 2018 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24-25; Auto 9-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 6-spd, 4 cyl, 1.4 L: 26.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 190; Electrical system 129; Fuel/propulsion system 91.
+
+### 2019 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 1.3 L: 24-27; Auto 9-spd, 4 cyl, 2.4 L: 24-25.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 28; Engine 16; Air bags 9.
+
+### 2020 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 1.3 L: 24-27; Auto 9-spd, 4 cyl, 2.4 L: 24-25.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 22; Electrical system 14; Power train 7.
+
+### 2021 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 1.3 L: 24-27; Auto 9-spd, 4 cyl, 2.4 L: 24-25.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 27; Engine 9; Warnings (forward collision avoidance) 8.
+
+### 2022 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 1.3 L: 24-27.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 11; Power train 6.
+
+### 2023 Jeep Renegade
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 1.3 L: 24-26.
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Seat belts 5; Warnings (forward collision avoidance) 5.
+
+### 2024 Jeep Renegade
+- Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).

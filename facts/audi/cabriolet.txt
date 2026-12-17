@@ -1,0 +1,21 @@
+# Audi Cabriolet fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1994 Audi Cabriolet
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
+
+### 1995 Audi Cabriolet
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
+
+### 1996 Audi Cabriolet
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 6.
+
+### 1997 Audi Cabriolet
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
+
+### 1998 Audi Cabriolet
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.

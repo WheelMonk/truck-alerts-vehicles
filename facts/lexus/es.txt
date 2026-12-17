@@ -1,0 +1,188 @@
+# Lexus ES fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 19.
+- Curb weight: 3,170 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 4.
+
+### 1991 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 19.
+- Curb weight: 3,225 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3; Automatic transmission (power train) 3; Frontal (air bags) 3.
+
+### 1993 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 6; Air conditioner (equipment) 4; Interior lighting 4.
+
+### 1994 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,373 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 6; Automatic transmission (power train) 3; Electrical system 3.
+
+### 1995 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,373 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Instrument cluster/panel (electrical system) 4.
+
+### 1996 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,373 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 5; Gasoline (engine and engine cooling) 4; 12v/24v/48v battery (electrical system) 3.
+
+### 1997 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,296 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 5.
+
+### 1998 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,318 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 8; Vehicle speed control 5; Electrical system 3.
+
+### 1999 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,318 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3; Gasoline (engine and engine cooling) 3.
+
+### 2000 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,318 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Sun/moon roof assembly (visibility) 8; Vehicle speed control 8; Automatic transmission (power train) 5.
+
+### 2001 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,318 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Accelerator pedal (vehicle speed control) 4; Vehicle speed control 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 2002 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 42; Automatic transmission (power train) 40; Accelerator pedal (vehicle speed control) 13.
+
+### 2003 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 49; Automatic transmission (power train) 19; Air bags 9.
+
+### 2004 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 21.
+- Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 48; Vehicle speed control 37; Air bags 26.
+
+### 2005 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 21.
+- Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 59; Automatic transmission (power train) 51; Air bags 25.
+
+### 2006 Lexus ES
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 21.
+- Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Vehicle speed control 20; Power train 6.
+
+### 2007 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 275; Vehicle speed control 99; Structure 40.
+
+### 2008 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 202; Vehicle speed control 29; Body (structure) 12.
+
+### 2009 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 113; Vehicle speed control 20; Accelerator pedal (vehicle speed control) 4.
+
+### 2010 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 128; Body (structure) 8; Vehicle speed control 5.
+
+### 2011 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 172; Body (structure) 5; Electrical system 4.
+
+### 2012 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 96; Electrical system 5; Visibility/wiper 3.
+
+### 2013 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 13; Vehicle speed control 12; Air bags 7.
+
+### 2014 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Air bags 3; Engine 3.
+
+### 2015 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Service brakes 4; Power train 3.
+
+### 2016 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 7.
+
+### 2017 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 3; Visibility/wiper 3.
+
+### 2018 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549-3,660 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (AV-S6), 4 cyl, 2.5 L: 44.
+- Curb weight: 3,649-3,704 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 13; Engine 9; Air bags 6.
+
+### 2020 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (AV-S6), 4 cyl, 2.5 L: 44.
+- Curb weight: 3,649-3,704 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Service brakes 3.
+
+### 2021 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L: 44.
+- Curb weight: 3,649-3,737 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 25.
+
+### 2022 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L: 44.
+- Curb weight: 3,649-3,737 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L: 44.
+- Curb weight: 3,649-3,737 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L: 44.
+- Curb weight: 3,649-3,737 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L: 44.
+- Curb weight: 3,649-3,737 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 44-46; Auto (A1), Electricity: 112-127.
+- Curb weight: 4,266-5,038 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Electrical system 3.
+
+### 2027 Lexus ES
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 44-46; Auto (A1), Electricity: 112-127.
+- Curb weight: 4,266-5,038 lb (Transport Canada, across cab, bed and drive versions).

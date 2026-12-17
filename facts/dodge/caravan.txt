@@ -1,0 +1,132 @@
+# Dodge Caravan fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Dodge Caravan
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 18; Auto 3-spd, 4 cyl, 2.2 L: 19-20; Man 5-spd, 4 cyl, 2.2 L: 21-22; Man 4-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Lock (latches/locks/linkages) 4; Automatic transmission (power train) 3; Door (structure) 3.
+
+### 1985 Dodge Caravan
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 17-18; Auto 3-spd, 4 cyl, 2.6 L: 17; Man 5-spd, 4 cyl, 2.2 L: 20-21; Man 4-spd, 4 cyl, 2.2 L: 22-23.
+- Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hatchback/liftgate (structure) 5; Engine (engine and engine cooling) 4; Gasoline (engine and engine cooling) 4.
+
+### 1986 Dodge Caravan
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 18-19; Auto 3-spd, 4 cyl, 2.6 L: 18; Man 4-spd, 4 cyl, 2.2 L: 21-22; Man 5-spd, 4 cyl, 2.2 L: 21.
+- Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Lock (latches/locks/linkages) 11; Hatchback/liftgate (structure) 4; Support device/strut (structure) 4.
+
+### 1987 Dodge Caravan
+- Curb weight: 2,917-3,305 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Lock (latches/locks/linkages) 13; Automatic transmission (power train) 5; Engine (engine and engine cooling) 5.
+
+### 1988 Dodge Caravan
+- Curb weight: 2,926 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Lock (latches/locks/linkages) 21; Engine (engine and engine cooling) 6; Gasoline (engine and engine cooling) 6.
+
+### 1989 Dodge Caravan
+- Curb weight: 3,051-3,347 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 44; Lock (latches/locks/linkages) 24; Door (structure) 14.
+
+### 1990 Dodge Caravan
+- Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 65; Lock (latches/locks/linkages) 39; Hatchback/liftgate (structure) 17.
+
+### 1991 Dodge Caravan
+- Curb weight: 2,866-3,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 163; Anchorage (seat belts) 46; Automatic transmission (power train) 43.
+
+### 1992 Dodge Caravan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 16-18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 3,274-3,885 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 192; Anchorage (seat belts) 104; Automatic transmission (power train) 84.
+
+### 1993 Dodge Caravan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
+- Curb weight: 3,031-3,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 245; Automatic transmission (power train) 76; Anchorage (seat belts) 60.
+
+### 1994 Dodge Caravan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 4 cyl, 2.5 L: 19; Auto 3-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 3,142-3,444 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 93; Frontal (air bags) 55; Air bags 36.
+
+### 1995 Dodge Caravan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 3,139-3,419 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 76; Air bags 35; Gasoline (engine and engine cooling) 33.
+
+### 1996 Dodge Caravan
+- Curb weight: 3,527 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 193; Automatic transmission (power train) 134; Horn (electrical system) 110.
+
+### 1997 Dodge Caravan
+- Curb weight: 3,527 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 104; Air bags 101; Horn (electrical system) 44.
+
+### 1998 Dodge Caravan
+- Curb weight: 3,530 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 82; Air bags 58; Belts and associated pulleys (engine and engine cooling) 45.
+
+### 1999 Dodge Caravan
+- Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 81; Automatic transmission (power train) 73; Belts and associated pulleys (engine and engine cooling) 34.
+
+### 2000 Dodge Caravan
+- Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 56; Air bags 43; Belts and associated pulleys (engine and engine cooling) 23.
+
+### 2001 Dodge Caravan
+- Curb weight: 3,763 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 29; Electrical system 16; Exterior lighting 15.
+
+### 2002 Dodge Caravan
+- Curb weight: 3,909 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 39; Automatic transmission (power train) 22; Electrical system 18.
+
+### 2003 Dodge Caravan
+- Curb weight: 4,039 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Steering 19; Automatic transmission (power train) 13.
+
+### 2004 Dodge Caravan
+- Curb weight: 3,862 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 12; Electrical system 6; Fuel system, gasoline 6.
+
+### 2005 Dodge Caravan
+- Curb weight: 3,862 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Latches/locks/linkages 193; Electrical system 113; Exterior lighting 68.
+
+### 2006 Dodge Caravan
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 25; Air bags 21; Steering 21.
+
+### 2007 Dodge Caravan
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 13; Engine 11; Electrical system 8.
+
+### 2008 Dodge Caravan
+- Most-reported owner complaints (NHTSA): Electrical system 161; Air bags 41; Service brakes, hydraulic 37.
+
+### 2009 Dodge Caravan
+- Most-reported owner complaints (NHTSA): Electrical system 70; Air bags 26; Engine 17.
+
+### 2010 Dodge Caravan
+- Most-reported owner complaints (NHTSA): Electrical system 76; Engine 26; Air bags 16.
+
+### 2011 Dodge Caravan
+- Most-reported owner complaints (NHTSA): Electrical system 53; Engine 14; Fuel/propulsion system 12.
+
+### 2012 Dodge Caravan
+- Most-reported owner complaints (NHTSA): Electrical system 47; Engine 19; Service brakes 9.
+
+### 2013 Dodge Caravan
+- Most-reported owner complaints (NHTSA): Electrical system 15.
+
+### 2014 Dodge Caravan
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 4; Body (structure) 3.
+
+### 2015 Dodge Caravan
+- Most-reported owner complaints (NHTSA): Power train 5; Electrical system 4; Air bags 3.

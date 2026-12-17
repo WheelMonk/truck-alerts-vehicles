@@ -1,0 +1,13 @@
+# Hyundai XG300 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Hyundai XG300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,600 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 10; Electrical system 8; Automatic transmission (power train) 7.
+
+### 2003 Hyundai XG300
+- Most-reported owner complaints (NHTSA): Clutch assembly (power train) 3.

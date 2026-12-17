@@ -1,0 +1,40 @@
+# Dodge Daytona fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Man 5-spd, 4 cyl, 2.2 L: 20-23.
+
+### 1985 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-21; Man 5-spd, 4 cyl, 2.2 L: 20-24.
+
+### 1986 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Man 5-spd, 4 cyl, 2.2 L: 20-26; Auto 3-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 24.
+
+### 1987 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Most-reported owner complaints (NHTSA): Front underhood (electrical system) 3.
+
+### 1988 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 23.
+
+### 1989 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18-22; Man 5-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.5 L: 21-24.
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 7; Gasoline (engine and engine cooling) 7.
+
+### 1990 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18-21; Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21-24.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Engine (engine and engine cooling) 3.
+
+### 1991 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20-25; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Most-reported owner complaints (NHTSA): Seats 3.
+
+### 1992 Dodge Daytona
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18-22; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21-23.
+
+### 1993 Dodge Daytona
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 25.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.

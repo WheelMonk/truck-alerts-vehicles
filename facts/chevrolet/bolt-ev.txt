@@ -1,0 +1,41 @@
+# Chevrolet Bolt EV fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Chevrolet Bolt EV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 119.
+- Most-reported owner complaints (NHTSA): Steering 126; Electrical system 107; Fuel/propulsion system 71.
+
+### 2018 Chevrolet Bolt EV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 119.
+- Most-reported owner complaints (NHTSA): Steering 38; Electrical system 30; Fuel/propulsion system 12.
+
+### 2019 Chevrolet Bolt EV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 119.
+- Most-reported owner complaints (NHTSA): Electrical system 80; Steering 47; Fuel/propulsion system 44.
+
+### 2020 Chevrolet Bolt EV
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Electricity: 118.
+- Most-reported owner complaints (NHTSA): Electrical system 92; Fuel/propulsion system 33; Steering 24.
+
+### 2021 Chevrolet Bolt EV
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Electricity: 118.
+- Most-reported owner complaints (NHTSA): Electrical system 32; Fuel/propulsion system 15; Power train 10.
+
+### 2022 Chevrolet Bolt EV
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Electricity: 120.
+- Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 29; Fuel/propulsion system 11; Power train 10.
+
+### 2023 Chevrolet Bolt EV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 120.
+- Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 17; Steering 17; Service brakes 8.
+
+### 2024 Chevrolet Bolt EV
+- Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Chevrolet Bolt EV
+- Most-reported owner complaints (NHTSA): Service brakes 4; Adaptive cruise control (forward collision avoidance) 3; Power train 3.

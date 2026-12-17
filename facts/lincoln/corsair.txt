@@ -1,0 +1,42 @@
+# Lincoln Corsair fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2020 Lincoln Corsair
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25; Auto (S8), 4 cyl, 2.3 L: 24.
+- Curb weight: 3,699-3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Back over prevention 9; Engine 6.
+
+### 2021 Lincoln Corsair
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25; Auto (S8), 4 cyl, 2.3 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 33.
+- Curb weight: 3,699-3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Back over prevention 5; Engine 5.
+
+### 2022 Lincoln Corsair
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25; Auto (S8), 4 cyl, 2.3 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 33.
+- Curb weight: 3,699-3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Engine 13; Power train 9.
+
+### 2023 Lincoln Corsair
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 33.
+- Curb weight: 3,699-3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Adaptive cruise control (forward collision avoidance) 4.
+
+### 2024 Lincoln Corsair
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,699-3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Air bags 3; Fuel/propulsion system 3.
+
+### 2025 Lincoln Corsair
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 33.
+- Curb weight: 3,699-3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4.
+
+### 2026 Lincoln Corsair
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 33.
+- Curb weight: 3,699-3,858 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Lincoln Corsair
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 32.

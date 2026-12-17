@@ -1,0 +1,73 @@
+# Isuzu Rodeo fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1991 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 14-15; Man 5-spd, 6 cyl, 3.1 L: 15; Man 5-spd, 4 cyl, 2.6 L: 17.
+- Curb weight: 3,497-3,732 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6; Gasoline (engine and engine cooling) 5; Buckle assembly (seat belts) 4.
+
+### 1992 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 14-15; Man 5-spd, 6 cyl, 3.1 L: 15; Man 5-spd, 4 cyl, 2.6 L: 17.
+- Curb weight: 3,497-3,732 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Buckle assembly (seat belts) 6; Front underhood (electrical system) 5.
+
+### 1993 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.6 L: 17.
+- Curb weight: 3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4; Lugs/nuts/bolts/studs (wheels) 4.
+
+### 1994 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 15-16; Man 5-spd, 4 cyl, 2.6 L: 16; Man 5-spd, 6 cyl, 3.2 L: 16.
+- Curb weight: 3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 8; Lugs/nuts/bolts/studs (wheels) 8; Engine (engine and engine cooling) 7.
+
+### 1995 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 15-16; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.6 L: 18.
+- Curb weight: 3,973 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Lugs/nuts/bolts/studs (wheels) 26; Frontal (air bags) 14; Alternator/generator/regulator (electrical system) 12.
+
+### 1996 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 15; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.6 L: 18.
+- Curb weight: 4,116 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Lugs/nuts/bolts/studs (wheels) 17; Frontal (air bags) 9; Gasoline (engine and engine cooling) 9.
+
+### 1997 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 15; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.6 L: 18.
+- Curb weight: 4,116 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 18; Lugs/nuts/bolts/studs (wheels) 14; Frontal (air bags) 10.
+
+### 1998 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 6 cyl, 3.2 L: 17; Man 5-spd, 4 cyl, 2.2 L: 20.
+- Curb weight: 3,929 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 159; Frame and members (structure) 43; Suspension 34.
+
+### 1999 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 6 cyl, 3.2 L: 17; Man 5-spd, 4 cyl, 2.2 L: 20.
+- Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 157; Fuel gauge system (fuel system, other) 57; Frame and members (structure) 45.
+
+### 2000 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.2 L: 19.
+- Curb weight: 3,810 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 48; Suspension 33; Rear (suspension) 26.
+
+### 2001 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16-17; Man 5-spd, 6 cyl, 3.2 L: 16-17; Auto 4-spd, 4 cyl, 2.2 L: 17; Man 5-spd, 4 cyl, 2.2 L: 18.
+- Curb weight: 4,125 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 171; Suspension 66; Rear (suspension) 54.
+
+### 2002 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16-17; Auto 4-spd, 4 cyl, 2.2 L: 17; Man 5-spd, 6 cyl, 3.2 L: 17; Man 5-spd, 4 cyl, 2.2 L: 18.
+- Curb weight: 4,142-4,193 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 17; Automatic transmission (power train) 12; Frame and members (structure) 12.
+
+### 2003 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 17; Man 5-spd, 6 cyl, 3.2 L: 17; Auto 4-spd, 4 cyl, 2.2 L: 18; Man 5-spd, 4 cyl, 2.2 L: 19.
+- Curb weight: 4,142-4,193 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Isuzu Rodeo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 17-18; Auto 4-spd, 6 cyl, 3.5 L: 17-18; Man 5-spd, 6 cyl, 3.2 L: 17.
+- Most-reported owner complaints (NHTSA): Suspension 7; Electrical system 3; Engine 3.

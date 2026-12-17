@@ -1,0 +1,90 @@
+# Chevrolet Monte Carlo fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Chevrolet Monte Carlo
+- Curb weight: 3,318 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Chevrolet Monte Carlo
+- Curb weight: 3,175-3,439 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
+- Curb weight: 3,175-3,439 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 16-17; Auto 4-spd, 8 cyl, 5.0 L: 17-18; Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
+- Curb weight: 3,139-3,391 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
+- Curb weight: 3,137-3,386 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 3-spd, 6 cyl, 4.3 L: 19; Auto 4-spd, 6 cyl, 4.3 L: 19.
+- Curb weight: 3,289-3,386 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 20.
+- Curb weight: 3,137 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Chevrolet Monte Carlo
+- Curb weight: 3,307-3,437 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 27; Automatic transmission (power train) 21; Frontal (air bags) 9.
+
+### 1996 Chevrolet Monte Carlo
+- Curb weight: 3,311-3,435 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 31; Ignition (electrical system) 15; Module (electrical system) 15.
+
+### 1997 Chevrolet Monte Carlo
+- Curb weight: 3,311-3,435 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 23; Gasoline (engine and engine cooling) 17; Rack and pinion (steering) 16.
+
+### 1998 Chevrolet Monte Carlo
+- Curb weight: 3,276-3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Electrical system 6; Engine 6.
+
+### 1999 Chevrolet Monte Carlo
+- Curb weight: 3,276-3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 32; Engine 9; Engine (engine and engine cooling) 8.
+
+### 2000 Chevrolet Monte Carlo
+- Curb weight: 3,347 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 34; Engine 28; Engine and engine cooling 16.
+
+### 2001 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21; Auto 4-spd, 6 cyl, 3.4 L: 22.
+- Curb weight: 3,342 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 59; Engine 48; Engine and engine cooling 18.
+
+### 2002 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.4 L: 22.
+- Curb weight: 3,342 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 46; Engine 38; Exterior lighting 21.
+
+### 2003 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.4 L: 22.
+- Curb weight: 3,342 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 44; Engine 32; Engine and engine cooling 14.
+
+### 2004 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20-21; Auto 4-spd, 6 cyl, 3.4 L: 22.
+- Curb weight: 3,342-3,523 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 85; Instrument cluster/panel (electrical system) 62; Engine 23.
+
+### 2005 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20-21; Auto 4-spd, 6 cyl, 3.4 L: 22.
+- Curb weight: 3,342-3,523 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 56; Instrument cluster/panel (electrical system) 32; Exterior lighting 13.
+
+### 2006 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.9 L: 21; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 22.
+- Curb weight: 3,373-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 25; Power train 19; Steering 16.
+
+### 2007 Chevrolet Monte Carlo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 22.
+- Curb weight: 3,373-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 15; Power train 10; Steering 7.

@@ -1,0 +1,97 @@
+# Audi A5 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2008 Audi A5
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 20; Auto (S6), 6 cyl, 3.2 L: 21.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 20; Man 6-spd, 6 cyl, 3.2 L: 20.
+- Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 3.
+
+### 2010 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 21; Auto (S6), 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,362-3,935 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 29; Engine 9.
+
+### 2011 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24; Auto (variable gear ratios), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 3,362-3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Engine 6; Power train 4.
+
+### 2012 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24; Auto (variable gear ratios), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 3,583-4,032 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Engine 7.
+
+### 2013 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium or E85: 23; Auto (S8), 4 cyl, 2.0 L: 24; Auto (AV-S8), 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,583-4,032 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 12; Electrical system 8; Steering 8.
+
+### 2014 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium or E85: 23; Auto (AV-S8), 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,583-4,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 9; Steering 9; Electrical system 6.
+
+### 2015 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium or E85: 24; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,583-4,045 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium or E85: 24; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,583-4,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2017 Audi A5
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium or E85: 24; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,583 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 3,605-3,990 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 8; Body (structure) 4; Electrical system 4.
+
+### 2019 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27.
+- Curb weight: 3,605-3,990 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 4; Steering 3.
+
+### 2020 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,605-3,990 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 41; Warnings (back over prevention) 14; Rearview system braking (back over prevention) 9.
+
+### 2021 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-28.
+- Curb weight: 3,605-3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-29.
+- Curb weight: 3,605-3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-28.
+- Curb weight: 3,605-3,990 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 3.
+
+### 2024 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27-30.
+- Curb weight: 3,605-3,990 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2025 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-29.
+- Curb weight: 3,605-3,990 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 3.
+
+### 2026 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Audi A5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.

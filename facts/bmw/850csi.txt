@@ -1,0 +1,11 @@
+# BMW 850CSi fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1994 BMW 850CSi
+- Fuel economy, EPA combined mpg: Man 6-spd, 12 cyl, 5.6 L: 13.
+
+### 1995 BMW 850CSi
+- Fuel economy, EPA combined mpg: Man 6-spd, 12 cyl, 5.4 L: 13.

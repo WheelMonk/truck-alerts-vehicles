@@ -1,0 +1,23 @@
+# Toyota Grand Highlander fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 Toyota Grand Highlander
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 22-24; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 34-36.
+- Curb weight: 4,464-4,905 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 56; Engine 41; Fuel/propulsion system 36.
+
+### 2025 Toyota Grand Highlander
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 22-24; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 34-36.
+- Curb weight: 4,464-4,905 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 20; Engine 16; Fuel/propulsion system 13.
+
+### 2026 Toyota Grand Highlander
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 22-24; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 34-36.
+- Curb weight: 4,464-4,905 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 12; Engine 12; Fuel/propulsion system 7.
+
+### 2027 Toyota Grand Highlander
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 23-24; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 34-36.

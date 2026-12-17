@@ -1,0 +1,25 @@
+# Infiniti QX55 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Infiniti QX55
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 4,015 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5.
+
+### 2023 Infiniti QX55
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 4,015 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Infiniti QX55
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 4,015 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Infiniti QX55
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 4,015 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Infiniti QX55
+- Curb weight: 4,015 lb (Transport Canada, across cab, bed and drive versions).

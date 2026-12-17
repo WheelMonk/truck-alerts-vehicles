@@ -1,0 +1,17 @@
+# Chevrolet Epica fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Chevrolet Epica
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20.
+- Curb weight: 3,380 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 Chevrolet Epica
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 21.
+- Curb weight: 3,380 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Chevrolet Epica
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20.
+- Curb weight: 3,380 lb (Transport Canada, across cab, bed and drive versions).

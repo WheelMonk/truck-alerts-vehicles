@@ -1,0 +1,13 @@
+# Toyota bZ fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2026 Toyota bZ
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 117-131.
+- Curb weight: 4,057-4,464 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Automatic emergency braking (forward collision avoidance) 3; Exterior lighting 3.
+
+### 2027 Toyota bZ
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 117-131.

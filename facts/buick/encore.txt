@@ -1,0 +1,61 @@
+# Buick Encore fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 25-28.
+- Curb weight: 3,047-3,254 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 21; Power train 7; Electrical system 6.
+
+### 2014 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 25-28.
+- Curb weight: 3,190-3,309 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 25; Electrical system 12; Power train 9.
+
+### 2015 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 26-28.
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 30; Engine 29; Steering 27.
+
+### 2016 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 26-30.
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 42; Fuel/propulsion system 13; Power train 12.
+
+### 2017 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 27-30.
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 35; Air bags 13; Fuel/propulsion system 8.
+
+### 2018 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 27-30.
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 30; Service brakes 11; Air bags 10.
+
+### 2019 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 26-28.
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 34; Fuel/propulsion system 12; Air bags 10.
+
+### 2020 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 26-27.
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 7; Electrical system 4; Fuel/propulsion system 4.
+
+### 2021 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 26-27.
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3; Power train 3.
+
+### 2022 Buick Encore
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 26-27.
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 15; Electrical system 10; Engine 5.
+
+### 2023 Buick Encore
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Buick Encore
+- Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,19 @@
+# Kia K4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2025 Kia K4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.6 L: 29; Auto (AV-S1), 4 cyl, 2.0 L: 33-34.
+- Curb weight: 2,954 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 18; Power train 9; Air bags 8.
+
+### 2026 Kia K4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.6 L: 28; Auto (AV-S1), 4 cyl, 2.0 L: 30-33.
+- Curb weight: 2,954-3,014 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 5; Electrical system 4.
+
+### 2027 Kia K4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.6 L: 28; Auto (AV-S1), 4 cyl, 2.0 L: 30-33.
+- Curb weight: 3,014 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,29 @@
+# Nissan Axxess fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Nissan Axxess
+- Curb weight: 2,877 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Nissan Axxess
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 18-19; Man 5-spd, 4 cyl, 2.4 L: 19-21.
+- Curb weight: 2,884-3,210 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Nissan Axxess
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 18-19; Man 5-spd, 4 cyl, 2.4 L: 18-21.
+- Curb weight: 2,668 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Nissan Axxess
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 18-20; Man 5-spd, 4 cyl, 2.4 L: 19-21.
+- Curb weight: 2,668 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Nissan Axxess
+- Curb weight: 2,668 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 Nissan Axxess
+- Curb weight: 2,868-3,144 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Nissan Axxess
+- Curb weight: 2,855-3,144 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,35 @@
+# Hyundai Veracruz fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Hyundai Veracruz
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18.
+- Curb weight: 4,859 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 38; Engine and engine cooling 29; Electrical system 27.
+
+### 2008 Hyundai Veracruz
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18.
+- Curb weight: 4,429 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 58; Engine 51; Service brakes 45.
+
+### 2009 Hyundai Veracruz
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18.
+- Curb weight: 4,429 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 7; Electrical system 6; Service brakes 5.
+
+### 2010 Hyundai Veracruz
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18-19.
+- Curb weight: 4,266-4,431 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 29; Engine 28; Electrical system 20.
+
+### 2011 Hyundai Veracruz
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18-19.
+- Curb weight: 4,266-4,431 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 39; Electrical system 32; Engine and engine cooling 26.
+
+### 2012 Hyundai Veracruz
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18-19.
+- Curb weight: 4,266-4,431 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Engine 19; Engine and engine cooling 16.

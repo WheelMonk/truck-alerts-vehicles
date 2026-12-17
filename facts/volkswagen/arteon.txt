@@ -1,0 +1,32 @@
+# Volkswagen Arteon fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2019 Volkswagen Arteon
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25.
+- Curb weight: 3,618 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Volkswagen Arteon
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25.
+- Curb weight: 3,618 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Volkswagen Arteon
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,618 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 4; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2022 Volkswagen Arteon
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 25-28.
+- Curb weight: 3,618 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 3; Electrical system 3.
+
+### 2023 Volkswagen Arteon
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25-28.
+- Curb weight: 3,618 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 6; Sidewall (tires) 4; Wheels 3.
+
+### 2024 Volkswagen Arteon
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,618 lb (Transport Canada, across cab, bed and drive versions).

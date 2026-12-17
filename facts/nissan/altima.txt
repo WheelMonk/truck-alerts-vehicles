@@ -1,0 +1,176 @@
+# Nissan Altima fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1993 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,829 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 14; Accelerator pedal (vehicle speed control) 13; Vehicle speed control 13.
+
+### 1994 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 27; Air bags 9; Vehicle speed control 9.
+
+### 1995 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 40; Air bags 16; Gasoline (engine and engine cooling) 14.
+
+### 1996 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 21; Air bags 10; Automatic transmission (power train) 4.
+
+### 1997 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 18; Frontal (air bags) 15; Automatic transmission (power train) 5.
+
+### 1998 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,875 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 9; Tires 7; Gasoline (engine and engine cooling) 5.
+
+### 1999 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,875 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 9; Tires 7; Disc (service brakes, hydraulic) 6.
+
+### 2000 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,875 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 19; Electrical system 16; Vehicle speed control 15.
+
+### 2001 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,866-3,075 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 22; Exhaust system (engine and engine cooling) 14; Engine (engine and engine cooling) 12.
+
+### 2002 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Man 5-spd, 6 cyl, 3.5 L: 21; Auto 4-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 3,023-3,190 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 229; Engine (engine and engine cooling) 164; Body (structure) 92.
+
+### 2003 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Man 5-spd, 6 cyl, 3.5 L: 21; Auto 4-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 3,023-3,190 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 256; Engine 117; Engine (engine and engine cooling) 106.
+
+### 2004 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 20; Man 5-spd, 6 cyl, 3.5 L: 21; Auto 4-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 3,038-3,210 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 72; Body (structure) 35; Engine 30.
+
+### 2005 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 21; Man 5-spd, 6 cyl, 3.5 L: 21; Man 6-spd, 6 cyl, 3.5 L: 21; Auto 4-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 24.
+- Curb weight: 3,038-3,294 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 295; Engine and engine cooling 196; Engine 141.
+
+### 2006 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 21; Man 5-spd, 6 cyl, 3.5 L: 21; Man 6-spd, 6 cyl, 3.5 L: 21; Auto 4-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 24.
+- Curb weight: 3,038-3,294 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 179; Engine 166; Engine and engine cooling 137.
+
+### 2007 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 22; Man 6-spd, 6 cyl, 3.5 L: 22; Auto (variable gear ratios), 4 cyl, 2.5 L: 26-34; Man 6-spd, 4 cyl, 2.5 L: 26.
+- Curb weight: 3,150-3,448 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 82; Service brakes, hydraulic 52; Air bags 50.
+
+### 2008 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 22; Man 6-spd, 6 cyl, 3.5 L: 22; Auto (variable gear ratios), 4 cyl, 2.5 L: 26-34; Man 6-spd, 4 cyl, 2.5 L: 26.
+- Curb weight: 3,056-3,448 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Structure 208; Visibility/wiper 168; Air bags 122.
+
+### 2009 Nissan Altima
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (variable gear ratios), 6 cyl, 3.5 L: 22; Auto (variable gear ratios), 4 cyl, 2.5 L: 26-34; Man 6-spd, 4 cyl, 2.5 L: 26.
+- Curb weight: 3,056-3,516 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 881; Electrical system 482; Engine 114.
+
+### 2010 Nissan Altima
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (AV-S6), 6 cyl, 3.5 L: 23; Auto (AV-S6), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.5 L: 26; Auto (variable gear ratios), 4 cyl, 2.5 L: 27-34.
+- Curb weight: 3,095-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 73; Power train 62; Air bags 55.
+
+### 2011 Nissan Altima
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (AV-S6), 6 cyl, 3.5 L: 22-23; Auto (AV-S6), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.5 L: 26; Auto (variable gear ratios), 4 cyl, 2.5 L: 33.
+- Curb weight: 3,095-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 67; Engine 36; Electrical system 31.
+
+### 2012 Nissan Altima
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (AV-S6), 6 cyl, 3.5 L: 22-23; Auto (AV-S6), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.5 L: 26.
+- Curb weight: 3,095-3,364 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 145; Engine 68; Air bags 58.
+
+### 2013 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 6 cyl, 3.5 L: 25; Auto (AV-S6), 4 cyl, 2.5 L: 26-31.
+- Curb weight: 3,131-3,360 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 514; Power train 499; Exterior lighting 422.
+
+### 2014 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 31.
+- Curb weight: 3,199-3,360 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 280; Air bags 206; Power train 206.
+
+### 2015 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 26; Auto (variable gear ratios), 4 cyl, 2.5 L: 31.
+- Curb weight: 3,122-3,360 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 249; Air bags 173; Power train 158.
+
+### 2016 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 26; Auto (AV-S7), 4 cyl, 2.5 L: 30; Auto (variable gear ratios), 4 cyl, 2.5 L: 31.
+- Curb weight: 3,203-3,474 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 232; Engine 86; Air bags 72.
+
+### 2017 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 26; Auto (AV-S7), 4 cyl, 2.5 L: 30; Auto (variable gear ratios), 4 cyl, 2.5 L: 31.
+- Curb weight: 3,203-3,470 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 133; Air bags 72; Engine 40.
+
+### 2018 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 26; Auto (AV-S7), 4 cyl, 2.5 L: 30; Auto (variable gear ratios), 4 cyl, 2.5 L: 31.
+- Curb weight: 3,203-3,470 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 48; Air bags 36; Electrical system 36.
+
+### 2019 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 29; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,406 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 57; Engine 49; Automatic emergency braking (forward collision avoidance) 29.
+
+### 2020 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 29; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,406 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 41; Engine 40; Warnings (forward collision avoidance) 21.
+
+### 2021 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 29; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,406 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 21; Automatic emergency braking (forward collision avoidance) 18; Service brakes 18.
+
+### 2022 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 29; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
+- Curb weight: 3,435 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 8; Electrical system 7; Engine 7.
+
+### 2023 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 29; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-31.
+- Curb weight: 3,435 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 6; Automatic emergency braking (forward collision avoidance) 4.
+
+### 2024 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 29; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-31.
+- Curb weight: 3,435 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 6; Engine 5; Steering 5.
+
+### 2025 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 28-31.
+- Curb weight: 3,435 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 28-30.
+- Curb weight: 3,435 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Nissan Altima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 28-30.

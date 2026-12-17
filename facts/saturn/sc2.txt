@@ -1,0 +1,17 @@
+# Saturn SC2 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1994 Saturn SC2
+- Curb weight: 2,374 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Saturn SC2
+- Curb weight: 2,361 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 Saturn SC2
+- Curb weight: 2,361 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Saturn SC2
+- Curb weight: 2,443 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,50 @@
+# Mitsubishi Lancer Evolution fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Clutch assembly (power train) 44; Manual transmission (power train) 11; Engine (engine and engine cooling) 8.
+
+### 2004 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19.
+
+### 2005 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19; Man 6-spd, 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Suspension 3.
+
+### 2006 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 18; Man 5-spd, 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 8; Engine 3; Power train 3.
+
+### 2008 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 18; Auto (S6), 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Power train 26; Electronic stability control (esc) 19; Fuel system, gasoline 3.
+
+### 2009 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 18; Auto (S6), 4 cyl, 2.0 L: 19.
+
+### 2010 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 18; Auto (AM6), 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Power train 20; Electronic stability control (esc) 8; Fuel system, gasoline 3.
+
+### 2011 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 19; Man 5-spd, 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Power train 7; Electronic stability control (esc) 3.
+
+### 2012 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 19; Man 5-spd, 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2013 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 19; Man 5-spd, 4 cyl, 2.0 L: 19.
+
+### 2014 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 19; Man 5-spd, 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2015 Mitsubishi Lancer Evolution
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 19; Man 5-spd, 4 cyl, 2.0 L: 19.
+- Most-reported owner complaints (NHTSA): Power train 3.

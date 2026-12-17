@@ -1,0 +1,31 @@
+# Dodge 600 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1983 Dodge 600
+- Curb weight: 2,533-2,590 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Dodge 600
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-23; Auto 3-spd, 4 cyl, 2.6 L: 19-20; Man 5-spd, 4 cyl, 2.2 L: 20-25.
+- Curb weight: 2,533-2,590 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Dodge 600
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-21; Auto 3-spd, 4 cyl, 2.6 L: 19.
+- Curb weight: 2,538-2,601 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Dodge 600
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Auto 3-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21.
+- Curb weight: 2,538-2,648 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Dodge 600
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-21; Auto 3-spd, 4 cyl, 2.5 L: 21.
+- Curb weight: 2,601 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Dodge 600
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 20-23; Auto 3-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 2,604 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Dodge 600
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Auto 3-spd, 4 cyl, 2.2 L: 23.

@@ -1,0 +1,86 @@
+# Mitsubishi Lancer fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2002 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,652-2,707 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Frontal (air bags) 12; Visibility 10.
+
+### 2003 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,646-2,701 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Defroster/defogger/hvac system (visibility) 28; Visibility 28; Automatic transmission (power train) 19.
+
+### 2004 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,657-2,844 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 19; Defroster/defogger/hvac system (visibility) 10; Visibility 7.
+
+### 2005 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,657-2,844 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9.
+
+### 2006 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,657-2,844 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 16; Suspension 9; Body (structure) 4.
+
+### 2007 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,921-3,031 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 2,921-3,389 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 22; Power train 18; Steering 15.
+
+### 2009 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 20; Auto (variable gear ratios), 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 2,921-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 29; Engine 22; Electrical system 19.
+
+### 2010 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.4 L: 23; Auto (AV-S6), 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 26.
+- Curb weight: 2,921-3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 13; Engine and engine cooling 8; Power train 7.
+
+### 2011 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.4 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27; Auto (AV-S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,921-3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 9; Engine 8; Electrical system 4.
+
+### 2012 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 20; Auto (AV-S6), 4 cyl, 2.4 L: 25-26; Man 5-spd, 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,921-3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 10; Engine 5.
+
+### 2013 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 20; Auto (AV-S6), 4 cyl, 2.4 L: 25-26; Man 5-spd, 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,866-3,594 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 20; Auto (AV-S6), 4 cyl, 2.4 L: 25-26; Man 5-spd, 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,954-3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6; Air bags 5.
+
+### 2015 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 20; Auto (AV-S6), 4 cyl, 2.4 L: 25-26; Man 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.0 L: 28; Auto (AV-S6), 4 cyl, 2.0 L: 29.
+- Curb weight: 2,888-3,516 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Air bags 5; Power train 5.
+
+### 2016 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.4 L: 26; Man 5-spd, 4 cyl, 2.0 L: 28; Auto (AV-S6), 4 cyl, 2.0 L: 30.
+- Curb weight: 2,888-3,142 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 21; Electrical system 4; Vehicle speed control 4.
+
+### 2017 Mitsubishi Lancer
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 26; Man 5-spd, 4 cyl, 2.0 L: 28; Auto (AV-S6), 4 cyl, 2.0 L: 30.
+- Curb weight: 2,888-3,142 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2018 Mitsubishi Lancer
+- Curb weight: 2,888-3,142 lb (Transport Canada, across cab, bed and drive versions).

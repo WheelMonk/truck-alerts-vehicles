@@ -1,0 +1,69 @@
+# Chevrolet S-10 Pickup fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 20; Man 4-spd, 4 cyl, 2.0 L: 20-24; Man 5-spd, 4 cyl, 2.0 L: 20-26; Man 4-spd, 4 cyl, 2.2 L, Diesel: 28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 28-29.
+
+### 1985 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17-19; Man 4-spd, 6 cyl, 2.8 L: 17-19; Man 5-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 19-21; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21-22; Man 4-spd, 4 cyl, 1.9 L: 23; Man 4-spd, 4 cyl, 2.2 L, Diesel: 27-28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 27-28.
+
+### 1986 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16-18; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 4-spd, 4 cyl, 2.5 L: 21-22; Man 5-spd, 4 cyl, 2.5 L: 21-24.
+
+### 1987 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 16; Auto 4-spd, 6 cyl, 2.8 L: 16-18; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18-21; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20-22; Man 4-spd, 4 cyl, 2.5 L: 21.
+
+### 1988 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 6 cyl, 2.8 L: 18; Man 4-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-23.
+
+### 1989 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
+
+### 1990 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
+
+### 1991 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Most-reported owner complaints (NHTSA): Tires 3.
+
+### 1992 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
+
+### 1993 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
+
+### 1994 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-19; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22.
+
+### 1995 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 5.2 L: 17; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 23.
+
+### 1996 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-19; Man 5-spd, 6 cyl, 4.3 L: 17-19; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 23.
+
+### 1997 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-19; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 23.
+
+### 1998 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22.
+
+### 1999 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 23.
+
+### 2000 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22-23.
+
+### 2001 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 4 cyl, 2.2 L, Gasoline or E85: 19; Man 5-spd, 4 cyl, 2.2 L, Gasoline or E85: 22.
+
+### 2002 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 4 cyl, 2.2 L, Gasoline or E85: 19; Man 5-spd, 4 cyl, 2.2 L, Gasoline or E85: 22.
+
+### 2003 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 6 cyl, 4.3 L: 15-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22.
+
+### 2004 Chevrolet S-10 Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15.

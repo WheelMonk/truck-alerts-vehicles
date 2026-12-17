@@ -1,0 +1,43 @@
+# Porsche 944 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1982 Porsche 944
+- Curb weight: 2,831 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Porsche 944
+- Curb weight: 2,778 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Porsche 944
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 17-18; Man 5-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 2,778 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Porsche 944
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 2,778 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Porsche 944
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 2,778-2,822 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Porsche 944
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 19-21.
+- Curb weight: 2,734-2,976 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Porsche 944
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18; Man 5-spd, 4 cyl, 2.5 L: 19-20.
+- Curb weight: 2,866-2,998 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Porsche 944
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.7 L: 18; Man 5-spd, 4 cyl, 3.0 L: 18; Man 5-spd, 4 cyl, 2.7 L: 19; Man 5-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 2,844-2,976 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Porsche 944
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 3.0 L: 18.
+- Curb weight: 2,998-3,086 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Porsche 944
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 3.0 L: 18.
+- Curb weight: 2,998 lb (Transport Canada, across cab, bed and drive versions).

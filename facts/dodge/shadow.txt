@@ -1,0 +1,44 @@
+# Dodge Shadow fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Dodge Shadow
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 18-25; Auto 3-spd, 4 cyl, 2.2 L: 19-22.
+- Curb weight: 2,458-2,648 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Dodge Shadow
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 20-23; Man 5-spd, 4 cyl, 2.2 L: 21-25; Auto 3-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,513-2,544 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 4.
+
+### 1989 Dodge Shadow
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Man 5-spd, 4 cyl, 2.5 L: 21-24; Auto 3-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,601-2,624 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Buckle assembly (seat belts) 4; Seat belts 4.
+
+### 1990 Dodge Shadow
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-21; Man 5-spd, 4 cyl, 2.2 L: 21-24; Man 5-spd, 4 cyl, 2.5 L: 21-24; Auto 3-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 2,546-2,588 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 13; Engine (engine and engine cooling) 4; Gasoline (engine and engine cooling) 4.
+
+### 1991 Dodge Shadow
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18-22; Man 5-spd, 4 cyl, 2.2 L: 20-23; Man 5-spd, 4 cyl, 2.5 L: 20-25; Auto 3-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 2,546-2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Recliner (seats) 10; Frontal (air bags) 9; Steering wheel/handle bar (steering) 7.
+
+### 1992 Dodge Shadow
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Man 5-spd, 6 cyl, 3.0 L: 19-21; Auto 4-spd, 6 cyl, 3.0 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-23; Auto 3-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,546-2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Recliner (seats) 12; Frontal (air bags) 10; Seats 7.
+
+### 1993 Dodge Shadow
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 23; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 25; Man 5-spd, 4 cyl, 2.2 L: 26.
+- Curb weight: 2,546-2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 12; Rear (suspension) 9; Recliner (seats) 9.
+
+### 1994 Dodge Shadow
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 22; Auto 3-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,608-2,643 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 10; Recliner (seats) 9; Engine (engine and engine cooling) 7.

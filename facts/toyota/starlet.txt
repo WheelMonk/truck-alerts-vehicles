@@ -1,0 +1,17 @@
+# Toyota Starlet fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Toyota Starlet
+- Curb weight: 1,724 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Toyota Starlet
+- Curb weight: 1,728 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Toyota Starlet
+- Curb weight: 1,720 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Toyota Starlet
+- Fuel economy, EPA combined mpg: Man 4-spd, 4 cyl, 1.3 L: 34; Man 5-spd, 4 cyl, 1.3 L: 36.

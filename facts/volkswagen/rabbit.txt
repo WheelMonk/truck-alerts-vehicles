@@ -1,0 +1,33 @@
+# Volkswagen Rabbit fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Volkswagen Rabbit
+- Curb weight: 1,916-2,205 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Volkswagen Rabbit
+- Curb weight: 1,925 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Volkswagen Rabbit
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.7 L: 21-22; Auto 3-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.7 L: 25-27; Man 4-spd, 4 cyl, 1.7 L: 27; Auto 3-spd, 4 cyl, 1.6 L, Diesel: 29; Man 5-spd, 4 cyl, 1.6 L, Diesel: 36; Man 4-spd, 4 cyl, 1.6 L, Diesel: 38.
+- Curb weight: 1,951-2,213 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Volkswagen Rabbit
+- Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 22; Man 5-spd, 5 cyl, 2.5 L: 22.
+
+### 2007 Volkswagen Rabbit
+- Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 22; Man 5-spd, 5 cyl, 2.5 L: 22.
+- Curb weight: 2,974 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Air bags 8; Seats 8.
+
+### 2008 Volkswagen Rabbit
+- Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 24; Man 5-spd, 5 cyl, 2.5 L: 24.
+- Curb weight: 2,974 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Electrical system 5; Power train 4.
+
+### 2009 Volkswagen Rabbit
+- Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 24; Man 5-spd, 5 cyl, 2.5 L: 24.
+- Curb weight: 2,974 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 39; Electronic stability control (esc) 25; Electrical system 11.

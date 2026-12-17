@@ -1,0 +1,63 @@
+# Audi S7 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2012 Audi S7
+- Curb weight: 4,277 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Audi S7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 20.
+- Curb weight: 4,508 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14.
+
+### 2014 Audi S7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 20.
+- Curb weight: 4,508 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 7; Adaptive cruise control (forward collision avoidance) 3.
+
+### 2015 Audi S7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 20.
+- Curb weight: 4,508 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Audi S7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 21.
+- Curb weight: 4,508 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 11; Electrical system 3; Power train 3.
+
+### 2017 Audi S7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 21.
+- Curb weight: 4,508 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Audi S7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.0 L: 18.
+- Curb weight: 4,508 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Audi S7
+- Curb weight: 4,508 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Audi S7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,605 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Audi S7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,605 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2022 Audi S7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,605 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Audi S7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,605 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Audi S7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,605 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi S7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 22.
+- Curb weight: 4,605 lb (Transport Canada, across cab, bed and drive versions).

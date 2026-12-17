@@ -1,0 +1,34 @@
+# Pontiac G6 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Pontiac G6
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.5 L: 21; Auto 4-spd, 6 cyl, 3.5 L: 23.
+- Curb weight: 3,380 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 404; Electrical system 79; Exterior lighting 47.
+
+### 2006 Pontiac G6
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.9 L: 19; Man 6-spd, 6 cyl, 3.9 L: 19; Auto (S4), 6 cyl, 3.5 L: 20-21; Auto 4-spd, 6 cyl, 3.5 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,276-3,818 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 1163; Electrical system 231; Exterior lighting 156.
+
+### 2007 Pontiac G6
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.9 L: 18; Man 6-spd, 6 cyl, 3.9 L: 19; Auto (S4), 6 cyl, 3.5 L: 21; Auto (S6), 6 cyl, 3.6 L: 21; Auto 4-spd, 6 cyl, 3.5 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,322-3,856 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 533; Electrical system 194; Exterior lighting 193.
+
+### 2008 Pontiac G6
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.9 L: 18; Auto (S4), 6 cyl, 3.5 L: 20; Auto (S6), 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 4 cyl, 2.4 L: 25.
+- Curb weight: 3,322-3,856 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 416; Exterior lighting 228; Electrical system 220.
+
+### 2009 Pontiac G6
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.9 L: 18; Auto (S4), 6 cyl, 3.5 L: 20; Auto (S6), 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 23; Auto 4-spd, 4 cyl, 2.4 L: 25; Auto (S6), 4 cyl, 2.4 L: 26.
+- Curb weight: 3,322-3,856 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 297; Electrical system 174; Exterior lighting 174.
+
+### 2010 Pontiac G6
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.6 L: 18; Auto (S6), 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 23; Auto 4-spd, 4 cyl, 2.4 L: 25; Auto 4-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Auto (S6), 4 cyl, 2.4 L: 26; Auto (S6), 4 cyl, 2.4 L, Gasoline or E85: 26.
+- Most-reported owner complaints (NHTSA): Steering 173; Electrical system 60; Electronic stability control (esc) 55.

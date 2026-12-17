@@ -1,0 +1,45 @@
+# BMW X2 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2018 BMW X2
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,499-3,662 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Exterior lighting 5; Engine 3.
+
+### 2019 BMW X2
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,499-3,662 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 BMW X2
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,662-3,728 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW X2
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,662-3,728 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 BMW X2
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,662-3,728 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 BMW X2
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27.
+- Curb weight: 3,662-3,728 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 BMW X2
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-28.
+- Curb weight: 3,803-3,838 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 BMW X2
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-28.
+- Curb weight: 3,803-3,838 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 BMW X2
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-28.
+- Curb weight: 3,803-3,838 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 BMW X2
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-28.

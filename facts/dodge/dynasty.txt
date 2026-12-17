@@ -1,0 +1,29 @@
+# Dodge Dynasty fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1988 Dodge Dynasty
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 22.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
+
+### 1989 Dodge Dynasty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 22.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 18; Engine (engine and engine cooling) 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
+
+### 1990 Dodge Dynasty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 21.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Automatic transmission (power train) 9; Fuel injection system (fuel system, gasoline) 5.
+
+### 1991 Dodge Dynasty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 20.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 18; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 12; Pump (steering) 10.
+
+### 1992 Dodge Dynasty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 22.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 27; Automatic transmission (power train) 21; Pump (steering) 16.
+
+### 1993 Dodge Dynasty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21; Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Automatic transmission (power train) 14; Pump (steering) 8.

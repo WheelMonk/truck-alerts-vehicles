@@ -1,0 +1,44 @@
+# Dodge Ramcharger fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 10-11; Auto 3-spd, 8 cyl, 5.2 L: 11-12; Man 4-spd, 8 cyl, 5.2 L: 11.
+
+### 1985 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.9 L: 10; Auto 3-spd, 8 cyl, 5.2 L: 11-13; Auto 3-spd, 8 cyl, 5.9 L: 11; Man 4-spd, 8 cyl, 5.2 L: 11.
+- Curb weight: 3,898-4,323 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 10-11; Auto 3-spd, 8 cyl, 5.2 L: 11-13; Man 4-spd, 8 cyl, 5.2 L: 11; Man 4-spd, 8 cyl, 5.9 L: 11.
+- Curb weight: 4,054-4,539 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 9-11; Auto 3-spd, 8 cyl, 5.2 L: 11-13; Man 4-spd, 8 cyl, 5.2 L: 11; Man 4-spd, 8 cyl, 5.9 L: 11.
+- Curb weight: 4,114-4,592 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 9-11; Man 4-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-14; Man 4-spd, 8 cyl, 5.2 L: 12.
+- Curb weight: 4,105-4,590 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 10-11; Man 4-spd, 8 cyl, 5.9 L: 10; Auto 3-spd, 8 cyl, 5.2 L: 11-12; Man 4-spd, 8 cyl, 5.2 L: 11; Auto 4-spd, 8 cyl, 5.2 L: 13.
+- Curb weight: 4,206-4,647 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.9 L: 10; Auto 4-spd, 8 cyl, 5.2 L: 11-13; Auto 4-spd, 8 cyl, 5.9 L: 11; Man 4-spd, 8 cyl, 5.2 L: 12.
+- Curb weight: 4,264-4,612 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.9 L: 10; Auto 4-spd, 8 cyl, 5.2 L: 11-13; Auto 4-spd, 8 cyl, 5.9 L: 11; Man 4-spd, 8 cyl, 5.2 L: 11.
+- Curb weight: 4,275-4,643 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.9 L: 10; Auto 4-spd, 8 cyl, 5.2 L: 11-13; Auto 4-spd, 8 cyl, 5.9 L: 11; Man 5-spd, 8 cyl, 5.2 L: 12.
+- Curb weight: 4,266-4,669 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Dodge Ramcharger
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 12-13; Auto 4-spd, 8 cyl, 5.9 L: 12-13.
+- Curb weight: 4,189-4,575 lb (Transport Canada, across cab, bed and drive versions).

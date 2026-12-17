@@ -1,0 +1,27 @@
+# Chevrolet Chevette fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Chevrolet Chevette
+- Curb weight: 2,121 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Chevrolet Chevette
+- Curb weight: 2,086-2,158 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Chevrolet Chevette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24-26; Man 4-spd, 4 cyl, 1.6 L: 25-27; Man 5-spd, 4 cyl, 1.6 L: 27; Auto 3-spd, 4 cyl, 1.8 L, Diesel: 30; Man 5-spd, 4 cyl, 1.8 L, Diesel: 36.
+- Curb weight: 2,086-2,158 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Chevrolet Chevette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25-26; Man 4-spd, 4 cyl, 1.6 L: 26-27; Man 5-spd, 4 cyl, 1.6 L: 26-27; Man 5-spd, 4 cyl, 1.8 L, Diesel: 36.
+- Curb weight: 2,086-2,143 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Chevrolet Chevette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.8 L, Diesel: 36.
+- Curb weight: 2,081 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Chevrolet Chevette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,081-2,141 lb (Transport Canada, across cab, bed and drive versions).

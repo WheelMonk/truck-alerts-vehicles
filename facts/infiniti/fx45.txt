@@ -1,0 +1,33 @@
+# Infiniti FX45 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Infiniti FX45
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 15.
+- Curb weight: 4,308 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5; Exterior lighting 3; Structure 3.
+
+### 2004 Infiniti FX45
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 15.
+- Curb weight: 4,330 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5; Electrical system 5; Latches/locks/linkages 5.
+
+### 2005 Infiniti FX45
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 15.
+- Curb weight: 4,330 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2006 Infiniti FX45
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 15.
+- Curb weight: 4,330 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2007 Infiniti FX45
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 15.
+- Curb weight: 4,330 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Infiniti FX45
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 14.
+- Curb weight: 4,489 lb (Transport Canada, across cab, bed and drive versions).

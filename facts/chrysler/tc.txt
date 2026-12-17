@@ -1,0 +1,14 @@
+# Chrysler TC fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Chrysler TC
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 17; Auto 3-spd, 4 cyl, 2.2 L: 18; Man 5-spd, 4 cyl, 2.2 L: 19.
+
+### 1990 Chrysler TC
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 4 cyl, 2.2 L: 18.
+
+### 1991 Chrysler TC
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.

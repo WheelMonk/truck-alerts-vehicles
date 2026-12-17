@@ -1,0 +1,42 @@
+# Toyota Previa fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Toyota Previa
+- Curb weight: 3,466-3,677 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Toyota Previa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17-18; Man 5-spd, 4 cyl, 2.4 L: 17-18.
+- Curb weight: 3,466-3,677 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 8; Radio/tape deck/cd etc. (equipment) 7; Door (structure) 5.
+
+### 1992 Toyota Previa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 17-18.
+- Curb weight: 3,587-3,677 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Toyota Previa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18.
+- Curb weight: 3,541-4,004 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 6; Air bags 4; Foundation components (service brakes, hydraulic) 3.
+
+### 1994 Toyota Previa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17-18.
+- Curb weight: 3,558-3,838 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rear/other (seat belts) 3.
+
+### 1995 Toyota Previa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17-18.
+- Curb weight: 3,620-4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 5; Gasoline (engine and engine cooling) 4; Air bags 3.
+
+### 1996 Toyota Previa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.
+- Curb weight: 3,759-4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Vehicle speed control 3.
+
+### 1997 Toyota Previa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.
+- Curb weight: 3,759-4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 4.

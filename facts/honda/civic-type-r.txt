@@ -1,0 +1,25 @@
+# Honda Civic Type R fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2019 Honda Civic Type R
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2020 Honda Civic Type R
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Honda Civic Type R
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Electrical system 3.
+
+### 2023 Honda Civic Type R
+- Most-reported owner complaints (NHTSA): Steering 4.
+
+### 2025 Honda Civic Type R
+- Curb weight: 3,190 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Honda Civic Type R
+- Curb weight: 3,190 lb (Transport Canada, across cab, bed and drive versions).

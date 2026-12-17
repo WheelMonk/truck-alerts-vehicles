@@ -1,0 +1,25 @@
+# Dodge Magnum fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Dodge Magnum
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,858-4,145 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 120; Fuel/propulsion system 91; Engine 84.
+
+### 2006 Dodge Magnum
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18-20; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,858-4,259 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 85; Fuel/propulsion system 62; Fuel system, gasoline 51.
+
+### 2007 Dodge Magnum
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18-20; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,858-4,259 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 32; Air bags 28; Engine 12.
+
+### 2008 Dodge Magnum
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18-20; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,858-4,259 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 65; Air bags 14; Engine 13.

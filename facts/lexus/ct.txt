@@ -1,0 +1,38 @@
+# Lexus CT fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2011 Lexus CT
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 42.
+- Curb weight: 4,057 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 8; Engine 7; Air bags 4.
+
+### 2012 Lexus CT
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 42.
+- Curb weight: 4,057 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 15; Service brakes 11; Air bags 7.
+
+### 2013 Lexus CT
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 42.
+- Curb weight: 3,219 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 18; Engine 13; Air bags 3.
+
+### 2014 Lexus CT
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 42.
+- Curb weight: 3,219 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 11; Engine 3.
+
+### 2015 Lexus CT
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 42.
+- Curb weight: 3,219 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 9; Electrical system 4.
+
+### 2016 Lexus CT
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 42.
+- Curb weight: 3,219 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Lexus CT
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 42.
+- Curb weight: 3,219 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,241 @@
+# Toyota 4Runner fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## 2018 Toyota 4Runner: specifications
+
+Q: What engine oil does it take and how much? (4.0 L V6)
+A: SAE 0W-20. 6.6 qt with filter. Oil drain plug 30 ft-lb. [Source: AMSOIL vehicle lookup, 2018 4Runner 4.0L 1GR-FE]
+
+Q: What automatic transmission fluid does it take? (4.0 L V6)
+A: Toyota ATF WS. The 5-speed automatic (A750E/A750F) holds about 11.3 qt total. [Source: AMSOIL vehicle lookup, 2018 4Runner 4.0L]
+
+Q: What gear oil do the differentials take? (4.0 L V6)
+A: GL-5 75W-85. Front: 3 pt (full-time 4WD) or 3.4 pt (part-time 4WD). Rear: 5.7 pt. [Source: AMSOIL vehicle lookup, 2018 4Runner 4.0L]
+
+Q: How much coolant does it hold? (4.0 L V6)
+A: About 11.1 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2018 4Runner 4.0L]
+
+## By model year
+
+### 1984 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 17.
+
+### 1985 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 19; Man 5-spd, 4 cyl, 2.4 L: 21.
+- Curb weight: 3,411 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 16-18; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 3,411 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 16-18; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 3,411 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 4 cyl, 2.4 L: 16; Man 5-spd, 6 cyl, 3.0 L: 16; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 3,748 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 16; Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18.
+- Curb weight: 3,611-3,743 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15-16; Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 4 cyl, 2.4 L: 16-18; Man 5-spd, 4 cyl, 2.4 L: 18.
+- Curb weight: 3,728-4,054 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 26; Automatic transmission (power train) 5; Gasoline (engine and engine cooling) 5.
+
+### 1991 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 14-17; Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 4 cyl, 2.4 L: 17-18; Man 5-spd, 4 cyl, 2.4 L: 18.
+- Curb weight: 3,607-4,070 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 16.
+
+### 1992 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 13-17; Man 5-spd, 6 cyl, 3.0 L: 14; Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18.
+- Curb weight: 3,759-4,070 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 12; Vehicle speed control 5; Foundation components (service brakes, hydraulic) 4.
+
+### 1993 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 13-17; Man 5-spd, 6 cyl, 3.0 L: 14; Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18.
+- Curb weight: 3,759-4,070 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 15; Connecting (steering) 4; Foundation components (service brakes, hydraulic) 3.
+
+### 1994 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 13-17; Man 5-spd, 6 cyl, 3.0 L: 14; Man 5-spd, 4 cyl, 2.4 L: 18.
+- Curb weight: 3,794-4,105 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 12; Engine and engine cooling 5; Foundation components (service brakes, hydraulic) 4.
+
+### 1995 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 13-17; Man 5-spd, 6 cyl, 3.0 L: 14; Man 5-spd, 4 cyl, 2.4 L: 18.
+- Curb weight: 3,814-4,125 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 68; Engine and engine cooling 24; Gasoline (engine and engine cooling) 12.
+
+### 1996 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 16-17; Man 5-spd, 6 cyl, 3.4 L: 16; Man 5-spd, 4 cyl, 2.7 L: 17-20; Auto 4-spd, 4 cyl, 2.7 L: 18-20.
+- Curb weight: 3,695-3,924 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 24; Suspension 21; Engine (engine and engine cooling) 15.
+
+### 1997 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 16-17; Man 5-spd, 6 cyl, 3.4 L: 16; Man 5-spd, 4 cyl, 2.7 L: 17-18; Auto 4-spd, 4 cyl, 2.7 L: 18-19.
+- Curb weight: 3,691-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 68; Body (structure) 41; Underbody shields (structure) 16.
+
+### 1998 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 16-17; Man 5-spd, 6 cyl, 3.4 L: 16; Man 5-spd, 4 cyl, 2.7 L: 17-19; Auto 4-spd, 4 cyl, 2.7 L: 18-19.
+- Curb weight: 3,726-3,975 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 46; Suspension 40; Underbody shields (structure) 19.
+
+### 1999 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 16-17; Man 5-spd, 6 cyl, 3.4 L: 16; Auto 4-spd, 4 cyl, 2.7 L: 17-19; Man 5-spd, 4 cyl, 2.7 L: 17-18.
+- Curb weight: 3,726-3,975 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 73; Suspension 56; Underbody shields (structure) 22.
+
+### 2000 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 16-17; Man 5-spd, 6 cyl, 3.4 L: 16; Man 5-spd, 4 cyl, 2.7 L: 17-18; Auto 4-spd, 4 cyl, 2.7 L: 18-19.
+- Curb weight: 3,885-3,975 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 177; Suspension 94; Underbody shields (structure) 41.
+
+### 2001 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 16-17.
+- Curb weight: 4,070-4,116 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 53; Suspension 21; Power train 17.
+
+### 2002 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 16.
+- Curb weight: 4,070-4,116 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 74; Suspension 38; Power train 25.
+
+### 2003 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15-16; Auto 4-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,277-4,420 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 246; Suspension 107; Service brakes 45.
+
+### 2004 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15-16; Auto 4-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,277-4,420 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 260; Suspension 106; Service brakes 57.
+
+### 2005 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,277-4,420 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 164; Suspension 73; Steering 27.
+
+### 2006 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,299-4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 127; Suspension 63; Air bags 21.
+
+### 2007 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 16-17; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,299-4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 24; Service brakes 19; Vehicle speed control 18.
+
+### 2008 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15-17; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,299-4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 16; Body (structure) 14; Vehicle speed control 13.
+
+### 2009 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15-17; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,299-4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7; Electrical system 4; Power train 3.
+
+### 2010 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 19; Auto 4-spd, 4 cyl, 2.7 L: 20.
+- Curb weight: 4,676-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Air bags 92; Body (structure) 10; Vehicle speed control 8.
+
+### 2011 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 19; Auto 4-spd, 4 cyl, 2.7 L: 19.
+- Curb weight: 4,676-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Air bags 112; Body (structure) 8; Electrical system 6.
+
+### 2012 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 19.
+- Curb weight: 4,676-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Air bags 70; Electrical system 6; Service brakes 6.
+
+### 2013 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 18-19.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Air bags 9; Service brakes 5; Electrical system 4.
+
+### 2014 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 18-19.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 24; Air bags 8; Body (structure) 7.
+
+### 2015 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 18-19.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Air bags 17; Electrical system 13; Suspension 10.
+
+### 2016 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 18-19.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 17; Air bags 10; Body (structure) 9.
+
+### 2017 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 18.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Service brakes 9; Electrical system 5; Air bags 3.
+
+### 2018 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 18.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Steering 12; Air bags 8; Service brakes 7.
+
+### 2019 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 18.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Steering 10; Fuel/propulsion system 9; Electrical system 8.
+
+### 2020 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 17.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Air bags 5; Service brakes 5; Steering 4.
+
+### 2021 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 17.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Steering 13; Suspension 10; Service brakes 6.
+
+### 2022 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 17.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Air bags 6; Suspension 6; Service brakes 5.
+
+### 2023 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 17.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Tires 4; Exterior lighting 3; Steering 3.
+
+### 2024 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 17.
+- Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 23 gal, GVWR 6,100 lb.
+
+### 2025 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 21-23.
+- Curb weight: 4,870-5,410 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 24; Electrical system 8; Air bags 4.
+
+### 2026 Toyota 4Runner
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 21-23.
+- Curb weight: 4,870-5,410 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 4; Wheels 3.

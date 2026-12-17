@@ -1,0 +1,32 @@
+# Nissan Cube fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2009 Nissan Cube
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 26; Auto (variable gear ratios), 4 cyl, 1.8 L: 29.
+- Most-reported owner complaints (NHTSA): Electrical system 22; Steering 21; Power train 19.
+
+### 2010 Nissan Cube
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 27; Auto (variable gear ratios), 4 cyl, 1.8 L: 29.
+- Curb weight: 2,795 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 17; Steering 17; Air bags 8.
+
+### 2011 Nissan Cube
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 27; Auto (variable gear ratios), 4 cyl, 1.8 L: 28.
+- Curb weight: 2,795 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 15; Air bags 5; Electrical system 5.
+
+### 2012 Nissan Cube
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 27; Auto (variable gear ratios), 4 cyl, 1.8 L: 28.
+- Curb weight: 2,804 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6; Electrical system 3; Fuel/propulsion system 3.
+
+### 2013 Nissan Cube
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 27; Auto (variable gear ratios), 4 cyl, 1.8 L: 28.
+- Curb weight: 2,835 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Nissan Cube
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 27; Auto (variable gear ratios), 4 cyl, 1.8 L: 28.
+- Curb weight: 2,835 lb (Transport Canada, across cab, bed and drive versions).

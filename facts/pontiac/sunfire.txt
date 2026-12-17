@@ -1,0 +1,60 @@
+# Pontiac Sunfire fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1995 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,679-2,835 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 30; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Switch (electrical system) 9.
+
+### 1996 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 3-spd, 4 cyl, 2.2 L: 24; Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 26.
+- Curb weight: 2,679-2,873 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 19; Frontal (air bags) 19; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15.
+
+### 1997 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24-26; Auto 4-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,679-2,873 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 19; Frontal (air bags) 18; Engine (engine and engine cooling) 17.
+
+### 1998 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,637-2,873 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 18; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Electrical system 6.
+
+### 1999 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 22; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,637-2,870 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Frontal (air bags) 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5.
+
+### 2000 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 22; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,630-2,998 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Electrical system 10; Gasoline (engine and engine cooling) 9.
+
+### 2001 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24.
+- Curb weight: 2,606-2,771 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Air bags 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5.
+
+### 2002 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24-25.
+- Curb weight: 2,606-2,771 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 18; Steering 8; Engine (engine and engine cooling) 6.
+
+### 2003 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,606-2,771 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 16; Exterior lighting 8; Turn signal (exterior lighting) 7.
+
+### 2004 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 27.
+- Curb weight: 2,646-2,771 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Instrument cluster/panel (electrical system) 6; Engine 3.
+
+### 2005 Pontiac Sunfire
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 26.
+- Curb weight: 2,630-2,646 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 47; Instrument cluster/panel (electrical system) 15; Steering 4.

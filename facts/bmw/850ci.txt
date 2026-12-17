@@ -1,0 +1,22 @@
+# BMW 850Ci fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1993 BMW 850Ci
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13; Man 6-spd, 12 cyl, 5.0 L: 13.
+- Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 BMW 850Ci
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13.
+
+### 1995 BMW 850Ci
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 15.
+
+### 1996 BMW 850Ci
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 15.
+
+### 1997 BMW 850Ci
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 15.
+- Curb weight: 4,288 lb (Transport Canada, across cab, bed and drive versions).

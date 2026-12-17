@@ -1,0 +1,89 @@
+# Subaru WRX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2002 Subaru WRX
+- Most-reported owner complaints (NHTSA): Hoses, lines/piping, and fittings (fuel system, gasoline) 155; Fuel system, gasoline 85; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 54.
+
+### 2003 Subaru WRX
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 19; Fuel system, gasoline 11; Fuel/propulsion system 4.
+
+### 2004 Subaru WRX
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 26; Fuel/propulsion system 8; Air bags 3.
+
+### 2005 Subaru WRX
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 6; Fuel/propulsion system 5.
+
+### 2006 Subaru WRX
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2008 Subaru WRX
+- Most-reported owner complaints (NHTSA): Power train 44; Body (structure) 25; Service brakes 24.
+
+### 2009 Subaru WRX
+- Most-reported owner complaints (NHTSA): Power train 33; Body (structure) 13; Service brakes 11.
+
+### 2013 Subaru WRX
+- Most-reported owner complaints (NHTSA): Power train 6.
+
+### 2014 Subaru WRX
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2015 Subaru WRX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 19; Auto (AV-S8), 4 cyl, 2.0 L: 21; Man 6-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 3,269-3,366 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 18; Power train 18; Electrical system 6.
+
+### 2016 Subaru WRX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 19; Auto (AV-S8), 4 cyl, 2.0 L: 21; Man 6-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 3,269-3,366 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Engine 8; Power train 5.
+
+### 2017 Subaru WRX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 19; Auto (AV-S8), 4 cyl, 2.0 L: 21; Man 6-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 3,369-3,402 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 12; Power train 11.
+
+### 2018 Subaru WRX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 18-19; Auto (AV-S8), 4 cyl, 2.0 L: 21; Man 6-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 3,369-3,402 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 12; Electrical system 10; Steering 7.
+
+### 2019 Subaru WRX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 19; Auto (AV-S8), 4 cyl, 2.0 L: 21; Man 6-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 3,369-3,402 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 11.
+
+### 2020 Subaru WRX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 19; Auto (AV-S8), 4 cyl, 2.0 L: 21; Man 6-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 3,369-3,402 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 3; Power train 3.
+
+### 2021 Subaru WRX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 18; Auto (AV-S8), 4 cyl, 2.0 L: 21; Man 6-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 3,369-3,402 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6; Engine 5.
+
+### 2022 Subaru WRX
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21; Man 6-spd, 4 cyl, 2.4 L: 22.
+- Curb weight: 3,340-3,530 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 15; Power train 4; Electrical system 3.
+
+### 2023 Subaru WRX
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21; Man 6-spd, 4 cyl, 2.4 L: 22.
+- Curb weight: 3,340-3,530 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Subaru WRX
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21; Man 6-spd, 4 cyl, 2.4 L: 22.
+- Curb weight: 3,340-3,530 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2025 Subaru WRX
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21; Man 6-spd, 4 cyl, 2.4 L: 22.
+- Curb weight: 3,340-3,530 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Subaru WRX
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21; Man 6-spd, 4 cyl, 2.4 L: 22.
+- Curb weight: 3,340-3,530 lb (Transport Canada, across cab, bed and drive versions).

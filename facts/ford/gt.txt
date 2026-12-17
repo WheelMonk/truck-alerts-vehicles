@@ -1,0 +1,63 @@
+# Ford GT fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Ford GT
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 14.
+
+### 2006 Ford GT
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 14.
+- Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2007 Ford GT
+- Curb weight: 3,486-4,041 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Ford GT
+- Curb weight: 3,486-4,041 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Manual transmission (power train) 4; Power train 3.
+
+### 2009 Ford GT
+- Curb weight: 3,486-4,041 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Ford GT
+- Curb weight: 3,920-4,041 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Ford GT
+- Curb weight: 3,920-4,041 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Ford GT
+- Curb weight: 3,920-4,041 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Ford GT
+- Curb weight: 3,920-4,041 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Ford GT
+- Curb weight: 3,920-4,041 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Ford GT
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.2 L: 16.
+
+### 2017 Ford GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 6 cyl, 3.5 L: 14; Man 6-spd, 8 cyl, 5.2 L: 16.
+- Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Ford GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 6 cyl, 3.5 L: 14; Man 6-spd, 8 cyl, 5.2 L: 16.
+- Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Ford GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 6 cyl, 3.5 L: 14; Man 6-spd, 8 cyl, 5.2 L: 16.
+- Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Ford GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 6 cyl, 3.5 L: 14; Auto (AM7), 8 cyl, 5.2 L: 14; Man 6-spd, 8 cyl, 5.2 L: 16.
+- Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Ford GT
+- Fuel economy, EPA combined mpg: Auto (AM7), 6 cyl, 3.5 L: 14; Auto (AM7), 8 cyl, 5.2 L: 14.
+
+### 2022 Ford GT
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 5.2 L: 14; Auto (AM7), 6 cyl, 3.5 L: 14.

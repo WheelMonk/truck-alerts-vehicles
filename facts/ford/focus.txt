@@ -1,0 +1,100 @@
+# Ford Focus fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 Ford Focus
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24-26; Man 5-spd, 4 cyl, 2.0 L: 25-27.
+- Curb weight: 2,557-2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 536; Switch (electrical system) 476; Fuel pump (fuel system, gasoline) 181.
+
+### 2001 Ford Focus
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24-25; Man 5-spd, 4 cyl, 2.0 L: 25-28.
+- Curb weight: 2,557-2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 193; Fuel pump (fuel system, gasoline) 140; Switch (electrical system) 129.
+
+### 2002 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25-28.
+- Curb weight: 2,551-2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 124; Electrical system 76; Tires 52.
+
+### 2003 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.3 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 24-26; Man 5-spd, 4 cyl, 2.0 L: 24-27; Man 5-spd, 4 cyl, 2.3 L: 25.
+- Curb weight: 2,551-2,749 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 263; Electrical system 136; Switch (electrical system) 98.
+
+### 2004 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 24-25; Auto 4-spd, 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25-27; Man 5-spd, 4 cyl, 2.3 L: 25.
+- Curb weight: 2,551-2,749 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 74; Electrical system 62; Switch (electrical system) 34.
+
+### 2005 Ford Focus
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,551-2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 79; Vehicle speed control 40; Air bags 39.
+
+### 2006 Ford Focus
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,606-2,782 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 35; Electrical system 32; Vehicle speed control 22.
+
+### 2007 Ford Focus
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,606-2,782 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 90; Electrical system 67; Power train 26.
+
+### 2008 Ford Focus
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,586-2,621 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 52; Body (structure) 27; Air bags 23.
+
+### 2009 Ford Focus
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,586-2,621 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 41; Power train 38; Vehicle speed control 33.
+
+### 2010 Ford Focus
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,624-2,701 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 50; Electrical system 42; Engine 42.
+
+### 2011 Ford Focus
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 29.
+- Curb weight: 2,624-2,701 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 25; Power train 19; Latches/locks/linkages 12.
+
+### 2012 Ford Focus
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 29; Man 5-spd, 4 cyl, 2.0 L, Gasoline or E85: 29; Auto (AM-S6), 4 cyl, 2.0 L: 30; Auto (AM-S6), 4 cyl, 2.0 L, Gasoline or E85: 31; Auto (AM6), 4 cyl, 2.0 L: 31-32; Auto (AM6), 4 cyl, 2.0 L, Gasoline or E85: 31-32; Auto (variable gear ratios), Electricity: 105.
+- Curb weight: 2,926-2,954 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 1404; Steering 930; Engine 475.
+
+### 2013 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 29; Man 5-spd, 4 cyl, 2.0 L, Gasoline or E85: 29; Auto (AM6), 4 cyl, 2.0 L: 30; Auto (AM6), 4 cyl, 2.0 L, Gasoline or E85: 30-32; Auto (S6), 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L, Gasoline or E85: 30; Auto (A1), Electricity: 105.
+- Curb weight: 2,926-3,673 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 1091; Engine 360; Electrical system 294.
+
+### 2014 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 29; Man 5-spd, 4 cyl, 2.0 L, Gasoline or E85: 29; Auto (AM6), 4 cyl, 2.0 L: 30; Auto (AM6), 4 cyl, 2.0 L, Gasoline or E85: 30-32; Auto (S6), 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L, Gasoline or E85: 30; Auto (A1), Electricity: 105.
+- Curb weight: 2,926-3,673 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 1516; Engine 458; Fuel/propulsion system 310.
+
+### 2015 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 29; Man 5-spd, 4 cyl, 2.0 L, Gasoline or E85: 29; Auto (S6), 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L, Gasoline or E85: 30; Auto (AM6), 4 cyl, 2.0 L: 31; Auto (AM6), 4 cyl, 2.0 L, Gasoline or E85: 31; Man 6-spd, 3 cyl, 1.0 L: 32-34; Auto (A1), Electricity: 105.
+- Curb weight: 2,926-3,673 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 524; Engine 177; Fuel/propulsion system 141.
+
+### 2016 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 22; Man 6-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 29; Man 5-spd, 4 cyl, 2.0 L, Gasoline or E85: 29; Auto (AM-S6), 4 cyl, 2.0 L: 30; Auto (AM-S6), 4 cyl, 2.0 L, Gasoline or E85: 30; Auto (AM6), 4 cyl, 2.0 L: 31; Auto (AM6), 4 cyl, 2.0 L, Gasoline or E85: 31; Auto (S6), 3 cyl, 1.0 L: 32; Man 6-spd, 3 cyl, 1.0 L: 34; Auto (A1), Electricity: 105.
+- Curb weight: 2,926-3,673 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 628; Engine 236; Fuel/propulsion system 168.
+
+### 2017 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 22; Man 6-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L, Gasoline or E85: 28; Auto (AM-S6), 4 cyl, 2.0 L: 29; Auto (AM-S6), 4 cyl, 2.0 L, Gasoline or E85: 29; Auto (AM6), 4 cyl, 2.0 L: 31; Auto (AM6), 4 cyl, 2.0 L, Gasoline or E85: 31; Auto (S6), 3 cyl, 1.0 L: 31; Man 6-spd, 3 cyl, 1.0 L: 34; Auto (A1), Electricity: 107.
+- Curb weight: 2,926-3,673 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 433; Engine 233; Fuel/propulsion system 116.
+
+### 2018 Ford Focus
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 22; Man 6-spd, 4 cyl, 2.0 L: 25; Auto (AM-S6), 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 28; Auto (AM6), 4 cyl, 2.0 L: 31; Auto (S6), 3 cyl, 1.0 L: 31; Man 6-spd, 3 cyl, 1.0 L: 34; Auto (A1), Electricity: 107.
+- Curb weight: 2,926-3,673 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 296; Engine 235; Fuel/propulsion system 133.

@@ -1,0 +1,46 @@
+# Toyota Prius C fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2012 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 50.
+- Curb weight: 2,502 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 27; Electrical system 14; Air bags 8.
+
+### 2013 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 50.
+- Curb weight: 2,502 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 22; Service brakes 18; Engine 7.
+
+### 2014 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 50.
+- Curb weight: 2,502 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 9; Engine 7; Electrical system 6.
+
+### 2015 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 50.
+- Curb weight: 2,496 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 4; Engine 3.
+
+### 2016 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 50.
+- Curb weight: 2,496 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2017 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,496 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,496 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,496 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Toyota Prius C
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,496 lb (Transport Canada, across cab, bed and drive versions).

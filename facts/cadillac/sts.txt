@@ -1,0 +1,42 @@
+# Cadillac STS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1999 Cadillac STS
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine (engine and engine cooling) 3; Engine and engine cooling 3.
+
+### 2005 Cadillac STS
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.6 L: 17-18; Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 3,858 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Power train 13; Engine 12.
+
+### 2006 Cadillac STS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14; Auto (S5), 8 cyl, 4.6 L: 17-18; Auto (S5), 6 cyl, 3.6 L: 18-19.
+- Curb weight: 3,858-4,295 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 50; Electrical system 20; Engine 20.
+
+### 2007 Cadillac STS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S6), 8 cyl, 4.6 L: 16-18; Auto (S5), 6 cyl, 3.6 L: 18-19.
+- Curb weight: 3,858-4,295 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 14; Electrical system 10; Electronic stability control (esc) 5.
+
+### 2008 Cadillac STS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S6), 8 cyl, 4.6 L: 16-18; Auto (S6), 6 cyl, 3.6 L: 20.
+- Curb weight: 3,858-4,295 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9; Engine 9; Electrical system 7.
+
+### 2009 Cadillac STS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S6), 8 cyl, 4.6 L: 17-18; Auto (S6), 6 cyl, 3.6 L: 20.
+- Curb weight: 3,858-4,295 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5; Electronic stability control (esc) 4; Steering 3.
+
+### 2010 Cadillac STS
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 17-18; Auto (S6), 6 cyl, 3.6 L: 21.
+- Curb weight: 3,858-4,231 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Cadillac STS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 21.
+- Curb weight: 3,973-4,125 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.

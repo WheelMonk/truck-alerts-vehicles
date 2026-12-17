@@ -1,0 +1,200 @@
+# GMC Sierra fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 12-13; Man 4-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-15; Man 5-spd, 8 cyl, 5.0 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 3-spd, 6 cyl, 4.3 L: 15; Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-17; Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19.
+
+### 1990 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 12-14; Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.7 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 3-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 5-spd, 8 cyl, 5.0 L: 14-15; Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 6 cyl, 4.3 L: 16; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-18.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7.
+
+### 1991 GMC Sierra
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12-13; Man 5-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 5-spd, 8 cyl, 5.0 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 8 cyl, 6.2 L, Diesel: 17-20.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 1992 GMC Sierra
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 5-spd, 6 cyl, 4.3 L: 15-18; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-18; Man 5-spd, 8 cyl, 6.2 L, Diesel: 18-20.
+- Most-reported owner complaints (NHTSA): Motor (visibility) 5; Windshield wiper/washer (visibility) 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 1993 GMC Sierra
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-18; Man 5-spd, 8 cyl, 6.2 L, Diesel: 17.
+- Most-reported owner complaints (NHTSA): Motor (visibility) 15; Seats 10; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7.
+
+### 1994 GMC Sierra
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-18; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15-17; Man 5-spd, 8 cyl, 6.5 L, Diesel: 16-19.
+- Curb weight: 3,704-6,058 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Motor (visibility) 62; Windshield wiper/washer (visibility) 51; Seats 14.
+
+### 1995 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-14; Man 5-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.0 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-14; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 14-17; Man 5-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 5-spd, 8 cyl, 6.5 L, Diesel: 15-19.
+- Curb weight: 3,843-5,999 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Motor (visibility) 86; Windshield wiper/washer (visibility) 49; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 32.
+
+### 1996 GMC Sierra
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.7 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 5.7 L: 14-15; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15-16; Man 5-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 16-18.
+- Curb weight: 3,922-6,277 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Motor (visibility) 52; Windshield wiper/washer (visibility) 28; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 25.
+
+### 1997 GMC Sierra
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-16; Auto 4-spd, 8 cyl, 5.7 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-16; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15; Man 5-spd, 6 cyl, 4.3 L: 16-18.
+- Curb weight: 3,957-6,261 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 50; Steering 43; Hydraulic power assist system (steering) 25.
+
+### 1998 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 5-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15; Auto 4-spd, 6 cyl, 4.3 L: 16; Man 5-spd, 6 cyl, 4.3 L: 16-18.
+- Curb weight: 3,946-6,312 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 60; Motor (visibility) 27; Steering 13.
+
+### 1999 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14-16; Auto 4-spd, 8 cyl, 5.7 L: 14; Man 5-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 8 cyl, 4.8 L: 15-16; Man 5-spd, 8 cyl, 4.8 L: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Curb weight: 4,385-6,312 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 219; Service brakes, hydraulic 72; Service brakes 64.
+
+### 2000 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 12; Auto 4-spd, 8 cyl, 5.3 L: 14-16; Auto 4-spd, 8 cyl, 4.8 L: 15-16; Man 5-spd, 6 cyl, 4.3 L: 15-18; Man 5-spd, 8 cyl, 4.8 L: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Curb weight: 3,940-6,415 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 125; Service brakes, hydraulic 103; Service brakes 76.
+
+### 2001 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 11; Auto 4-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 8 cyl, 5.3 L: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-16; Man 5-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 106; Service brakes 93; Service brakes, hydraulic 77.
+
+### 2002 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 12; Auto 4-spd, 8 cyl, 4.8 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-16; Man 5-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-16.
+- Curb weight: 3,940-6,678 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 139; Service brakes, hydraulic 92; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 66.
+
+### 2003 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 4.8 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-16; Man 5-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-16.
+- Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 132; Service brakes, hydraulic 82; Instrument cluster/panel (electrical system) 63.
+
+### 2004 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13-14; Auto 4-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-16; Man 5-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 8 cyl, 4.8 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 15-17.
+- Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 131; Instrument cluster/panel (electrical system) 92; Electrical system 73.
+
+### 2005 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L, CNG: 9; Auto 4-spd, 8 cyl, 6.0 L: 11-15; Auto 4-spd, 6 cyl, 4.3 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Man 5-spd, 6 cyl, 4.3 L: 15-16; Man 5-spd, 8 cyl, 4.8 L: 15-16; Auto 4-spd, 8 cyl, 4.8 L: 16-17.
+- Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 92; Electrical system 88; Instrument cluster/panel (electrical system) 43.
+
+### 2006 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Man 5-spd, 6 cyl, 4.3 L: 15-16; Man 5-spd, 8 cyl, 4.8 L: 15-16.
+- Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 84; Electrical system 30; Service brakes, hydraulic 26.
+
+### 2007 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14-15; Auto 6-spd, 8 cyl, 6.2 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Man 5-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 212; Service brakes 35; Electrical system 30.
+
+### 2008 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14-15; Auto 6-spd, 8 cyl, 6.2 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16-17; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16-17.
+- Curb weight: 4,453-6,537 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 329; Electrical system 44; Latches/locks/linkages 34.
+
+### 2009 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L: 15-16; Auto 6-spd, 8 cyl, 6.0 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 6-spd, 8 cyl, 5.3 L: 16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16-17; Auto (variable gear ratios), 8 cyl, 6.0 L: 20-21.
+- Curb weight: 4,559-6,671 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 134; Electrical system 33; Body (structure) 17.
+
+### 2010 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L, Gasoline or E85: 15-16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto (variable gear ratios), 8 cyl, 6.0 L: 21-22.
+- Curb weight: 4,559-6,671 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 84; Body (structure) 23; Electrical system 14.
+
+### 2011 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14; Auto 4-spd, 8 cyl, 4.8 L, Gasoline or E85: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
+- Curb weight: 4,559-7,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 160; Body (structure) 59; Power train 30.
+
+### 2012 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14; Auto 4-spd, 8 cyl, 4.8 L, Gasoline or E85: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
+- Curb weight: 4,460-7,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 53; Body (structure) 22; Electrical system 17.
+
+### 2013 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14; Auto 4-spd, 8 cyl, 4.8 L, Gasoline or E85: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
+- Curb weight: 4,460-7,240 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 55; Body (structure) 21; Electrical system 14.
+
+### 2014 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 19-20.
+- Curb weight: 4,387-7,240 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 203; Steering 169; Service brakes 142.
+
+### 2015 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 17-19; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-19; Auto 8-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 18-20.
+- Curb weight: 4,522-8,014 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 229; Exterior lighting 150; Power train 118.
+
+### 2016 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 8 cyl, 5.3 L: 17-20; Auto 8-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 19-20.
+- Curb weight: 4,522-8,014 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 124; Power train 95; Steering 64.
+
+### 2017 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 8 cyl, 5.3 L: 17-20; Auto 8-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 19-20.
+- Curb weight: 4,522-8,014 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 145; Service brakes 133; Engine 68.
+
+### 2018 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 8 cyl, 5.3 L: 17-20; Auto 8-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 19-20.
+- Curb weight: 4,522-8,014 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 129; Engine 82; Service brakes 50.
+
+### 2019 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 4.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 17; Auto 8-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 4 cyl, 2.7 L: 19-21.
+- Curb weight: 4,619-8,014 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 28 gal, GVWR 7,200 lb.
+- Most-reported owner complaints (NHTSA): Engine 334; Power train 141; Service brakes 124.
+
+### 2020 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 4.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 10-spd, 8 cyl, 6.2 L: 17; Auto 10-spd, 8 cyl, 5.3 L: 18-19; Auto 8-spd, 8 cyl, 5.3 L: 18-20; Auto 8-spd, 4 cyl, 2.7 L: 20-21; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 24-26.
+- Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 28 gal, GVWR 7,200 lb.
+- Most-reported owner complaints (NHTSA): Engine 274; Power train 145; Electrical system 101.
+
+### 2021 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 14-17; Auto 6-spd, 6 cyl, 4.3 L: 15-17; Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 8-spd, 8 cyl, 5.3 L: 16-19; Auto 10-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 4 cyl, 2.7 L: 19-21; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 24-26.
+- Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 28 gal, GVWR 7,200 lb.
+- Most-reported owner complaints (NHTSA): Engine 348; Power train 170; Electrical system 85.
+
+### 2022 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 14-17; Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Auto 8-spd, 8 cyl, 5.3 L: 15-18; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 21-26.
+- Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 28 gal, GVWR 7,200 lb.
+- Most-reported owner complaints (NHTSA): Engine 261; Power train 138; Body (structure) 110.
+
+### 2023 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 15-17; Auto 10-spd, 8 cyl, 5.3 L: 16-18; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-26.
+- Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 28 gal, GVWR 7,200 lb.
+- Most-reported owner complaints (NHTSA): Engine 229; Power train 136; Body (structure) 94.
+
+### 2024 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-16; Auto 8-spd, 4 cyl, 2.7 L: 16-20; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 19-25.
+- Curb weight: 4,409-8,640 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 28 gal, GVWR 7,200 lb.
+- Most-reported owner complaints (NHTSA): Engine 217; Power train 114; Electrical system 85.
+
+### 2025 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-16; Auto 8-spd, 4 cyl, 2.7 L: 16-19; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 19-26; Auto (A1), Electricity: 64.
+- Curb weight: 4,409-8,640 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 28 gal, GVWR 7,200 lb.
+- Most-reported owner complaints (NHTSA): Engine 74; Electrical system 39; Power train 33.
+
+### 2026 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-16; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 19-25; Auto (A1), Electricity: 64-68.
+- Curb weight: 4,409-8,640 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 28 gal, GVWR 7,200 lb.
+- Most-reported owner complaints (NHTSA): Engine 118; Power train 41; Electrical system 30.
+
+### 2027 GMC Sierra
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.7 L: 14-17; Auto 10-spd, 8 cyl, 6.6 L: 14-15; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 20-24; Auto (A1), Electricity: 66.

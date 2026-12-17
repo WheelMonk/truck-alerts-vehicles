@@ -1,0 +1,79 @@
+# Honda Insight fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 Honda Insight
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.0 L: 53.
+- Most-reported owner complaints (NHTSA): Electrical system 5; Exterior lighting 5.
+
+### 2001 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.0 L: 47; Man 5-spd, 3 cyl, 1.0 L: 53.
+- Curb weight: 1,878 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 4.
+
+### 2002 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.0 L: 47; Man 5-spd, 3 cyl, 1.0 L: 53.
+- Curb weight: 1,878 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 5.
+
+### 2003 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.0 L: 47; Man 5-spd, 3 cyl, 1.0 L: 53.
+- Curb weight: 1,878 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.0 L: 47; Man 5-spd, 3 cyl, 1.0 L: 52.
+- Curb weight: 1,878 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.0 L: 47; Man 5-spd, 3 cyl, 1.0 L: 52.
+- Curb weight: 1,878 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.0 L: 47; Man 5-spd, 3 cyl, 1.0 L: 52.
+- Curb weight: 1,878 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.3 L: 41; Auto (variable gear ratios), 4 cyl, 1.3 L: 41.
+- Curb weight: 2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 57; Service brakes 12; Body (structure) 11.
+
+### 2011 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.3 L: 40; Auto (variable gear ratios), 4 cyl, 1.3 L: 40.
+- Curb weight: 2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 28; Engine 5; Vehicle speed control 3.
+
+### 2012 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.3 L: 41; Auto (variable gear ratios), 4 cyl, 1.3 L: 41.
+- Curb weight: 2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 36; Air bags 11; Fuel/propulsion system 3.
+
+### 2013 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.3 L: 41; Auto (variable gear ratios), 4 cyl, 1.3 L: 41.
+- Curb weight: 2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 31; Air bags 8; Power train 7.
+
+### 2014 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.3 L: 41; Auto (variable gear ratios), 4 cyl, 1.3 L: 41.
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2019 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 48-52.
+- Curb weight: 3,047 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 15; Automatic emergency braking (forward collision avoidance) 13; Electrical system 13.
+
+### 2020 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 48-52.
+- Curb weight: 3,047 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 7; Electrical system 7; Power train 5.
+
+### 2021 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 48-52.
+- Curb weight: 3,047 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 5; Service brakes 4; Warnings (forward collision avoidance) 4.
+
+### 2022 Honda Insight
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 48-52.
+- Curb weight: 3,047 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 11; Electrical system 11; Service brakes 5.

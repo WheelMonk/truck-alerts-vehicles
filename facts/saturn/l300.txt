@@ -1,0 +1,27 @@
+# Saturn L300 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Saturn L300
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20.
+
+### 2002 Saturn L300
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,183 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Saturn L300
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,183 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Engine 5; Exterior lighting 5.
+
+### 2004 Saturn L300
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 3,034-3,272 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Headlights (exterior lighting) 7; Exterior lighting 4.
+
+### 2005 Saturn L300
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,034-3,197 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7.

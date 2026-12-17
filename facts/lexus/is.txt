@@ -1,0 +1,132 @@
+# Lexus IS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 3.
+
+### 2002 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,285-3,411 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 5; Structure 4; Clutch assembly (power train) 3.
+
+### 2003 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,285-3,411 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 7; Air bags 4; Engine 3.
+
+### 2004 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,285-3,411 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Structure 6; Air bags 3; Vehicle speed control 3.
+
+### 2005 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,285-3,411 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Structure 5.
+
+### 2006 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21; Man 6-spd, 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 22-24.
+- Curb weight: 3,455-3,651 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 89; Structure 86; Visibility/wiper 56.
+
+### 2007 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21; Man 6-spd, 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 22-24.
+- Curb weight: 3,455-3,651 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 84; Structure 73; Visibility/wiper 38.
+
+### 2008 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.5 L: 20; Man 6-spd, 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 22-24.
+- Curb weight: 3,455-3,781 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 76; Engine 40; Structure 37.
+
+### 2009 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.5 L: 20; Man 6-spd, 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 22-24.
+- Curb weight: 3,455-3,781 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Vehicle speed control 15; Visibility/wiper 9.
+
+### 2010 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.5 L: 20; Man 6-spd, 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 22-24.
+- Curb weight: 3,455-3,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 65; Vehicle speed control 10; Engine 4.
+
+### 2011 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.5 L: 20-22; Auto (S6), 6 cyl, 2.5 L: 22-24; Man 6-spd, 6 cyl, 2.5 L: 22.
+- Curb weight: 3,455-3,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 39; Visibility/wiper 4; Body (structure) 3.
+
+### 2012 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.5 L: 21-22; Auto (S6), 6 cyl, 2.5 L: 22-24; Man 6-spd, 6 cyl, 2.5 L: 22.
+- Curb weight: 3,455-3,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 25; Body (structure) 7; Electrical system 4.
+
+### 2013 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S6), 6 cyl, 2.5 L: 23-24.
+- Curb weight: 3,435-3,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3; Visibility/wiper 3.
+
+### 2014 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.5 L: 21-22; Auto (S8), 6 cyl, 3.5 L: 22; Auto (S6), 6 cyl, 2.5 L: 23-24.
+- Curb weight: 3,527-3,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Air bags 8; Engine 6.
+
+### 2015 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21-22; Auto (S8), 6 cyl, 3.5 L: 22; Auto (S6), 6 cyl, 2.5 L: 23-24.
+- Curb weight: 3,461-3,814 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Air bags 3.
+
+### 2016 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 22; Auto (S8), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,583-3,737 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 4.
+
+### 2017 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 22; Auto (S8), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,583-3,737 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 6; Air bags 3; Steering 3.
+
+### 2018 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,583-3,737 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 24.
+- Curb weight: 3,583-3,737 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 24.
+- Curb weight: 3,461-3,649 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2021 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,715-3,847 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 20; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,715-3,891 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 20; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,715-3,891 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 20; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,715-3,891 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 20; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,715-3,891 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2027 Lexus IS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
