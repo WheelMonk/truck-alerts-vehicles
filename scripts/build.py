@@ -33,6 +33,11 @@ import zipfile
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 EPA_ZIP = "https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+# When fueleconomy.gov is down (it answers with a "down for maintenance" page), the Internet
+# Archive's saved copies of the same file are used, newest first.
+ARCHIVE_CDX = ("https://web.archive.org/cdx/search/cdx?url=fueleconomy.gov/feg/epadata/vehicles.csv.zip"
+               "&output=json&fl=timestamp,statuscode&filter=statuscode:200&limit=-6")
+ARCHIVE_RAW = "https://web.archive.org/web/{ts}id_/https://www.fueleconomy.gov/feg/epadata/vehicles.csv.zip"
 VPIC = "https://vpic.nhtsa.dot.gov/api/vehicles/GetCanadianVehicleSpecifications/"
 NHTSA_CMPL_ZIP = "https://static.nhtsa.gov/odi/ffdd/cmpl/FLAT_CMPL.zip"
 UA = "TruckAlertsVehicleData/1.0 (+https://github.com/WheelMonk/truck-alerts-vehicles)"
@@ -102,11 +107,34 @@ def epa_label(row):
 
 
 def load_epa(path=None):
-    """{(make_lower, year): {model: [{label, mpg}]}} from vehicles.csv (zip or plain)."""
+    """{(make_lower, year): {model: [{label, mpg}]}} from vehicles.csv (zip or plain).
+
+    Without [path], downloads from fueleconomy.gov, then falls back to the Internet Archive's copies.
+    """
     if path:
-        raw = open(path, "rb").read()
-    else:
-        raw = get(EPA_ZIP)
+        return parse_epa(open(path, "rb").read())
+    errors = []
+    try:
+        return parse_epa(get(EPA_ZIP))
+    except Exception as e:
+        errors.append(f"fueleconomy.gov: {e}")
+    try:
+        rows = json.loads(get(ARCHIVE_CDX, tries=2))
+        stamps = [r[0] for r in rows[1:]][::-1]  # first row is the header; newest first
+    except Exception as e:
+        stamps = []
+        errors.append(f"archive list: {e}")
+    for ts in stamps:
+        try:
+            out = parse_epa(get(ARCHIVE_RAW.format(ts=ts), tries=2, timeout=300))
+            print(f"EPA site unavailable; used the Internet Archive copy from {ts}")
+            return out
+        except Exception as e:
+            errors.append(f"archive {ts}: {e}")
+    raise ValueError("; ".join(errors) or "no EPA source")
+
+
+def parse_epa(raw):
     if raw[:2] == b"PK":
         with zipfile.ZipFile(io.BytesIO(raw)) as z:
             name = next(n for n in z.namelist() if n.lower().endswith(".csv"))
