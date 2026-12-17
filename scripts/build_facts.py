@@ -4,7 +4,7 @@
 Each sheet (facts/<make>/<model>.txt) holds only facts, never manual prose:
   * Hand-entered Q&A specs from manual/facts.csv (fluids and capacities, torque, tire pressures,
     service intervals...), grouped by model generation, each with its source.
-  * Per model year, what data/<make>.json already has: fuel (Gas/Diesel), EPA mpg, curb weight,
+  * Per model year, what data/<make>.json already has: fuel (Gas/Diesel/Electric), EPA mpg, curb weight,
     fuel tank, GVWR, known problems and the most-reported NHTSA owner complaints.
 facts/general.txt is general guidance written for this repo (manual/general.md), not taken
 from any manual. facts/index.json lists every sheet.
@@ -202,8 +202,8 @@ def year_lines(make, model, match, entry):
         if s.get("fuel") and (match(s["model"]) == model or norm(s["model"]) == norm(model)):
             fuels.add(s["fuel"])
     if fuels:
-        lines.append("Fuel: " + (" or ".join(sorted(fuels, key=["Gas", "Diesel"].index))
-                                 + (", by engine" if len(fuels) > 1 else "") + "."))
+        lines.append("Fuel: " + (" or ".join(sorted(fuels, key=["Gas", "Diesel", "Electric"].index))
+                                 + (", by version" if len(fuels) > 1 else "") + "."))
     if per_label:
         parts = []
         for label, vals in sorted(per_label.items(), key=lambda kv: (min(kv[1]), kv[0])):

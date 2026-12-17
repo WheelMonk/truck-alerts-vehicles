@@ -1,6 +1,6 @@
 name: Vehicle data
 
-# Rebuilds data/<make>.json once a month from EPA fueleconomy.gov (mpg, Gas/Diesel), Transport Canada's
+# Rebuilds data/<make>.json once a month from EPA fueleconomy.gov (mpg, fuel type), Transport Canada's
 # vehicle specs via NHTSA vPIC (curb weight), NHTSA owner complaints (complaint counts per part),
 # manual/specs.csv (tank size, GVWR) and manual/failures.csv (known failures), then builds the
 # chatbot fact sheets in facts/ from that data plus manual/facts.csv and manual/general.md, and

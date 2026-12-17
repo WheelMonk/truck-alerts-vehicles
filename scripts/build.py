@@ -3,7 +3,7 @@
 
 Sources (all public domain or government open data):
   * EPA / DOE fueleconomy.gov bulk file vehicles.csv: combined mpg (comb08) and fuel type
-    (fuelType1: Gas or Diesel) per version.
+    (fuelType1: Gas, Diesel or Electric) per version.
   * Transport Canada's Canadian Vehicle Specifications, served by NHTSA vPIC: curb weight (CW, kg).
   * manual/specs.csv in this repo: fuel tank size, GVWR and fuel type typed in by hand.
   * manual/failures.csv in this repo: known common part failures, typed in by hand from web searches.
@@ -44,7 +44,7 @@ NHTSA_CMPL_ZIP = "https://static.nhtsa.gov/odi/ffdd/cmpl/FLAT_CMPL.zip"
 UA = "TruckAlertsVehicleData/1.0 (+https://github.com/WheelMonk/truck-alerts-vehicles)"
 LB_PER_KG = 2.2046226
 SCHEMA = 1
-FUELS = {"gas": "Gas", "diesel": "Diesel"}  # allowed values of manual/specs.csv's fuel column
+FUELS = {"gas": "Gas", "diesel": "Diesel", "electric": "Electric"}  # allowed values of manual/specs.csv's fuel column
 
 
 def slug(make):
@@ -109,13 +109,15 @@ def epa_label(row):
 
 
 def fuel_kind(row):
-    """'Gas' or 'Diesel' from vehicles.csv's primary fuel (fuelType1), or None for electric,
+    """'Gas', 'Diesel' or 'Electric' from vehicles.csv's primary fuel (fuelType1), or None for
     natural gas and hydrogen vehicles. Flex-fuel and plug-in hybrids burn gasoline, so they're Gas."""
     f = ((row.get("fuelType1") or row.get("fuelType") or "").strip()).lower()
     if "diesel" in f:
         return "Diesel"
     if "gasoline" in f or f in ("regular", "premium", "midgrade"):
         return "Gas"
+    if f == "electricity":
+        return "Electric"
     return None
 
 
@@ -311,7 +313,7 @@ def load_manual():
             fuel = (row.get("fuel") or "").strip()
             if fuel:
                 if fuel.lower() not in FUELS:
-                    sys.exit(f"manual/specs.csv line {n}: fuel must be Gas or Diesel (or blank)")
+                    sys.exit(f"manual/specs.csv line {n}: fuel must be Gas, Diesel or Electric (or blank)")
                 spec["fuel"] = FUELS[fuel.lower()]
             if (row.get("source") or "").strip():
                 spec["source"] = row["source"].strip()
