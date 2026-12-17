@@ -2,6 +2,31 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 1995 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 psi front, 32 to 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
+
+## 1996-1997 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 35 psi front, 32 to 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
+
+## 1998 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 35 psi front, 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
+
+## 1999-2000 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 to 29 psi front, 26 to 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
+
+## 2001-2004 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 to 29 psi front, 26 to 32 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
+
 ## 2003 Toyota Tacoma: specifications
 
 Q: What engine oil does it take and how much? (3.4 L V6)
@@ -15,6 +40,11 @@ A: Front (4WD): GL-5 75W-90, 2.5 pt. Rear: GL-5 SAE 90 (80W-90 below 0 F), about
 
 Q: How much coolant does it hold? (3.4 L V6)
 A: About 10.6 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2003 Tacoma 3.4L]
+
+## 2005-2013 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 35 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
 
 ## 2006 Toyota Tacoma: specifications
 
@@ -65,10 +95,23 @@ A: Toyota Super Long Life Coolant (premixed 50% coolant, 50% deionized water in 
 Q: What brake fluid does it take?
 A: DOT 3. [Source: AMSOIL vehicle lookup, 2006 and 2015 Tacoma]
 
+## 2014 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 30 psi front, 29 to 33 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
+
 ## 2015 Toyota Tacoma: specifications
 
 Q: What gear oil do the differentials take?
 A: Front (4WD): GL-5 75W-85, 3.2 pt. Rear: GL-5 75W-85, 6.3 pt on 4WD and PreRunner, 7.4 pt on 2WD base. [Source: AMSOIL vehicle lookup, 2015 Tacoma 4.0L]
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 46 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
+
+## 2016-2023 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 32 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
 
 ## 2020 Toyota Tacoma: specifications
 
@@ -97,6 +140,11 @@ A: GL-5 75W-85. Front: 2.5 pt (full-time 4WD) or 2.7 pt (part-time 4WD). Rear: 9
 
 Q: How much coolant does it hold? (2.4 L turbo)
 A: About 12.8 qt. Brake fluid is DOT 3 or DOT 4. [Source: AMSOIL vehicle lookup, 2024 Tacoma 2.4L]
+
+## 2024-2026 Toyota Tacoma: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tacoma tire pressure by year]
 
 ## By model year
 

@@ -2814,12 +2814,12 @@
     {
      "model": "Colorado",
      "file": "chevrolet/colorado.txt",
-     "bytes": 8937,
+     "bytes": 10199,
      "years": [
       2004,
       2027
      ],
-     "specs": 4
+     "specs": 8
     },
     {
      "model": "Corsica",
@@ -3064,12 +3064,12 @@
     {
      "model": "Silverado",
      "file": "chevrolet/silverado.txt",
-     "bytes": 16957,
+     "bytes": 21746,
      "years": [
       1989,
       2027
      ],
-     "specs": 4
+     "specs": 21
     },
     {
      "model": "Silverado LD",
@@ -3854,12 +3854,12 @@
     {
      "model": "Ram",
      "file": "dodge/ram.txt",
-     "bytes": 10303,
+     "bytes": 11259,
      "years": [
       1985,
       2012
      ],
-     "specs": 0
+     "specs": 4
     },
     {
      "model": "RAM 50",
@@ -4019,12 +4019,12 @@
     {
      "model": "Bronco",
      "file": "ford/bronco.txt",
-     "bytes": 9381,
+     "bytes": 11234,
      "years": [
       1984,
       2026
      ],
-     "specs": 4
+     "specs": 10
     },
     {
      "model": "Bronco II",
@@ -4229,12 +4229,12 @@
     {
      "model": "F-150",
      "file": "ford/f-150.txt",
-     "bytes": 23236,
+     "bytes": 28232,
      "years": [
       1984,
       2027
      ],
-     "specs": 8
+     "specs": 25
     },
     {
      "model": "F-150 Heritage",
@@ -4459,12 +4459,12 @@
     {
      "model": "Ranger",
      "file": "ford/ranger.txt",
-     "bytes": 16426,
+     "bytes": 21535,
      "years": [
       1983,
       2026
      ],
-     "specs": 4
+     "specs": 23
     },
     {
      "model": "Taurus",
@@ -4659,12 +4659,12 @@
     {
      "model": "Canyon",
      "file": "gmc/canyon.txt",
-     "bytes": 7203,
+     "bytes": 8338,
      "years": [
       2004,
       2027
      ],
-     "specs": 0
+     "specs": 4
     },
     {
      "model": "Envoy",
@@ -4759,12 +4759,12 @@
     {
      "model": "Sierra",
      "file": "gmc/sierra.txt",
-     "bytes": 19555,
+     "bytes": 24313,
      "years": [
       1989,
       2027
      ],
-     "specs": 0
+     "specs": 17
     },
     {
      "model": "Sonoma",
@@ -5044,12 +5044,12 @@
     {
      "model": "Ridgeline",
      "file": "honda/ridgeline.txt",
-     "bytes": 6316,
+     "bytes": 6848,
      "years": [
       2006,
       2026
      ],
-     "specs": 4
+     "specs": 6
     },
     {
      "model": "S2000",
@@ -6079,12 +6079,12 @@
     {
      "model": "Gladiator",
      "file": "jeep/gladiator.txt",
-     "bytes": 3412,
+     "bytes": 4690,
      "years": [
       2020,
       2027
      ],
-     "specs": 4
+     "specs": 8
     },
     {
      "model": "Grand Cherokee",
@@ -6219,12 +6219,12 @@
     {
      "model": "Wrangler",
      "file": "jeep/wrangler.txt",
-     "bytes": 15975,
+     "bytes": 19395,
      "years": [
       1987,
       2027
      ],
-     "specs": 4
+     "specs": 16
     },
     {
      "model": "Wrangler JK",
@@ -8284,12 +8284,12 @@
     {
      "model": "Frontier",
      "file": "nissan/frontier.txt",
-     "bytes": 11784,
+     "bytes": 14083,
      "years": [
       1998,
       2027
      ],
-     "specs": 4
+     "specs": 12
     },
     {
      "model": "GT-R",
@@ -9264,12 +9264,12 @@
     {
      "model": "1500",
      "file": "ram/1500.txt",
-     "bytes": 7216,
+     "bytes": 9741,
      "years": [
       2009,
       2027
      ],
-     "specs": 4
+     "specs": 12
     },
     {
      "model": "2500",
@@ -10114,12 +10114,12 @@
     {
      "model": "4Runner",
      "file": "toyota/4runner.txt",
-     "bytes": 14382,
+     "bytes": 16630,
      "years": [
       1984,
       2026
      ],
-     "specs": 4
+     "specs": 13
     },
     {
      "model": "86",
@@ -10524,12 +10524,12 @@
     {
      "model": "Tacoma",
      "file": "toyota/tacoma.txt",
-     "bytes": 22533,
+     "bytes": 25722,
      "years": [
       1995,
       2027
      ],
-     "specs": 28
+     "specs": 38
     },
     {
      "model": "Tercel",
@@ -10544,12 +10544,12 @@
     {
      "model": "Tundra",
      "file": "toyota/tundra.txt",
-     "bytes": 11998,
+     "bytes": 14789,
      "years": [
       2000,
       2027
      ],
-     "specs": 8
+     "specs": 17
     },
     {
      "model": "Van",

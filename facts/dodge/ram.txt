@@ -2,6 +2,20 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 2010 Dodge Ram: specifications
+
+Q: What engine oil does it take and how much? (1500, 5.7 L HEMI)
+A: SAE 5W-20 (required with MDS). 7 qt with filter. Oil drain plug 25 ft-lb. [Source: AMSOIL vehicle lookup, 2010 Ram 1500 5.7L HEMI]
+
+Q: What automatic transmission fluid does it take? (1500, 5.7 L HEMI)
+A: ATF+4. 5-speed 545RFE: about 16.9 qt total. 4-speed 42RLE: about 8.8 qt total. [Source: AMSOIL vehicle lookup, 2010 Ram 1500 5.7L HEMI]
+
+Q: What gear oil do the differentials and transfer case take? (1500, 5.7 L HEMI)
+A: Front (C205F): GL-5 75W-90 synthetic, 3.4 pt. Rear (9.25 in): GL-5 75W-140, 4.6 pt (4.4 pt with limited slip, plus 4 oz of friction modifier). Transfer case: ATF+4, 3.4 pt (NV241, NV243, NV244) or 4 pt (NV271, NV273). [Source: AMSOIL vehicle lookup, 2010 Ram 1500 5.7L HEMI]
+
+Q: How much coolant does it hold? (1500, 5.7 L HEMI)
+A: About 15.9 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2010 Ram 1500 5.7L HEMI]
+
 ## By model year
 
 ### 1985 Dodge Ram

@@ -22,7 +22,7 @@ on:
   # (no new downloads needed).
   push:
     branches: [main]
-    paths: [manual/specs.csv, manual/failures.csv, manual/facts.csv, manual/general.md]
+    paths: [manual/specs.csv, manual/failures.csv, manual/facts.csv, manual/aliases.csv, manual/general.md]
 
 permissions:
   contents: write

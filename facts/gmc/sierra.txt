@@ -2,6 +2,79 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 1999-2003 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
+## 2004 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 30 to 35 psi front, 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
+## 2005-2006 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
+## 2007-2014 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 30 to 45 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
+## 2010 GMC Sierra: specifications
+
+Q: What engine oil does it take and how much? (1500, 5.3 L V8)
+A: SAE 5W-30 (0W-30 or synthetic 5W-30 below -20 F). 6 qt with filter. Oil drain plug 18 ft-lb. [Source: AMSOIL vehicle lookup, 2010 Sierra 1500 5.3L LMG]
+
+Q: What automatic transmission fluid does it take? (1500, 5.3 L V8)
+A: 6-speed 6L80: about 12.4 qt total. 4-speed 4L60-E: about 11.2 qt total. Use the GM ATF named in the owner's manual. [Source: AMSOIL vehicle lookup, 2010 Sierra 1500 5.3L LMG]
+
+Q: What gear oil do the differentials and transfer case take? (1500, 5.3 L V8)
+A: 75W-90. Front: 3 pt (3.7 pt with the 9.25 in axle). Rear: 4.2 pt (8.6 in axle) or 5.5 pt (9.5 in axle). Transfer case: 3.2 pt of ATF. [Source: AMSOIL vehicle lookup, 2010 Sierra 1500 5.3L LMG]
+
+Q: How much coolant does it hold? (1500, 5.3 L V8)
+A: About 16.9 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2010 Sierra 1500 5.3L LMG]
+
+## 2015-2018 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 32 to 45 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
+## 2019-2021 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 32 to 45 psi front, 35 to 45 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
+## 2020 GMC Sierra: specifications
+
+Q: What engine oil does it take and how much? (1500, 5.3 L V8)
+A: SAE 0W-20 (dexos1 Gen 3). 8 qt with filter. Oil drain plug 18 ft-lb. [Source: AMSOIL vehicle lookup, 2020 Sierra 1500 5.3L L84]
+
+Q: What automatic transmission fluid does it take? (1500, 5.3 L V8)
+A: 10-speed 10L80: ULV fluid (WSS-M2C949-A, sold as DEXRON ULV), about 12 to 12.6 qt total. 8-speed 8L90: about 10.9 to 11.4 qt total. [Source: AMSOIL vehicle lookup, 2020 Sierra 1500 5.3L L84]
+
+Q: What gear oil do the differentials and transfer case take? (1500, 5.3 L V8)
+A: Front: 2.3 pt (8.00 in axle) or 3.3 pt (8.25 in axle). Rear: 4.2 pt (8.6 in axle), 5.2 to 5.3 pt (9.5 in axle) or 5.5 pt (9.76 in axle). Transfer case (MP3015): 3.2 pt of ATF, plugs 15 ft-lb. [Source: AMSOIL vehicle lookup, 2020 Sierra 1500 5.3L L84]
+
+Q: How much coolant does it hold? (1500, 5.3 L V8)
+A: About 13.8 qt. Brake fluid is DOT 4. [Source: AMSOIL vehicle lookup, 2020 Sierra 1500 5.3L L84]
+
+## 2022 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 32 to 41 psi front, 35 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
+## 2023 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 35 to 41 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
+## 2024-2025 GMC Sierra: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 32 to 41 psi front, 35 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Sierra tire pressure by year]
+
 ## By model year
 
 ### 1989 GMC Sierra

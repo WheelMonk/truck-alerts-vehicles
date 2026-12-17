@@ -2,6 +2,26 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 1990 Ford Bronco: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 40 psi front, 40 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Bronco tire pressure by year]
+
+## 1991-1994 Ford Bronco: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 38 to 40 psi front, 40 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Bronco tire pressure by year]
+
+## 1995-1996 Ford Bronco: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 38 psi front, 35 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Bronco tire pressure by year]
+
+## 2021-2023 Ford Bronco: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 39 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Bronco tire pressure by year]
+
 ## 2022 Ford Bronco: specifications
 
 Q: What engine oil does it take and how much? (2.7 L EcoBoost)
@@ -15,6 +35,16 @@ A: Front: GL-5 80W-90, 1.7 pt with locker or 1.9 pt without. Rear: synthetic GL-
 
 Q: How much coolant does it hold? (2.7 L EcoBoost)
 A: About 12.4 qt. Brake fluid is DOT 4 LV (Motorcraft PM-20 or equal). [Source: AMSOIL vehicle lookup, 2022 Bronco 2.7L EcoBoost]
+
+## 2025 Ford Bronco: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 39 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Bronco tire pressure by year]
+
+## 2026 Ford Bronco: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 39 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Bronco tire pressure by year]
 
 ## By model year
 

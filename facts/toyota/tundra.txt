@@ -2,6 +2,36 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 2000-2002 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 psi front, 29 to 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
+
+## 2003-2006 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 to 32 psi front, 29 to 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
+
+## 2007-2008 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 psi front, 33 psi rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
+
+## 2009 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 50 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
+
+## 2010-2013 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 50 psi front, 33 to 50 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
+
+## 2014-2021 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 psi front, 33 psi rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
+
 ## 2018 Toyota Tundra: specifications
 
 Q: What engine oil does it take and how much? (5.7 L V8)
@@ -16,6 +46,11 @@ A: GL-5 75W-85. Front (4WD): 4.4 pt. Rear: 7.6 to 8 pt depending on cab and bed.
 Q: How much coolant does it hold? (5.7 L V8)
 A: About 11.4 qt (12.4 qt with towing package). Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2018 Tundra 5.7L]
 
+## 2022-2024 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 38 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
+
 ## 2023 Toyota Tundra: specifications
 
 Q: What engine oil does it take and how much? (3.4 L twin-turbo V6)
@@ -29,6 +64,16 @@ A: Differentials: GL-5 75W-85, front 2.7 pt (4WD), rear about 11.2 to 11.4 pt. T
 
 Q: How much coolant does it hold? (3.4 L twin-turbo V6)
 A: Engine about 13.1 qt, plus about 4.6 qt in the separate intercooler loop. Brake fluid is DOT 3 or DOT 4. [Source: AMSOIL vehicle lookup, 2023 Tundra 3.4L]
+
+## 2025 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 38 psi front, 35 to 36 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
+
+## 2026 Toyota Tundra: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 38 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota Tundra tire pressure by year]
 
 ## By model year
 

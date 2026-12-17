@@ -2,6 +2,64 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 1999-2002 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
+
+## 2003 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 30 to 40 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
+
+## 2004-2006 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
+
+## 2007-2014 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 30 to 45 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
+
+## 2010 Chevrolet Silverado: specifications
+
+Q: What engine oil does it take and how much? (1500, 5.3 L V8)
+A: SAE 5W-30. 6 qt with filter. Oil drain plug 18 ft-lb. [Source: AMSOIL vehicle lookup, 2010 Silverado 1500 5.3L LMG]
+
+Q: What automatic transmission fluid does it take? (1500, 5.3 L V8)
+A: 6-speed 6L80: about 12.4 qt total. 4-speed 4L60-E: about 11.2 qt total. Use the GM ATF named in the owner's manual. [Source: AMSOIL vehicle lookup, 2010 Silverado 1500 5.3L LMG]
+
+Q: What gear oil do the differentials and transfer case take? (1500, 5.3 L V8)
+A: 75W-90. Front: 3 pt (3.7 pt with the 9.25 in axle). Rear: 4.3 pt (8.6 in axle) or 5.5 pt (9.5 in axle). Transfer case: 3.2 pt of ATF. [Source: AMSOIL vehicle lookup, 2010 Silverado 1500 5.3L LMG]
+
+Q: How much coolant does it hold? (1500, 5.3 L V8)
+A: About 16.9 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2010 Silverado 1500 5.3L LMG]
+
+## 2015 Chevrolet Silverado: specifications
+
+Q: What engine oil does it take and how much? (1500, 5.3 L V8)
+A: SAE 0W-20. 8 qt with filter. Oil drain plug 18 ft-lb. [Source: AMSOIL vehicle lookup, 2015 Silverado 1500 5.3L L83]
+
+Q: What automatic transmission fluid does it take? (1500, 5.3 L V8)
+A: 6-speed 6L80, about 12.2 to 12.4 qt total. Use the GM ATF named in the owner's manual. [Source: AMSOIL vehicle lookup, 2015 Silverado 1500 5.3L L83]
+
+Q: What gear oil do the differentials and transfer case take? (1500, 5.3 L V8)
+A: Front: GL-5 80W-90, 3 pt. Rear: GL-5 75W-85, 4.3 pt (8.6 in axle, synthetic) or 5.5 pt (9.5 in axle). Transfer case: 3.2 pt of ATF. [Source: AMSOIL vehicle lookup, 2015 Silverado 1500 5.3L L83]
+
+Q: How much coolant does it hold? (1500, 5.3 L V8)
+A: About 16.9 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2015 Silverado 1500 5.3L L83]
+
+## 2015-2016 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 32 to 45 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
+
+## 2017-2021 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 35 to 45 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
+
 ## 2020 Chevrolet Silverado: specifications
 
 Q: What engine oil does it take and how much? (1500, 5.3 L V8)
@@ -15,6 +73,21 @@ A: Front: 2.3 pt (8.00 in axle, GL-5 75W-85) or 3.4 pt (8.25 in axle). Rear: 4.2
 
 Q: How much coolant does it hold? (1500, 5.3 L V8)
 A: About 13.8 qt. Brake fluid is DOT 4. [Source: AMSOIL vehicle lookup, 2020 Silverado 1500 5.3L]
+
+## 2022 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 35 to 41 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
+
+## 2023 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 32 to 41 psi front, 35 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
+
+## 2025-2026 Chevrolet Silverado: specifications
+
+Q: What tire pressure should I run? (1500)
+A: Factory door-label pressure: 32 to 41 psi front, 35 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Silverado tire pressure by year]
 
 ## By model year
 

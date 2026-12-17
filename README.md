@@ -74,6 +74,18 @@ minutes.
     make,model,year_from,year_to,variant,topic,question,answer,source
     Toyota,Tacoma,2006,2006,,lug_nuts,What is the lug nut torque?,85 ft-lb (113 N-m).,2006 Tacoma owner's manual
 
+### When a model's data lands on the wrong sheet (or none)
+
+EPA, Transport Canada and NHTSA name models their own way. Most names are matched to the vPIC
+model they start with ("F150 Pickup 4WD" is F-150), but badge-style names need a rule in
+[`manual/aliases.csv`](manual/aliases.csv): a Python regular expression, matched from the start of
+the name and ignoring case, and the vPIC model it belongs to (`\1` brings in a captured group).
+Rules are tried in file order, before the prefix match. Put a pattern in quotes if it has a comma.
+
+    make,pattern,model,note
+    Mercedes-Benz,(?:AMG\s*)?(GLE|GLC|C|E|S)\s?-?\d,\1-Class,C300 4matic is the C-Class
+    Mazda,B ?\d{4},B-Series,"B2300, B4000 pickups"
+
 ## File format (`schema` 1)
 
 ```json

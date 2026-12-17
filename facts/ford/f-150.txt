@@ -2,6 +2,70 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 1990 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front, 35 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 1991-1994 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 38 psi front, 35 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 1995-1996 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 35 psi front, 30 to 41 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 1997 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 35 psi front, 32 to 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 1998-2001 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 45 psi front, 32 to 60 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 2002-2003 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 32 to 45 psi front, 32 to 60 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 2004 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 45 psi front, 35 to 60 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 2005-2008 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 50 psi front, 35 to 60 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 2009-2014 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 55 psi front, 35 to 60 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 2010 Ford F-150: specifications
+
+Q: What engine oil does it take and how much? (5.4 L V8)
+A: SAE 5W-20. 7 qt with filter. Oil drain plug 17 ft-lb. [Source: AMSOIL vehicle lookup, 2010 F-150 5.4L]
+
+Q: What automatic transmission fluid does it take? (5.4 L V8)
+A: Mercon LV. 6-speed 6R80: about 13 qt total. 4-speed 4R75E: about 13.9 qt total. [Source: AMSOIL vehicle lookup, 2010 F-150 5.4L]
+
+Q: What gear oil do the differentials and transfer case take? (5.4 L V8)
+A: Front: GL-5 80W-90, 3.6 pt. Rear: GL-5 75W-140, 5.9 pt (8.8 in axle), 5.5 pt (9.75 in axle) or 5.3 pt (9.75 in limited slip, synthetic required). Transfer case: Mercon LV, 3 pt, plugs 11 ft-lb. [Source: AMSOIL vehicle lookup, 2010 F-150 5.4L]
+
+Q: How much coolant does it hold? (5.4 L V8)
+A: About 16.9 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2010 F-150 5.4L]
+
+## 2015-2020 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 40 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
 ## 2020 Ford F-150: specifications
 
 Q: What engine oil does it take and how much? (3.5 L EcoBoost)
@@ -16,6 +80,11 @@ A: GL-5 75W-85. Front 3.6 pt, rear 5.5 pt. Transfer case: Motorcraft MLV fluid, 
 Q: How much coolant does it hold? (3.5 L EcoBoost)
 A: About 15.1 qt. Brake fluid is DOT 4 LV (Motorcraft PM-20 or equal). [Source: AMSOIL vehicle lookup, 2020 F-150 3.5L EcoBoost]
 
+## 2021-2023 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 48 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
 ## 2022 Ford F-150: specifications
 
 Q: What engine oil does it take and how much? (3.5 L EcoBoost)
@@ -29,6 +98,16 @@ A: GL-5 75W-85. Front 3.6 pt; rear 4.2 pt (8.8 in axle) or 4.6 pt (9.75 in axle)
 
 Q: How much coolant does it hold? (3.5 L EcoBoost)
 A: About 14.3 qt. Brake fluid is DOT 4 LV (Motorcraft PM-20 or equal). [Source: AMSOIL vehicle lookup, 2022 F-150 3.5L EcoBoost]
+
+## 2024 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 39 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
+
+## 2025-2026 Ford F-150: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 48 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford F-150 tire pressure by year]
 
 ## By model year
 

@@ -2,6 +2,40 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 1990-1993 Toyota 4Runner: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 to 29 psi front, 29 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota 4Runner tire pressure by year]
+
+## 1994-1995 Toyota 4Runner: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 psi front, 32 psi rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota 4Runner tire pressure by year]
+
+## 1996-2002 Toyota 4Runner: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 29 to 32 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota 4Runner tire pressure by year]
+
+## 2003-2024 Toyota 4Runner: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 32 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota 4Runner tire pressure by year]
+
+## 2008 Toyota 4Runner: specifications
+
+Q: What engine oil does it take and how much? (4.0 L V6)
+A: SAE 5W-30. 5.5 qt with filter. Oil drain plug 30 ft-lb. [Source: AMSOIL vehicle lookup, 2008 4Runner 4.0L 1GR-FE]
+
+Q: What automatic transmission fluid does it take? (4.0 L V6)
+A: Toyota ATF WS. The 5-speed automatic (A750E/A750F) holds about 11.3 qt total; a drain and refill takes about 3.2 qt. [Source: AMSOIL vehicle lookup, 2008 4Runner 4.0L]
+
+Q: What gear oil do the differentials and transfer case take? (4.0 L V6)
+A: GL-5 75W-85. Front 3 pt, rear 6.3 pt. Transfer case: GL-5 gear oil, 3 pt, plugs 27 ft-lb. [Source: AMSOIL vehicle lookup, 2008 4Runner 4.0L]
+
+Q: How much coolant does it hold? (4.0 L V6)
+A: About 10.4 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2008 4Runner 4.0L]
+
 ## 2018 Toyota 4Runner: specifications
 
 Q: What engine oil does it take and how much? (4.0 L V6)
@@ -15,6 +49,11 @@ A: GL-5 75W-85. Front: 3 pt (full-time 4WD) or 3.4 pt (part-time 4WD). Rear: 5.7
 
 Q: How much coolant does it hold? (4.0 L V6)
 A: About 11.1 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2018 4Runner 4.0L]
+
+## 2025-2026 Toyota 4Runner: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 33 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Toyota 4Runner tire pressure by year]
 
 ## By model year
 
