@@ -5,13 +5,16 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2010 Lexus HS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 35.
 - Curb weight: 3,682 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 40; Suspension 36; Electrical system 19.
 
 ### 2011 Lexus HS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 34.
 - Curb weight: 3,682 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Lexus HS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 34.

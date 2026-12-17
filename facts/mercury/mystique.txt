@@ -5,30 +5,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Mercury Mystique
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.5 L: 21; Auto 4-spd, 6 cyl, 2.5 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 32; Fan (engine and engine cooling) 21; Engine (engine and engine cooling) 19.
 
 ### 1996 Mercury Mystique
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 6 cyl, 2.5 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,873 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 23; Gasoline (engine and engine cooling) 21; Front underhood (electrical system) 10.
 
 ### 1997 Mercury Mystique
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.5 L: 21; Auto 4-spd, 6 cyl, 2.5 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,873 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 6; Automatic transmission (power train) 4; Switch (exterior lighting) 4.
 
 ### 1998 Mercury Mystique
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 6 cyl, 2.5 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,813 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Coil springs (suspension) 30; Automatic transmission (power train) 20; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 12.
 
 ### 1999 Mercury Mystique
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 6 cyl, 2.5 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,813 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 23; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Defroster/defogger/hvac system (visibility) 7.
 
 ### 2000 Mercury Mystique
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Most-reported owner complaints (NHTSA): Structure 17; Defroster/defogger/hvac system (visibility) 8; Engine and engine cooling 5.

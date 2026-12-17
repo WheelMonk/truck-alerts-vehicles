@@ -5,23 +5,30 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 BMW 840i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25.
 
 ### 2021 BMW 840i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25.
 
 ### 2022 BMW 840i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25.
 - Most-reported owner complaints (NHTSA): Electrical system 6.
 
 ### 2023 BMW 840i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
 
 ### 2024 BMW 840i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
 
 ### 2025 BMW 840i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
 
 ### 2026 BMW 840i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.

@@ -5,10 +5,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Pontiac Wave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
 - Curb weight: 2,436-2,458 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Pontiac Wave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 26.
 - Curb weight: 2,436-2,458 lb (Transport Canada, across cab, bed and drive versions).
 

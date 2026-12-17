@@ -5,59 +5,72 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 21; Man 6-spd, 6 cyl, 3.7 L: 21.
 - Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 88; Electrical system 67; Power train 23.
 
 ### 2010 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.7 L: 21-22.
 - Curb weight: 3,280-3,426 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 60; Electrical system 30; Power train 26.
 
 ### 2011 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20-22; Man 6-spd, 6 cyl, 3.7 L: 20-21.
 - Curb weight: 3,280-3,426 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 22; Power train 14; Electrical system 12.
 
 ### 2012 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20-22; Man 6-spd, 6 cyl, 3.7 L: 20-21.
 - Curb weight: 3,280-3,426 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 12; Air bags 3.
 
 ### 2013 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20-22; Man 6-spd, 6 cyl, 3.7 L: 20-21.
 - Curb weight: 3,280-3,490 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 10; Engine 3.
 
 ### 2014 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.7 L: 21.
 - Curb weight: 3,300-3,490 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 8.
 
 ### 2015 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.7 L: 21.
 - Curb weight: 3,331-3,490 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.7 L: 21.
 - Curb weight: 3,342-3,492 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.7 L: 21-22.
 - Curb weight: 3,342-3,492 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.7 L: 21-22.
 - Curb weight: 3,342-3,492 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20; Auto (S7), 6 cyl, 3.7 L: 21-22.
 - Curb weight: 3,342-3,492 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20; Auto (S7), 6 cyl, 3.7 L: 21-22.
 - Curb weight: 3,342-3,492 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Nissan 370Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20.
 - Curb weight: 3,342-3,492 lb (Transport Canada, across cab, bed and drive versions).

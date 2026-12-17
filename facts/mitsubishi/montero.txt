@@ -5,90 +5,113 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 15-16; Man 5-spd, 4 cyl, 2.6 L: 17.
 
 ### 1985 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 15-16; Man 5-spd, 4 cyl, 2.6 L: 17.
 
 ### 1986 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 16; Man 5-spd, 4 cyl, 2.6 L: 17.
 
 ### 1987 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 16; Man 5-spd, 4 cyl, 2.6 L: 16.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
 
 ### 1988 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 15; Man 5-spd, 4 cyl, 2.6 L: 16.
 
 ### 1989 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 6 cyl, 3.0 L: 16; Man 5-spd, 4 cyl, 2.6 L: 16.
 
 ### 1990 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 6 cyl, 3.0 L: 16; Man 5-spd, 4 cyl, 2.6 L: 16.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 5; Engine (engine and engine cooling) 3.
 
 ### 1991 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 15.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 5.
 
 ### 1992 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 15.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
 
 ### 1993 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 15.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 6; Steering wheel/handle bar (steering) 3.
 
 ### 1994 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 14; Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 15.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 7; Hoses, lines/piping, and fittings (service brakes, hydraulic) 6; Gasoline (engine and engine cooling) 4.
 
 ### 1995 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 14; Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 15.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 20; Belts and associated pulleys (engine and engine cooling) 6; Engine and engine cooling 4.
 
 ### 1996 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 14; Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 15.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4.
 
 ### 1997 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.5 L: 15; Auto 4-spd, 6 cyl, 3.5 L: 16.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Engine (engine and engine cooling) 5; Engine and engine cooling 5.
 
 ### 1998 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 6 cyl, 3.0 L: 16; Auto 4-spd, 6 cyl, 3.5 L: 16.
 - Most-reported owner complaints (NHTSA): Front (suspension) 8; Suspension 6; Foundation components (service brakes, hydraulic) 4.
 
 ### 1999 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 6 cyl, 3.0 L: 16; Auto 4-spd, 6 cyl, 3.5 L: 16.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6; Front (suspension) 6; Air bags 5.
 
 ### 2000 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 6 cyl, 3.0 L: 16; Auto 4-spd, 6 cyl, 3.5 L: 16.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Air bags 4; Electrical system 4.
 
 ### 2001 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 14; Auto 4-spd, 6 cyl, 3.5 L: 14.
 - Most-reported owner complaints (NHTSA): Vacuum (service brakes, hydraulic) 24; Service brakes, hydraulic 23; Service brakes 17.
 
 ### 2002 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 14; Auto 4-spd, 6 cyl, 3.5 L: 15.
 - Curb weight: 4,610 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 21; Service brakes, hydraulic 17; Vacuum (service brakes, hydraulic) 15.
 
 ### 2003 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 15; Auto 4-spd, 6 cyl, 3.8 L: 15.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 5; Service brakes, hydraulic 5; Air bags 3.
 
 ### 2004 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 15.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 15.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Mitsubishi Montero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 15.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).

@@ -12,10 +12,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 8,975 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 GMC Hummer EV Pickup
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 47-53.
 - Curb weight: 8,975 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 GMC Hummer EV Pickup
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 47-53.
 - Curb weight: 8,975 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6.

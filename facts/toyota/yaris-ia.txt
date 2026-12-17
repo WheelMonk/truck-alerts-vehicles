@@ -5,8 +5,10 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Toyota Yaris iA
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.
 - Most-reported owner complaints (NHTSA): Air bags 4; Fuel/propulsion system 4.
 
 ### 2018 Toyota Yaris iA
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.

@@ -5,71 +5,89 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1998 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 17.
 - Curb weight: 4,200 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 15; Auto 5-spd, 6 cyl, 3.2 L: 17.
 - Curb weight: 4,233-4,431 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.5 L: 14; Auto 5-spd, 8 cyl, 4.3 L: 15; Auto 5-spd, 6 cyl, 3.2 L: 16.
 - Curb weight: 4,586-4,861 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.5 L: 14; Auto 5-spd, 8 cyl, 4.3 L: 16; Auto 5-spd, 6 cyl, 3.2 L: 17.
 - Curb weight: 4,586-4,861 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 14; Auto 5-spd, 8 cyl, 5.5 L: 14; Auto 5-spd, 6 cyl, 3.2 L: 15.
 - Curb weight: 4,784-5,071 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 14; Auto 5-spd, 8 cyl, 5.5 L: 14; Auto 5-spd, 6 cyl, 3.2 L: 15; Auto 5-spd, 6 cyl, 3.7 L: 15.
 - Curb weight: 4,784-4,872 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 14; Auto 5-spd, 6 cyl, 3.7 L: 15.
 - Curb weight: 4,784-4,872 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 14; Auto 5-spd, 6 cyl, 3.7 L: 15.
 - Curb weight: 4,784-4,872 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.0 L: 14; Auto 7-spd, 6 cyl, 3.5 L: 16.
 - Curb weight: 4,729-4,817 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 Mercedes-Benz ML-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 12; Auto 7-spd, 8 cyl, 5.0 L: 14; Auto 7-spd, 6 cyl, 3.5 L: 17; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 21.
 - Curb weight: 4,729-5,225 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Mercedes-Benz ML-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 12; Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 6 cyl, 3.5 L: 17; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 21.
 
 ### 2009 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 12; Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 6 cyl, 3.5 L: 17-18.
 
 ### 2010 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 6.3 L: 12; Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 6 cyl, 3.5 L: 17-18; Auto (variable gear ratios), 6 cyl, 3.5 L: 22.
 - Most-reported owner complaints (NHTSA): Air bags 71; Electrical system 10; Seat belts 10.
 
 ### 2011 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 6.3 L: 12; Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 6 cyl, 3.5 L: 17; Auto (variable gear ratios), 6 cyl, 3.5 L: 22.
 - Most-reported owner complaints (NHTSA): Air bags 59; Electrical system 15; Service brakes, hydraulic 11.
 
 ### 2012 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 8 cyl, 4.7 L: 17; Auto 7-spd, 6 cyl, 3.5 L: 19; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 20.
 - Most-reported owner complaints (NHTSA): Engine 21; Fuel/propulsion system 12; Electrical system 11.
 
 ### 2013 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 8 cyl, 4.7 L: 16; Auto 7-spd, 6 cyl, 3.5 L: 20; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 20.
 - Most-reported owner complaints (NHTSA): Engine 13; Electrical system 11; Fuel/propulsion system 8.
 
 ### 2014 Mercedes-Benz ML-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 8 cyl, 4.7 L: 16; Auto 7-spd, 6 cyl, 3.5 L: 19-20; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 19.
 - Most-reported owner complaints (NHTSA): Electrical system 20; Engine 16; Fuel/propulsion system 8.
 
 ### 2015 Mercedes-Benz ML-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 6 cyl, 3.5 L: 19-20; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 19; Auto 7-spd, 6 cyl, 3.0 L: 20; Auto 7-spd, 4 cyl, 2.1 L, Diesel: 25.
 - Most-reported owner complaints (NHTSA): Engine 15; Power train 6; Service brakes 6.

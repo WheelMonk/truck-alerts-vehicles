@@ -5,4 +5,5 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2027 Lexus TZ
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 106-107.

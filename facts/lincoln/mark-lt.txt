@@ -8,15 +8,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,370 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Lincoln Mark LT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 14-15.
 - Curb weight: 5,370-5,677 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Engine and engine cooling 6; Power train 4.
 
 ### 2007 Lincoln Mark LT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 14.
 - Curb weight: 5,370-5,677 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Lincoln Mark LT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 14.
 - Curb weight: 5,370-5,677 lb (Transport Canada, across cab, bed and drive versions).
 

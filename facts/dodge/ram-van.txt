@@ -5,72 +5,92 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 11-12; Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 6 cyl, 3.7 L: 13-15; Man 4-spd, 6 cyl, 3.7 L: 13-17; Man 4-spd, 8 cyl, 5.2 L: 13-14.
 
 ### 1985 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 10-11; Auto 3-spd, 8 cyl, 5.2 L: 11-13; Auto 3-spd, 6 cyl, 3.7 L: 13-15; Man 4-spd, 8 cyl, 5.2 L: 13-14; Man 4-spd, 6 cyl, 3.7 L: 14-16.
 
 ### 1986 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-13; Auto 3-spd, 6 cyl, 3.7 L: 13-15; Man 4-spd, 8 cyl, 5.2 L: 13-14; Man 4-spd, 6 cyl, 3.7 L: 14-16.
 
 ### 1987 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-13; Auto 3-spd, 6 cyl, 3.7 L: 13-15; Man 4-spd, 8 cyl, 5.2 L: 13; Man 4-spd, 6 cyl, 3.7 L: 14-16.
 - Curb weight: 3,598-4,101 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 3.
 
 ### 1988 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-14; Auto 4-spd, 8 cyl, 5.2 L: 14; Man 5-spd, 6 cyl, 3.9 L: 14; Auto 3-spd, 6 cyl, 3.9 L: 15; Auto 4-spd, 6 cyl, 3.9 L: 15.
 
 ### 1989 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-13; Auto 4-spd, 8 cyl, 5.2 L: 13; Auto 4-spd, 6 cyl, 3.9 L: 14-15; Man 5-spd, 6 cyl, 3.9 L: 14; Auto 3-spd, 6 cyl, 3.9 L: 15.
 
 ### 1990 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 13; Auto 4-spd, 8 cyl, 5.2 L: 13-14; Auto 3-spd, 6 cyl, 3.9 L: 14-15; Man 5-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 6 cyl, 3.9 L: 15.
 
 ### 1991 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 13; Auto 4-spd, 8 cyl, 5.2 L: 13-14; Auto 3-spd, 6 cyl, 3.9 L: 14; Man 5-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 6 cyl, 3.9 L: 15.
 
 ### 1992 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.2 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14; Man 5-spd, 6 cyl, 3.9 L: 14.
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 3.
 
 ### 1993 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.9 L: 12-13; Auto 4-spd, 8 cyl, 5.2 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14-15; Auto 4-spd, 6 cyl, 3.9 L: 14; Man 5-spd, 6 cyl, 3.9 L: 14.
 
 ### 1994 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.9 L: 12-13; Auto 4-spd, 8 cyl, 5.2 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 15.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Body (structure) 4; Seats 4.
 
 ### 1995 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.9 L: 12; Auto 4-spd, 8 cyl, 5.2 L: 14; Auto 3-spd, 6 cyl, 3.9 L: 15.
 
 ### 1996 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 8 cyl, 5.2 L: 14.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
 
 ### 1997 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 4-spd, 8 cyl, 5.2 L: 14; Auto 3-spd, 6 cyl, 3.9 L: 15.
 
 ### 1998 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 8 cyl, 5.2 L: 14.
 - Most-reported owner complaints (NHTSA): Electrical system 18; Front underhood (electrical system) 3; Steering 3.
 
 ### 1999 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 4-spd, 8 cyl, 5.2 L: 14; Auto 3-spd, 6 cyl, 3.9 L: 15.
 - Most-reported owner complaints (NHTSA): Electrical system 10; Valve (tires) 8; Steering 7.
 
 ### 2000 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 8 cyl, 5.2 L: 14.
 - Most-reported owner complaints (NHTSA): Body (structure) 5; Electrical system 4.
 
 ### 2001 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L, CNG: 12; Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 8 cyl, 5.2 L: 14.
 - Most-reported owner complaints (NHTSA): Defroster/defogger/hvac system (visibility) 3; Electrical system 3; Steering 3.
 
 ### 2002 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.2 L, CNG: 13; Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14.
 - Most-reported owner complaints (NHTSA): Electrical system 3; Steering 3.
 
 ### 2003 Dodge Ram Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.9 L: 13-14; Auto 4-spd, 8 cyl, 5.2 L, CNG: 13; Auto 4-spd, 8 cyl, 5.9 L: 13-14; Auto 4-spd, 8 cyl, 5.2 L: 14.
 - Most-reported owner complaints (NHTSA): Electrical system 5; Defroster/defogger/hvac system (visibility) 3.

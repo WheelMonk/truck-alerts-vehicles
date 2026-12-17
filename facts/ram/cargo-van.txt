@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2012 Ram Cargo Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 

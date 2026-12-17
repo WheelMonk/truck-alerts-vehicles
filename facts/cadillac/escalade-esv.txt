@@ -5,20 +5,24 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13.
 - Curb weight: 5,840 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13.
 - Curb weight: 5,818 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Instrument cluster/panel (electrical system) 3; Wheels 3.
 
 ### 2005 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13.
 - Curb weight: 5,818 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 3.
 
 ### 2006 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13.
 - Curb weight: 5,818 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -27,38 +31,46 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Air bags 14; Electronic stability control (esc) 9; Engine 8.
 
 ### 2008 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L: 14.
 - Curb weight: 5,666 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 12.
 
 ### 2009 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 15.
 - Curb weight: 5,666 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Fuel/propulsion system 3.
 
 ### 2010 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 16.
 - Curb weight: 5,941 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.
 
 ### 2011 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16.
 - Curb weight: 5,941 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5.
 
 ### 2012 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16.
 - Curb weight: 5,941 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16.
 - Curb weight: 5,981 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16.
 - Curb weight: 5,981 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Cadillac Escalade ESV
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L: 16-17; Auto 8-spd, 8 cyl, 6.2 L: 17.
 - Curb weight: 6,041 lb (Transport Canada, across cab, bed and drive versions).
 

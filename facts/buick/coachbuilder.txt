@@ -5,19 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1990 Buick Coachbuilder
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 
 ### 1991 Buick Coachbuilder
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
 
 ### 1992 Buick Coachbuilder
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18.
 
 ### 1993 Buick Coachbuilder
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17.
 
 ### 1994 Buick Coachbuilder
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18.
 
 ### 1995 Buick Coachbuilder
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18.

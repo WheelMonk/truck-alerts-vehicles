@@ -5,88 +5,107 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1993 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 18; Auto 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,671-3,726 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 27; Frontal (air bags) 6; Front (suspension) 5.
 
 ### 1999 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 18; Auto 5-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,671-3,726 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 17; Electrical system 9; Service brakes 6.
 
 ### 2000 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 18; Auto 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,671-3,726 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 13; Electrical system 4; Front (suspension) 4.
 
 ### 2001 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18; Auto 5-spd, 8 cyl, 4.3 L: 18.
 - Curb weight: 3,682-3,748 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3; Steering 3.
 
 ### 2002 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18; Auto (S5), 6 cyl, 3.0 L: 19.
 - Curb weight: 3,682-3,748 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.
 
 ### 2003 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18; Auto (S5), 6 cyl, 3.0 L: 19.
 - Curb weight: 3,682-3,748 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 4; Tires 3.
 
 ### 2004 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18; Auto (S5), 6 cyl, 3.0 L: 19.
 - Curb weight: 3,682-3,748 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18; Auto (S5), 6 cyl, 3.0 L: 19.
 - Curb weight: 3,682-3,748 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.3 L: 19; Auto (S6), 6 cyl, 3.0 L: 21-22.
 - Curb weight: 3,616-3,759 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 39; Engine 27; Electrical system 16.
 
 ### 2007 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.3 L: 19; Auto (S6), 6 cyl, 3.5 L: 20-23.
 - Curb weight: 3,616-4,134 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 14; Vehicle speed control 10; Air bags 9.
 
 ### 2008 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-23; Auto (S8), 8 cyl, 4.6 L: 20.
 - Curb weight: 3,704-4,134 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 10; Body (structure) 3; Exterior lighting 3.
 
 ### 2009 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-23; Auto (S8), 8 cyl, 4.6 L: 20.
 - Curb weight: 3,704-4,134 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-22; Auto (S8), 8 cyl, 4.6 L: 20; Auto (AV-S6), 6 cyl, 3.5 L: 23.
 - Curb weight: 3,704-4,134 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.
 
 ### 2011 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (S8), 8 cyl, 4.6 L: 20; Auto (AV-S6), 6 cyl, 3.5 L: 23.
 - Curb weight: 3,869-4,134 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -94,37 +113,45 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,869-4,134 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21-23; Auto (AV-S6), 6 cyl, 3.5 L: 31.
 - Curb weight: 3,715-4,112 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 8; Steering 8; Electrical system 6.
 
 ### 2014 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 23; Auto (AV-S8), 6 cyl, 3.5 L: 31.
 - Curb weight: 3,715-4,112 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3; Steering 3.
 
 ### 2015 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 23; Auto (AV-S8), 6 cyl, 3.5 L: 31.
 - Curb weight: 3,891-4,112 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 4; Electrical system 3.
 
 ### 2016 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (S8), 4 cyl, 2.0 L: 24-26; Auto (AV-S8), 6 cyl, 3.5 L: 31.
 - Curb weight: 3,891-4,112 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (S8), 4 cyl, 2.0 L: 24-26; Auto (AV-S8), 6 cyl, 3.5 L: 31.
 - Curb weight: 3,891-4,112 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (S8), 4 cyl, 2.0 L: 24-26; Auto (AV-S8), 6 cyl, 3.5 L: 31.
 - Curb weight: 3,891-4,112 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (S8), 4 cyl, 2.0 L: 24-26.
 - Curb weight: 3,891-4,034 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Lexus GS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 3,891-4,034 lb (Transport Canada, across cab, bed and drive versions).
 

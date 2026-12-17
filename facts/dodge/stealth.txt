@@ -5,30 +5,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1991 Dodge Stealth
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18-19.
 - Curb weight: 3,075 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 12; Retractor (seat belts) 11; Automatic transmission (power train) 10.
 
 ### 1992 Dodge Stealth
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18-19.
 - Curb weight: 3,075 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 18; Retractor (seat belts) 15; Transfer case (4-wheel drive) (power train) 14.
 
 ### 1993 Dodge Stealth
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18-19.
 - Curb weight: 3,186 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Transfer case (4-wheel drive) (power train) 4; Manual transmission (power train) 3.
 
 ### 1994 Dodge Stealth
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,373-3,803 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 8; Automatic transmission (power train) 4; Manual transmission (power train) 4.
 
 ### 1995 Dodge Stealth
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,373-3,803 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
 
 ### 1996 Dodge Stealth
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,164-3,792 lb (Transport Canada, across cab, bed and drive versions).

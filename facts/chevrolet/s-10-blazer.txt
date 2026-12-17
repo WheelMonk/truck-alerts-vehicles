@@ -5,43 +5,54 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 6 cyl, 2.8 L: 18-19; Man 4-spd, 4 cyl, 2.0 L: 20-22; Man 5-spd, 4 cyl, 2.0 L: 20-23; Auto 3-spd, 4 cyl, 2.0 L: 21.
 
 ### 1985 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 16-19; Man 5-spd, 6 cyl, 2.8 L: 16-19; Auto 4-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 19-20; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21-22.
 - Curb weight: 2,899-3,146 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16-17; Man 4-spd, 6 cyl, 2.8 L: 16-17; Man 5-spd, 6 cyl, 2.8 L: 17; Auto 4-spd, 4 cyl, 2.5 L: 19-20; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-22.
 - Curb weight: 2,903-3,159 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 16; Auto 4-spd, 6 cyl, 2.8 L: 16-17; Man 4-spd, 6 cyl, 2.8 L: 16-17; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18-19; Auto 3-spd, 4 cyl, 2.5 L: 19; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-21.
 - Curb weight: 2,888-3,155 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
 - Curb weight: 2,877-3,164 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18-19.
 - Curb weight: 3,036 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18.
 - Curb weight: 3,591-3,982 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18.
 - Curb weight: 3,197-3,728 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 16-17.
 - Curb weight: 3,192-3,704 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-18.
 - Curb weight: 3,206-3,792 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Chevrolet S-10 Blazer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-17; Auto 4-spd, 6 cyl, 4.3 L: 17-18.

@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2008 BMW 535xi
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 18-19; Auto (S6), 6 cyl, 3.0 L: 19-20.
 - Curb weight: 4,101 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 26; Engine 16; Air bags 13.

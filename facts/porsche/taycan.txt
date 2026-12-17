@@ -5,37 +5,45 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 Porsche Taycan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 68-69.
 - Curb weight: 5,132 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 38; Engine 23; Power train 16.
 
 ### 2021 Porsche Taycan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 70-79.
 - Curb weight: 4,718-5,101 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 29; Engine 17; Power train 13.
 
 ### 2022 Porsche Taycan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 70-83.
 - Curb weight: 4,718-5,101 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 33; Power train 19; Engine 9.
 
 ### 2023 Porsche Taycan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 75-83.
 - Curb weight: 4,718-5,101 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Service brakes 7; Engine 4.
 
 ### 2024 Porsche Taycan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 75-83.
 - Curb weight: 4,718-5,101 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6.
 
 ### 2025 Porsche Taycan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 77-93.
 - Curb weight: 4,718-5,101 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Porsche Taycan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 77-93.
 - Curb weight: 4,718-5,101 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Porsche Taycan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 79-93.

@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 Lincoln Zephyr
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,406 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 142; Wheels 25; Electrical system 11.

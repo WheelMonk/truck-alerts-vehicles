@@ -5,9 +5,11 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2026 Toyota bZ Woodland
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 109-117.
 - Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Toyota bZ Woodland
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 109-117.
 - Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).

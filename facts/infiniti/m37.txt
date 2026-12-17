@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2011 Infiniti M37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20-21.
 - Curb weight: 3,858-4,028 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 15; Vehicle speed control 5; Engine 4.
 
 ### 2012 Infiniti M37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20-21.
 - Curb weight: 3,858-4,028 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 10; Air bags 8; Engine 6.
 
 ### 2013 Infiniti M37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20-21.
 - Curb weight: 3,858-4,028 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 6; Air bags 4; Electrical system 3.

@@ -8,41 +8,49 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,127-4,277 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Lincoln MKS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.7 L: 19.
 - Curb weight: 4,127-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 11; Service brakes 9; Air bags 8.
 
 ### 2010 Lincoln MKS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 19-20.
 - Curb weight: 4,127-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 15; Vehicle speed control 10; Engine 7.
 
 ### 2011 Lincoln MKS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19; Auto (S6), 6 cyl, 3.5 L: 20.
 - Curb weight: 4,127-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 21; Engine 4; Service brakes 4.
 
 ### 2012 Lincoln MKS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19; Auto (S6), 6 cyl, 3.5 L: 20.
 - Curb weight: 4,127-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 7; Electrical system 4.
 
 ### 2013 Lincoln MKS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20; Auto (S6), 6 cyl, 3.7 L: 21.
 - Curb weight: 4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 58; Electrical system 25; Engine 22.
 
 ### 2014 Lincoln MKS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20; Auto (S6), 6 cyl, 3.7 L: 21-22.
 - Curb weight: 4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 11; Electrical system 7; Fuel/propulsion system 7.
 
 ### 2015 Lincoln MKS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20; Auto (S6), 6 cyl, 3.7 L: 21-22.
 - Curb weight: 4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Electrical system 4; Power train 3.
 
 ### 2016 Lincoln MKS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19; Auto (S6), 6 cyl, 3.7 L: 19-20.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.

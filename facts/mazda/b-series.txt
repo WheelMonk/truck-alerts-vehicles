@@ -14,6 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,215 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Mazda B-Series
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 18-19; Man 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.2 L, Diesel: 26.
 - Curb weight: 2,531-2,822 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -21,116 +22,140 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,654-2,716 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21.
 - Curb weight: 2,654-2,776 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 15; Man 5-spd, 4 cyl, 2.6 L: 16-18; Auto 4-spd, 4 cyl, 2.6 L: 17; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 4-spd, 4 cyl, 2.2 L: 20; Man 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21.
 - Curb weight: 2,657-2,776 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 5.
 
 ### 1988 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 16; Man 5-spd, 4 cyl, 2.6 L: 17-18; Auto 4-spd, 4 cyl, 2.6 L: 18; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20.
 - Curb weight: 2,665-3,322 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 17; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20.
 - Curb weight: 2,665-3,322 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 17-19; Man 5-spd, 4 cyl, 2.6 L: 17-19; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20-22.
 - Curb weight: 2,665-3,437 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Tank assembly (fuel system, gasoline) 3.
 
 ### 1991 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 17-19; Man 5-spd, 4 cyl, 2.6 L: 17-19; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20-22.
 - Curb weight: 2,665-3,435 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 17-19; Man 5-spd, 4 cyl, 2.6 L: 17-19; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20-22.
 - Curb weight: 2,665-3,437 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
 
 ### 1993 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 17-19; Man 5-spd, 4 cyl, 2.6 L: 17-19; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20-22.
 - Curb weight: 2,665-3,437 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 4.0 L: 18-19; Man 5-spd, 4 cyl, 2.3 L: 19-21; Auto 4-spd, 4 cyl, 2.3 L: 20.
 - Curb weight: 2,919-3,523 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Conventional (parking brake) 9; Hoses, lines/piping, and fittings (fuel system, gasoline) 9; Vehicle speed control 9.
 
 ### 1995 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 4.0 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21-22.
 - Curb weight: 2,919-3,516 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Windshield wiper/washer (visibility) 8; Frontal (air bags) 4.
 
 ### 1996 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 4.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20-21.
 - Curb weight: 2,919-3,258 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 7; Tread/belt (tires) 5; Vehicle speed control 4.
 
 ### 1997 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16-17; Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-18; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 22.
 - Curb weight: 2,919-3,726 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 8; Tread/belt (tires) 5; Front (suspension) 4.
 
 ### 1998 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16-17; Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,025-3,668 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 10; Vehicle speed control 10; Tread/belt (tires) 8.
 
 ### 1999 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15-17; Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,025-3,602 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 7; Vehicle speed control 7; Air bags 6.
 
 ### 2000 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L, Gasoline or E85: 15-17; Auto 5-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 16-18; Man 5-spd, 6 cyl, 3.0 L, Gasoline or E85: 17-18.
 - Curb weight: 3,025-3,602 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 12; Automatic transmission (power train) 7; Driveshaft (power train) 3.
 
 ### 2001 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 15-17; Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 3.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 16-18; Auto 5-spd, 6 cyl, 3.0 L, Gasoline or E85: 17; Auto 4-spd, 4 cyl, 2.5 L: 19; Auto 5-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,961-3,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 7; Automatic transmission (power train) 3; Tires 3.
 
 ### 2002 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 16-17; Auto 5-spd, 6 cyl, 3.0 L, Gasoline or E85: 17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,961-3,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 3.
 
 ### 2003 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 16-17; Auto 5-spd, 6 cyl, 3.0 L, Gasoline or E85: 17; Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 5-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 3,029-3,761 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Manual transmission (power train) 3.
 
 ### 2004 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 3,029-3,761 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 20.
 
 ### 2005 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.0 L: 15-18; Auto 5-spd, 6 cyl, 4.0 L: 16-17; Auto 5-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 3,029-3,761 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 16.
+- Most-reported owner complaints (NHTSA): Air bags 17.
 
 ### 2006 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 4.0 L: 16-18; Auto 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 6 cyl, 3.0 L: 18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,994-3,761 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 9.
 
 ### 2007 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 6 cyl, 3.0 L: 18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,994-3,761 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 36.
 
 ### 2008 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 6 cyl, 3.0 L: 18; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,994-3,761 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 9.
 
 ### 2009 Mazda B-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15; Man 5-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,994-3,761 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.

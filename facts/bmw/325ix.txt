@@ -8,13 +8,16 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,007 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 BMW 325ix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
 - Curb weight: 3,007 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 BMW 325ix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
 - Curb weight: 2,954 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 BMW 325ix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
 - Curb weight: 2,954 lb (Transport Canada, across cab, bed and drive versions).

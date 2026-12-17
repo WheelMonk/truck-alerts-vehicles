@@ -5,19 +5,23 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2024 Lexus TX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 23; Auto (S6), 4 cyl, 2.4 L: 27.
 - Curb weight: 4,630-4,949 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 17; Engine 6; Electrical system 5.
 
 ### 2025 Lexus TX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 23; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 6 cyl, 3.5 L, Premium and Electricity: 29.
 - Curb weight: 4,630-4,949 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Power train 6; Fuel/propulsion system 5.
 
 ### 2026 Lexus TX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 23; Auto (S6), 4 cyl, 2.4 L: 27.
 - Curb weight: 4,630-4,949 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 4.
 
 ### 2027 Lexus TX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 23; Auto (S6), 4 cyl, 2.4 L: 27.

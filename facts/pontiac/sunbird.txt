@@ -8,49 +8,60 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,352-2,513 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-24; Man 4-spd, 4 cyl, 1.8 L: 22; Man 4-spd, 4 cyl, 2.0 L: 24-25; Man 5-spd, 4 cyl, 1.8 L: 26-29.
 - Curb weight: 2,352-2,513 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 19-24; Man 4-spd, 4 cyl, 1.8 L: 21-22; Man 4-spd, 4 cyl, 2.0 L: 25-26; Man 5-spd, 4 cyl, 1.8 L: 26-28.
 - Curb weight: 2,352-2,513 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-24; Man 4-spd, 4 cyl, 1.8 L: 21; Man 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 1.8 L: 26-27.
 - Curb weight: 2,352-2,513 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 20-25; Man 5-spd, 4 cyl, 2.0 L: 22-26; Man 4-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,352-2,538 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 20-25; Man 5-spd, 4 cyl, 2.0 L: 21-27.
 - Curb weight: 2,370-2,635 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 20-23; Man 5-spd, 4 cyl, 2.0 L: 22-27.
 - Curb weight: 2,449 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 21-24; Man 5-spd, 4 cyl, 2.0 L: 22-26.
 - Curb weight: 2,471-2,668 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 23-24; Man 5-spd, 4 cyl, 2.0 L: 24-26.
 - Curb weight: 2,471-2,668 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 4.
 
 ### 1992 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,471-2,668 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Vehicle speed control 3.
 
 ### 1993 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,471-2,694 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
 
 ### 1994 Pontiac Sunbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,485-2,661 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Recliner (seats) 5; Engine (engine and engine cooling) 3.

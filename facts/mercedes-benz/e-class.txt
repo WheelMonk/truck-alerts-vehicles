@@ -5,159 +5,193 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1994 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 6 cyl, 3.2 L: 18-19; Auto 4-spd, 8 cyl, 4.2 L: 18.
 - Curb weight: 3,483-4,023 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 18-20; Auto 4-spd, 8 cyl, 4.2 L: 18; Auto 4-spd, 6 cyl, 3.0 L, Diesel: 25.
 - Curb weight: 3,483-4,023 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Auto 4-spd, 6 cyl, 3.0 L, Diesel: 27.
 - Curb weight: 3,538-3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.2 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 20; Auto 5-spd, 6 cyl, 3.0 L, Diesel: 26.
 - Curb weight: 3,538-3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 20-21; Auto 5-spd, 6 cyl, 3.0 L, Diesel: 26.
 - Curb weight: 3,461-3,858 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 17; Auto 5-spd, 8 cyl, 4.3 L: 19; Auto 5-spd, 6 cyl, 3.2 L: 20-21; Auto 5-spd, 6 cyl, 3.0 L, Diesel: 26.
 - Curb weight: 3,461-3,858 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.5 L: 17; Auto 5-spd, 8 cyl, 4.3 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 20-21.
 - Curb weight: 3,560-3,858 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18-19; Auto 5-spd, 8 cyl, 5.4 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 20-21.
 - Curb weight: 3,638-4,057 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18; Auto 5-spd, 8 cyl, 5.4 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 20-21.
 - Curb weight: 3,638-4,057 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 15; Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 6 cyl, 3.2 L: 20.
 - Curb weight: 3,638-3,814 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 40; Fuel system, gasoline 24; Electrical system 3.
 
 ### 2004 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 5.4 L: 15; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 7-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 6 cyl, 3.2 L: 18-20.
 - Curb weight: 3,638-4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 69; Fuel system, gasoline 43; Fuel pump (fuel system, gasoline) 7.
 
 ### 2005 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 5.4 L: 15; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 7-spd, 8 cyl, 5.0 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 19-20; Auto 5-spd, 6 cyl, 3.2 L, Diesel: 27.
 - Curb weight: 3,638-4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 75; Fuel system, gasoline 54; Fuel pump (fuel system, gasoline) 5.
 
 ### 2006 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 5.4 L: 15-16; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 6 cyl, 3.5 L: 18-19; Auto 7-spd, 8 cyl, 5.0 L: 18; Auto 7-spd, 6 cyl, 3.5 L: 19-20; Auto 5-spd, 6 cyl, 3.2 L, Diesel: 27.
 - Curb weight: 3,704-4,409 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 161; Fuel system, gasoline 91; Engine 50.
 
 ### 2007 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 14-15; Auto 5-spd, 8 cyl, 5.5 L: 16; Auto 7-spd, 8 cyl, 5.5 L: 16; Auto 5-spd, 6 cyl, 3.5 L: 18-19; Auto 7-spd, 6 cyl, 3.5 L: 19; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 26.
 - Curb weight: 3,858-4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 193; Fuel system, gasoline 86; Engine 28.
 
 ### 2008 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 14-15; Auto 7-spd, 8 cyl, 5.5 L: 16-17; Auto 5-spd, 6 cyl, 3.5 L: 18; Auto 7-spd, 6 cyl, 3.5 L: 19; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 26.
 - Curb weight: 3,858-4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 76; Fuel system, gasoline 23; Electrical system 18.
 
 ### 2009 Mercedes-Benz E-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 15; Auto 5-spd, 8 cyl, 5.5 L: 16; Auto 7-spd, 8 cyl, 5.5 L: 17; Auto 5-spd, 6 cyl, 3.5 L: 18; Auto 7-spd, 6 cyl, 3.5 L: 19; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 26.
 - Curb weight: 3,858-4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 27; Air bags 7; Engine 5.
 
 ### 2010 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 6.3 L: 15; Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 7-spd, 6 cyl, 3.5 L: 19-21.
 - Curb weight: 3,759-4,211 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 98; Suspension 43; Fuel/propulsion system 21.
 
 ### 2011 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 6.2 L: 15; Auto 7-spd, 8 cyl, 5.5 L: 17-18; Auto 7-spd, 6 cyl, 3.5 L: 19-20.
 - Curb weight: 3,737-4,222 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 140; Suspension 35; Fuel/propulsion system 28.
 
 ### 2012 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18-19; Auto 7-spd, 8 cyl, 4.7 L: 19-21; Auto 7-spd, 6 cyl, 3.5 L: 22-23; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 22-23.
 - Curb weight: 3,660-4,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 91; Fuel/propulsion system 27; Electrical system 21.
 
 ### 2013 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18-19; Auto 7-spd, 8 cyl, 4.7 L: 19-21; Auto 7-spd, 6 cyl, 3.5 L: 22-26; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 22-23.
 - Curb weight: 3,660-4,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 55; Service brakes 33; Body (structure) 17.
 
 ### 2014 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 17-19; Auto 7-spd, 8 cyl, 4.7 L: 20-21; Auto 7-spd, 6 cyl, 3.5 L: 22-26; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 23.
 - Curb weight: 3,715-4,508 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 58; Service brakes 49; Electrical system 37.
+- Most-reported owner complaints (NHTSA): Air bags 58; Service brakes 50; Electrical system 37.
 
 ### 2015 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18-19; Auto 7-spd, 8 cyl, 4.7 L: 20-21; Auto 7-spd, 6 cyl, 3.0 L: 22-23; Auto 7-spd, 6 cyl, 3.5 L: 22-25; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 23.
 - Curb weight: 3,715-4,508 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8; Electrical system 8; Service brakes 6.
 
 ### 2016 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18-19; Auto 7-spd, 8 cyl, 4.7 L: 20-21; Auto 7-spd, 6 cyl, 3.0 L: 22-23; Auto 7-spd, 6 cyl, 3.5 L: 22-23; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 23.
 - Curb weight: 3,955-4,508 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 28; Steering 9; Electrical system 8.
 
 ### 2017 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 4.7 L: 20-21; Auto 9-spd, 6 cyl, 3.0 L: 21; Auto 7-spd, 6 cyl, 3.0 L: 23; Auto 9-spd, 4 cyl, 2.0 L: 24-25.
 - Curb weight: 3,891-4,266 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 38; Electrical system 24; Fuel/propulsion system 20.
 
 ### 2018 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18; Auto 9-spd, 6 cyl, 3.0 L: 21-23; Auto 9-spd, 4 cyl, 2.0 L: 24-25.
 - Curb weight: 3,891-4,669 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 12; Electrical system 11; Steering 7.
 
 ### 2019 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18-19; Auto 9-spd, 6 cyl, 3.0 L: 22-24; Auto 9-spd, 4 cyl, 2.0 L: 24-25.
 - Curb weight: 3,891-4,566 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 12; Engine 10; Power train 9.
 
 ### 2020 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18-19; Auto 9-spd, 6 cyl, 3.0 L: 22-24; Auto 9-spd, 4 cyl, 2.0 L: 25-26.
 - Curb weight: 3,957-4,566 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Back over prevention 3.
 
 ### 2021 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18; Auto 9-spd, 6 cyl, 3.0 L: 23-26; Auto 9-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,957-4,566 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Engine 4; Power train 3.
 
 ### 2022 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 22-25; Auto 9-spd, 4 cyl, 2.0 L: 24-26.
 - Curb weight: 3,957-4,566 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5.
 
 ### 2023 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 19; Auto 9-spd, 6 cyl, 3.0 L: 23-26; Auto 9-spd, 4 cyl, 2.0 L: 24-26.
 - Curb weight: 3,957-4,566 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Power train 4; Tires 4.
 
 ### 2024 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 25; Auto 9-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 4,189-5,269 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2025 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L, Premium and Electricity: 23; Auto 9-spd, 6 cyl, 3.0 L: 25; Auto 9-spd, 4 cyl, 2.0 L: 27-28.
 - Curb weight: 4,189-5,269 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2026 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L, Premium and Electricity: 22-24; Auto 9-spd, 6 cyl, 3.0 L: 25; Auto 9-spd, 4 cyl, 2.0 L: 27-28.
 - Curb weight: 4,189-5,269 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Mercedes-Benz E-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 25; Auto 9-spd, 4 cyl, 2.0 L: 27-28.

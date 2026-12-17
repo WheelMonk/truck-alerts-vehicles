@@ -5,26 +5,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1993 Volvo 850 Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,155 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 19; Air conditioner (equipment) 6; Frontal (air bags) 6.
 
 ### 1994 Volvo 850 Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19; Auto 4-spd, 5 cyl, 2.4 L: 20; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,179-3,400 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 6; Frontal (air bags) 5; Tires 5.
 
 ### 1995 Volvo 850 Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19; Auto 4-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,179-3,400 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7; Frontal (air bags) 7; Sidewall (tires) 5.
 
 ### 1996 Volvo 850 Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19; Auto 4-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,155-3,386 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 32; Tank assembly (fuel system, gasoline) 20; Automatic transmission (power train) 9.
 
 ### 1997 Volvo 850 Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19; Auto 4-spd, 5 cyl, 2.4 L: 20-21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,232-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Control unit/module (service brakes, hydraulic) 8; Tires 8.

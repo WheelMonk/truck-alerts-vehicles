@@ -5,21 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2002 BMW 745i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.4 L: 19.
 - Curb weight: 4,376 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 9; Automatic transmission (power train) 8; Power train 8.
 
 ### 2003 BMW 745i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.4 L: 19.
 - Curb weight: 4,376 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Air bags 4; Engine 4.
 
 ### 2004 BMW 745i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 19.
 - Curb weight: 4,376 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Power train 8; Engine 6.
 
 ### 2005 BMW 745i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 19.
 - Curb weight: 4,376 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Latches/locks/linkages 3.

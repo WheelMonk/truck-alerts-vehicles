@@ -14,57 +14,70 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,962-4,006 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Cadillac Fleetwood
+- Fuel: Diesel.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L, Diesel: 24.
 - Curb weight: 3,962-4,006 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Cadillac Fleetwood
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 17-18; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 23.
 - Curb weight: 3,325-3,583 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18; Auto 4-spd, 8 cyl, 5.0 L: 19.
 - Curb weight: 3,358-3,638 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
 - Curb weight: 3,369-3,677 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 17.
 - Curb weight: 3,547 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 18.
 - Curb weight: 3,400-3,470 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
 
 ### 1990 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 17.
 - Curb weight: 3,543 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10.
 
 ### 1991 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 18.
 - Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 18.
 - Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17.
 - Curb weight: 4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Retractor (seat belts) 6; Frontal (air bags) 3.
 
 ### 1994 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,478 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,478 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 3.
 
 ### 1996 Cadillac Fleetwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,478 lb (Transport Canada, across cab, bed and drive versions).

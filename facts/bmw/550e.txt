@@ -8,12 +8,15 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,916 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 BMW 550e
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 24.
 - Curb weight: 4,916 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW 550e
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 25.
 - Curb weight: 4,916 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 BMW 550e
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 25.

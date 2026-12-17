@@ -5,36 +5,43 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2011 Nissan Juke
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 1.6 L: 27-29; Man 6-spd, 4 cyl, 1.6 L: 27.
 - Curb weight: 2,895-3,153 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 65; Fuel/propulsion system 30; Power train 18.
 
 ### 2012 Nissan Juke
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 1.6 L: 27-29; Man 6-spd, 4 cyl, 1.6 L: 27.
 - Curb weight: 2,895-3,153 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 29; Fuel/propulsion system 15; Electrical system 14.
 
 ### 2013 Nissan Juke
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 1.6 L: 27-29; Man 6-spd, 4 cyl, 1.6 L: 27.
 - Curb weight: 2,917-3,153 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 40; Power train 16; Fuel/propulsion system 13.
 
 ### 2014 Nissan Juke
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 1.6 L: 27-29; Man 6-spd, 4 cyl, 1.6 L: 27.
 - Curb weight: 2,917-3,179 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 17; Electrical system 15; Power train 10.
 
 ### 2015 Nissan Juke
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 1.6 L: 26; Man 6-spd, 4 cyl, 1.6 L: 27-30; Auto (AV-S7), 4 cyl, 1.6 L: 28-29.
 - Curb weight: 2,919-3,199 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 13; Power train 8; Fuel/propulsion system 5.
 
 ### 2016 Nissan Juke
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 1.6 L: 26; Man 6-spd, 4 cyl, 1.6 L: 27-30; Auto (AV-S7), 4 cyl, 1.6 L: 28-29.
 - Curb weight: 2,919-3,219 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 9; Engine 7; Electrical system 5.
 
 ### 2017 Nissan Juke
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 1.6 L: 26; Auto (AV-S7), 4 cyl, 1.6 L: 28-29; Man 6-spd, 4 cyl, 1.6 L: 28-29.
 - Curb weight: 2,998-3,219 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Electrical system 4.

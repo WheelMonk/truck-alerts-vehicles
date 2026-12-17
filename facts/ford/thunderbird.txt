@@ -8,91 +8,109 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,036 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16-17; Auto 3-spd, 6 cyl, 3.8 L: 17-18; Auto 3-spd, 4 cyl, 2.3 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19; Man 5-spd, 4 cyl, 2.3 L: 19.
 - Curb weight: 3,036-3,073 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 4; Ignition (electrical system) 4; Switch (electrical system) 4.
 
 ### 1985 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19; Man 5-spd, 4 cyl, 2.3 L: 19.
 - Curb weight: 3,075-3,155 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 6.
 
 ### 1986 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 18; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 8 cyl, 5.0 L: 19; Man 5-spd, 4 cyl, 2.3 L: 20.
 - Curb weight: 3,091-3,175 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Engine (engine and engine cooling) 3; Gasoline (engine and engine cooling) 3.
 
 ### 1987 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 8 cyl, 5.0 L: 19; Man 5-spd, 4 cyl, 2.3 L: 19.
 - Curb weight: 2,912-3,382 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 13; Switch (electrical system) 11; Front underhood (electrical system) 5.
 
 ### 1988 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 19; Man 5-spd, 4 cyl, 2.3 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,214-3,382 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 15; Switch (electrical system) 12; Headlights (exterior lighting) 9.
 
 ### 1989 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-20; Man 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,541-3,708 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 19; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Front underhood (electrical system) 9.
 
 ### 1990 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20; Man 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 19; Seat belts 13; Vehicle speed control 12.
 
 ### 1991 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 11; Seat belts 8; Headlights (exterior lighting) 7.
 
 ### 1992 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-20; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 22; Headlights (exterior lighting) 21; Seat belts 12.
 
 ### 1993 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-20; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 123; Switch (exterior lighting) 47; Headlights (exterior lighting) 44.
 
 ### 1994 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-19; Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 66; Engine (engine and engine cooling) 40; Vehicle speed control 21.
 
 ### 1995 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-19; Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 39; Engine (engine and engine cooling) 28; Automatic transmission (power train) 27.
 
 ### 1996 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,508 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 20; Rotor (service brakes, hydraulic) 19; Manifold/header/muffler/tail pipe (engine and engine cooling) 15.
 
 ### 1997 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,508 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 18; Engine and engine cooling 11; Automatic transmission (power train) 10.
 
 ### 2002 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 3.9 L: 17.
 - Curb weight: 3,600 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 18; Engine 12; Engine and engine cooling 12.
 
 ### 2003 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 3.9 L: 18.
 - Curb weight: 3,600 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Electrical system 4; Air bags 3.
 
 ### 2004 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 3.9 L: 18; Auto 5-spd, 8 cyl, 3.9 L: 18.
 - Curb weight: 3,781 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 9; Engine 7; Power train 5.
 
 ### 2005 Ford Thunderbird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 3.9 L: 18; Auto 5-spd, 8 cyl, 3.9 L: 18.
 - Curb weight: 3,781 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Engine 4; Vehicle speed control 4.

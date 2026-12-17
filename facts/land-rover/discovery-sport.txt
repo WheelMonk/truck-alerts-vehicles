@@ -5,55 +5,67 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22.
 - Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 8; Fuel/propulsion system 3.
 
 ### 2016 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22.
 - Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 14; Power train 13; Service brakes 7.
 
 ### 2017 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22.
 - Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 15; Electrical system 6; Service brakes 6.
 
 ### 2018 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22.
 - Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 8; Power train 8; Fuel/propulsion system 6.
 
 ### 2019 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22.
 - Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Engine 8; Fuel/propulsion system 8.
 
 ### 2020 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 21.
 - Curb weight: 4,039-4,211 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Engine 7; Power train 3.
 
 ### 2021 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 20.
 - Curb weight: 4,039-4,211 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 20.
 - Curb weight: 4,039-4,211 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 20.
 - Curb weight: 4,039-4,211 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 20.
 - Curb weight: 4,039-4,211 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 20.
 - Curb weight: 4,039-4,211 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Land Rover Discovery Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 20.
 - Curb weight: 4,039-4,211 lb (Transport Canada, across cab, bed and drive versions).

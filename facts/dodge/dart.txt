@@ -8,21 +8,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Power train 446; Service brakes 252; Electrical system 169.
 
 ### 2013 Dodge Dart
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 24; Man 6-spd, 4 cyl, 2.4 L: 26; Auto 6-spd, 4 cyl, 2.0 L: 27; Auto 6-spd, 4 cyl, 2.0 L, Gasoline or E85: 27; Man 6-spd, 4 cyl, 2.0 L: 29; Auto (AM6), 4 cyl, 1.4 L: 30-32; Man 6-spd, 4 cyl, 1.4 L: 31-32.
 - Curb weight: 3,243 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 154; Electrical system 56; Engine 52.
 
 ### 2014 Dodge Dart
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25-27; Man 6-spd, 4 cyl, 2.4 L: 26-27; Auto 6-spd, 4 cyl, 2.0 L, Gasoline or E85: 27; Man 6-spd, 4 cyl, 2.0 L: 29; Auto (AM6), 4 cyl, 1.4 L: 30-32; Man 6-spd, 4 cyl, 1.4 L: 32.
 - Curb weight: 3,243 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 129; Engine 104; Electrical system 73.
 
 ### 2015 Dodge Dart
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25-27; Man 6-spd, 4 cyl, 2.4 L: 26-27; Auto 6-spd, 4 cyl, 2.0 L, Gasoline or E85: 27; Man 6-spd, 4 cyl, 2.0 L: 29; Auto (AM6), 4 cyl, 1.4 L: 30-32; Man 6-spd, 4 cyl, 1.4 L: 32.
 - Curb weight: 3,186 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 183; Engine 143; Electrical system 117.
+- Most-reported owner complaints (NHTSA): Power train 184; Engine 143; Electrical system 117.
 
 ### 2016 Dodge Dart
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25-27; Man 6-spd, 4 cyl, 2.4 L: 26-27; Auto 6-spd, 4 cyl, 2.0 L, Gasoline or E85: 27; Man 6-spd, 4 cyl, 2.0 L: 29; Auto (AM6), 4 cyl, 1.4 L: 30-32; Man 6-spd, 4 cyl, 1.4 L: 31-32.
 - Curb weight: 3,186 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 83; Engine 68; Electrical system 50.

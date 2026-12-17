@@ -5,20 +5,24 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2023 Toyota GR Corolla
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 3 cyl, 1.6 L: 24.
 - Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 5.
 
 ### 2024 Toyota GR Corolla
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 3 cyl, 1.6 L: 24.
 - Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3.
 
 ### 2025 Toyota GR Corolla
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 3 cyl, 1.6 L: 22; Man 6-spd, 3 cyl, 1.6 L: 24.
 - Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3.
 
 ### 2026 Toyota GR Corolla
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 3 cyl, 1.6 L: 22; Man 6-spd, 3 cyl, 1.6 L: 24.
 - Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,26 +5,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1997 Cadillac Catera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 33; Front (suspension) 16; Gasoline (engine and engine cooling) 16.
 
 ### 1998 Cadillac Catera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 20; Tires 17; Engine and engine cooling 16.
 
 ### 1999 Cadillac Catera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 11; Tires 8; Engine and engine cooling 7.
 
 ### 2000 Cadillac Catera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 13; Engine and engine cooling 7; Tires 6.
 
 ### 2001 Cadillac Catera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 5; Cooling system (engine and engine cooling) 4.

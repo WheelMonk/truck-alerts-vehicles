@@ -20,22 +20,27 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,943-3,031 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Porsche 718 Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19; Auto (AM-S7), 6 cyl, 4.0 L: 21; Man 6-spd, 4 cyl, 2.5 L: 21; Auto (AM-S7), 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (AM-S7), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 2,943-3,031 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Porsche 718 Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19; Auto (AM-S7), 6 cyl, 4.0 L: 21; Man 6-spd, 4 cyl, 2.5 L: 21; Auto (AM-S7), 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (AM-S7), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 2,943-3,031 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Porsche 718 Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19; Auto (AM-S7), 6 cyl, 4.0 L: 21; Man 6-spd, 4 cyl, 2.5 L: 21; Auto (AM-S7), 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (AM-S7), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 2,943-3,031 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Porsche 718 Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19; Auto (AM-S7), 6 cyl, 4.0 L: 21; Man 6-spd, 4 cyl, 2.5 L: 21; Auto (AM-S7), 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (AM-S7), 4 cyl, 2.0 L: 24.
 - Curb weight: 2,943-3,031 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Porsche 718 Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19; Auto (AM-S7), 6 cyl, 4.0 L: 21; Man 6-spd, 4 cyl, 2.5 L: 21; Auto (AM-S7), 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (AM-S7), 4 cyl, 2.0 L: 24.
 - Curb weight: 2,943-3,031 lb (Transport Canada, across cab, bed and drive versions).
 

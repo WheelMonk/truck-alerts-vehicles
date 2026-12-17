@@ -5,19 +5,24 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2012 BMW ActiveHybrid 5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.
 
 ### 2013 BMW ActiveHybrid 5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.
 - Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 BMW ActiveHybrid 5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.
 - Curb weight: 4,244 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 BMW ActiveHybrid 5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.
 - Curb weight: 4,244 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 BMW ActiveHybrid 5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.

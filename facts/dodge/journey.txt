@@ -9,61 +9,73 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Electrical system 6.
 
 ### 2009 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 17-18; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,801-4,211 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 790; Air bags 282; Service brakes, hydraulic 220.
 
 ### 2010 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,781-4,239 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 630; Engine 178; Service brakes 116.
 
 ### 2011 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20; Auto 4-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 3,796-4,228 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 47; Electrical system 41; Engine 29.
 
 ### 2012 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20; Auto 4-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 3,796-4,228 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 114; Engine 97; Service brakes 96.
 
 ### 2013 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,825-4,246 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 72; Electrical system 71; Service brakes 61.
 
 ### 2014 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 19; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,825-4,246 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 105; Engine 98; Service brakes 80.
 
 ### 2015 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 19; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,825-4,246 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 135; Electrical system 117; Service brakes 94.
 
 ### 2016 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 19; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,825-4,246 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 114; Power train 87; Electrical system 84.
+- Most-reported owner complaints (NHTSA): Engine 114; Power train 88; Electrical system 84.
 
 ### 2017 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 19; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,825-4,246 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 58; Engine 44; Power train 31.
 
 ### 2018 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 19; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,825-4,246 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 74; Engine 31; Exterior lighting 27.
 
 ### 2019 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 19; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,825-4,246 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 24; Back over prevention 13; Air bags 9.
 
 ### 2020 Dodge Journey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,825-4,246 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 20; Back over prevention 8; Engine 8.

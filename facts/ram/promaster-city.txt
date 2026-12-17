@@ -5,39 +5,47 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Ram Promaster City
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,549-3,699 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 14; Electrical system 10; Engine 10.
 
 ### 2016 Ram Promaster City
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,549-3,699 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Engine 7; Power train 7.
 
 ### 2017 Ram Promaster City
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,549-3,699 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 8; Electrical system 4; Visibility/wiper 3.
 
 ### 2018 Ram Promaster City
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,549-3,699 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Electrical system 3.
 
 ### 2019 Ram Promaster City
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,549-3,699 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Ram Promaster City
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,549-3,699 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Ram Promaster City
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,549-3,699 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2022 Ram Promaster City
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,549-3,699 lb (Transport Canada, across cab, bed and drive versions).
 

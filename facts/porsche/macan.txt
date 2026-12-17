@@ -5,63 +5,76 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Auto (AM-S7), 6 cyl, 3.6 L: 19.
 - Curb weight: 4,112-4,244 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7; Engine 5; Power train 5.
 
 ### 2016 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Auto (AM-S7), 6 cyl, 3.6 L: 19.
 - Curb weight: 4,112-4,244 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13; Engine 4; Steering 3.
 
 ### 2017 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Auto (AM-S7), 6 cyl, 3.6 L: 19; Auto (AM-S7), 4 cyl, 2.0 L: 22.
 - Curb weight: 4,112-4,244 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 24; Service brakes 10; Engine 9.
 
 ### 2018 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Auto (AM-S7), 6 cyl, 3.6 L: 19; Auto (AM-S7), 4 cyl, 2.0 L: 22.
 - Curb weight: 4,112-4,244 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 11; Fuel/propulsion system 7; Steering 6.
 
 ### 2019 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 20; Auto (AM-S7), 4 cyl, 2.0 L: 21.
 - Curb weight: 4,112-4,244 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 12; Electrical system 4; Engine 3.
 
 ### 2020 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 2.9 L: 19; Auto (AM-S7), 6 cyl, 3.0 L: 20; Auto (AM-S7), 4 cyl, 2.0 L: 21.
 - Curb weight: 4,098-4,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 14; Electrical system 8.
 
 ### 2021 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 2.9 L: 19; Auto (AM-S7), 6 cyl, 3.0 L: 20; Auto (AM-S7), 4 cyl, 2.0 L: 21.
 - Curb weight: 4,098-4,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 4; Power train 3.
 
 ### 2022 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 2.9 L: 19; Auto (AM-S7), 4 cyl, 2.0 L: 21.
 - Curb weight: 4,098-4,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2023 Porsche Macan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 2.9 L: 19; Auto (AM-S7), 4 cyl, 2.0 L: 21.
 - Curb weight: 4,098-4,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Warnings (forward collision avoidance) 3.
 
 ### 2024 Porsche Macan
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 2.9 L: 19; Auto (AM-S7), 4 cyl, 2.0 L: 21; Auto (A1), Electricity: 91-98.
 - Curb weight: 4,098-5,137 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Warnings (forward collision avoidance) 3.
 
 ### 2025 Porsche Macan
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 2.9 L: 19; Auto (AM-S7), 4 cyl, 2.0 L: 21; Auto (A1), Electricity: 91-99.
 - Curb weight: 4,098-5,004 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Body (structure) 3.
 
 ### 2026 Porsche Macan
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 2.9 L: 19; Auto (AM-S7), 4 cyl, 2.0 L: 21; Auto (A1), Electricity: 91-105.
 - Curb weight: 4,098-5,004 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Porsche Macan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 91-105.

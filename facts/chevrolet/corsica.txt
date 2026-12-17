@@ -5,49 +5,59 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1987 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
 
 ### 1988 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,588 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Interior/under dash (electrical system) 6; Latch (latches/locks/linkages) 6; Engine (engine and engine cooling) 5.
 
 ### 1989 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,588-2,612 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Anchorage (seat belts) 7; Buckle assembly (seat belts) 7; Vehicle speed control 5.
 
 ### 1990 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,615-2,683 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Interior/under dash (electrical system) 9; Retractor (seat belts) 6; Seats 5.
 
 ### 1991 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 2,615-2,683 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Interior/under dash (electrical system) 17; Frontal (air bags) 15; Switch (exterior lighting) 10.
 
 ### 1992 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,615 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 38; Frontal (air bags) 15; Interior/under dash (electrical system) 9.
 
 ### 1993 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,615 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Switch (exterior lighting) 9; Frontal (air bags) 8.
 
 ### 1994 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 2,665 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 19; Frontal (air bags) 7; Foundation components (service brakes, hydraulic) 6.
 
 ### 1995 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 2,665 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 24; Engine (engine and engine cooling) 9; Frontal (air bags) 7.
 
 ### 1996 Chevrolet Corsica
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 2,745 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 15; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 14; Gasoline (engine and engine cooling) 10.

@@ -17,38 +17,46 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 BMW 318i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 19.
 - Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
 
 ### 1992 BMW 318i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 22.
 - Curb weight: 2,987-3,020 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4.
 
 ### 1993 BMW 318i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 22.
 - Curb weight: 2,987-3,086 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 7; Cooling system (engine and engine cooling) 3.
 
 ### 1994 BMW 318i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21-22; Man 5-spd, 4 cyl, 1.8 L: 22-23.
 - Curb weight: 2,866-3,351 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 BMW 318i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,866-3,351 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5.
 
 ### 1996 BMW 318i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 22; Man 5-spd, 4 cyl, 1.9 L: 23.
 - Curb weight: 2,976 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 BMW 318i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 22-23; Man 5-spd, 4 cyl, 1.9 L: 23-24.
 - Curb weight: 2,976 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 BMW 318i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 23; Man 5-spd, 4 cyl, 1.9 L: 24.
 - Curb weight: 2,976 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.

@@ -5,7 +5,9 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1998 Honda EV Plus
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 48.
 
 ### 1999 Honda EV Plus
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 48.

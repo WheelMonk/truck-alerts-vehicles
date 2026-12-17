@@ -11,61 +11,74 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,690-2,709 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Oldsmobile Cutlass Ciera
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 18-20; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 23; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 24-25; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 24.
 - Curb weight: 2,690-2,906 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Oldsmobile Cutlass Ciera
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 24; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 26.
 - Curb weight: 2,732-2,912 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,734-2,934 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hydraulic power assist system (steering) 3.
 
 ### 1987 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,738-2,773 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3; Vehicle speed control 3.
 
 ### 1988 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,734-2,769 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3; Ignition (electrical system) 3.
 
 ### 1989 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 4-spd, 6 cyl, 3.3 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,732-2,769 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 4; Anchorage (seat belts) 3; Buckle assembly (seat belts) 3.
 
 ### 1990 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 20; Auto 4-spd, 6 cyl, 3.3 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 4.
 
 ### 1991 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 22.
 - Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 22.
 - Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 23.
 - Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 3,007 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Engine (engine and engine cooling) 3.
 
 ### 1995 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,007 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Automatic transmission (power train) 4; Gasoline (engine and engine cooling) 4.
 
 ### 1996 Oldsmobile Cutlass Ciera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 2,923-3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Automatic transmission (power train) 7; Engine (engine and engine cooling) 6.

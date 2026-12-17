@@ -5,26 +5,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2002 Acura RSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,639-2,771 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 12; Air bags 9; Automatic transmission (power train) 5.
 
 ### 2003 Acura RSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S5), 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,639-2,771 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5; Manual transmission (power train) 5; Power train 3.
 
 ### 2004 Acura RSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S5), 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,639-2,771 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 6; Tires 4; Air bags 3.
 
 ### 2005 Acura RSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S5), 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,705-2,848 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Front (suspension) 8; Air bags 3; Electrical system 3.
 
 ### 2006 Acura RSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S5), 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,705-2,848 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 5; Manual transmission (power train) 5; Structure 3.

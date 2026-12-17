@@ -5,99 +5,119 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 19.
 - Curb weight: 3,929 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 22; Electrical system 6; Vehicle speed control 6.
 
 ### 2008 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 19.
 - Curb weight: 3,929 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 20; Electrical system 3.
 
 ### 2009 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 19.
 - Curb weight: 3,929 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 10.
 
 ### 2010 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 19-21.
 - Curb weight: 3,946 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13.
 
 ### 2011 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 19-21.
 - Curb weight: 3,946 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 10; Electrical system 3; Exterior lighting 3.
 
 ### 2012 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 19-21.
 - Curb weight: 3,946 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6.
 
 ### 2013 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 3,871 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 86; Air bags 37; Visibility/wiper 8.
 
 ### 2014 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 3,871 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 155; Air bags 41; Visibility/wiper 10.
 
 ### 2015 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 335; Air bags 33; Visibility/wiper 21.
 
 ### 2016 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Power train 8; Engine 7.
 
 ### 2017 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 23; Electrical system 17; Engine 11.
 
 ### 2018 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 17; Fuel/propulsion system 17; Power train 14.
 
 ### 2019 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 98; Engine 91; Electrical system 38.
 
 ### 2020 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 88; Engine 58; Electrical system 27.
 
 ### 2021 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 26; Service brakes 17; Power train 16.
 
 ### 2022 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 4,034-4,090 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 9; Service brakes 3.
 
 ### 2023 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 4,034-4,090 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Engine 4; Body (structure) 3.
 
 ### 2024 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,034-4,090 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,034-4,090 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 23; Service brakes 14; Assist (lane departure) 10.
 
 ### 2026 Acura RDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,034-4,090 lb (Transport Canada, across cab, bed and drive versions).

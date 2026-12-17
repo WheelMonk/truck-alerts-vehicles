@@ -5,40 +5,48 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 Mercedes-Benz R-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.0 L: 14; Auto 7-spd, 6 cyl, 3.5 L: 16.
 - Curb weight: 4,905-5,004 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 26; Engine 17; Electrical system 13.
 
 ### 2007 Mercedes-Benz R-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 12; Auto 7-spd, 8 cyl, 5.0 L: 14; Auto 7-spd, 6 cyl, 3.5 L: 16; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 21.
 - Curb weight: 4,905-5,280 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 16; Seats 7; Engine 6.
 
 ### 2008 Mercedes-Benz R-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 16-17; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 21.
 - Curb weight: 5,038-5,280 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 12; Steering 10; Electrical system 5.
 
 ### 2009 Mercedes-Benz R-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 16.
 - Curb weight: 5,038-5,280 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8.
 
 ### 2010 Mercedes-Benz R-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 16.
 - Curb weight: 5,038-5,269 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7.
 
 ### 2011 Mercedes-Benz R-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 16.
 - Curb weight: 5,148-5,798 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 12.
 
 ### 2012 Mercedes-Benz R-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 18.
 - Curb weight: 4,916-5,154 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5.
 
 ### 2013 Mercedes-Benz R-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 18.
 - Curb weight: 5,004-5,247 lb (Transport Canada, across cab, bed and drive versions).

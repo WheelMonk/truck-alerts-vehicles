@@ -5,38 +5,48 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 26-28.
 - Most-reported owner complaints (NHTSA): Tires 4.
 
 ### 2018 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,545-3,986 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2019 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,545-3,986 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-27; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,545-3,986 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-28; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,545-3,986 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 29.
 
 ### 2023 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-29.
 
 ### 2024 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30.
 
 ### 2025 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30.
 
 ### 2026 BMW 230i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30.
 - Curb weight: 3,739 lb (Transport Canada, across cab, bed and drive versions).

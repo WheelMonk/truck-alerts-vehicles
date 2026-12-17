@@ -5,38 +5,47 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1993 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 27.
 
 ### 1994 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 26.
 - Most-reported owner complaints (NHTSA): Power train 3; Retractor (seat belts) 3; Vehicle speed control 3.
 
 ### 1995 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.6 L: 24-28; Auto 4-spd, 4 cyl, 1.6 L: 25.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7; Gasoline (engine and engine cooling) 6; Structure 5.
 
 ### 1996 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21; Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 1.6 L: 27.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 12; Gasoline (engine and engine cooling) 12; Foundation components (service brakes, hydraulic) 9.
 
 ### 1997 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 1.6 L: 27.
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 32; Rotor (service brakes, hydraulic) 23; Frontal (air bags) 22.
 
 ### 1998 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Most-reported owner complaints (NHTSA): Disc (service brakes, hydraulic) 74; Foundation components (service brakes, hydraulic) 66; Gasoline (engine and engine cooling) 65.
 
 ### 1999 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Most-reported owner complaints (NHTSA): Disc (service brakes, hydraulic) 60; Gasoline (engine and engine cooling) 52; Automatic transmission (power train) 48.
 
 ### 2000 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,478 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 34; Foundation components (service brakes, hydraulic) 20; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18.
 
 ### 2001 Kia Sephia
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,478 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 15; Automatic transmission (power train) 14; Gasoline (engine and engine cooling) 8.

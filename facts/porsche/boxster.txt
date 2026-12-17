@@ -5,98 +5,122 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1997 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 2.5 L: 20.
 - Curb weight: 2,844 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7; Seat belts 3; Switch (electrical system) 3.
 
 ### 1998 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 2.5 L: 20.
 - Curb weight: 2,756 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7; Door (structure) 5; Engine (engine and engine cooling) 4.
 
 ### 1999 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 2.5 L: 20.
 - Curb weight: 2,760-2,870 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 6; Air bags 4; Engine (engine and engine cooling) 4.
 
 ### 2000 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 17; Auto 5-spd, 6 cyl, 2.7 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18; Man 5-spd, 6 cyl, 2.7 L: 20.
 - Curb weight: 2,778-2,855 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.7 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18; Man 5-spd, 6 cyl, 2.7 L: 20.
 - Curb weight: 2,778-2,855 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Engine and engine cooling 3.
 
 ### 2002 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.7 L: 18; Auto (S5), 6 cyl, 3.2 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18; Man 5-spd, 6 cyl, 2.7 L: 20.
 - Curb weight: 2,778-2,855 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 18; Auto (S5), 6 cyl, 2.7 L: 19; Man 6-spd, 6 cyl, 3.2 L: 19; Man 5-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 2,811-2,930 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 18; Auto (S5), 6 cyl, 2.7 L: 19; Man 6-spd, 6 cyl, 3.2 L: 19; Man 5-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 2,811-2,930 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 19; Auto 5-spd, 6 cyl, 3.2 L: 19; Man 6-spd, 6 cyl, 3.2 L: 20; Man 5-spd, 6 cyl, 2.7 L: 21; Man 6-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 2,855-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 5; Engine 3; Engine and engine cooling 3.
 
 ### 2006 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 19; Auto 5-spd, 6 cyl, 3.2 L: 19; Man 6-spd, 6 cyl, 3.2 L: 20; Man 5-spd, 6 cyl, 2.7 L: 21; Man 6-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 2,855-2,965 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 21; Auto 5-spd, 6 cyl, 3.4 L: 21; Man 6-spd, 6 cyl, 3.4 L: 21; Man 6-spd, 6 cyl, 2.7 L: 22; Man 5-spd, 6 cyl, 2.7 L: 23.
 - Curb weight: 2,855-2,965 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 21; Auto 5-spd, 6 cyl, 3.4 L: 21; Man 6-spd, 6 cyl, 3.4 L: 21; Man 6-spd, 6 cyl, 2.7 L: 22; Man 5-spd, 6 cyl, 2.7 L: 23.
 - Curb weight: 2,855-2,965 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 2.9 L: 22; Man 6-spd, 6 cyl, 3.4 L: 22; Auto 7-spd, 6 cyl, 3.4 L: 23; Auto 7-spd, 6 cyl, 2.9 L: 24.
 - Curb weight: 2,855-2,965 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 2.9 L: 22; Man 6-spd, 6 cyl, 3.4 L: 22; Auto 7-spd, 6 cyl, 3.4 L: 23; Auto 7-spd, 6 cyl, 2.9 L: 24.
 - Curb weight: 2,987 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 2.9 L: 22; Man 6-spd, 6 cyl, 3.4 L: 22; Auto 7-spd, 6 cyl, 2.9 L: 23; Auto 7-spd, 6 cyl, 3.4 L: 23.
 - Curb weight: 2,811-2,987 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.4 L: 21-22; Man 6-spd, 6 cyl, 2.9 L: 22; Auto 7-spd, 6 cyl, 2.9 L: 23; Auto 7-spd, 6 cyl, 3.4 L: 23.
 - Curb weight: 2,987 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.4 L: 22; Auto (AM-S7), 6 cyl, 3.4 L: 24; Man 6-spd, 6 cyl, 2.7 L: 24; Auto (AM-S7), 6 cyl, 2.7 L: 25.
 - Curb weight: 2,954 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2014 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.4 L: 22; Auto (AM-S7), 6 cyl, 3.4 L: 24; Man 6-spd, 6 cyl, 2.7 L: 24; Auto (AM-S7), 6 cyl, 2.7 L: 25.
 - Curb weight: 2,976 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.4 L: 22; Auto (AM-S7), 6 cyl, 3.4 L: 24-25; Man 6-spd, 6 cyl, 2.7 L: 24; Auto (AM-S7), 6 cyl, 2.7 L: 25.
 - Curb weight: 2,932-2,965 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.8 L: 20; Man 6-spd, 6 cyl, 3.4 L: 22; Auto (AM-S7), 6 cyl, 3.4 L: 24-25; Man 6-spd, 6 cyl, 2.7 L: 24; Auto (AM-S7), 6 cyl, 2.7 L: 25.
 
 ### 2017 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 22; Auto (AM-S7), 4 cyl, 2.5 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 25.
 
 ### 2018 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 21-22; Auto (AM-S7), 4 cyl, 2.5 L: 22-24; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 25.
 
 ### 2019 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 21-22; Auto (AM-S7), 4 cyl, 2.5 L: 22-24; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L: 25.
 
 ### 2020 Porsche Boxster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 21; Auto (AM-S7), 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (AM-S7), 4 cyl, 2.0 L: 23-24.

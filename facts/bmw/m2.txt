@@ -5,27 +5,33 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2016 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (AM-S7), 6 cyl, 3.0 L: 22.
 - Most-reported owner complaints (NHTSA): Exterior lighting 5.
 
 ### 2017 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (AM-S7), 6 cyl, 3.0 L: 22.
 - Curb weight: 3,512 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 15.
 
 ### 2018 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (AM-S7), 6 cyl, 3.0 L: 22.
 - Curb weight: 3,512 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,512 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,512 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,512 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -33,20 +39,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,512 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,748-3,979 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 BMW M2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 19.

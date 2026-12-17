@@ -5,48 +5,58 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Mercedes-Benz GL-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 4.6 L: 15; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 20.
 - Curb weight: 5,249-5,313 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Mercedes-Benz GL-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 4.6 L: 15; Auto 7-spd, 6 cyl, 3.0 L, Diesel: 20.
 - Curb weight: 5,280-5,434 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Mercedes-Benz GL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 4.6 L: 15.
 - Curb weight: 5,280-5,434 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Mercedes-Benz GL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 4.7 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 14.
 - Curb weight: 5,346-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 27; Service brakes 5; Suspension 5.
 
 ### 2011 Mercedes-Benz GL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 15.
 - Curb weight: 5,434-5,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 55; Suspension 8; Engine 6.
 
 ### 2012 Mercedes-Benz GL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 15.
 - Curb weight: 5,467-5,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 41; Suspension 7; Power train 5.
 
 ### 2013 Mercedes-Benz GL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 15-16.
 - Curb weight: 5,467-5,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 13; Electrical system 12; Power train 6.
 
 ### 2014 Mercedes-Benz GL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 15-16.
 - Curb weight: 5,390 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Electrical system 3; Sun/moon roof assembly (visibility) 3.
 
 ### 2015 Mercedes-Benz GL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 15; Auto 7-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 5,370-5,688 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 11; Suspension 3.
 
 ### 2016 Mercedes-Benz GL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 15; Auto 7-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 5,390-5,688 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 3.

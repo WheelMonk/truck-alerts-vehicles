@@ -5,41 +5,50 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2019 Audi Q8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,729 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 46; Power train 44; Engine 35.
 
 ### 2020 Audi Q8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 18.
 - Curb weight: 4,729 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 8; Electrical system 6; Fuel system, gasoline 3.
 
 ### 2021 Audi Q8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 20.
 - Curb weight: 4,729 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 13; Engine 6; Fuel system, gasoline 4.
 
 ### 2022 Audi Q8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 20.
 - Curb weight: 4,729 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi Q8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 20.
 - Curb weight: 4,729 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3.
 
 ### 2024 Audi Q8
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19; Auto (A2), Electricity: 81-87.
 - Curb weight: 4,729-5,534 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Service brakes 10; Automatic emergency braking (forward collision avoidance) 4.
 
 ### 2025 Audi Q8
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19; Auto (A1), Electricity: 74-78.
 - Curb weight: 4,729-5,534 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Audi Q8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 5,035 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi Q8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19.

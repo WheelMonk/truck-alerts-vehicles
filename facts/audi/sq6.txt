@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2025 Audi SQ6
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89-91.
 - Curb weight: 5,346 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -12,4 +13,5 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,346-5,445 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi SQ6
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 85-92.

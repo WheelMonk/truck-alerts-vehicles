@@ -5,43 +5,52 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2019 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 22-23.
 - Curb weight: 4,420-4,570 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 158; Power train 91; Visibility/wiper 66.
 
 ### 2020 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 22-23.
 - Curb weight: 4,420-4,570 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 102; Power train 60; Visibility/wiper 49.
 
 ### 2021 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 22-23.
 - Curb weight: 4,420-4,570 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 20; Electrical system 18; Visibility/wiper 15.
 
 ### 2022 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 22-23.
 - Curb weight: 4,420-4,570 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 15; Service brakes 10; Engine 9.
+- Most-reported owner complaints (NHTSA): Power train 16; Service brakes 10; Engine 9.
 
 ### 2023 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21-22.
 - Curb weight: 4,420-4,570 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 10; Visibility/wiper 6; Electrical system 5.
 
 ### 2024 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21-22.
 - Curb weight: 4,420-4,570 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior (visibility) 22; Visibility/wiper 8; Electrical system 4.
 
 ### 2025 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21-22.
 - Curb weight: 4,420-4,570 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2026 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21-22.
 - Curb weight: 4,420-4,570 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Subaru Ascent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 21-22.

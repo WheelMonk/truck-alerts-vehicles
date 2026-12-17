@@ -11,41 +11,49 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 5; Power train 5; Air bags 4.
 
 ### 2002 Kia Spectra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,661-2,696 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 12; Air bags 10; Automatic transmission (power train) 8.
 
 ### 2003 Kia Spectra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,661-2,696 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 12; Service brakes, hydraulic 10; Engine and engine cooling 8.
 
 ### 2004 Kia Spectra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,661-2,696 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13; Automatic transmission (power train) 13; Vehicle speed control 7.
 
 ### 2005 Kia Spectra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,701-2,844 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 24; Sensor/control module (air bags) 12; Vehicle speed control 12.
 
 ### 2006 Kia Spectra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,701-2,892 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 51; Fuel/propulsion system 7; Fuel system, gasoline 6.
 
 ### 2007 Kia Spectra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,701-2,972 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 58; Fuel/propulsion system 17; Electrical system 15.
 
 ### 2008 Kia Spectra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 26; Auto 4-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 2,701-2,972 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 65; Electrical system 14; Vehicle speed control 14.
 
 ### 2009 Kia Spectra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 26; Auto 4-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 2,701-2,972 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 71; Seats 11; Electrical system 10.

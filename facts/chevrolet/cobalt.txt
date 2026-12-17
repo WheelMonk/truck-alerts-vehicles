@@ -5,31 +5,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Chevrolet Cobalt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,809-2,989 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 1063; Electrical system 265; Engine 69.
 
 ### 2006 Chevrolet Cobalt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 2,734-2,926 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 1238; Electrical system 365; Fuel/propulsion system 255.
 
 ### 2007 Chevrolet Cobalt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 2,734-2,926 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 661; Fuel/propulsion system 283; Electrical system 259.
 
 ### 2008 Chevrolet Cobalt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25; Auto 4-spd, 4 cyl, 2.2 L: 26; Man 5-spd, 4 cyl, 2.4 L: 26; Man 5-spd, 4 cyl, 2.2 L: 27-29.
 - Curb weight: 2,732-2,974 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 296; Fuel/propulsion system 207; Electrical system 152.
 
 ### 2009 Chevrolet Cobalt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 25; Auto 4-spd, 4 cyl, 2.2 L: 27; Man 5-spd, 4 cyl, 2.2 L: 29-30.
 - Curb weight: 2,732-2,974 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 226; Steering 194; Electrical system 138.
 
 ### 2010 Chevrolet Cobalt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 25; Auto 4-spd, 4 cyl, 2.2 L: 27; Man 5-spd, 4 cyl, 2.2 L: 29-30.
 - Curb weight: 2,732-2,974 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 238; Electrical system 116; Fuel/propulsion system 101.

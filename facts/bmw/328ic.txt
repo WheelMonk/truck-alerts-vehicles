@@ -5,18 +5,22 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1996 BMW 328iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 21.
 - Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 BMW 328iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 21.
 - Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 BMW 328iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 20.
 - Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 BMW 328iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 21.
 - Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -27,7 +31,9 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,792 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 BMW 328iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 20-22.
 
 ### 2013 BMW 328iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 19-22; Auto (S6), 6 cyl, 3.0 L: 20-21.

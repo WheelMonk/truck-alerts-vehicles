@@ -8,24 +8,29 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,527 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Infiniti J30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,527 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Frontal (air bags) 3.
 
 ### 1994 Infiniti J30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,474 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 5; Air bags 3.
 
 ### 1995 Infiniti J30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,474 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Infiniti J30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,474 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Infiniti J30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,474 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.

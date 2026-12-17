@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2000 Saturn LS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 67; Engine (engine and engine cooling) 36; Brake lights (exterior lighting) 30.

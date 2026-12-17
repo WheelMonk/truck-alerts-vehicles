@@ -5,18 +5,22 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1987 Dodge Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 16; Man 5-spd, 4 cyl, 2.6 L: 16.
 - Curb weight: 3,181 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Dodge Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 15; Man 5-spd, 4 cyl, 2.6 L: 16.
 - Curb weight: 3,208 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 5.
 
 ### 1989 Dodge Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 6 cyl, 3.0 L: 16; Man 5-spd, 4 cyl, 2.6 L: 16.
 - Curb weight: 3,122 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Anchorage (seat belts) 3.
 
 ### 1990 Dodge Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15; Auto 4-spd, 6 cyl, 3.0 L: 16; Man 5-spd, 4 cyl, 2.6 L: 16.

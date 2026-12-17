@@ -30,25 +30,30 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
 
 ### 1990 Jeep Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6.
 
 ### 2022 Jeep Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17-18.
 - Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 127; Engine 57; Service brakes 39.
 
 ### 2023 Jeep Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17-18; Auto 8-spd, 6 cyl, 3.0 L: 19-20.
 - Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 55; Electrical system 54; Power train 23.
 
 ### 2024 Jeep Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20.
 - Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 36; Electrical system 29; Power train 12.
 
 ### 2025 Jeep Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20.
 - Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Engine 5; Service brakes 4.

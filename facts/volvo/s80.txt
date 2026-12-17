@@ -5,87 +5,105 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1999 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 6 cyl, 2.9 L: 20.
 - Curb weight: 3,598-3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 49; Electrical system 25; Engine and engine cooling 17.
 
 ### 2000 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 6 cyl, 2.9 L: 19.
 - Curb weight: 3,598-3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 87; Electrical system 44; Engine and engine cooling 25.
 
 ### 2001 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 2.8 L: 19; Auto 4-spd, 6 cyl, 2.9 L: 20.
 - Curb weight: 3,598-3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 61; Electrical system 30; Automatic transmission (power train) 11.
 
 ### 2002 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 2.9 L: 19; Auto 4-spd, 6 cyl, 2.9 L: 19.
 - Curb weight: 3,598-3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 7; Automatic transmission (power train) 5; Electrical system 4.
 
 ### 2003 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 2.9 L: 19; Auto 4-spd, 6 cyl, 2.9 L: 20.
 - Curb weight: 3,598-3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Electrical system 3; Fuel/propulsion system 3.
 
 ### 2004 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 2.9 L: 19; Auto 4-spd, 6 cyl, 2.9 L: 20; Auto 5-spd, 5 cyl, 2.5 L: 20-21.
 - Curb weight: 3,492 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 13; Electrical system 5; Suspension 5.
 
 ### 2005 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 2.9 L: 19; Auto 5-spd, 5 cyl, 2.5 L: 20-22.
 - Curb weight: 3,470-3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 5; Electrical system 3.
 
 ### 2006 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 5 cyl, 2.5 L: 20-22.
 - Curb weight: 3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Vehicle speed control 3.
 
 ### 2007 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 18; Auto (S6), 6 cyl, 3.2 L: 19.
 - Curb weight: 3,486-3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 5; Engine 4; Steering 4.
 
 ### 2008 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 18; Auto (S6), 8 cyl, 4.4 L: 18; Auto (S6), 6 cyl, 3.2 L: 19.
 - Curb weight: 3,646-3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 6; Electrical system 4; Seat belts 4.
 
 ### 2009 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 18; Auto (S6), 8 cyl, 4.4 L: 18; Auto (S6), 6 cyl, 3.2 L: 20.
 - Curb weight: 3,646-3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 4; Wheels 4.
 
 ### 2010 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 18; Auto (S6), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.2 L: 21.
 - Curb weight: 3,783-4,165 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 5; Air bags 3; Body (structure) 3.
 
 ### 2011 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S6), 6 cyl, 3.2 L: 22.
 - Curb weight: 3,783-4,032 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S6), 6 cyl, 3.2 L: 23.
 - Curb weight: 3,783-4,032 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S6), 6 cyl, 3.2 L: 22.
 - Curb weight: 3,783-4,032 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S6), 6 cyl, 3.2 L: 23.
 - Curb weight: 3,783-4,032 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 22; Auto (S8), 4 cyl, 2.0 L: 29.
 - Curb weight: 3,783-4,032 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2016 Volvo S80
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 29.
 - Curb weight: 3,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.

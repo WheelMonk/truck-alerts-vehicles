@@ -5,15 +5,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2001 Saturn LW200
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7.
 
 ### 2002 Saturn LW200
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2003 Saturn LW200
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).

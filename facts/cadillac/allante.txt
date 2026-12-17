@@ -5,35 +5,42 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1987 Cadillac Allante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 17.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 20; Antilock (service brakes, air) 6.
 
 ### 1988 Cadillac Allante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 17.
 - Curb weight: 3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 16; Antilock (service brakes, air) 3.
 
 ### 1989 Cadillac Allante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 16.
 - Curb weight: 3,492 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 31; Master cylinder (service brakes, hydraulic) 4.
 
 ### 1990 Cadillac Allante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 16.
 - Curb weight: 3,466 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 27; Foundation components (service brakes, hydraulic) 5; Antilock (service brakes, air) 3.
 
 ### 1991 Cadillac Allante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 16.
 - Curb weight: 3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 20; Antilock (service brakes, air) 3; Master cylinder (service brakes, hydraulic) 3.
 
 ### 1992 Cadillac Allante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 16.
 - Curb weight: 3,481 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Master cylinder (service brakes, hydraulic) 4.
 
 ### 1993 Cadillac Allante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 15.
 - Curb weight: 3,481 lb (Transport Canada, across cab, bed and drive versions).

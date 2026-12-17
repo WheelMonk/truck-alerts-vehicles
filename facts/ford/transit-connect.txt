@@ -5,70 +5,84 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2010 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 3,360 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 8; Electrical system 7; Engine 5.
 
 ### 2011 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 3,360 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 6; Electrical system 4; Engine 4.
 
 ### 2012 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 3,391-3,984 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Electrical system 4; Visibility/wiper 4.
 
 ### 2013 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 3,391-3,984 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 7; Engine 5; Electrical system 3.
 
 ### 2014 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23-24; Auto (S6), 4 cyl, 1.6 L: 24-25.
 - Curb weight: 3,574-3,966 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 25; Electrical system 16; Power train 12.
 
 ### 2015 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23-24; Auto (S6), 4 cyl, 1.6 L: 25.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latches/locks/linkages 10; Body (structure) 9; Power train 9.
 
 ### 2016 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 22-23; Auto (S6), 4 cyl, 2.5 L, Gasoline or E85: 22-23; Auto (S6), 4 cyl, 1.6 L: 24-25.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 14; Body (structure) 13; Engine 12.
 
 ### 2017 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 22-23; Auto (S6), 4 cyl, 2.5 L, Gasoline or E85: 22-23.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 4; Back over prevention 3.
 
 ### 2018 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 22-23; Auto (S6), 4 cyl, 2.5 L, Gasoline or E85: 22-23.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 5; Steering 5.
 
 ### 2019 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 22; Auto (S8), 4 cyl, 2.0 L: 25-26; Auto (S8), 4 cyl, 2.0 L, Gasoline or E85: 25-26.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 23; Service brakes 19; Electrical system 8.
 
 ### 2020 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 22; Auto (S8), 4 cyl, 2.0 L: 25-26; Auto (S8), 4 cyl, 2.0 L, Gasoline or E85: 25-26.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 10; Service brakes 5; Visibility 4.
 
 ### 2021 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 22; Auto (S8), 4 cyl, 2.0 L: 25-26; Auto (S8), 4 cyl, 2.0 L, Gasoline or E85: 25-26.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 6; Power train 5.
 
 ### 2022 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 22; Auto (S8), 4 cyl, 2.0 L: 25-26; Auto (S8), 4 cyl, 2.0 L, Gasoline or E85: 25-26.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Ford Transit Connect
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 3,580-3,977 lb (Transport Canada, across cab, bed and drive versions).
 

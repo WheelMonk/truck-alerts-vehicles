@@ -5,29 +5,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Mercury Mariner
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 4 cyl, 2.3 L: 19-21.
 - Most-reported owner complaints (NHTSA): Electrical system 9; Engine 8; Vehicle speed control 8.
 
 ### 2006 Mercury Mariner
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 4 cyl, 2.3 L: 20-21; Auto (variable gear ratios), 4 cyl, 2.3 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 19; Power train 16; Steering 14.
 
 ### 2007 Mercury Mariner
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 4 cyl, 2.3 L: 20-21; Auto (variable gear ratios), 4 cyl, 2.3 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 11; Power train 11; Electrical system 10.
 
 ### 2008 Mercury Mariner
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 4 cyl, 2.3 L: 21-22; Auto (variable gear ratios), 4 cyl, 2.3 L: 28-32.
 - Most-reported owner complaints (NHTSA): Steering 320; Service brakes 58; Power train 55.
 
 ### 2009 Mercury Mariner
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 21-23; Auto (variable gear ratios), 4 cyl, 2.5 L: 28-32.
 - Most-reported owner complaints (NHTSA): Steering 175; Engine 57; Vehicle speed control 47.
 
 ### 2010 Mercury Mariner
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 22-23; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 69; Steering 62; Engine 61.
 
 ### 2011 Mercury Mariner
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 22-23; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
 - Most-reported owner complaints (NHTSA): Power train 24; Fuel/propulsion system 22; Steering 20.

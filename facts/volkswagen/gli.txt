@@ -8,19 +8,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Service brakes 7; Electronic stability control (esc) 6; Electrical system 4.
 
 ### 2022 Volkswagen GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 30; Man 6-spd, 4 cyl, 2.0 L: 30.
 
 ### 2023 Volkswagen GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 30; Man 6-spd, 4 cyl, 2.0 L: 30.
 
 ### 2024 Volkswagen GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 28; Auto (AM-S7), 4 cyl, 2.0 L: 30.
 
 ### 2025 Volkswagen GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 29; Man 6-spd, 4 cyl, 2.0 L: 30.
 
 ### 2026 Volkswagen GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 29; Man 6-spd, 4 cyl, 2.0 L: 29.
 
 ### 2027 Volkswagen GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 29.

@@ -5,19 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1988 Cadillac Commercial Chassis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 17.
 
 ### 1989 Cadillac Commercial Chassis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 18.
 
 ### 1990 Cadillac Commercial Chassis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 16.
 
 ### 1991 Cadillac Commercial Chassis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 16.
 
 ### 1992 Cadillac Commercial Chassis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 16.
 
 ### 1993 Cadillac Commercial Chassis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 16.

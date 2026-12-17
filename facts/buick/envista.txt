@@ -5,15 +5,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2024 Buick Envista
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 3 cyl, 1.2 L: 30.
 - Curb weight: 3,029 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 29; Engine 14; Vehicle speed control 7.
 
 ### 2025 Buick Envista
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 3 cyl, 1.2 L: 30; Auto 6-spd, 3 cyl, 1.2 L, Gasoline or E85: 30.
 - Curb weight: 3,029-3,115 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 14; Engine 5; Service brakes 4.
 
 ### 2026 Buick Envista
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 3 cyl, 1.2 L: 30; Auto 6-spd, 3 cyl, 1.2 L, Gasoline or E85: 30.
 - Curb weight: 3,029-3,115 lb (Transport Canada, across cab, bed and drive versions).

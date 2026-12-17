@@ -8,103 +8,126 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 21-23.
 - Curb weight: 2,910-3,201 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 19; Electrical system 8; Tires 8.
 
 ### 2001 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 21-23; Man 6-spd, 4 cyl, 1.8 L: 21.
 - Curb weight: 3,131-3,472 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 43; Electrical system 24; Air bags 6.
 
 ### 2002 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 21-23; Man 6-spd, 4 cyl, 1.8 L: 21.
 - Curb weight: 3,131-3,472 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 9; Electrical system 8; Exterior lighting 3.
 
 ### 2003 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 21; Man 6-spd, 4 cyl, 1.8 L: 21.
 - Curb weight: 3,131-3,472 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 5; Power train 4.
 
 ### 2004 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 21; Auto (S6), 6 cyl, 3.2 L: 21-22; Man 6-spd, 4 cyl, 1.8 L: 21.
 - Curb weight: 3,131-3,472 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 9; Automatic transmission (power train) 8; Electrical system 3.
 
 ### 2005 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 19-20; Auto (S6), 4 cyl, 1.8 L: 21; Man 6-spd, 4 cyl, 1.8 L: 21.
 - Curb weight: 3,230-3,638 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Electrical system 3; Exterior lighting 3.
 
 ### 2006 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 19-20; Auto (S6), 4 cyl, 1.8 L: 21; Man 6-spd, 4 cyl, 1.8 L: 21.
 - Curb weight: 3,274-3,472 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 19; Auto (S6), 6 cyl, 3.2 L: 20; Auto (S6), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 2,771-3,102 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 20; Man 6-spd, 6 cyl, 3.2 L: 20; Auto (S6), 4 cyl, 2.0 L: 24-26.
 - Curb weight: 2,965-3,296 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2010 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24.
 - Curb weight: 2,965-3,131 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4.
 
 ### 2011 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 2,965-3,131 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 2,965-3,131 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 2,965-3,131 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,142-3,340 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,175-3,340 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,164-3,373 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2017 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,164-3,373 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,164-3,373 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,164-3,373 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,164-3,373 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,164-3,373 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,164-3,373 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi TT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,164-3,373 lb (Transport Canada, across cab, bed and drive versions).
 

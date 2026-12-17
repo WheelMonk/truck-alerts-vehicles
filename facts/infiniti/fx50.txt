@@ -5,21 +5,26 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Infiniti FX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.0 L: 16.
 - Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Infiniti FX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.0 L: 16.
 - Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Infiniti FX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.0 L: 16.
 - Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Infiniti FX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.0 L: 16.
 - Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Infiniti FX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.0 L: 16.
 - Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).

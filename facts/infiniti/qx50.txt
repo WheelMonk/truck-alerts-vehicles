@@ -5,19 +5,23 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20.
 - Curb weight: 4,017 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20.
 - Curb weight: 4,017 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20.
 - Curb weight: 4,028 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Electrical system 4; Fuel/propulsion system 3.
 
 ### 2017 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20.
 - Curb weight: 4,028 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Engine 3; Vehicle speed control 3.
@@ -26,34 +30,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,028 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 26-27.
 - Curb weight: 4,173 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 60; Engine and engine cooling 33; Electrical system 17.
+- Most-reported owner complaints (NHTSA): Engine 60; Engine and engine cooling 33; Power train 18.
 
 ### 2020 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 4,173 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 18; Automatic emergency braking (forward collision avoidance) 7; Electrical system 4.
 
 ### 2021 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 4,173 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 18; Electrical system 8; Engine and engine cooling 7.
 
 ### 2022 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 4,173 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4.
 
 ### 2023 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 4,173 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 4,173 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Infiniti QX50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 4,173 lb (Transport Canada, across cab, bed and drive versions).
 

@@ -5,94 +5,113 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 4,729 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 229; Power train 54; Engine 50.
 
 ### 2010 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 4,720-4,925 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 328; Engine 178; Power train 66.
 
 ### 2011 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 4,720-4,925 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 204; Steering 163; Electronic stability control (esc) 103.
 
 ### 2012 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 4,720-4,925 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 115; Electronic stability control (esc) 84; Steering 62.
 
 ### 2013 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 4,645-4,844 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 53; Engine 45; Electronic stability control (esc) 43.
 
 ### 2014 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 4,645-4,844 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 259; Electrical system 126; Engine 118.
 
 ### 2015 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 4,645-4,844 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 162; Engine 37; Electrical system 27.
 
 ### 2016 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 17-18.
 - Curb weight: 4,645-4,844 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 162; Power train 37; Engine 31.
 
 ### 2017 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 17-18.
 - Curb weight: 4,645-4,844 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 264; Engine 25; Electrical system 20.
 
 ### 2018 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21; Auto 9-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 4,361-4,700 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 192; Electrical system 99; Engine 86.
 
 ### 2019 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21; Auto 9-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 4,361-4,700 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 152; Electrical system 109; Engine 62.
 
 ### 2020 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,700 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 71; Power train 43; Electrical system 26.
 
 ### 2021 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,700 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 22; Power train 17; Engine 11.
 
 ### 2022 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,700 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 43; Electrical system 19; Engine 19.
 
 ### 2023 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,700 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 31; Electrical system 20; Engine 19.
 
 ### 2024 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-23.
 - Curb weight: 4,793 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 65; Engine 35; Electrical system 32.
 
 ### 2025 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-23.
 - Curb weight: 4,793 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 117; Electrical system 45; Warnings (forward collision avoidance) 38.
 
 ### 2026 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-22.
 - Curb weight: 4,793 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Service brakes 9; Engine 5.
 
 ### 2027 Chevrolet Traverse
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-22.

@@ -5,13 +5,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1987 Mitsubishi Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.
 
 ### 1988 Mitsubishi Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.
 
 ### 1989 Mitsubishi Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.
 
 ### 1990 Mitsubishi Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.

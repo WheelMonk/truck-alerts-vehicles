@@ -5,14 +5,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2018 Buick Regal TourX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24.
 - Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Electrical system 4.
 
 ### 2019 Buick Regal TourX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24.
 - Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Buick Regal TourX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24.
 - Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).

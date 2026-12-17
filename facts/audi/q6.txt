@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2025 Audi Q6
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-104.
 - Curb weight: 5,291 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 34; Adaptive cruise control (forward collision avoidance) 9; Fuel/propulsion system 8.
@@ -13,4 +14,5 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,291-5,313 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi Q6
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 96-104.

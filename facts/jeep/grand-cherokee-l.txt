@@ -8,34 +8,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Jeep Grand Cherokee L
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,619-5,331 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 29; Steering 20; Suspension 18.
 
 ### 2022 Jeep Grand Cherokee L
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,237-5,331 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 33; Warnings (forward collision avoidance) 31; Automatic emergency braking (forward collision avoidance) 16.
 
 ### 2023 Jeep Grand Cherokee L
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,237-5,225 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 43; Electrical system 25; Automatic emergency braking (forward collision avoidance) 10.
 
 ### 2024 Jeep Grand Cherokee L
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,237-5,225 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 21; Engine 9; Automatic emergency braking (forward collision avoidance) 8.
 
 ### 2025 Jeep Grand Cherokee L
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,237-5,225 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 18; Engine 9; Power train 8.
 
 ### 2026 Jeep Grand Cherokee L
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 21; Auto 8-spd, 4 cyl, 2.0 L: 22-23.
 - Curb weight: 4,237-5,225 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 27; Power train 11; Fuel/propulsion system 7.
 
 ### 2027 Jeep Grand Cherokee L
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 21; Auto 8-spd, 4 cyl, 2.0 L: 22-23.

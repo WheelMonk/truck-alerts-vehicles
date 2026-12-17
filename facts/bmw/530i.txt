@@ -5,95 +5,115 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1994 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 3.1 L: 17; Man 5-spd, 8 cyl, 3.0 L: 17; Man 5-spd, 8 cyl, 3.1 L: 17; Auto 5-spd, 8 cyl, 3.0 L: 18.
 - Curb weight: 3,627-3,880 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 3.0 L: 17; Auto 5-spd, 8 cyl, 3.0 L: 18.
 - Curb weight: 3,627-3,880 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 3.
 
 ### 2001 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Engine and engine cooling 4; Fuel/propulsion system 3.
 
 ### 2002 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 22.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6; Vehicle speed control 4.
 
 ### 2003 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 22.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 17; Electrical system 7; Vehicle speed control 5.
 
 ### 2004 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,472 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 35; Electrical system 28; Seats 27.
 
 ### 2005 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,472 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 31; Electrical system 10; Seat belts 8.
 
 ### 2006 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 32; Electrical system 15; Engine 15.
 
 ### 2007 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-22; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 19; Electrical system 16; Exterior lighting 14.
 
 ### 2017 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,560-3,682 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 5; Air bags 4.
 
 ### 2018 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,878 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13; Seat belts 7; Seats 5.
 
 ### 2019 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,878 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Electrical system 6; Fuel/propulsion system 3.
 
 ### 2020 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,878 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2021 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2022 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-28.
 - Curb weight: 3,704 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-28.
 - Curb weight: 3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2024 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 30.
 - Curb weight: 3,704-4,158 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electronic stability control (esc) 6; Service brakes, hydraulic 6; Service brakes 4.
 
 ### 2025 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 30-31.
 - Curb weight: 4,158 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 30-31.
 - Curb weight: 4,158 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 BMW 530i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 30-31.

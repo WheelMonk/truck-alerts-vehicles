@@ -14,99 +14,120 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Cadillac Seville
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 16-17; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Cadillac Seville
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 17; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 20.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
 - Curb weight: 3,426 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
 - Curb weight: 3,419 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 17.
 - Curb weight: 3,448 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 18.
 - Curb weight: 3,470 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 17.
 - Curb weight: 3,479 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 6.
 
 ### 1991 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 18.
 - Curb weight: 3,479 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Frontal (air bags) 3.
 
 ### 1992 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 18.
 - Curb weight: 3,565 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 3; Vehicle speed control 3.
 
 ### 1993 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 17; Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,565 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hoses, lines/piping, and fittings (fuel system, gasoline) 5; Gasoline (engine and engine cooling) 4; Automatic transmission (power train) 3.
 
 ### 1994 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,832-3,893 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 8; Gasoline (engine and engine cooling) 8; Cooling system (engine and engine cooling) 5.
 
 ### 1995 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,832-3,893 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hoses, lines/piping, and fittings (fuel system, gasoline) 8; Engine (engine and engine cooling) 6; Frontal (air bags) 6.
 
 ### 1996 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,832-3,869 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 15; Air bags 8; Electrical system 7.
 
 ### 1997 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,832-3,869 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Gasoline (engine and engine cooling) 7; Engine (engine and engine cooling) 6.
 
 ### 1998 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,973-4,001 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 7; Engine (engine and engine cooling) 6; Engine and engine cooling 5.
 
 ### 1999 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,971-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 9; Gasoline (engine and engine cooling) 9; Electrical system 8.
 
 ### 2000 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Curb weight: 3,968-4,001 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Electrical system 3; Front (suspension) 3.
 
 ### 2001 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,973-4,001 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Suspension 5; Tires 5.
 
 ### 2002 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Curb weight: 3,973-4,001 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 9; Electrical system 7; Engine and engine cooling 5.
 
 ### 2003 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Curb weight: 3,973-4,001 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Cadillac Seville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Curb weight: 3,993-4,028 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 5.

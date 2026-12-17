@@ -5,44 +5,54 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2000 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 20.
 - Curb weight: 2,809 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Glass, side/rear (visibility) 5; Roof and pillars (structure) 5; Tail lights (exterior lighting) 4.
 
 ### 2001 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 20.
 - Curb weight: 2,809 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 3.
 
 ### 2002 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 20.
 - Curb weight: 2,809 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
 
 ### 2003 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 20.
 - Curb weight: 2,809 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.2 L: 20.
 - Curb weight: 2,844 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.2 L: 20.
 - Curb weight: 2,844 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.2 L: 20.
 - Curb weight: 2,844 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.2 L: 20.
 - Curb weight: 2,844 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.2 L: 21.
 - Curb weight: 2,844 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Honda S2000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.2 L: 21.
 - Curb weight: 2,844 lb (Transport Canada, across cab, bed and drive versions).

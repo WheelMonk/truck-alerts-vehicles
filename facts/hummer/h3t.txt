@@ -5,9 +5,11 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Hummer H3T
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14; Auto 4-spd, 5 cyl, 3.7 L: 16; Man 5-spd, 5 cyl, 3.7 L: 16.
 - Curb weight: 4,921 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Hummer H3T
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14; Man 5-spd, 5 cyl, 3.7 L: 15; Auto 4-spd, 5 cyl, 3.7 L: 16.
 - Curb weight: 4,921 lb (Transport Canada, across cab, bed and drive versions).

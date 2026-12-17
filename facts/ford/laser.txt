@@ -5,19 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Ford Laser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27.
 
 ### 1985 Ford Laser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 30.
 
 ### 1986 Ford Laser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 24.
 
 ### 1987 Ford Laser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 24.
 
 ### 1988 Ford Laser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 25.
 
 ### 1989 Ford Laser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 25.

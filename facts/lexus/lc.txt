@@ -5,37 +5,46 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2018 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 19; Auto (AV-S10), 6 cyl, 3.5 L: 30.
 - Curb weight: 4,266-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 19; Auto (AV-S10), 6 cyl, 3.5 L: 30.
 - Curb weight: 4,266-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 19; Auto (AV-S10), 6 cyl, 3.5 L: 30.
 - Curb weight: 4,266-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 18-19; Auto (AV-S10), 6 cyl, 3.5 L: 29.
 - Curb weight: 4,266-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 18-19; Auto (AV-S10), 6 cyl, 3.5 L: 29.
 - Curb weight: 4,266-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 18-19; Auto (AV-S10), 6 cyl, 3.5 L: 29.
 - Curb weight: 4,266-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 18; Auto (AV-S10), 6 cyl, 3.5 L: 29.
 - Curb weight: 4,266-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 18; Auto (AV-S10), 6 cyl, 3.5 L: 29.
 - Curb weight: 4,266-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Lexus LC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 18.
 - Curb weight: 4,266-4,539 lb (Transport Canada, across cab, bed and drive versions).

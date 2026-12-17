@@ -5,31 +5,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 Chevrolet HHR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 22; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.2 L: 23.
 - Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 448; Electrical system 185; Air bags 58.
 
 ### 2007 Chevrolet HHR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 22-23; Man 5-spd, 4 cyl, 2.4 L: 22-23; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 420; Electrical system 105; Air bags 45.
 
 ### 2008 Chevrolet HHR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24; Auto 4-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 3,155-3,280 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 294; Electrical system 94; Fuel/propulsion system 71.
 
 ### 2009 Chevrolet HHR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 2.4 L, Gasoline or E85: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L, Gasoline or E85: 24; Auto 4-spd, 4 cyl, 2.2 L, Gasoline or E85: 25; Man 5-spd, 4 cyl, 2.2 L, Gasoline or E85: 26.
 - Curb weight: 3,155-3,280 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 133; Steering 123; Air bags 99.
 
 ### 2010 Chevrolet HHR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 2.2 L, Gasoline or E85: 25; Auto 4-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 5-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 5-spd, 4 cyl, 2.2 L, Gasoline or E85: 26.
 - Curb weight: 3,155-3,280 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 231; Electrical system 112; Air bags 49.
 
 ### 2011 Chevrolet HHR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L, Gasoline or E85: 24; Auto 4-spd, 4 cyl, 2.4 L, Gasoline or E85: 24; Man 5-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 5-spd, 4 cyl, 2.2 L, Gasoline or E85: 26.
 - Curb weight: 3,155 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 43; Electrical system 37; Air bags 29.

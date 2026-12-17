@@ -14,48 +14,59 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 1,865-2,026 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 22-23; Man 4-spd Doubled, 4 cyl, 2.0 L: 23-24; Man 5-spd, 4 cyl, 2.0 L: 24-25; Man 4-spd Doubled, 4 cyl, 1.6 L: 25; Auto 3-spd, 4 cyl, 1.6 L: 26; Man 4-spd Doubled, 4 cyl, 1.4 L: 30-31; Man 4-spd, 4 cyl, 1.4 L: 33-34.
 - Curb weight: 1,865-2,026 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19-24; Auto 3-spd, 4 cyl, 2.0 L: 21-22; Auto 3-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 24; Auto 3-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 30; Man 4-spd, 4 cyl, 1.5 L: 33-34.
 
 ### 1986 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19-23; Auto 3-spd, 4 cyl, 2.0 L: 21; Auto 3-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 24; Auto 3-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 31; Man 4-spd, 4 cyl, 1.5 L: 33.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 15; Seat belts 3.
 
 ### 1987 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19-23; Auto 3-spd, 4 cyl, 2.0 L: 21; Auto 3-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 25; Auto 3-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 30; Man 4-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 13.
 
 ### 1988 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21-23; Auto 3-spd, 4 cyl, 1.6 L: 22; Auto 3-spd, 4 cyl, 1.5 L: 25-27; Man 5-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.5 L: 28-30; Man 4-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 15; Anchorage (seat belts) 4.
 
 ### 1989 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19-22; Auto 3-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.8 L: 23; Auto 3-spd, 4 cyl, 1.5 L: 25-26; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 30.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 14; Seat belts 8; Vehicle speed control 3.
 
 ### 1990 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19-22; Auto 3-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.8 L: 23; Auto 3-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 27; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Most-reported owner complaints (NHTSA): Seat belts 5; Buckle assembly (seat belts) 4.
 
 ### 1991 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19-22; Auto 3-spd, 4 cyl, 2.0 L: 20; Auto 3-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Curb weight: 1,984-2,205 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Seat belts 3.
 
 ### 1992 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Curb weight: 1,984-2,954 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 4.
 
 ### 1993 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26; Auto 3-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,083-2,954 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 53; Retractor (seat belts) 19; Anchorage (seat belts) 14.
 
 ### 1994 Dodge Colt
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,083-3,064 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.

@@ -17,83 +17,103 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,970 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 2,970 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,468 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,459 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,459 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4.
 
 ### 1990 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 17-18; Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,463 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,463 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
 
 ### 1992 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,463 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18.
 
 ### 1994 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,474 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,474 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18.
 
 ### 1997 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,474 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 18.
 
 ### 2020 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.
 - Curb weight: 3,397 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Engine 5; Steering 3.
 
 ### 2021 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,397 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Electrical system 7; Power train 3.
 
 ### 2022 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,397 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S8), 6 cyl, 3.0 L: 26; Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,397 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 4.
 
 ### 2024 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S8), 6 cyl, 3.0 L: 26; Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,397 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S8), 6 cyl, 3.0 L: 26; Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,397 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Toyota Supra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S8), 6 cyl, 3.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,397 lb (Transport Canada, across cab, bed and drive versions).

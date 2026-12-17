@@ -5,10 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2016 Volvo S60CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 23.
 
 ### 2017 Volvo S60CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
 
 ### 2018 Volvo S60CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.

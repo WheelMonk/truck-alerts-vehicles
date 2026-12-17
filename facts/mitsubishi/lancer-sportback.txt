@@ -5,36 +5,45 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5.
 
 ### 2005 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22.
 
 ### 2006 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22.
 
 ### 2009 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.4 L: 22; Auto (variable gear ratios), 4 cyl, 2.4 L: 23.
 
 ### 2010 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.4 L: 22; Auto (AV-S6), 4 cyl, 2.4 L: 23.
 - Curb weight: 3,097-3,571 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 2.0 L: 20; Auto (AV-S6), 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,097-3,571 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,097 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Mitsubishi Lancer SportBack
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 

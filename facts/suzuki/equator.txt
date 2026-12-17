@@ -5,16 +5,20 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Suzuki Equator
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16-17; Auto 5-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Suzuki Equator
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16-17; Auto 5-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2011 Suzuki Equator
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16-17; Auto 5-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21.
 
 ### 2012 Suzuki Equator
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16-17; Auto 5-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21.

@@ -5,54 +5,66 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 4-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,148 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 64; Automatic transmission (power train) 44; Gasoline (engine and engine cooling) 33.
 
 ### 1996 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20-21; Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,899 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 220; Gasoline (engine and engine cooling) 98; Automatic transmission (power train) 38.
 
 ### 1997 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 4-spd, 6 cyl, 2.5 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 2,899 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 113; Gasoline (engine and engine cooling) 30; Automatic transmission (power train) 23.
 
 ### 1998 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 2,917 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 77; Gasoline (engine and engine cooling) 20; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 14.
 
 ### 1999 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,060 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hose, piping, and connections (steering) 29; Engine (engine and engine cooling) 25; Electrical system 20.
 
 ### 2000 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19-20; Auto 4-spd, 4 cyl, 2.4 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22.
 - Most-reported owner complaints (NHTSA): Hose, piping, and connections (steering) 47; Electrical system 21; Automatic transmission (power train) 14.
 
 ### 2001 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 20; Auto (S4), 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 28; Engine and engine cooling 24; Air bags 23.
 
 ### 2002 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 2.7 L: 20; Auto (S4), 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21-22; Auto 4-spd, 6 cyl, 2.7 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 22.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 26; Engine and engine cooling 16; Automatic transmission (power train) 15.
 
 ### 2003 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 2.7 L: 20; Auto (S4), 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21-22; Auto 4-spd, 6 cyl, 2.7 L: 21; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
 - Most-reported owner complaints (NHTSA): Air bags 11; Structure 8; Rear (suspension) 7.
 
 ### 2004 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.7 L: 20; Auto (S4), 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21-22; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21; Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
 - Most-reported owner complaints (NHTSA): Suspension 18; Rear (suspension) 17; Engine and engine cooling 12.
 
 ### 2005 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21-22; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21; Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
 - Most-reported owner complaints (NHTSA): Suspension 16; Steering 11; Engine and engine cooling 9.
 
 ### 2006 Dodge Stratus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21; Auto 4-spd, 4 cyl, 2.4 L: 22.
 - Most-reported owner complaints (NHTSA): Suspension 20; Air bags 9; Steering 8.

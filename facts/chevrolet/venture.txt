@@ -5,46 +5,55 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1997 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
 - Curb weight: 3,671-3,858 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 48; Door (structure) 40; Rack and pinion (steering) 39.
 
 ### 1998 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
 - Curb weight: 3,699-3,838 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 45; Engine and engine cooling 30; Engine (engine and engine cooling) 29.
 
 ### 1999 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18.
 - Curb weight: 3,699-3,900 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 44; Door (structure) 26; Manifold/header/muffler/tail pipe (engine and engine cooling) 25.
 
 ### 2000 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
 - Curb weight: 3,426-3,880 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Door (structure) 30; Engine and engine cooling 28; Air bags 19.
 
 ### 2001 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 20.
 - Curb weight: 3,772-3,882 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 21; Engine and engine cooling 14; Door (structure) 13.
 
 ### 2002 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
 - Curb weight: 3,772-3,882 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 20; Electrical system 14; Fuel system, gasoline 13.
 
 ### 2003 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
 - Curb weight: 3,713-4,180 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 20; Door (structure) 12; Air bags 11.
 
 ### 2004 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
 - Curb weight: 3,699-3,838 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 28; Door (structure) 14; Latch (latches/locks/linkages) 11.
 
 ### 2005 Chevrolet Venture
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
 - Curb weight: 3,838 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Door (structure) 5; Latch (latches/locks/linkages) 5; Fuel system, gasoline 4.

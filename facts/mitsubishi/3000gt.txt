@@ -5,37 +5,46 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1991 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18-19.
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 16; Transfer case (4-wheel drive) (power train) 12; Automatic transmission (power train) 6.
 
 ### 1992 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18-19.
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 24; Retractor (seat belts) 21; Transfer case (4-wheel drive) (power train) 21.
 
 ### 1993 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 15; Retractor (seat belts) 12; Transfer case (4-wheel drive) (power train) 9.
 
 ### 1994 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 25; Seat belts 8; Automatic transmission (power train) 7.
 
 ### 1995 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 12; Automatic transmission (power train) 10; Manual transmission (power train) 5.
 
 ### 1996 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 8; Automatic transmission (power train) 6.
 
 ### 1997 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 8; Wheels 4; Column shift (power train) 3.
 
 ### 1998 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Rim (wheels) 3.
 
 ### 1999 Mitsubishi 3000GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 5.

@@ -5,20 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2023 Nissan Nissan Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Auto (S9), 6 cyl, 3.0 L: 22.
 - Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Nissan Nissan Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.0 L: 19-22; Man 6-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Nissan Nissan Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.0 L: 19-22; Man 6-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Nissan Nissan Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.0 L: 19-22; Man 6-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Nissan Nissan Z
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 18-20; Auto (S9), 6 cyl, 3.0 L: 19-22.

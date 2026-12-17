@@ -5,21 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Chevrolet SSR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 15.
 - Curb weight: 4,956 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 7.
 
 ### 2004 Chevrolet SSR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 16.
 - Curb weight: 4,760 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Latch (latches/locks/linkages) 6; Hinge and attachments (structure) 4.
 
 ### 2005 Chevrolet SSR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 6.0 L: 14; Auto 4-spd, 8 cyl, 6.0 L: 15.
 - Curb weight: 4,760 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latch (latches/locks/linkages) 12; Electrical system 5; Power train 3.
 
 ### 2006 Chevrolet SSR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 6.0 L: 14; Auto 4-spd, 8 cyl, 6.0 L: 15.
 - Curb weight: 4,760 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.

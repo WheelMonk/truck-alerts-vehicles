@@ -5,97 +5,119 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1996 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13-14; Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15.
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Automatic transmission (power train) 3.
 
 ### 1997 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 5.7 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15.
 - Curb weight: 4,614-6,063 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Automatic transmission (power train) 5.
 
 ### 1998 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15.
 - Curb weight: 4,665-6,113 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Sensor/control module (air bags) 4; Disc (service brakes, hydraulic) 3.
 
 ### 1999 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15.
 - Curb weight: 4,665-6,113 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Hinge and attachments (structure) 5; Tires 5.
 
 ### 2000 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 5.7 L: 14.
 - Curb weight: 4,632-6,146 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Disc (service brakes, hydraulic) 6; Tires 5.
 
 ### 2001 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 6 cyl, 4.3 L: 14-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15.
 - Curb weight: 4,634-6,124 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-15; Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 15.
 - Curb weight: 4,634-6,124 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 3.
 
 ### 2003 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 13-15; Auto 4-spd, 6 cyl, 4.3 L: 15.
 - Curb weight: 5,218-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L, CNG: 12; Auto 4-spd, 8 cyl, 6.0 L, Gasoline or natural gas: 12; Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15.
 - Curb weight: 5,218-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 8 cyl, 5.3 L: 14-15.
 - Curb weight: 5,218-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14-15.
 - Curb weight: 5,218-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15.
 - Curb weight: 5,218-6,074 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3.
 
 ### 2008 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 17.
 - Curb weight: 5,218-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 17.
 - Curb weight: 5,218-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 17.
 - Curb weight: 5,218-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L, Gasoline or E85: 12-13; Auto 6-spd, 8 cyl, 4.8 L, Gasoline or E85: 13; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 17.
 - Curb weight: 4,846-6,334 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L, Gasoline or E85: 12-13; Auto 6-spd, 8 cyl, 4.8 L, Gasoline or E85: 13; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 17.
 - Curb weight: 4,846-6,334 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L, Gasoline or E85: 12-13; Auto 6-spd, 8 cyl, 4.8 L, Gasoline or E85: 13; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 17.
 - Curb weight: 4,846-6,334 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L, Gasoline or E85: 12-13; Auto 6-spd, 8 cyl, 4.8 L: 13; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 16.
 - Curb weight: 4,919-6,407 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L: 12-13; Auto 6-spd, 8 cyl, 6.0 L, Gasoline or E85: 12-13; Auto 6-spd, 8 cyl, 4.8 L: 13.
 - Curb weight: 5,205-6,407 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L: 12-13.
 - Curb weight: 5,205-6,407 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 3.
 
 ### 2017 GMC Savana
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L: 12-13.
 - Curb weight: 5,205-6,407 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3.

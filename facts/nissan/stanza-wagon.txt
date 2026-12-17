@@ -5,10 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1986 Nissan Stanza Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18-20; Man 5-spd, 4 cyl, 2.0 L: 19-23.
 
 ### 1987 Nissan Stanza Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 18-22; Auto 4-spd, 4 cyl, 2.0 L: 20.
 
 ### 1988 Nissan Stanza Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18-20; Man 5-spd, 4 cyl, 2.0 L: 19-21.

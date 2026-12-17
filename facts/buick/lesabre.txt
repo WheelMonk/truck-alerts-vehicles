@@ -11,108 +11,130 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Buick LeSabre
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 6 cyl, 4.1 L: 16; Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 3-spd, 6 cyl, 3.8 L: 17; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Buick LeSabre
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.8 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 17-18; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,576-4,200 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,131-4,160 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
 
 ### 1987 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,197-4,160 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hydraulic power assist system (steering) 6; Gasoline (engine and engine cooling) 5; Steering wheel/handle bar (steering) 5.
 
 ### 1988 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,217-3,236 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rack and pinion (steering) 7.
 
 ### 1989 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,230-3,274 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.
 
 ### 1990 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,276 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 6; Vehicle speed control 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
 
 ### 1991 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,276 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 5; Disc (service brakes, hydraulic) 3; Gasoline (engine and engine cooling) 3.
 
 ### 1992 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,457 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 46; Gasoline (engine and engine cooling) 15; Cooling unit and lines (power train) 9.
 
 ### 1993 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,457 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 43; Cooling unit and lines (power train) 17; Gasoline (engine and engine cooling) 12.
 
 ### 1994 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,437 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 24; Gasoline (engine and engine cooling) 19; Frontal (air bags) 15.
 
 ### 1995 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,437 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 23; Frontal (air bags) 18; Horn (electrical system) 10.
 
 ### 1996 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 8; Frontal (air bags) 6; Vehicle speed control 6.
 
 ### 1997 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,428 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 36; Manifold/header/muffler/tail pipe (engine and engine cooling) 22; Automatic transmission (power train) 21.
 
 ### 1998 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,428 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 51; Engine (engine and engine cooling) 40; Gasoline (engine and engine cooling) 39.
 
 ### 1999 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,444 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 29; Engine and engine cooling 15; Automatic transmission (power train) 14.
 
 ### 2000 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 203; Electrical system 36; Gasoline (engine and engine cooling) 31.
 
 ### 2001 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 74; Structure 32; Automatic transmission (power train) 24.
 
 ### 2002 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 82; Structure 33; Air bags 26.
 
 ### 2003 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 39; Air bags 17; Body (structure) 15.
 
 ### 2004 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 35; Instrument cluster/panel (electrical system) 27; Structure 16.
 
 ### 2005 Buick LeSabre
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Instrument cluster/panel (electrical system) 6; Air bags 5.

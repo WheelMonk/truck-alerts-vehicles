@@ -5,70 +5,84 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.5 L: 29; Auto 5-spd, 4 cyl, 1.5 L: 30; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,515 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 80; Air bags 56; Exterior lighting 52.
 
 ### 2008 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.5 L: 29; Auto 5-spd, 4 cyl, 1.5 L: 30; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,515 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 55; Body (structure) 30; Engine 23.
 
 ### 2009 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 29; Auto (S5), 4 cyl, 1.5 L: 30; Auto 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,471 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 104; Steering 43; Power train 33.
 
 ### 2010 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 29; Auto (S5), 4 cyl, 1.5 L: 30; Auto 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,471 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 84; Electrical system 17; Steering 17.
 
 ### 2011 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 29; Auto (S5), 4 cyl, 1.5 L: 30; Auto 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,471 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 64; Power train 12; Electrical system 10.
 
 ### 2012 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 29; Auto (S5), 4 cyl, 1.5 L: 30; Auto 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,471 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 41; Steering 16; Power train 14.
 
 ### 2013 Honda Fit
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 29; Auto (S5), 4 cyl, 1.5 L: 30; Auto 5-spd, 4 cyl, 1.5 L: 31; Auto (A1), Electricity: 118.
 - Curb weight: 2,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 92; Electrical system 18; Engine 14.
 
 ### 2014 Honda Fit
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 118.
 - Curb weight: 2,564 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 32; Auto (AV-S7), 4 cyl, 1.5 L: 34; Auto (variable gear ratios), 4 cyl, 1.5 L: 36.
 - Curb weight: 2,493-2,579 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 113; Fuel/propulsion system 42; Engine 41.
 
 ### 2016 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 32; Auto (AV-S7), 4 cyl, 1.5 L: 34; Auto (variable gear ratios), 4 cyl, 1.5 L: 36.
 - Curb weight: 2,493-2,579 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 52; Fuel/propulsion system 18; Engine 12.
 
 ### 2017 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 32; Auto (AV-S7), 4 cyl, 1.5 L: 34; Auto (variable gear ratios), 4 cyl, 1.5 L: 36.
 - Curb weight: 2,493-2,579 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Engine 11; Fuel/propulsion system 11.
 
 ### 2018 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AM-S7), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 1.5 L: 36.
 - Curb weight: 2,493-2,579 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 33; Fuel/propulsion system 30; Engine 24.
 
 ### 2019 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AV-S7), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 1.5 L: 36.
 - Curb weight: 2,493-2,579 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 46; Fuel/propulsion system 41; Engine 16.
 
 ### 2020 Honda Fit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AV-S7), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 1.5 L: 36.
 - Curb weight: 2,493-2,579 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Engine 8; Fuel/propulsion system 5.

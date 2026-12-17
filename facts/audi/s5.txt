@@ -5,88 +5,108 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2008 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.2 L: 16; Auto (S6), 8 cyl, 4.2 L: 19.
 - Curb weight: 3,891 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.2 L: 17; Auto (S6), 8 cyl, 4.2 L: 19.
 - Curb weight: 3,891 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.2 L: 17; Auto (S6), 8 cyl, 4.2 L: 19; Auto (S7), 6 cyl, 3.0 L: 20.
 - Curb weight: 3,737-4,134 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 10; Air bags 7; Body (structure) 3.
 
 ### 2011 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.2 L: 17; Auto (S6), 8 cyl, 4.2 L: 19; Auto (S7), 6 cyl, 3.0 L: 20.
 - Curb weight: 3,737-4,134 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Power train 3.
 
 ### 2012 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.2 L: 17; Auto (S6), 8 cyl, 4.2 L: 19; Auto (S7), 6 cyl, 3.0 L: 20.
 - Curb weight: 3,858-4,310 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8.
 
 ### 2013 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Auto (AM-S7), 6 cyl, 3.0 L: 21.
 - Curb weight: 3,858-4,310 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 10; Engine 3; Steering 3.
 
 ### 2014 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Auto (AM-S7), 6 cyl, 3.0 L: 21.
 - Curb weight: 3,858-4,310 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Auto (AM-S7), 6 cyl, 3.0 L: 21.
 - Curb weight: 3,858-4,310 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Auto (AM-S7), 6 cyl, 3.0 L: 21.
 - Curb weight: 3,858-4,310 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Auto (AM-S7), 6 cyl, 3.0 L: 21.
 - Curb weight: 3,858-4,310 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 6 cyl, 3.0 L: 23-24.
 - Curb weight: 3,605-4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Air bags 3; Visibility/wiper 3.
 
 ### 2019 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
 - Curb weight: 3,605-4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2020 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 22-23.
 - Curb weight: 3,605-4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 14; Warnings (back over prevention) 10; Automatic emergency braking (forward collision avoidance) 4.
 
 ### 2021 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 22-23.
 - Curb weight: 3,605-4,233 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-24.
 - Curb weight: 3,605-4,233 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-24.
 - Curb weight: 3,605-4,233 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 22-24.
 - Curb weight: 3,605-4,233 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 22; Auto (S8), 6 cyl, 3.0 L: 23.
 - Curb weight: 3,605-4,464 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Engine 3; Warning (lane departure) 3.
 
 ### 2026 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 23.
 - Curb weight: 4,464 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi S5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 23.

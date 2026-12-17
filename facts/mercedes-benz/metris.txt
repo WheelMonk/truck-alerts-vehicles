@@ -5,39 +5,47 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2016 Mercedes-Benz Metris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 4,222-4,850 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 37; Visibility/wiper 21; Engine 17.
 
 ### 2017 Mercedes-Benz Metris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 4,222-4,850 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 14; Steering 5; Wheels 5.
 
 ### 2018 Mercedes-Benz Metris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 4,222-4,850 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 14; Wheels 5; Steering 3.
 
 ### 2019 Mercedes-Benz Metris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 4,222-4,850 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 3.
 
 ### 2020 Mercedes-Benz Metris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 4,222-4,850 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Mercedes-Benz Metris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 19-21.
 - Curb weight: 4,222-4,850 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Mercedes-Benz Metris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 19-22.
 - Curb weight: 4,222-4,850 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 5.
 
 ### 2023 Mercedes-Benz Metris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 19-21.
 - Curb weight: 4,222-4,850 lb (Transport Canada, across cab, bed and drive versions).
 

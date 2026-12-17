@@ -8,8 +8,10 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Chrysler EXECUTIVE
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 17-18.
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Chrysler EXECUTIVE
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 19.

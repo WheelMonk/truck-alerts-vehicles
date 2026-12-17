@@ -5,13 +5,16 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 Volkswagen Phaeton
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 13; Auto (S6), 8 cyl, 4.2 L: 16.
 - Curb weight: 5,194-5,399 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Volkswagen Phaeton
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 13; Auto (S6), 8 cyl, 4.2 L: 16.
 - Curb weight: 5,194-5,399 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Volkswagen Phaeton
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 13; Auto (S6), 8 cyl, 4.2 L: 16.
 - Curb weight: 5,194-5,399 lb (Transport Canada, across cab, bed and drive versions).

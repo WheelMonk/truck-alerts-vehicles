@@ -5,75 +5,90 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2013 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 3,267-3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 58; Engine 42; Power train 36.
 
 ### 2014 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-27; Auto (S6), 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 3,267-3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 128; Visibility/wiper 61; Power train 45.
 
 ### 2015 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-27; Auto (S6), 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 3,199-3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 22; Power train 19; Engine 14.
 
 ### 2016 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-29; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 3,283-3,591 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 156; Electrical system 72; Service brakes 66.
 
 ### 2017 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-27.
 - Curb weight: 3,283-3,657 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 44; Engine 17; Fuel/propulsion system 15.
 
 ### 2018 Mazda CX-5
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-28; Auto (S6), 4 cyl, 2.2 L, Diesel: 28-29.
 - Curb weight: 3,318-3,657 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 186; Power train 42; Service brakes 33.
 
 ### 2019 Mazda CX-5
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-28; Auto (S6), 4 cyl, 2.2 L, Diesel: 28-29.
 - Curb weight: 3,400-3,532 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 137; Electrical system 46; Power train 34.
+- Most-reported owner complaints (NHTSA): Engine 138; Electrical system 46; Power train 34.
 
 ### 2020 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-28.
 - Curb weight: 3,437-3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 31; Engine 19; Service brakes 14.
 
 ### 2021 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-28.
 - Curb weight: 3,437-3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 82; Power train 20; Electrical system 14.
 
 ### 2022 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-26.
 - Curb weight: 3,437-3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 28; Engine 13; Electrical system 5.
 
 ### 2023 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-26.
 - Curb weight: 3,673-3,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 12; Exterior lighting 11; Engine 10.
 
 ### 2024 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-28.
 - Curb weight: 3,673-3,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Service brakes 7; Automatic emergency braking (forward collision avoidance) 4.
 
 ### 2025 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-28.
 - Curb weight: 3,673-3,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 10; Engine 7; Automatic emergency braking (forward collision avoidance) 6.
 
 ### 2026 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26.
 - Curb weight: 3,851 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 9; Automatic emergency braking (forward collision avoidance) 4; Visibility/wiper 4.
+- Most-reported owner complaints (NHTSA): Electrical system 10; Automatic emergency braking (forward collision avoidance) 4; Visibility/wiper 4.
 
 ### 2027 Mazda CX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26.
 - Curb weight: 3,851 lb (Transport Canada, across cab, bed and drive versions).

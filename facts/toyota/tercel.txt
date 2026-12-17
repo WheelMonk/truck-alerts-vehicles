@@ -14,76 +14,92 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 1,995-2,284 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 23-27; Man 5-spd, 4 cyl, 1.5 L: 26-29; Man 4-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 1,995-2,284 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 22-27; Man 5-spd, 4 cyl, 1.5 L: 26-29; Man 4-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 1,995-2,284 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 22-27; Man 5-spd, 4 cyl, 1.5 L: 26-29; Man 4-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 1,995-2,284 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 22-27; Man 5-spd, 4 cyl, 1.5 L: 25-30; Man 4-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 1,969-2,284 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Carburetor system (fuel system, gasoline) 4.
 
 ### 1988 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 22-26; Man 5-spd, 4 cyl, 1.5 L: 25-29; Man 4-spd, 4 cyl, 1.5 L: 29-33.
 - Curb weight: 1,969-2,271 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 1989 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 29; Man 4-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 1,969-2,024 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Carburetor system (fuel system, gasoline) 7; Trunk lid (structure) 3; Vehicle speed control 3.
 
 ### 1990 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 25-27; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Curb weight: 1,969-2,024 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Carburetor system (fuel system, gasoline) 3.
 
 ### 1991 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 24; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 1,984-2,015 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 3.
 
 ### 1992 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 24; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 30.
 - Curb weight: 1,984-2,015 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Front (seat belts) 3; Webbing (seat belts) 3.
 
 ### 1993 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 24; Man 5-spd, 4 cyl, 1.5 L: 27; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Curb weight: 1,984-2,015 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 17; Air bags 4; Sensor/control module (air bags) 3.
 
 ### 1994 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 24; Man 5-spd, 4 cyl, 1.5 L: 27; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Curb weight: 1,984-2,015 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 13; Air bags 5; Gasoline (engine and engine cooling) 4.
 
 ### 1995 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 29; Auto 4-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 30; Man 4-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 1,962-2,015 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 12; Air bags 5; Anchorage (seat belts) 3.
 
 ### 1996 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 29; Auto 4-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 30; Man 4-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 1,960-2,015 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 6; Defroster/defogger/hvac system (visibility) 3; Front (suspension) 3.
 
 ### 1997 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 27; Auto 4-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,030-2,055 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 6; Engine (engine and engine cooling) 3.
 
 ### 1998 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 27; Auto 4-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 30.
 - Curb weight: 2,066-2,090 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Toyota Tercel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 27; Auto 4-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,066-2,090 lb (Transport Canada, across cab, bed and drive versions).

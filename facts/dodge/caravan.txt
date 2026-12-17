@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Dodge Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 18; Auto 3-spd, 4 cyl, 2.2 L: 19-20; Man 5-spd, 4 cyl, 2.2 L: 21-22; Man 4-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lock (latches/locks/linkages) 4; Automatic transmission (power train) 3; Door (structure) 3.
 
 ### 1985 Dodge Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 17-18; Auto 3-spd, 4 cyl, 2.6 L: 17; Man 5-spd, 4 cyl, 2.2 L: 20-21; Man 4-spd, 4 cyl, 2.2 L: 22-23.
 - Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hatchback/liftgate (structure) 5; Engine (engine and engine cooling) 4; Gasoline (engine and engine cooling) 4.
 
 ### 1986 Dodge Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 18-19; Auto 3-spd, 4 cyl, 2.6 L: 18; Man 4-spd, 4 cyl, 2.2 L: 21-22; Man 5-spd, 4 cyl, 2.2 L: 21.
 - Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lock (latches/locks/linkages) 11; Hatchback/liftgate (structure) 4; Support device/strut (structure) 4.
@@ -40,21 +43,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 163; Anchorage (seat belts) 46; Automatic transmission (power train) 43.
 
 ### 1992 Dodge Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 16-18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20.
 - Curb weight: 3,274-3,885 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 192; Anchorage (seat belts) 104; Automatic transmission (power train) 84.
 
 ### 1993 Dodge Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,031-3,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 245; Automatic transmission (power train) 76; Anchorage (seat belts) 60.
 
 ### 1994 Dodge Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 4 cyl, 2.5 L: 19; Auto 3-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.5 L: 20.
 - Curb weight: 3,142-3,444 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 93; Frontal (air bags) 55; Air bags 36.
 
 ### 1995 Dodge Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20.
 - Curb weight: 3,139-3,419 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 76; Air bags 35; Gasoline (engine and engine cooling) 33.

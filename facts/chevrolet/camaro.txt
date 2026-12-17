@@ -12,170 +12,204 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 6.
 
 ### 1984 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 22; Man 4-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 22.
 - Curb weight: 2,875-3,168 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 12; Retractor (seat belts) 7; Anchorage (seat belts) 4.
 
 ### 1985 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,890-3,309 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 16; Frame and members (structure) 7; Retractor (seat belts) 5.
 
 ### 1986 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,862-3,278 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 17; Seat belts 4.
 
 ### 1987 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17; Man 5-spd, 8 cyl, 5.0 L: 17-18; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 20.
 - Curb weight: 3,069-3,201 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 6; Seat belts 4; Steering wheel/handle bar (steering) 3.
 
 ### 1988 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 17-18; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 20.
 - Curb weight: 3,056-3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 3.
 
 ### 1989 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 6 cyl, 2.8 L: 20.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 3.1 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 19.
 - Curb weight: 3,053-3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 4; Air bags 3; Buckle assembly (seat belts) 3.
 
 ### 1991 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 3.1 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 19.
 - Curb weight: 3,053-3,078 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 19; Frontal (air bags) 14; Tank assembly (fuel system, gasoline) 9.
 
 ### 1992 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18; Man 5-spd, 6 cyl, 3.1 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 19.
 - Curb weight: 3,053-3,078 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 15; Frontal (air bags) 15; Air bags 4.
 
 ### 1993 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.4 L: 20; Man 5-spd, 6 cyl, 3.4 L: 20.
 - Curb weight: 3,241-3,373 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
 
 ### 1994 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.4 L: 20; Man 5-spd, 6 cyl, 3.4 L: 20.
 - Curb weight: 3,254-3,508 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Door (structure) 9; Engine (engine and engine cooling) 8.
 
 ### 1995 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.4 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.4 L: 20.
 - Curb weight: 3,254-3,508 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 51; Frontal (air bags) 26; Automatic transmission (power train) 9.
 
 ### 1996 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,307-3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 14; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Gasoline (engine and engine cooling) 9.
 
 ### 1997 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,307-3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 6; Frontal (air bags) 5; Air bags 3.
 
 ### 1998 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,325-3,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 36; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 23; Disc (service brakes, hydraulic) 23.
 
 ### 1999 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 6-spd, 8 cyl, 5.7 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,325-3,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 19; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Manual transmission (power train) 7.
 
 ### 2000 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,325-3,556 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 8; Front (suspension) 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
 
 ### 2001 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 19; Man 6-spd, 8 cyl, 5.7 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,325-3,556 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Engine (engine and engine cooling) 6; Rotor (service brakes, hydraulic) 6.
 
 ### 2002 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 19; Man 6-spd, 8 cyl, 5.7 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,325-3,556 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 13; Engine (engine and engine cooling) 6; Service brakes, hydraulic 6.
 
 ### 2010 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 19; Man 6-spd, 8 cyl, 6.2 L: 19; Man 6-spd, 6 cyl, 3.6 L: 21; Auto (S6), 6 cyl, 3.6 L: 22.
 - Curb weight: 3,748-3,869 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 83; Engine 74; Electrical system 39.
 
 ### 2011 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 19; Man 6-spd, 8 cyl, 6.2 L: 19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S6), 6 cyl, 3.6 L: 22; Auto 6-spd, 6 cyl, 3.6 L: 22.
 - Curb weight: 3,748-3,869 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 66; Engine 28; Electrical system 27.
 
 ### 2012 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 14-18; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S6), 6 cyl, 3.6 L: 22; Auto 6-spd, 6 cyl, 3.6 L: 22.
 - Curb weight: 3,748-3,869 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 26; Electrical system 25; Air bags 22.
 
 ### 2013 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 14-18; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S6), 6 cyl, 3.6 L: 21; Auto 6-spd, 6 cyl, 3.6 L: 22.
 - Curb weight: 3,748-4,381 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 76; Steering 23; Engine 15.
 
 ### 2014 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 14-18; Man 6-spd, 8 cyl, 7.0 L: 15; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S6), 6 cyl, 3.6 L: 21; Auto 6-spd, 6 cyl, 3.6 L: 22.
 - Curb weight: 3,748-4,381 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 97; Steering 32; Engine 21.
 
 ### 2015 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 14-18; Man 6-spd, 8 cyl, 7.0 L: 15; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S6), 6 cyl, 3.6 L: 21; Auto 6-spd, 6 cyl, 3.6 L: 22.
 - Curb weight: 3,719-4,403 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 105; Engine 25; Power train 18.
 
 ### 2016 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 6.2 L: 19; Auto (S8), 8 cyl, 6.2 L: 20; Man 6-spd, 6 cyl, 3.6 L: 21; Auto (S8), 6 cyl, 3.6 L: 22; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 47; Electrical system 30; Engine 22.
 
 ### 2017 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 15; Man 6-spd, 8 cyl, 6.2 L: 16-19; Auto (S8), 8 cyl, 6.2 L: 20; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S8), 6 cyl, 3.6 L: 22; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 61; Power train 54; Engine 26.
 
 ### 2018 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 15; Man 6-spd, 8 cyl, 6.2 L: 16-19; Auto (S8), 8 cyl, 6.2 L: 20; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S8), 6 cyl, 3.6 L: 23; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 20; Steering 18; Power train 17.
 
 ### 2019 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 16-20; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S8), 6 cyl, 3.6 L: 22; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 18; Electrical system 5; Engine 5.
 
 ### 2020 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 16-20; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S10), 6 cyl, 3.6 L: 22; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 9; Electrical system 7; Engine 4.
 
 ### 2021 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 16-20; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S10), 6 cyl, 3.6 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 10; Electrical system 3; Engine 3.
 
 ### 2022 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 16-20; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S10), 6 cyl, 3.6 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Power train 3.
 
 ### 2023 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 16-20; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S10), 6 cyl, 3.6 L: 22; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 6; Electrical system 5; Fuel/propulsion system 4.
+- Most-reported owner complaints (NHTSA): Engine 6; Electrical system 5; Fuel/propulsion system 5.
 
 ### 2024 Chevrolet Camaro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 16-20; Man 6-spd, 8 cyl, 6.2 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S10), 6 cyl, 3.6 L: 22.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.

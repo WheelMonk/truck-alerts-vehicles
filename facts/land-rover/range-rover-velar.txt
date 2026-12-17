@@ -5,43 +5,52 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2018 Land Rover Range Rover Velar
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 20; Auto (S8), 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L, Diesel: 28.
 - Curb weight: 4,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 12; Electrical system 10; Visibility/wiper 5.
 
 ### 2019 Land Rover Range Rover Velar
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 20; Auto (S8), 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L, Diesel: 28.
 - Curb weight: 4,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 15; Electrical system 8; Exterior lighting 3.
 
 ### 2020 Land Rover Range Rover Velar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 17; Auto (S8), 6 cyl, 3.0 L: 20; Auto (S8), 4 cyl, 2.0 L: 22-23.
 - Curb weight: 4,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Electrical system 6.
 
 ### 2021 Land Rover Range Rover Velar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 17; Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6.
 
 ### 2022 Land Rover Range Rover Velar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 5.
 
 ### 2023 Land Rover Range Rover Velar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Engine 3.
 
 ### 2024 Land Rover Range Rover Velar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,134 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Land Rover Range Rover Velar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,134 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Land Rover Range Rover Velar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,134 lb (Transport Canada, across cab, bed and drive versions).

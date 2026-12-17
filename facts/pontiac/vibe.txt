@@ -5,40 +5,48 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Pontiac Vibe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 25-27; Man 5-spd, 4 cyl, 1.8 L: 28.
 - Curb weight: 2,705-2,981 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 60; Glass, side/rear (visibility) 37; Power window devices and controls (visibility) 24.
 
 ### 2004 Pontiac Vibe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25-27; Man 6-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 28.
 - Curb weight: 2,705-2,981 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 103; Power window devices and controls (visibility) 28; Glass, side/rear (visibility) 25.
 
 ### 2005 Pontiac Vibe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25-27; Man 6-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 29.
 - Curb weight: 2,705-2,981 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 170; Engine and engine cooling 24; Automatic transmission (power train) 13.
 
 ### 2006 Pontiac Vibe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25-27; Man 6-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 29.
 - Curb weight: 2,705-2,981 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 119; Engine and engine cooling 14; Electrical system 10.
 
 ### 2007 Pontiac Vibe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 29.
 - Curb weight: 2,705 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 113; Electrical system 15; Engine and engine cooling 15.
 
 ### 2008 Pontiac Vibe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 29.
 - Most-reported owner complaints (NHTSA): Air bags 48; Vehicle speed control 3.
 
 ### 2009 Pontiac Vibe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28.
 - Curb weight: 2,855-3,296 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 352; Vehicle speed control 39; Steering 33.
 
 ### 2010 Pontiac Vibe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28.
 - Curb weight: 2,855-3,296 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 31; Vehicle speed control 5; Engine 4.

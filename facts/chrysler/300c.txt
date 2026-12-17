@@ -5,11 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Chrysler 300C
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 4,048 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 82; Engine 70; Fuel system, gasoline 57.
 
 ### 2006 Chrysler 300C
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18; Auto 5-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,065 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 243; Fuel/propulsion system 175; Fuel system, gasoline 164.

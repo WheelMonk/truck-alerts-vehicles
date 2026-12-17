@@ -11,122 +11,147 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,258 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Pontiac Grand Prix
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18-19; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,258 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 16-17; Auto 4-spd, 8 cyl, 5.0 L: 17-18; Auto 3-spd, 6 cyl, 3.8 L: 18-19.
 - Curb weight: 3,208-3,265 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
 - Curb weight: 3,208-3,265 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 3-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 6 cyl, 4.3 L: 19; Auto 4-spd, 6 cyl, 4.3 L: 19.
 - Curb weight: 3,232 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21.
 - Curb weight: 3,038 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 21; Disc (service brakes, hydraulic) 15; Drum (service brakes, hydraulic) 8.
 
 ### 1989 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 17-20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21.
 - Curb weight: 3,025 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Disc (service brakes, hydraulic) 20; Caliper (service brakes, hydraulic) 17; Drum (service brakes, hydraulic) 9.
 
 ### 1990 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 18-20; Man 5-spd, 6 cyl, 3.1 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 22.
 - Curb weight: 3,172 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 24; Disc (service brakes, hydraulic) 22; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18.
 
 ### 1991 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 21.
 - Curb weight: 3,172 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 21; Structure 16; Disc (service brakes, hydraulic) 13.
 
 ### 1992 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,172 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Disc (service brakes, hydraulic) 8; Engine (engine and engine cooling) 8.
 
 ### 1993 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,172 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 16; Foundation components (service brakes, hydraulic) 12; Caliper (service brakes, hydraulic) 11.
 
 ### 1994 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,292-3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 27; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 22; Frontal (air bags) 21.
 
 ### 1995 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,292-3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 26; Automatic transmission (power train) 22; Frontal (air bags) 12.
 
 ### 1996 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,426-3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 10; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Rotor (service brakes, hydraulic) 5.
 
 ### 1997 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,382-3,397 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 131; Rack and pinion (steering) 127; Engine and engine cooling 56.
 
 ### 1998 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,366-3,472 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 74; Rack and pinion (steering) 51; Engine and engine cooling 37.
 
 ### 1999 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,375-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 64; Engine 50; Engine (engine and engine cooling) 34.
 
 ### 2000 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,375-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 73; Engine and engine cooling 71; Engine (engine and engine cooling) 43.
 
 ### 2001 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20-21; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,375-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 65; Engine and engine cooling 56; Electrical system 36.
 
 ### 2002 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,375-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 87; Engine and engine cooling 40; Electrical system 38.
 
 ### 2003 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,375-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 31; Electrical system 14; Engine and engine cooling 8.
 
 ### 2004 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21.
 - Curb weight: 3,477-3,583 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 98; Electrical system 83; Steering 48.
 
 ### 2005 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 19; Auto (S4), 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 20-21.
 - Curb weight: 3,477-3,583 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 41; Power train 23; Automatic transmission (power train) 18.
 
 ### 2006 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 8 cyl, 5.3 L: 19; Auto (S4), 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 20-21.
 - Curb weight: 3,477-3,638 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 59; Power train 48; Exterior lighting 45.
 
 ### 2007 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 8 cyl, 5.3 L: 19; Auto (S4), 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 20-21.
 - Curb weight: 3,477-3,638 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 86; Electrical system 66; Engine 28.
 
 ### 2008 Pontiac Grand Prix
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,477-3,600 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 40; Exterior lighting 29; Air bags 20.

@@ -14,23 +14,28 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,782-3,197 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Audi 5000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.1 L: 17-18; Man 5-spd, 5 cyl, 2.1 L: 19.
 - Curb weight: 2,782-3,197 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Audi 5000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.1 L: 17; Auto 3-spd, 5 cyl, 2.2 L: 17; Man 5-spd, 5 cyl, 2.2 L: 19.
 - Curb weight: 2,844-3,086 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Differential unit (power train) 4.
 
 ### 1986 Audi 5000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 17-18; Man 5-spd, 5 cyl, 2.2 L: 18-19.
 - Curb weight: 2,844-2,954 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Front underhood (electrical system) 3; High/low beam dimmer switch (exterior lighting) 3; Vehicle speed control 3.
 
 ### 1987 Audi 5000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 17-18; Auto 3-spd, 5 cyl, 2.3 L: 18; Man 5-spd, 5 cyl, 2.2 L: 18-19; Man 5-spd, 5 cyl, 2.3 L: 18.
 - Curb weight: 2,965-3,086 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Audi 5000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 5 cyl, 2.3 L: 18; Man 5-spd, 5 cyl, 2.2 L: 18-19; Man 5-spd, 5 cyl, 2.3 L: 18-20.
 - Curb weight: 2,965-3,064 lb (Transport Canada, across cab, bed and drive versions).

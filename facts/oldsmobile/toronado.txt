@@ -5,26 +5,32 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Oldsmobile Toronado
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.1 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,704 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Oldsmobile Toronado
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,704 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Oldsmobile Toronado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,309 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Oldsmobile Toronado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,371 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Oldsmobile Toronado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,364 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Oldsmobile Toronado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,364 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -36,8 +42,10 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Oldsmobile Toronado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Oldsmobile Toronado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.

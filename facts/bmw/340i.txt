@@ -5,17 +5,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2016 BMW 340i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 23; Auto (S8), 6 cyl, 3.0 L: 25.
 - Curb weight: 3,545-3,695 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 BMW 340i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 23; Auto (S8), 6 cyl, 3.0 L: 24-25.
 - Curb weight: 3,545-4,112 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 BMW 340i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25; Man 6-spd, 6 cyl, 3.0 L: 23.
 - Curb weight: 3,695-3,968 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 BMW 340i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23.
 - Curb weight: 3,968 lb (Transport Canada, across cab, bed and drive versions).

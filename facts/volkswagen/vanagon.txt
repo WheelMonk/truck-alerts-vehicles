@@ -11,32 +11,40 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,181 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Volkswagen Vanagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.9 L: 15; Man 4-spd, 4 cyl, 1.9 L: 16.
 
 ### 1985 Volkswagen Vanagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.9 L: 15-16; Man 4-spd, 4 cyl, 1.9 L: 16-17.
 - Curb weight: 3,276 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Volkswagen Vanagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.1 L: 14; Man 5-spd, 4 cyl, 2.1 L: 14; Man 4-spd, 4 cyl, 2.1 L: 15.
 - Curb weight: 3,296 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Volkswagen Vanagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.1 L: 14; Man 5-spd, 4 cyl, 2.1 L: 14; Man 4-spd, 4 cyl, 2.1 L: 15.
 - Curb weight: 3,269-3,627 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Volkswagen Vanagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.1 L: 14; Auto 3-spd, 4 cyl, 2.1 L: 15; Man 4-spd, 4 cyl, 2.1 L: 16.
 - Curb weight: 3,468-3,627 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Volkswagen Vanagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.1 L: 14; Auto 3-spd, 4 cyl, 2.1 L: 15; Man 4-spd, 4 cyl, 2.1 L: 17.
 - Curb weight: 3,468-3,627 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Volkswagen Vanagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.1 L: 14; Auto 3-spd, 4 cyl, 2.1 L: 15; Man 4-spd, 4 cyl, 2.1 L: 17.
 - Curb weight: 3,468-3,627 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Volkswagen Vanagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.1 L: 14; Auto 3-spd, 4 cyl, 2.1 L: 15; Man 4-spd, 4 cyl, 2.1 L: 17.
 - Curb weight: 3,466-3,627 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,19 +5,23 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 22.
 
 ### 2018 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 22.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5; Fuel/propulsion system 4.
 
 ### 2019 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 22.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2020 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -25,21 +29,27 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 
 ### 2023 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 
 ### 2024 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 
 ### 2025 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi RS 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 22.

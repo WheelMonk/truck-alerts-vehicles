@@ -14,46 +14,57 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,981-3,937 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 15-17; Auto 3-spd, 6 cyl, 3.8 L: 17-18; Auto 3-spd, 4 cyl, 2.3 L: 19-20; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 2,981-3,937 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 4.
 
 ### 1985 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.3 L: 20.
 - Curb weight: 3,000-3,904 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Module (electrical system) 3; Switch (electrical system) 3.
 
 ### 1986 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 13-14; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 8 cyl, 5.0 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 20.
 - Curb weight: 2,923-3,937 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 19.
 - Curb weight: 3,726-3,920 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 3,779-3,990 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
 
 ### 1989 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 3,730-3,940 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 3,829-3,986 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 3,986 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19-20.
 - Curb weight: 3,986 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 
 ### 1994 Ford LTD
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.

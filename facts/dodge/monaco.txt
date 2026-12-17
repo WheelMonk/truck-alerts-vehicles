@@ -5,11 +5,14 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1990 Dodge Monaco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
 
 ### 1991 Dodge Monaco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 8; Rotor (service brakes, hydraulic) 5; Seat belts 4.
 
 ### 1992 Dodge Monaco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.

@@ -5,59 +5,75 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1985 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 26.
 - Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 25.
 - Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 25.
 - Curb weight: 2,350 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22-24; Man 5-spd, 4 cyl, 1.6 L: 23-25.
 - Curb weight: 2,350 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22-24; Man 5-spd, 4 cyl, 1.6 L: 23-25.
 - Curb weight: 2,390 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L: 22; Man 5-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,626 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Steering 3.
 
 ### 1992 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L: 22; Man 5-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,626 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,626 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L: 22; Man 5-spd, 4 cyl, 2.2 L: 22.
 
 ### 1995 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L: 22; Man 5-spd, 4 cyl, 2.2 L: 22.
 
 ### 2000 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 24.
 
 ### 2001 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 24.
 
 ### 2002 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 24.
 
 ### 2003 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 25; Man 6-spd, 4 cyl, 1.8 L: 25.
 - Most-reported owner complaints (NHTSA): Power train 6; Electrical system 4; Vehicle speed control 3.
 
 ### 2004 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 25; Man 6-spd, 4 cyl, 1.8 L: 26.
 
 ### 2005 Toyota MR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 25; Man 6-spd, 4 cyl, 1.8 L: 26.

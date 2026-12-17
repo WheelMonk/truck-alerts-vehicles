@@ -11,41 +11,49 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
 
 ### 2002 GMC Envoy
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 15-16.
 - Curb weight: 4,442-4,628 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 58; Electrical system 56; Air bags 28.
 
 ### 2003 GMC Envoy
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 6 cyl, 4.2 L: 15-16.
 - Curb weight: 4,442-5,020 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 93; Fuel system, gasoline 60; Fuel/propulsion system 42.
 
 ### 2004 GMC Envoy
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 15-16.
 - Curb weight: 4,442-5,020 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 181; Instrument cluster/panel (electrical system) 135; Fuel system, gasoline 54.
 
 ### 2005 GMC Envoy
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 14-16; Auto 4-spd, 8 cyl, 5.3 L: 15-16.
 - Curb weight: 4,425-5,042 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 208; Electrical system 171; Instrument cluster/panel (electrical system) 51.
 
 ### 2006 GMC Envoy
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 15-17.
 - Curb weight: 4,425-5,199 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 220; Electrical system 135; Exterior lighting 57.
 
 ### 2007 GMC Envoy
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16-17.
 - Curb weight: 4,425-5,199 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 70; Electrical system 68; Fuel system, gasoline 63.
 
 ### 2008 GMC Envoy
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16-17.
 - Curb weight: 4,542-4,802 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 18; Exterior lighting 17; Electronic stability control (esc) 12.
 
 ### 2009 GMC Envoy
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16-17.
 - Curb weight: 4,542-4,802 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 6; Engine 4; Electrical system 3.

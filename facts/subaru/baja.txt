@@ -5,20 +5,24 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Subaru Baja
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20.
 - Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Electrical system 3.
 
 ### 2004 Subaru Baja
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.5 L: 18; Man 5-spd, 4 cyl, 2.5 L: 18-21; Auto 4-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 5; Fuel/propulsion system 4.
 
 ### 2005 Subaru Baja
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.5 L: 18; Man 5-spd, 4 cyl, 2.5 L: 19-21; Auto 4-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7; Fuel/propulsion system 6; Engine 5.
 
 ### 2006 Subaru Baja
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.5 L: 18; Man 5-spd, 4 cyl, 2.5 L: 19-22; Auto 4-spd, 4 cyl, 2.5 L: 21.
 - Most-reported owner complaints (NHTSA): Suspension 5; Engine 4; Air bags 3.

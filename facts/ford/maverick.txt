@@ -5,29 +5,35 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2022 Ford Maverick
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 25-26; Auto (variable gear ratios), 4 cyl, 2.5 L: 37.
 - Curb weight: 3,563-3,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 194; Power train 182; Engine 165.
 
 ### 2023 Ford Maverick
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 21-25; Auto (variable gear ratios), 4 cyl, 2.5 L: 37.
 - Curb weight: 3,563-3,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 132; Electrical system 99; Engine 85.
 
 ### 2024 Ford Maverick
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 21-26; Auto (variable gear ratios), 4 cyl, 2.5 L: 37.
 - Curb weight: 3,563-3,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 52; Power train 48; Engine 28.
 
 ### 2025 Ford Maverick
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-24; Auto 8-spd, 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 37-38.
 - Curb weight: 3,563-3,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 14; Engine 11; Power train 9.
 
 ### 2026 Ford Maverick
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-24; Auto 8-spd, 4 cyl, 2.0 L: 25-26; Auto (variable gear ratios), 4 cyl, 2.5 L: 36-38.
 - Curb weight: 3,563-3,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 4; Electrical system 3.
 
 ### 2027 Ford Maverick
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-24; Auto 8-spd, 4 cyl, 2.0 L: 23; Auto (variable gear ratios), 4 cyl, 2.5 L: 36-38.

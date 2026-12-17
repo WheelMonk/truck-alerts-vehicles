@@ -5,10 +5,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Toyota Corolla iM
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 30; Auto (AV-S7), 4 cyl, 1.8 L: 31.
 - Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Engine 3.
 
 ### 2018 Toyota Corolla iM
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 30; Auto (AV-S7), 4 cyl, 1.8 L: 31.
 - Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).

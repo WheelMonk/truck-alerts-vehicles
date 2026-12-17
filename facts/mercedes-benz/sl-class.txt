@@ -5,66 +5,82 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1994 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 4,098-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 4,098-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 4,098-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 4,098-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,167-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,123-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,123-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,123-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,123-4,453 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.5 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 16.
 - Curb weight: 4,045-4,233 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto (S5), 8 cyl, 5.4 L: 15; Auto 7-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,045-4,431 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 13; Auto (S5), 8 cyl, 5.4 L: 14; Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,045-4,564 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 14; Auto 5-spd, 12 cyl, 5.5 L: 14; Auto (S5), 8 cyl, 5.4 L: 15; Auto 7-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,045-4,471 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 14; Auto (S5), 8 cyl, 5.4 L: 14; Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
 - Curb weight: 4,231-4,674 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 14; Auto (S5), 8 cyl, 5.4 L: 14; Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
 - Curb weight: 4,231-4,674 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 14; Auto (S7), 8 cyl, 6.2 L: 14; Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
 - Curb weight: 4,222-4,553 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -72,43 +88,53 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,222-4,553 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 7-spd, 8 cyl, 6.3 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17.
 - Curb weight: 4,222-4,553 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 6.2 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17.
 - Curb weight: 4,222-4,398 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 17; Auto 7-spd, 8 cyl, 5.5 L: 19; Auto 7-spd, 8 cyl, 4.7 L: 20.
 - Curb weight: 3,935-4,299 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 5; Engine 4; Power train 4.
 
 ### 2014 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 17; Auto 7-spd, 8 cyl, 5.5 L: 19; Auto 7-spd, 8 cyl, 4.7 L: 20.
 - Curb weight: 3,935-4,299 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 17; Auto 7-spd, 8 cyl, 5.5 L: 19; Auto 7-spd, 8 cyl, 4.7 L: 20; Auto 7-spd, 6 cyl, 3.0 L: 23.
 - Curb weight: 3,935-4,299 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 17; Auto 7-spd, 8 cyl, 4.7 L: 19; Auto 7-spd, 8 cyl, 5.5 L: 19; Auto 7-spd, 6 cyl, 3.0 L: 23.
 - Curb weight: 3,935-4,299 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 16; Auto 7-spd, 8 cyl, 5.5 L: 19; Auto 9-spd, 8 cyl, 4.7 L: 20; Auto 9-spd, 6 cyl, 3.0 L: 23.
 - Curb weight: 3,825-4,299 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 16; Auto 7-spd, 8 cyl, 5.5 L: 19; Auto 9-spd, 8 cyl, 4.7 L: 20; Auto 9-spd, 6 cyl, 3.0 L: 23.
 - Curb weight: 3,825-4,299 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 9-spd, 8 cyl, 4.7 L: 20; Auto 9-spd, 6 cyl, 3.0 L: 23.
 - Curb weight: 3,825-4,068 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.7 L: 20; Auto 9-spd, 6 cyl, 3.0 L: 22.
 - Curb weight: 3,825-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -116,19 +142,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,825-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16.
 
 ### 2023 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16; Auto 9-spd, 4 cyl, 2.0 L: 23.
 
 ### 2024 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16; Auto 9-spd, 4 cyl, 2.0 L: 22.
 
 ### 2025 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16; Auto 9-spd, 8 cyl, 4.0 L, Premium and Electricity: 18; Auto 9-spd, 4 cyl, 2.0 L: 22.
 
 ### 2026 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16; Auto 9-spd, 4 cyl, 2.0 L: 22.
 
 ### 2027 Mercedes-Benz SL-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16; Auto 9-spd, 4 cyl, 2.0 L: 23.

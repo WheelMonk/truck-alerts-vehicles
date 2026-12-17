@@ -5,40 +5,48 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 Hyundai Palisade
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-22.
 - Curb weight: 4,145-4,314 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 138; Visibility/wiper 117; Suspension 61.
 
 ### 2021 Hyundai Palisade
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-22.
 - Curb weight: 4,145-4,314 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 115; Engine 65; Electrical system 55.
 
 ### 2022 Hyundai Palisade
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-22.
 - Curb weight: 4,145-4,314 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 72; Engine 56; Visibility/wiper 35.
 
 ### 2023 Hyundai Palisade
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-22.
 - Curb weight: 4,145-4,314 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 82; Seat belts 78; Visibility/wiper 53.
 
 ### 2024 Hyundai Palisade
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-22.
 - Curb weight: 4,145-4,314 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 216; Seat belts 56; Automatic emergency braking (forward collision avoidance) 46.
 
 ### 2025 Hyundai Palisade
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-22.
 - Curb weight: 4,145-4,314 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 92; Seat belts 62; Air bags 31.
+- Most-reported owner complaints (NHTSA): Service brakes 93; Seat belts 62; Air bags 31.
 
 ### 2026 Hyundai Palisade
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 19-21; Auto (AM-S6), 4 cyl, 2.5 L: 29-34.
 - Curb weight: 4,575-5,016 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 49; Electrical system 43; Engine 21.
 
 ### 2027 Hyundai Palisade
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 19-22; Auto (AM-S6), 4 cyl, 2.5 L: 30-34.
 - Curb weight: 4,575-5,016 lb (Transport Canada, across cab, bed and drive versions).

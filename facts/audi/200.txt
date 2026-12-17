@@ -5,14 +5,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1989 Audi 200
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 18; Man 5-spd, 5 cyl, 2.2 L: 18-19.
 - Curb weight: 3,086 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Audi 200
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 18; Man 5-spd, 5 cyl, 2.2 L: 18.
 - Curb weight: 3,086 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Audi 200
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.2 L: 18; Man 5-spd, 5 cyl, 2.2 L: 18.
 - Curb weight: 3,086 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Radio/tape deck/cd etc. (equipment) 8.

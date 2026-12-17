@@ -5,25 +5,33 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2019 BMW M850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
 
 ### 2020 BMW M850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
 
 ### 2021 BMW M850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
 
 ### 2022 BMW M850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
 
 ### 2023 BMW M850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
 
 ### 2024 BMW M850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
 
 ### 2025 BMW M850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
 
 ### 2026 BMW M850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.

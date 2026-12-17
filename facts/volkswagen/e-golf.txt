@@ -5,21 +5,26 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Volkswagen e-Golf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 116.
 - Most-reported owner complaints (NHTSA): Electrical system 19; Fuel/propulsion system 9; Engine 5.
 
 ### 2016 Volkswagen e-Golf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 116.
 - Most-reported owner complaints (NHTSA): Electrical system 9; Engine 5.
 
 ### 2017 Volkswagen e-Golf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 119.
 
 ### 2018 Volkswagen e-Golf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 119.
 - Curb weight: 3,424 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Volkswagen e-Golf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 119.
 - Curb weight: 3,424 lb (Transport Canada, across cab, bed and drive versions).
 

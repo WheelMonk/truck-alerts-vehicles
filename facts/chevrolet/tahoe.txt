@@ -14,164 +14,197 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8.
 
 ### 1995 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12; Man 5-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 14.
 - Curb weight: 3,671-3,845 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 53; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 36; 12v/24v/48v battery (electrical system) 22.
 
 ### 1996 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15.
 - Curb weight: 4,458-5,214 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 39; Automatic transmission (power train) 19; Windshield wiper/washer (visibility) 18.
 
 ### 1997 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14-15; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15.
 - Curb weight: 4,535-5,282 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 67; Hydraulic power assist system (steering) 45; Steering 37.
 
 ### 1998 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15.
 - Curb weight: 4,586-5,335 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 43; Windshield wiper/washer (visibility) 25; Motor (visibility) 18.
 
 ### 1999 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15.
 - Curb weight: 4,586-5,333 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 161; Service brakes, hydraulic 29; Steering 21.
 
 ### 2000 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 4.8 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14-15.
 - Curb weight: 5,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 49; Service brakes 30; Service brakes, hydraulic 19.
 
 ### 2001 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.8 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14.
 - Curb weight: 4,874-5,108 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Parking brake 71; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 61; Service brakes 55.
 
 ### 2002 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.8 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14.
 - Curb weight: 4,874 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 90; Service brakes, hydraulic 32; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 29.
 
 ### 2003 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 13-14; Auto 4-spd, 8 cyl, 4.8 L: 14; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15.
 - Curb weight: 4,874 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 124; Service brakes 84; Electrical system 65.
 
 ### 2004 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 8 cyl, 4.8 L: 15.
 - Curb weight: 4,828 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 124; Electrical system 85; Service brakes 60.
 
 ### 2005 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 15; Auto 4-spd, 8 cyl, 4.8 L: 16.
 - Curb weight: 4,828 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 64; Instrument cluster/panel (electrical system) 58; Steering 19.
 
 ### 2006 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-16; Auto 4-spd, 8 cyl, 5.3 L: 15; Auto 4-spd, 8 cyl, 4.8 L: 16.
 - Curb weight: 4,978 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 23; Latches/locks/linkages 16; Hatchback/liftgate (structure) 12.
 
 ### 2007 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.8 L: 16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 4-spd, 8 cyl, 5.3 L: 17.
 - Curb weight: 5,443-5,706 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 492; Electrical system 130; Body (structure) 115.
 
 ### 2008 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L: 14; Auto 4-spd, 8 cyl, 4.8 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto (variable gear ratios), 8 cyl, 6.0 L: 20-21.
 - Curb weight: 5,265-5,836 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 244; Electrical system 97; Latches/locks/linkages 56.
 
 ### 2009 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-15; Auto 4-spd, 8 cyl, 4.8 L: 16; Auto 6-spd, 8 cyl, 5.3 L: 16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16-17; Auto (variable gear ratios), 8 cyl, 6.0 L: 20-21.
 - Curb weight: 5,265-5,836 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 97; Electrical system 40; Body (structure) 35.
 
 ### 2010 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto (variable gear ratios), 8 cyl, 6.0 L: 21-22.
 - Curb weight: 5,265-5,836 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 115; Body (structure) 57; Structure 31.
 
 ### 2011 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
 - Curb weight: 5,265-5,836 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 184; Body (structure) 63; Electrical system 16.
 
 ### 2012 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
 - Curb weight: 5,265-5,836 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 62; Body (structure) 30; Electrical system 12.
 
 ### 2013 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
 - Curb weight: 5,467-5,957 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 51; Body (structure) 46; Electrical system 15.
 
 ### 2014 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
 - Curb weight: 5,467-5,695 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13; Electrical system 13; Body (structure) 6.
 
 ### 2015 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 18; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18.
 - Curb weight: 5,309-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 188; Electrical system 130; Steering 69.
 
 ### 2016 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 18-19; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18.
 - Curb weight: 5,309-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 86; Power train 47; Electrical system 29.
 
 ### 2017 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 18-19; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19.
 - Curb weight: 5,309-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 53; Service brakes 42; Engine 27.
 
 ### 2018 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L: 18-19; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19.
 - Curb weight: 5,309-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 21; Power train 21; Service brakes 16.
 
 ### 2019 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L: 17-18; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18.
 - Curb weight: 5,309-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 39; Engine 33; Fuel/propulsion system 25.
 
 ### 2020 Chevrolet Tahoe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L: 17-18; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18.
 - Curb weight: 5,309-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 15; Power train 14; Electrical system 12.
 
 ### 2021 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 10-spd, 8 cyl, 5.3 L: 17-18; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-24.
 - Curb weight: 5,355-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 179; Power train 99; Fuel/propulsion system 97.
 
 ### 2022 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-24.
 - Curb weight: 5,355-5,545 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 79; Power train 41; Electrical system 38.
+- Most-reported owner complaints (NHTSA): Engine 80; Power train 42; Electrical system 39.
 
 ### 2023 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-24.
 - Curb weight: 5,355-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 133; Power train 51; Electrical system 44.
 
 ### 2024 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-24.
 - Curb weight: 5,355-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 24; Electrical system 16; Service brakes 14.
 
 ### 2025 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-24.
 - Curb weight: 5,355-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 37; Service brakes 10; Electrical system 9.
 
 ### 2026 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 10-spd, 8 cyl, 5.3 L: 17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-24.
 - Curb weight: 5,355-5,545 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 20; Power train 3.
 
 ### 2027 Chevrolet Tahoe
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 10-spd, 8 cyl, 5.3 L: 17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-24.

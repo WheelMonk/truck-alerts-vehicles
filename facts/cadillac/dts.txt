@@ -8,31 +8,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Steering 3.
 
 ### 2006 Cadillac DTS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 14-18.
 - Curb weight: 4,008 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 70; Exterior lighting 68; Engine 38.
 
 ### 2007 Cadillac DTS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,008 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 28; Engine 13; Exterior lighting 11.
 
 ### 2008 Cadillac DTS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,008 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 34; Engine 14; Fuel/propulsion system 8.
 
 ### 2009 Cadillac DTS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,008 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Service brakes 6; Engine 4.
 
 ### 2010 Cadillac DTS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,008 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Engine 4; Air bags 3.
 
 ### 2011 Cadillac DTS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,008 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Engine 5; Air bags 3.

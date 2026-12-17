@@ -14,60 +14,72 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,465-2,676 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Auto 3-spd, 4 cyl, 2.6 L: 19-20; Man 5-spd, 4 cyl, 2.2 L: 22-25.
 - Curb weight: 2,465-2,676 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Auto 3-spd, 4 cyl, 2.6 L: 19; Man 5-spd, 4 cyl, 2.2 L: 20-24.
 - Curb weight: 2,533-2,621 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
 
 ### 1986 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Man 5-spd, 4 cyl, 2.2 L: 20-26; Auto 3-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,540-2,725 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 4; Automatic transmission (power train) 3.
 
 ### 1987 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-21; Auto 3-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21-24; Man 5-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,582-2,787 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 6; Gasoline (engine and engine cooling) 6; Automatic transmission (power train) 3.
 
 ### 1988 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 20-23; Man 5-spd, 4 cyl, 2.2 L: 21-25; Auto 3-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,582-2,787 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 4; Frontal (air bags) 4; Buckle assembly (seat belts) 3.
 
 ### 1989 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18-22; Man 5-spd, 4 cyl, 2.5 L: 19-24; Man 5-spd, 4 cyl, 2.2 L: 21-25; Auto 3-spd, 4 cyl, 2.2 L: 23.
 - Curb weight: 2,714-2,930 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 9; Frontal (air bags) 8; Air bags 3.
 
 ### 1990 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18-21; Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 2,864-3,064 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 19; Frontal (air bags) 6; Ignition (electrical system) 6.
 
 ### 1991 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Man 5-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20.
 - Curb weight: 2,864-3,051 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 15; Frontal (air bags) 8; Power window devices and controls (visibility) 8.
 
 ### 1992 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18-22; Man 5-spd, 6 cyl, 3.0 L: 19-21; Auto 3-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 2,864-3,051 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Frontal (air bags) 7.
 
 ### 1993 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21-23; Auto 4-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 2,864-3,051 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 10; Ignition (electrical system) 5; Axle assembly (power train) 4.
 
 ### 1994 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 22.
 - Curb weight: 2,998-3,153 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 21; Automatic transmission (power train) 17; Gasoline (engine and engine cooling) 9.
 
 ### 1995 Chrysler LeBaron
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,153 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 20; Automatic transmission (power train) 8; Recliner (seats) 6.

@@ -5,62 +5,75 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23.
 - Curb weight: 3,494-3,682 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 8; Fuel/propulsion system 5; Suspension 5.
 
 ### 2016 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23.
 - Curb weight: 3,494-3,682 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Engine 7; Fuel/propulsion system 4.
 
 ### 2017 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23.
 - Curb weight: 3,494-3,682 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23.
 - Curb weight: 3,494-3,682 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Electrical system 6; Air bags 4.
 
 ### 2019 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2020 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 22; Engine 20; Steering 12.
 
 ### 2021 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 5; Engine 4; Electrical system 3.
 
 ### 2022 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-26.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Fuel/propulsion system 8; Warnings (back over prevention) 5.
 
 ### 2023 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2024 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Service brakes 6.
 
 ### 2025 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,942 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi Q3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 24.
 - Curb weight: 3,942 lb (Transport Canada, across cab, bed and drive versions).

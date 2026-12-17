@@ -5,31 +5,38 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Volvo V50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 20-22; Man 6-spd, 5 cyl, 2.5 L: 20-22; Auto (S5), 5 cyl, 2.4 L: 22; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,263-3,563 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4; Electrical system 3; Fuel system, gasoline 3.
 
 ### 2006 Volvo V50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 20-22; Man 6-spd, 5 cyl, 2.5 L: 20-23; Auto (S5), 5 cyl, 2.4 L: 22; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,117-3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2007 Volvo V50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 5 cyl, 2.5 L: 20-22; Auto (S5), 5 cyl, 2.5 L: 21-22; Man 5-spd, 5 cyl, 2.4 L: 22; Auto (S5), 5 cyl, 2.4 L: 23.
 - Curb weight: 3,117-3,263 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Volvo V50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 5 cyl, 2.5 L: 20-23; Auto (S5), 5 cyl, 2.5 L: 21-22; Auto (S5), 5 cyl, 2.4 L: 23; Man 5-spd, 5 cyl, 2.4 L: 23.
 - Curb weight: 3,117 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Volvo V50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 5 cyl, 2.5 L: 20-23; Auto (S5), 5 cyl, 2.5 L: 21-23; Man 5-spd, 5 cyl, 2.4 L: 23; Auto (S5), 5 cyl, 2.4 L: 24.
 - Curb weight: 3,117 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Volvo V50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 22-24; Man 6-spd, 5 cyl, 2.5 L: 22-24; Auto (S5), 5 cyl, 2.4 L: 24.
 - Curb weight: 3,117 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Volvo V50
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 24.
 - Curb weight: 3,117 lb (Transport Canada, across cab, bed and drive versions).

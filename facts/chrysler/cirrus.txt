@@ -5,31 +5,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Chrysler Cirrus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 4-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,148 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 64; Automatic transmission (power train) 43; Vehicle speed control 29.
 
 ### 1996 Chrysler Cirrus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 4-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,148 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 20; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Automatic transmission (power train) 11.
 
 ### 1997 Chrysler Cirrus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 4-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6; Engine (engine and engine cooling) 6; Vehicle speed control 5.
 
 ### 1998 Chrysler Cirrus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Vehicle speed control 7; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5.
 
 ### 1999 Chrysler Cirrus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20.
 - Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Engine (engine and engine cooling) 5; Fuel pump (fuel system, gasoline) 5.
 
 ### 2000 Chrysler Cirrus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19-20; Auto 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,992 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hose, piping, and connections (steering) 14; Steering 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7.

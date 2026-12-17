@@ -11,59 +11,72 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,116 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24-25.
 - Curb weight: 2,185 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22; Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,224 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,224-2,370 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 4.
 
 ### 1987 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,224-2,370 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20-21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,522-2,665 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hose, piping, and connections (steering) 9; Filler pipe and cap (fuel system, gasoline) 7; Buckle assembly (seat belts) 5.
 
 ### 1989 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 2,553-2,643 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hose, piping, and connections (steering) 7; Buckle assembly (seat belts) 6.
 
 ### 1990 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20-21; Auto 4-spd, 4 cyl, 2.1 L: 20; Man 5-spd, 4 cyl, 2.1 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,639-2,668 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20-21; Auto 4-spd, 4 cyl, 2.1 L: 20; Man 5-spd, 4 cyl, 2.1 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,639-2,668 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
 
 ### 1992 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 22; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 2,765-2,921 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 6; Ignition (electrical system) 3.
 
 ### 1993 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21-24; Man 5-spd, 4 cyl, 2.3 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 23.
 - Curb weight: 2,765-2,921 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21-23; Man 5-spd, 4 cyl, 2.3 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,765-2,932 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21-23; Man 5-spd, 4 cyl, 2.3 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,932 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 21; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21-23; Man 5-spd, 4 cyl, 2.3 L: 21.
 - Curb weight: 2,932 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -72,29 +85,35 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 35; Switch (electrical system) 5; Air conditioner (equipment) 3.
 
 ### 1998 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,954-3,042 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 23; Electrical system 8; Rear (suspension) 4.
 
 ### 1999 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21.
 - Curb weight: 2,954-3,042 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Electrical system 3; Engine and engine cooling 3.
 
 ### 2000 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,954-3,042 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6.
 
 ### 2001 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,954 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 4; Automatic transmission (power train) 3.
 
 ### 2026 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 44.
 - Curb weight: 3,261 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Honda Prelude
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 44.
 - Curb weight: 3,261 lb (Transport Canada, across cab, bed and drive versions).

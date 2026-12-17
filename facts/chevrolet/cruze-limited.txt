@@ -5,5 +5,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2016 Chevrolet Cruze Limited
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.4 L: 30; Auto 6-spd, 4 cyl, 1.4 L: 30; Man 6-spd, 4 cyl, 1.4 L: 30-33.
 - Curb weight: 3,084 lb (Transport Canada, across cab, bed and drive versions).

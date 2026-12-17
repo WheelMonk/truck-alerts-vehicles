@@ -5,45 +5,54 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2012 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.4 L: 30; Man 6-spd, 4 cyl, 1.4 L: 32.
 - Curb weight: 2,690-2,727 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 151; Engine 83; Electrical system 56.
 
 ### 2013 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 28-30; Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 29; Man 6-spd, 4 cyl, 1.4 L: 29-32.
 - Curb weight: 2,690-2,727 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 55; Engine 55; Power train 38.
 
 ### 2014 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 28-30; Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 29; Man 6-spd, 4 cyl, 1.4 L: 29-32.
 - Curb weight: 2,745-2,776 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 47; Engine 38; Air bags 23.
 
 ### 2015 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 28-30; Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 29; Man 6-spd, 4 cyl, 1.4 L: 29-32.
 - Curb weight: 2,712-2,745 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 32; Air bags 27; Engine 23.
 
 ### 2016 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 28-30; Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 29; Man 6-spd, 4 cyl, 1.4 L: 29-32.
 - Curb weight: 2,712-2,745 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 13; Electrical system 9; Air bags 8.
 
 ### 2017 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28; Auto (S6), 4 cyl, 1.4 L: 30; Man 6-spd, 4 cyl, 1.4 L: 32.
 - Curb weight: 2,784-2,848 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 19; Air bags 6; Electrical system 5.
 
 ### 2018 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.4 L: 30; Man 6-spd, 4 cyl, 1.4 L: 32.
 - Curb weight: 2,784-2,848 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Engine 4.
 
 ### 2019 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 29; Man 6-spd, 4 cyl, 1.4 L: 29-31.
 - Curb weight: 2,784-2,848 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Chevrolet Sonic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 29.
 - Curb weight: 2,784-2,848 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Power train 3.

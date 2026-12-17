@@ -9,68 +9,82 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2007 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 31; Man 5-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 127; Seat belts 19; Vehicle speed control 18.
 
 ### 2008 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 31; Man 5-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 119; Service brakes 22; Electrical system 21.
 
 ### 2009 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 31; Man 5-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 46; Vehicle speed control 13; Seats 10.
 
 ### 2010 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 31; Man 5-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 2,299-2,361 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 44; Seats 8; Electrical system 7.
 
 ### 2011 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 31; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,299-2,361 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 21.
 
 ### 2012 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 31; Man 5-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 2,249-2,315 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 17; Body (structure) 4; Electrical system 4.
 
 ### 2013 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 32; Man 5-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 2,249-2,293 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2014 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 32; Man 5-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 2,249-2,293 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 32; Man 5-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 2,271-2,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5; Service brakes 3; Vehicle speed control 3.
 
 ### 2016 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 32; Man 5-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 2,271-2,414 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 32; Man 5-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 2,271-2,414 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Vehicle speed control 3.
 
 ### 2018 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 32; Man 5-spd, 4 cyl, 1.5 L: 33.
 - Curb weight: 2,271-2,414 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 32; Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.
 - Curb weight: 2,271-2,414 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 8; Electrical system 7; Fuel/propulsion system 7.
 
 ### 2020 Toyota Yaris
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.
 - Curb weight: 2,359 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Fuel system, gasoline 3.

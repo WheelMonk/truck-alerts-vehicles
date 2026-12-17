@@ -8,23 +8,28 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Hyundai Elantra N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Power train 4; Engine 3.
 
 ### 2023 Hyundai Elantra N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Power train 3.
 
 ### 2024 Hyundai Elantra N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Hyundai Elantra N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Hyundai Elantra N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (AV-S1), 4 cyl, 2.0 L: 34.
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).

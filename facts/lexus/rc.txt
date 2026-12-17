@@ -5,48 +5,59 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 22.
 - Curb weight: 3,748-3,957 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 7; Fuel/propulsion system 3.
 
 ### 2016 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 22; Auto (S8), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 22; Auto (S8), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2018 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 24.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 21; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 24.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Lexus RC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 19; Auto (S6), 6 cyl, 3.5 L: 22; Auto (S8), 6 cyl, 3.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,891-3,957 lb (Transport Canada, across cab, bed and drive versions).
 

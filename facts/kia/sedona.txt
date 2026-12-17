@@ -5,56 +5,67 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2002 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 16.
 - Curb weight: 4,709-5,895 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 32; Air bags 19; Alternator/generator/regulator (electrical system) 15.
 
 ### 2003 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 16.
 - Curb weight: 4,709 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 26; Air bags 20; Engine and engine cooling 9.
 
 ### 2004 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 16.
 - Curb weight: 4,709 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 28; Wheels 25; Electrical system 19.
 
 ### 2005 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
 - Curb weight: 4,709 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 30; Rotor (service brakes, hydraulic) 29; Electrical system 16.
 
 ### 2006 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,387-4,645 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 79; Suspension 77; Electrical system 76.
 
 ### 2007 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,387-4,645 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 39; Suspension 20; Electronic stability control (esc) 18.
 
 ### 2008 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,387-4,645 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 45; Vehicle speed control 37; Electronic stability control (esc) 15.
 
 ### 2009 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,387-4,645 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Service brakes 8; Electronic stability control (esc) 7.
 
 ### 2010 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 4,387-4,645 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Service brakes 7; Exterior lighting 4.
 
 ### 2011 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 4,601 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Engine 11; Fuel/propulsion system 10.
 
 ### 2012 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 4,601 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 32; Engine 18; Body (structure) 15.
@@ -63,40 +74,48 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,601 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 4,647 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Engine 9; Body (structure) 5.
 
 ### 2015 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21.
 - Curb weight: 4,414-4,689 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 51; Electrical system 35; Body (structure) 17.
 
 ### 2016 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21.
 - Curb weight: 4,414-4,689 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 150; Electrical system 44; Exterior lighting 30.
 
 ### 2017 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21.
 - Curb weight: 4,414-4,689 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 62; Electrical system 24; Air bags 13.
 
 ### 2018 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21.
 - Curb weight: 4,414-4,689 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 22; Electrical system 11; Air bags 6.
 
 ### 2019 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 21.
 - Curb weight: 4,420-4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 12; Body (structure) 9; Electrical system 4.
 
 ### 2020 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 21.
 - Curb weight: 4,420-4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Body (structure) 4; Electrical system 3.
 
 ### 2021 Kia Sedona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 21.
 - Curb weight: 4,420-4,740 lb (Transport Canada, across cab, bed and drive versions).

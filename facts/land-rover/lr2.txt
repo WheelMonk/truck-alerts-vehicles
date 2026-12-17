@@ -8,39 +8,47 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Land Rover LR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 17.
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 33; Electrical system 12; Engine 10.
 
 ### 2009 Land Rover LR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 17.
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 21; Electrical system 5; Suspension 4.
 
 ### 2010 Land Rover LR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 17.
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 10; Electrical system 3.
 
 ### 2011 Land Rover LR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 18.
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4.
 
 ### 2012 Land Rover LR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 18.
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Land Rover LR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 20.
 - Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5; Engine 4.
 
 ### 2014 Land Rover LR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 20.
 - Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Land Rover LR2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 20.
 - Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
 

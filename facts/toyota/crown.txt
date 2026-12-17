@@ -5,23 +5,28 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2023 Toyota Crown
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 30; Auto (variable gear ratios), 4 cyl, 2.5 L: 41.
 - Curb weight: 3,979-4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 8; Engine 5; Electrical system 4.
 
 ### 2024 Toyota Crown
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 30; Auto (variable gear ratios), 4 cyl, 2.5 L: 41.
 - Curb weight: 3,979-4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Electrical system 4; Fuel/propulsion system 4.
 
 ### 2025 Toyota Crown
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 30; Auto (variable gear ratios), 4 cyl, 2.5 L: 41.
 - Curb weight: 3,979-4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2026 Toyota Crown
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 30; Auto (variable gear ratios), 4 cyl, 2.5 L: 41.
 - Curb weight: 3,979-4,343 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Toyota Crown
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 30; Auto (AV-S6), 4 cyl, 2.5 L: 40.

@@ -5,17 +5,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1994 BMW 840Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 16.
 - Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 BMW 840Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 17.
 - Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 BMW 840Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 15.
 - Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 BMW 840Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 15.
 - Curb weight: 4,079 lb (Transport Canada, across cab, bed and drive versions).

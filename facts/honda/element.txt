@@ -5,46 +5,55 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20-21; Man 5-spd, 4 cyl, 2.4 L: 20-21.
 - Curb weight: 3,384-3,596 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Windshield (visibility) 217; Air bags 40; Electrical system 25.
 
 ### 2004 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20-21; Man 5-spd, 4 cyl, 2.4 L: 20-21.
 - Curb weight: 3,384-3,596 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Windshield (visibility) 100; Air bags 60; Seats 26.
 
 ### 2005 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20-21; Man 5-spd, 4 cyl, 2.4 L: 20-21.
 - Curb weight: 3,384-3,596 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 55; Side/window (air bags) 14; Electrical system 12.
 
 ### 2006 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20-21; Man 5-spd, 4 cyl, 2.4 L: 20-21.
 - Curb weight: 3,384-3,596 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 39; Side/window (air bags) 11; Suspension 10.
 
 ### 2007 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 20; Auto 5-spd, 4 cyl, 2.4 L: 21-22.
 - Curb weight: 3,384-3,596 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 27; Electrical system 17; Suspension 14.
 
 ### 2008 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 20; Auto 5-spd, 4 cyl, 2.4 L: 21-22.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 24; Suspension 24; Service brakes, hydraulic 22.
 
 ### 2009 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 20; Auto 5-spd, 4 cyl, 2.4 L: 21-22.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 8; Air bags 5; Service brakes 5.
 
 ### 2010 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 20; Auto 5-spd, 4 cyl, 2.4 L: 21-22.
 - Curb weight: 3,444-3,578 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7; Suspension 6; Service brakes 4.
 
 ### 2011 Honda Element
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 20; Auto 5-spd, 4 cyl, 2.4 L: 21-22.
 - Curb weight: 3,444-3,578 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6.

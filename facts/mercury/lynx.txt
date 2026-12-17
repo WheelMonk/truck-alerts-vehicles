@@ -14,16 +14,20 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,088-2,180 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Mercury Lynx
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 23-24; Man 5-spd, 4 cyl, 1.6 L: 24-25; Man 4-spd, 4 cyl, 1.6 L: 26-32; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34-39.
 - Curb weight: 2,088-2,180 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Mercury Lynx
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Auto 3-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.6 L: 26; Man 4-spd, 4 cyl, 1.6 L: 27-33; Man 4-spd, 4 cyl, 1.9 L: 27-32; Man 5-spd, 4 cyl, 1.9 L: 27; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34-40.
 - Curb weight: 2,083-2,233 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Mercury Lynx
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.9 L: 22-24; Man 5-spd, 4 cyl, 1.9 L: 24-26; Man 4-spd, 4 cyl, 1.9 L: 29; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34.
 - Curb weight: 2,167-2,321 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Mercury Lynx
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.9 L: 25-28; Man 4-spd, 4 cyl, 1.9 L: 31; Man 5-spd, 4 cyl, 2.0 L, Diesel: 35.

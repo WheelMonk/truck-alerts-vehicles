@@ -14,12 +14,15 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 1,900-1,949 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Mazda GLC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 20-26; Man 4-spd, 4 cyl, 1.5 L: 24-27; Man 5-spd, 4 cyl, 1.5 L: 24-30.
 - Curb weight: 1,900-1,949 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Mazda GLC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 20-26; Man 4-spd, 4 cyl, 1.5 L: 24-27; Man 5-spd, 4 cyl, 1.5 L: 24-30.
 - Curb weight: 1,900-1,949 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Mazda GLC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 20; Man 4-spd, 4 cyl, 1.5 L: 24; Man 5-spd, 4 cyl, 1.5 L: 24.

@@ -8,70 +8,84 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Steering 3.
 
 ### 2003 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Auto (S5), 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 2,932-2,998 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 326; Air bags 27; Electrical system 13.
 
 ### 2004 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Auto (S5), 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 2,932-2,998 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 362; Air bags 17; Electrical system 14.
 
 ### 2005 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Auto (S5), 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 2,932-2,998 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 171; Air bags 10; Electrical system 6.
 
 ### 2006 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 17; Auto (S6), 6 cyl, 3.0 L: 21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 2,998-3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 55; Air bags 13; Electrical system 13.
 
 ### 2007 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 17; Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S6), 6 cyl, 3.0 L: 22.
 - Curb weight: 2,998-3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 10; Air bags 6; Electrical system 4.
 
 ### 2008 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 18; Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S6), 6 cyl, 3.0 L: 22.
 - Curb weight: 3,020-3,197 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8; Steering 5; Occupant classification (air bags) 4.
 
 ### 2009 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20-22; Auto (S6), 6 cyl, 3.0 L: 22.
 - Curb weight: 3,263-3,483 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Wheels 11; Engine 4.
 
 ### 2010 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20-22; Auto (S6), 6 cyl, 3.0 L: 22.
 - Curb weight: 3,241-3,307 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 3.
 
 ### 2011 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21-22; Auto (S6), 6 cyl, 3.0 L: 22.
 - Curb weight: 3,241-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 12; Engine 10; Engine and engine cooling 7.
 
 ### 2012 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21; Auto 8-spd, 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,241-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 3.
 
 ### 2013 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21; Auto 8-spd, 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 3,241-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2014 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 3,307-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2015 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Auto (S8), 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Auto (S8), 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -79,33 +93,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,444 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26; Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,296-3,463 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,296-3,463 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,296-3,463 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26; Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,296-3,463 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26; Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,296-3,463 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 22; Auto (S8), 6 cyl, 3.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,296-3,463 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW Z4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 22; Auto (S8), 6 cyl, 3.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,296-3,463 lb (Transport Canada, across cab, bed and drive versions).

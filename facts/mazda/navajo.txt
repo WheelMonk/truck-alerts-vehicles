@@ -5,17 +5,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1991 Mazda Navajo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16.
 - Most-reported owner complaints (NHTSA): 12v/24v/48v battery (electrical system) 4; Tires 4; Tread/belt (tires) 4.
 
 ### 1992 Mazda Navajo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 17.
 - Most-reported owner complaints (NHTSA): Sun/moon roof assembly (visibility) 3.
 
 ### 1993 Mazda Navajo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 6 cyl, 4.0 L: 18.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4; Tires 4.
 
 ### 1994 Mazda Navajo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.0 L: 15-16; Auto 4-spd, 6 cyl, 4.0 L: 17-18.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Vehicle speed control 4; Automatic transmission (power train) 3.

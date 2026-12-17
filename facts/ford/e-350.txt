@@ -101,21 +101,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Electrical system 3; Steering 3; Suspension 3.
 
 ### 2011 Ford E-350
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 10 cyl, 6.8 L: 11-12; Auto 4-spd, 8 cyl, 5.4 L, Gasoline or E85: 13.
 - Curb weight: 5,333-5,915 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 4; Power train 3.
 
 ### 2012 Ford E-350
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 10 cyl, 6.8 L: 11-12; Auto 4-spd, 8 cyl, 5.4 L, Gasoline or E85: 13.
 - Curb weight: 5,333-5,915 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4; Engine 3.
 
 ### 2013 Ford E-350
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 10 cyl, 6.8 L: 11-12; Auto 4-spd, 8 cyl, 5.4 L, Gasoline or E85: 13.
 - Curb weight: 5,333-5,915 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 7; Tires 6; Service brakes 5.
 
 ### 2014 Ford E-350
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 10 cyl, 6.8 L: 11-12; Auto 4-spd, 8 cyl, 5.4 L, Gasoline or E85: 13.
 - Curb weight: 5,333-5,915 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 4; Wheels 4; Engine 3.

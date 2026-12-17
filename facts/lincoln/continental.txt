@@ -11,112 +11,135 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,704-4,145 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Lincoln Continental
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 6 cyl, 2.4 L, Diesel: 23-24.
 - Curb weight: 3,757 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Lincoln Continental
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 6 cyl, 2.4 L, Diesel: 22.
 - Curb weight: 3,622-3,799 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
 
 ### 1986 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 19.
 - Curb weight: 3,666-3,779 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 19.
 - Curb weight: 3,799-3,825 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,638 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 14; Frame and members (structure) 11; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8.
 
 ### 1989 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,635 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 32; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Engine (engine and engine cooling) 15.
 
 ### 1990 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 25; Buckle assembly (seat belts) 15; Gasoline (engine and engine cooling) 13.
 
 ### 1991 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 35; Automatic transmission (power train) 31; Frame and members (structure) 15.
 
 ### 1992 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 27; Gasoline (engine and engine cooling) 10; Vehicle speed control 10.
 
 ### 1993 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 50; Gasoline (engine and engine cooling) 11; Headlights (exterior lighting) 8.
 
 ### 1994 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 57; Gasoline (engine and engine cooling) 18; Automatic transmission (power train) 11.
 
 ### 1995 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,273 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 8; Automatic transmission (power train) 4; Front (suspension) 4.
 
 ### 1996 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,971 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Front (suspension) 5; Rearview mirrors/devices (visibility) 4; Automatic transmission (power train) 3.
 
 ### 1997 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,971 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Interior (visibility) 10; Tires 6; Vehicle speed control 6.
 
 ### 1998 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,869 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 10; Automatic transmission (power train) 5; Cooling system (engine and engine cooling) 4.
 
 ### 1999 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,869 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Coil springs (suspension) 6; Frontal (air bags) 5; Side/window (air bags) 4.
 
 ### 2000 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 10; Electrical system 8; Automatic transmission (power train) 5.
 
 ### 2001 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,869 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 4; Coil springs (suspension) 3; Gasoline (engine and engine cooling) 3.
 
 ### 2002 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 4; Air conditioner (equipment) 3; Suspension 3.
 
 ### 2017 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.7 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20-21.
 - Curb weight: 4,224 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 14; Electrical system 14; Latches/locks/linkages 11.
 
 ### 2018 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.7 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20-21.
 - Curb weight: 4,224 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Back over prevention 4; Latches/locks/linkages 4.
 
 ### 2019 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.7 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20-21.
 - Curb weight: 4,224 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latches/locks/linkages 8; Body (structure) 7; Back over prevention 5.
 
 ### 2020 Lincoln Continental
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.7 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20-21.
 - Curb weight: 4,224 lb (Transport Canada, across cab, bed and drive versions).

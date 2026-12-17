@@ -15,215 +15,258 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,050-2,161 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 24-25; Man 5-spd, 4 cyl, 1.8 L: 26-28.
 - Curb weight: 2,134-2,293 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Frame and members (structure) 3.
 
 ### 1985 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22-24; Man 5-spd, 4 cyl, 1.8 L: 23-26.
 - Curb weight: 2,134-2,330 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24-26.
 - Curb weight: 2,370-2,546 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 8; Buckle assembly (seat belts) 7; Anchorage (seat belts) 5.
 
 ### 1987 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25-26.
 - Curb weight: 2,370-2,414 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 28; Vehicle speed control 9; Filler pipe and cap (fuel system, gasoline) 8.
 
 ### 1988 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22-24; Man 5-spd, 4 cyl, 2.0 L: 24-26.
 - Curb weight: 2,370-2,414 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 17; Vehicle speed control 8; Automatic transmission (power train) 5.
 
 ### 1989 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22-23; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,370-2,690 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 12; Retractor (seat belts) 8; Vehicle speed control 7.
 
 ### 1990 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 22; Man 5-spd, 4 cyl, 2.2 L: 23.
 - Curb weight: 2,727-2,762 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latch (latches/locks/linkages) 30; Door (structure) 28; Seat belts 12.
 
 ### 1991 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 20-22; Man 5-spd, 4 cyl, 2.2 L: 22-23.
 - Curb weight: 2,727-3,197 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 33; Latch (latches/locks/linkages) 23; Door (structure) 19.
 
 ### 1992 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 20-22; Man 5-spd, 4 cyl, 2.2 L: 22-24.
 - Curb weight: 2,727-3,197 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 28; Door (structure) 14; Ignition (electrical system) 12.
 
 ### 1993 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 21-22; Man 5-spd, 4 cyl, 2.2 L: 22-24.
 - Curb weight: 2,727-3,197 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 26; Ignition (electrical system) 17; Engine (engine and engine cooling) 16.
 
 ### 1994 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 21-23; Man 5-spd, 4 cyl, 2.2 L: 23-25.
 - Curb weight: 2,789-3,144 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 44; Frontal (air bags) 38; Gasoline (engine and engine cooling) 34.
 
 ### 1995 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19; Auto 4-spd, 4 cyl, 2.2 L: 21-23; Man 5-spd, 4 cyl, 2.2 L: 23-25.
 - Curb weight: 2,789-3,274 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 107; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 93; Air bags 91.
 
 ### 1996 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19; Auto 4-spd, 4 cyl, 2.2 L: 21-23; Man 5-spd, 4 cyl, 2.2 L: 22-25.
 - Curb weight: 2,811-3,274 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 59; Engine (engine and engine cooling) 46; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 42.
 
 ### 1997 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19; Auto 4-spd, 4 cyl, 2.2 L: 20-23; Man 5-spd, 4 cyl, 2.2 L: 22-25.
 - Curb weight: 2,811-3,274 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 65; Electrical system 32; Switch (electrical system) 32.
 
 ### 1998 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.3 L: 22-23; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,888-3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 204; Switch (electrical system) 142; Electrical system 98.
 
 ### 1999 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.3 L: 22-23; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,888-3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 188; Switch (electrical system) 172; Electrical system 171.
 
 ### 2000 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.3 L: 22-23; Man 5-spd, 4 cyl, 2.3 L: 23-24.
 - Curb weight: 2,888-3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 279; Automatic transmission (power train) 128; Sensor/control module (air bags) 112.
 
 ### 2001 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 24-25.
 - Curb weight: 3,014-3,283 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 280; Automatic transmission (power train) 122; Power train 81.
 
 ### 2002 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 24-25.
 - Curb weight: 2,996-3,274 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 336; Air bags 204; Power train 131.
 
 ### 2003 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 6 cyl, 3.0 L: 22; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 26.
 - Curb weight: 3,009-3,316 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 576; Power train 339; Air bags 253.
 
 ### 2004 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 6 cyl, 3.0 L: 22; Auto 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 26.
 - Curb weight: 3,009-3,316 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 201; Power train 191; Automatic transmission (power train) 148.
 
 ### 2005 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 6 cyl, 3.0 L: 22-28; Auto 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 26.
 - Curb weight: 3,009-3,501 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 201; Electrical system 89; Power train 64.
 
 ### 2006 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 21-25; Man 6-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 26.
 - Curb weight: 3,122-3,501 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 121; Steering 46; Power train 40.
 
 ### 2007 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 21-27; Man 6-spd, 6 cyl, 3.0 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 26.
 - Curb weight: 3,097-3,501 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 152; Electrical system 50; Steering 44.
 
 ### 2008 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 20; Auto 5-spd, 6 cyl, 3.5 L: 22; Auto 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,236-3,578 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 440; Air bags 365; Engine 210.
 
 ### 2009 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 20; Auto 5-spd, 6 cyl, 3.5 L: 22; Auto 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,236-3,578 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 156; Air bags 142; Engine 111.
 
 ### 2010 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 20; Auto 5-spd, 6 cyl, 3.5 L: 22-23; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,236-3,574 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 133; Engine 116; Service brakes, hydraulic 62.
 
 ### 2011 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (S5), 6 cyl, 3.5 L: 23; Auto 5-spd, 6 cyl, 3.5 L: 23; Auto 5-spd, 4 cyl, 2.4 L: 26; Man 5-spd, 4 cyl, 2.4 L: 26.
 - Curb weight: 3,236-3,574 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 115; Seats 38; Engine 25.
 
 ### 2012 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (S5), 6 cyl, 3.5 L: 23; Auto 5-spd, 6 cyl, 3.5 L: 23; Auto 5-spd, 4 cyl, 2.4 L: 26; Man 5-spd, 4 cyl, 2.4 L: 26-27.
 - Curb weight: 3,236-3,574 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 64; Air bags 57; Steering 50.
 
 ### 2013 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (S6), 6 cyl, 3.5 L: 24; Auto 6-spd, 6 cyl, 3.5 L: 25; Man 6-spd, 4 cyl, 2.4 L: 27; Auto (AV-S7), 4 cyl, 2.4 L: 29; Auto (variable gear ratios), 4 cyl, 2.4 L: 30.
 - Curb weight: 3,232-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 497; Electrical system 393; Engine 179.
 
 ### 2014 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (S6), 6 cyl, 3.5 L: 24; Auto 6-spd, 6 cyl, 3.5 L: 25; Man 6-spd, 4 cyl, 2.4 L: 27; Auto (AV-S7), 4 cyl, 2.4 L: 29; Auto (variable gear ratios), 4 cyl, 2.4 L: 30; Auto (variable gear ratios), 4 cyl, 2.0 L, Regular Gas and Electricity: 46; Auto (variable gear ratios), 4 cyl, 2.0 L: 47.
 - Curb weight: 3,298-3,607 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 369; Engine 179; Steering 145.
 
 ### 2015 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (S6), 6 cyl, 3.5 L: 24; Auto 6-spd, 6 cyl, 3.5 L: 25; Man 6-spd, 4 cyl, 2.4 L: 27; Auto (AV-S7), 4 cyl, 2.4 L: 29; Auto (variable gear ratios), 4 cyl, 2.4 L: 30; Auto (variable gear ratios), 4 cyl, 2.0 L: 47.
 - Curb weight: 3,263-3,565 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 234; Engine 122; Steering 79.
 
 ### 2016 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (S6), 6 cyl, 3.5 L: 24; Auto 6-spd, 6 cyl, 3.5 L: 25; Man 6-spd, 4 cyl, 2.4 L: 27; Auto (AV-S7), 4 cyl, 2.4 L: 29; Auto (variable gear ratios), 4 cyl, 2.4 L: 30.
 - Curb weight: 3,263-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 200; Exterior lighting 127; Engine 44.
 
 ### 2017 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 21; Auto (S6), 6 cyl, 3.5 L: 24; Auto 6-spd, 6 cyl, 3.5 L: 25; Man 6-spd, 4 cyl, 2.4 L: 26; Auto (AV-S7), 4 cyl, 2.4 L: 29; Auto (variable gear ratios), 4 cyl, 2.4 L: 30; Auto (variable gear ratios), 4 cyl, 2.0 L: 48.
 - Curb weight: 3,263-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 163; Engine 69; Service brakes 60.
 
 ### 2018 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 1.5 L: 30; Auto (AV-S7), 4 cyl, 1.5 L: 31; Auto (variable gear ratios), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 2.0 L: 47.
 - Curb weight: 3,104-3,534 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 592; Fuel/propulsion system 326; Electrical system 314.
 
 ### 2019 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 1.5 L: 30; Auto (AV-S7), 4 cyl, 1.5 L: 31; Auto (variable gear ratios), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 2.0 L: 48.
 - Curb weight: 3,159-3,377 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 215; Automatic emergency braking (forward collision avoidance) 139; Fuel/propulsion system 127.
 
 ### 2020 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 1.5 L: 30; Auto (AV-S7), 4 cyl, 1.5 L: 31; Auto (variable gear ratios), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 2.0 L: 48.
 - Curb weight: 3,159-3,377 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 88; Engine 80; Electrical system 66.
 
 ### 2021 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 26; Auto (AV-S7), 4 cyl, 1.5 L: 32; Auto (variable gear ratios), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 2.0 L: 43-48.
 - Curb weight: 3,159-3,377 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 77; Automatic emergency braking (forward collision avoidance) 61; Engine 52.
 
 ### 2022 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 26; Auto (AV-S7), 4 cyl, 1.5 L: 32; Auto (variable gear ratios), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 2.0 L: 43-47.
 - Curb weight: 3,159-3,377 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 124; Automatic emergency braking (forward collision avoidance) 69; Engine 40.
 
 ### 2023 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 32; Auto (variable gear ratios), 4 cyl, 2.0 L: 44-48.
 - Curb weight: 3,292-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 71; Service brakes 64; Engine 45.
 
 ### 2024 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 32; Auto (variable gear ratios), 4 cyl, 2.0 L: 44-48.
 - Curb weight: 3,292-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 85; Electrical system 45; Service brakes 27.
 
 ### 2025 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 32; Auto (variable gear ratios), 4 cyl, 2.0 L: 44-48.
 - Curb weight: 3,292-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 65; Electrical system 19; Service brakes 19.
 
 ### 2026 Honda Accord
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 31-32; Auto (variable gear ratios), 4 cyl, 2.0 L: 44-48.
 - Curb weight: 3,292-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 4; Steering 4; Electrical system 3.

@@ -5,31 +5,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1999 Oldsmobile Alero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 45; Electrical system 38; Power window devices and controls (visibility) 32.
 
 ### 2000 Oldsmobile Alero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,027-3,078 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 55; Electrical system 54; Switch (exterior lighting) 53.
 
 ### 2001 Oldsmobile Alero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto 4-spd, 6 cyl, 3.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 2,959-3,023 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 89; Exterior lighting 20; Engine and engine cooling 17.
 
 ### 2002 Oldsmobile Alero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,959-3,023 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 101; Exterior lighting 30; Turn signal (exterior lighting) 23.
 
 ### 2003 Oldsmobile Alero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,959-3,023 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 79; Air bags 22; Engine 17.
 
 ### 2004 Oldsmobile Alero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 27.
 - Curb weight: 2,961-3,016 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 47; Exterior lighting 14; Engine 13.

@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Chrysler Aspen
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 14; Auto 5-spd, 8 cyl, 5.7 L: 15.
 - Curb weight: 5,119 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 63; Air bags 53; Fuel/propulsion system 45.
 
 ### 2008 Chrysler Aspen
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Auto 5-spd, 8 cyl, 5.7 L: 15.
 - Curb weight: 5,119 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 43; Fuel/propulsion system 37; Fuel system, gasoline 24.
 
 ### 2009 Chrysler Aspen
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Auto 5-spd, 8 cyl, 5.7 L: 15-16; Auto 4-spd, 8 cyl, 5.7 L: 21.
 - Curb weight: 5,119-5,637 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 9; Power train 9; Electrical system 7.

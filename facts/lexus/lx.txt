@@ -5,70 +5,86 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1996 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.5 L: 13.
 
 ### 1997 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.5 L: 13.
 - Curb weight: 4,971 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 6.
 
 ### 2000 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electronic stability control (esc) 4; Service brakes 4.
 
 ### 2001 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.
 
 ### 2002 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 4; Electrical system 3.
 
 ### 2004 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5.
 
 ### 2007 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 13.
 - Curb weight: 5,401 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,399 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,864 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,864 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,864 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -76,63 +92,78 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,864 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5.
 
 ### 2014 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.7 L: 15.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.7 L: 15.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.7 L: 15.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.7 L: 15.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.7 L: 14.
 - Curb weight: 5,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19.
 - Curb weight: 5,864 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 4.
 
 ### 2023 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19.
 - Curb weight: 5,864 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Engine and engine cooling 3.
 
 ### 2024 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19.
 - Curb weight: 5,864 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-20.
 - Curb weight: 5,864-6,261 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-20.
 - Curb weight: 5,864-6,261 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Lexus LX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-20.

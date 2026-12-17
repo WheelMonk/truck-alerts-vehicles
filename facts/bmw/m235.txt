@@ -5,10 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2025 BMW M235
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27.
 
 ### 2026 BMW M235
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27.
 
 ### 2027 BMW M235
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27.

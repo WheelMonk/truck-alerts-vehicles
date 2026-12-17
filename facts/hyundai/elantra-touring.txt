@@ -5,21 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Hyundai Elantra Touring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,937 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 11; Air bags 8; Electrical system 4.
 
 ### 2010 Hyundai Elantra Touring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,937-3,080 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 38; Electrical system 10; Electronic stability control (esc) 9.
 
 ### 2011 Hyundai Elantra Touring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,937-3,080 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 7; Engine 5; Air bags 4.
 
 ### 2012 Hyundai Elantra Touring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 3,080 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 6; Air bags 4; Electrical system 3.

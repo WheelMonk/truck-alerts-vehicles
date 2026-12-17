@@ -5,4 +5,5 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2027 Audi SQ9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 16.

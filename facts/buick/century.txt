@@ -11,64 +11,77 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,694 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Buick Century
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 17-20; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 22-23; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 24-25; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 24.
 - Curb weight: 2,694-2,908 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Buick Century
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 17-19; Auto 4-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 22-24; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 26-27.
 - Curb weight: 2,694-2,930 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 6 cyl, 2.8 L: 19-20; Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21-23.
 - Curb weight: 2,707-2,992 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3; Rack and pinion (steering) 3.
 
 ### 1987 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19-20; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 6 cyl, 2.8 L: 20-21; Auto 3-spd, 4 cyl, 2.5 L: 21-23.
 - Curb weight: 2,707-2,919 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rack and pinion (steering) 4; Gasoline (engine and engine cooling) 3.
 
 ### 1988 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 22-24.
 - Curb weight: 2,714-2,908 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rack (steering) 3; Rack and pinion (steering) 3.
 
 ### 1989 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19-20; Auto 3-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 3.3 L: 20-21; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 23-24.
 - Curb weight: 2,727-2,906 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 6; Buckle assembly (seat belts) 4; Recliner (seats) 4.
 
 ### 1990 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 21-23; Auto 4-spd, 6 cyl, 3.3 L: 21.
 - Curb weight: 2,782-2,930 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Anchorage (seat belts) 4; Buckle assembly (seat belts) 3; Recliner (seats) 3.
 
 ### 1991 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21-22.
 - Curb weight: 2,782-2,930 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 5; Vehicle speed control 5; Alternator/generator/regulator (electrical system) 3.
 
 ### 1992 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21-22.
 - Curb weight: 2,782-2,930 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 4; Vehicle speed control 4; Alternator/generator/regulator (electrical system) 3.
 
 ### 1993 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 3-spd, 4 cyl, 2.2 L: 21-23; Auto 4-spd, 6 cyl, 3.3 L: 21.
 - Curb weight: 2,782-2,930 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 12; Gasoline (engine and engine cooling) 7; Vehicle speed control 6.
 
 ### 1994 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 22-24.
 - Curb weight: 3,049-3,223 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Frontal (air bags) 12; Vehicle speed control 12.
 
 ### 1995 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,049-3,223 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Gasoline (engine and engine cooling) 8; Automatic transmission (power train) 7.
 
 ### 1996 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 3,049-3,117 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Gasoline (engine and engine cooling) 6; Vehicle speed control 6.
@@ -78,41 +91,49 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Horn (electrical system) 11; Retractor (seat belts) 8; Windshield wiper/washer (visibility) 6.
 
 ### 1998 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 20; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 14; Headlights (exterior lighting) 14.
 
 ### 1999 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 17; Headlights (exterior lighting) 15; Power window devices and controls (visibility) 15.
 
 ### 2000 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,369 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 31; Electrical system 11; Power train 11.
 
 ### 2001 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,369 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 13; Vehicle speed control 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8.
 
 ### 2002 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,369 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 17; Engine and engine cooling 14; Exterior lighting 10.
 
 ### 2003 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,369 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 37; Electrical system 20; High/low beam dimmer switch (exterior lighting) 8.
 
 ### 2004 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,369 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 7; Air bags 5; Electrical system 5.
 
 ### 2005 Buick Century
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,369 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Exterior lighting 4.

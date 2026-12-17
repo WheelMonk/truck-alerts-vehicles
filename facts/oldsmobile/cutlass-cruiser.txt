@@ -8,46 +8,58 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,044 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Oldsmobile Cutlass Cruiser
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 23; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 24-25; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 24.
 
 ### 1985 Oldsmobile Cutlass Cruiser
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 22; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 26.
 
 ### 1986 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 6 cyl, 2.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 21.
 
 ### 1987 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 2,934 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 22.
 - Curb weight: 2,846 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,941 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 21; Auto 4-spd, 6 cyl, 3.3 L: 21.
 - Curb weight: 2,912 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 2,912 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 2,912 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 3-spd, 4 cyl, 2.2 L: 21; Auto 4-spd, 6 cyl, 3.3 L: 21.
 - Curb weight: 2,912 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,223 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Oldsmobile Cutlass Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,223 lb (Transport Canada, across cab, bed and drive versions).

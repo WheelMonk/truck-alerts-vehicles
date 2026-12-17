@@ -28,6 +28,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 10; Rack and pinion (steering) 6; Engine (engine and engine cooling) 5.
 
 ### 1988 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 17.
 - Curb weight: 3,397-3,439 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 7; Tires 4; Engine (engine and engine cooling) 3.
@@ -49,66 +50,79 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 20; Gasoline (engine and engine cooling) 11; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9.
 
 ### 1993 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 17.
 - Curb weight: 3,466-3,600 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 12; Vehicle speed control 8; Axle assembly (power train) 7.
 
 ### 1994 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 17; Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,768-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 18; Gasoline (engine and engine cooling) 11; Fuel pump (fuel system, gasoline) 10.
 
 ### 1995 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.9 L: 17; Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,768-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 13; Gasoline (engine and engine cooling) 12; Air bags 7.
 
 ### 1996 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,768-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hydraulic power assist system (steering) 14; Engine and engine cooling 11; Engine (engine and engine cooling) 10.
 
 ### 1997 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,768-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 24; Headlights (exterior lighting) 20; Fuel rail (fuel system, gasoline) 16.
 
 ### 1998 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,012 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 29; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Side/window (air bags) 13.
 
 ### 1999 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,012-4,112 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Side/window (air bags) 27; Frontal (air bags) 17; Engine (engine and engine cooling) 16.
 
 ### 2000 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Curb weight: 3,979 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 37; Engine (engine and engine cooling) 24; Power window devices and controls (visibility) 17.
 
 ### 2001 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 33; Air bags 16; Engine 14.
 
 ### 2002 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Curb weight: 3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 35; Air bags 20; Engine 17.
 
 ### 2003 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Curb weight: 3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 44; Air bags 23; Engine 16.
 
 ### 2004 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 15-19.
 - Curb weight: 3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 45; Steering 32; Air bags 23.
 
 ### 2005 Cadillac Deville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 15-19.
 - Curb weight: 3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 32; Steering 28; Air bags 17.

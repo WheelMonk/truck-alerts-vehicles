@@ -14,47 +14,61 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Frontal (air bags) 3; Gasoline (engine and engine cooling) 3.
 
 ### 1996 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Disc (service brakes, hydraulic) 3; Torsion bar (suspension) 3.
 
 ### 1997 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 5.7 L: 15.
 - Most-reported owner complaints (NHTSA): Air conditioner (equipment) 4; Automatic transmission (power train) 4; Fuel system, other 3.
 
 ### 1998 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 15.
 
 ### 1999 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 15.
 
 ### 2000 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 15.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Control unit/module (service brakes, hydraulic) 3.
 
 ### 2001 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 15.
 - Most-reported owner complaints (NHTSA): Air bags 3; Engine and engine cooling 3; Hoses, lines/piping, and fittings (service brakes, hydraulic) 3.
 
 ### 2002 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 15.
 
 ### 2003 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 13-14; Auto 4-spd, 6 cyl, 4.3 L: 15.
 
 ### 2004 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15.
 
 ### 2005 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 8 cyl, 5.3 L: 14-15.
 
 ### 2006 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14-16.
 
 ### 2007 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15.
 
 ### 2008 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 17.
 
 ### 2009 Chevrolet G-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 17.

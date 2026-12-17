@@ -5,28 +5,35 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2010 Hyundai Genesis Coupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.8 L: 20; Auto 6-spd, 6 cyl, 3.8 L: 21; Auto 5-spd, 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Most-reported owner complaints (NHTSA): Power train 12; Service brakes 10; Electrical system 9.
 
 ### 2011 Hyundai Genesis Coupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 20; Man 6-spd, 6 cyl, 3.8 L: 20; Auto 5-spd, 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 5; Air bags 3; Engine 3.
 
 ### 2012 Hyundai Genesis Coupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 20; Man 6-spd, 6 cyl, 3.8 L: 20; Auto 5-spd, 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Most-reported owner complaints (NHTSA): Service brakes 4; Engine 3.
 
 ### 2013 Hyundai Genesis Coupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.8 L: 19; Auto 8-spd, 4 cyl, 2.0 L: 21; Man 6-spd, 6 cyl, 3.8 L: 21; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Most-reported owner complaints (NHTSA): Engine 28; Service brakes 15; Service brakes, hydraulic 15.
 
 ### 2014 Hyundai Genesis Coupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.8 L: 19; Man 6-spd, 6 cyl, 3.8 L: 19; Auto 8-spd, 4 cyl, 2.0 L: 21; Man 6-spd, 4 cyl, 2.0 L: 22.
 - Most-reported owner complaints (NHTSA): Engine 10; Power train 6; Service brakes, hydraulic 4.
 
 ### 2015 Hyundai Genesis Coupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 19; Man 6-spd, 6 cyl, 3.8 L: 19.
 - Most-reported owner complaints (NHTSA): Engine 4; Electrical system 3; Service brakes, hydraulic 3.
 
 ### 2016 Hyundai Genesis Coupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 19; Man 6-spd, 6 cyl, 3.8 L: 19.

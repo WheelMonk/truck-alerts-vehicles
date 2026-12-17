@@ -8,91 +8,109 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2007 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 4,085 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 329; Power train 168; Fuel/propulsion system 105.
 
 ### 2008 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 4,085 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 433; Power train 257; Electrical system 148.
 
 ### 2009 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 4,085 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 132; Service brakes 40; Fuel/propulsion system 23.
 
 ### 2010 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 19-20.
 - Curb weight: 4,085-4,275 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 284; Service brakes 162; Engine 40.
 
 ### 2011 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-20; Auto (S6), 6 cyl, 3.5 L: 20-21; Auto 6-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 4,083-4,394 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 684; Service brakes 261; Exterior lighting 187.
 
 ### 2012 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-21; Auto (S6), 6 cyl, 3.5 L: 20-22; Auto 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 4,083-4,394 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 461; Service brakes 247; Body (structure) 106.
 
 ### 2013 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-21; Auto (S6), 6 cyl, 3.5 L: 20-22; Auto 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 4,083-4,394 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 853; Service brakes 535; Body (structure) 214.
 
 ### 2014 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19-21; Auto (S6), 6 cyl, 3.5 L: 20-22; Auto 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 4,083-4,394 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 58; Electrical system 56; Power train 56.
 
 ### 2015 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 2.7 L: 20-21; Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (S6), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,911-4,059 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 196; Power train 106; Service brakes 77.
 
 ### 2016 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 2.7 L: 20; Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (S6), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,911-4,059 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 341; Steering 101; Service brakes 99.
+- Most-reported owner complaints (NHTSA): Engine 341; Steering 102; Service brakes 99.
 
 ### 2017 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20; Auto (S6), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,911-4,059 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 726; Engine and engine cooling 260; Power train 142.
 
 ### 2018 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20; Auto (S6), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,911-4,059 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 487; Engine and engine cooling 181; Power train 80.
 
 ### 2019 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.7 L: 21; Auto (S8), 4 cyl, 2.0 L: 23-25.
 - Curb weight: 3,968-4,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 449; Engine 159; Fuel/propulsion system 32.
 
 ### 2020 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.7 L: 21; Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,968-4,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 191; Engine 56; Electrical system 25.
 
 ### 2021 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.7 L: 21; Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,968-4,486 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 40; Back over prevention 12; Electrical system 12.
+- Most-reported owner complaints (NHTSA): Power train 41; Back over prevention 12; Electrical system 12.
 
 ### 2022 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.7 L: 21; Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 3,968-4,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 48; Back over prevention 17; Electrical system 17.
 
 ### 2023 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.7 L: 21; Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 3,968-4,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Power train 4; Service brakes 3.
 
 ### 2024 Ford Edge
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.7 L: 21; Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 3,968-4,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Back over prevention 6; Power train 6.

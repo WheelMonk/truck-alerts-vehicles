@@ -5,95 +5,114 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 20-21; Man 6-spd, 4 cyl, 2.0 L: 21.
 - Curb weight: 3,400 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 80; Electrical system 40; Power train 16.
 
 ### 2010 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 20-21; Man 6-spd, 4 cyl, 2.0 L: 21.
 - Curb weight: 3,400-3,631 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 50; Electrical system 30; Exterior lighting 17.
 
 ### 2011 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-22; Man 6-spd, 4 cyl, 2.0 L: 21.
 - Curb weight: 3,400-3,631 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 63; Electrical system 46; Exterior lighting 39.
 
 ### 2012 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 21; Auto (S6), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,393-3,591 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 50; Air bags 30; Electrical system 23.
 
 ### 2013 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 21; Auto (S6), 4 cyl, 2.0 L: 22-23.
 - Curb weight: 3,393-3,591 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 59; Electrical system 35; Engine 30.
 
 ### 2014 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 21; Auto (S6), 4 cyl, 2.0 L: 22-23.
 - Curb weight: 3,393-3,591 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 43; Electrical system 22; Steering 20.
 
 ### 2015 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 22-23.
 - Curb weight: 3,393-3,591 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 25; Electrical system 23; Engine 9.
 
 ### 2016 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 22-23.
 - Curb weight: 3,393-3,591 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 31; Electrical system 26; Steering 13.
 
 ### 2017 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-22.
 - Curb weight: 3,393-3,591 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 24; Engine 15; Steering 14.
 
 ### 2018 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,777-3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 82; Power train 48; Electrical system 47.
 
 ### 2019 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25.
 - Curb weight: 3,777-3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 56; Engine 44; Service brakes 24.
 
 ### 2020 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25.
 - Curb weight: 3,777-3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 35; Engine 26; Automatic emergency braking (forward collision avoidance) 14.
 
 ### 2021 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25.
 - Curb weight: 3,777-3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 55; Electrical system 27; Fuel/propulsion system 14.
 
 ### 2022 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-26.
 - Curb weight: 3,777-3,856 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 116; Electrical system 69; Power train 42.
+- Most-reported owner complaints (NHTSA): Engine 117; Electrical system 69; Power train 42.
 
 ### 2023 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-27.
 - Curb weight: 3,777-3,856 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 26; Electrical system 15; Power train 8.
+- Most-reported owner complaints (NHTSA): Engine 26; Electrical system 16; Power train 8.
 
 ### 2024 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-27.
 - Curb weight: 3,777-3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 37; Engine 20; Visibility/wiper 13.
 
 ### 2025 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-29.
 - Curb weight: 3,810 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 24; Engine 18; Automatic emergency braking (forward collision avoidance) 13.
 
 ### 2026 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-29.
 - Curb weight: 3,810 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 18; Electrical system 13; Power train 10.
 
 ### 2027 Volkswagen Tiguan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-29.
 - Curb weight: 3,810 lb (Transport Canada, across cab, bed and drive versions).

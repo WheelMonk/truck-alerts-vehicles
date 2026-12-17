@@ -8,130 +8,158 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,735-3,982 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 15-16.
 - Curb weight: 3,735-3,982 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.
 
 ### 1985 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 3,759-3,968 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 6; Ignition (electrical system) 4; Vehicle speed control 3.
 
 ### 1986 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 19.
 - Curb weight: 3,781-3,993 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 8; Gasoline (engine and engine cooling) 4.
 
 ### 1987 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 19.
 - Curb weight: 3,781-3,993 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 8; Vehicle speed control 6; Buckle assembly (seat belts) 5.
 
 ### 1988 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 3,827-4,019 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 20; Vehicle speed control 10; Tank assembly (fuel system, gasoline) 5.
 
 ### 1989 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 3,757-3,995 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 14; Switch (electrical system) 6; Automatic transmission (power train) 4.
 
 ### 1990 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 3,840-4,015 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5; Automatic transmission (power train) 5; Vehicle speed control 5.
 
 ### 1991 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 3,763-4,015 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Alternator/generator/regulator (electrical system) 10; Vehicle speed control 8; Automatic transmission (power train) 7.
 
 ### 1992 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19-20.
 - Curb weight: 3,763 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 27; Automatic transmission (power train) 20; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 16.
 
 ### 1993 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Curb weight: 3,763 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 18; Vehicle speed control 12; Torque converter (power train) 8.
 
 ### 1994 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,785 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 28; Automatic transmission (power train) 13; Seats 10.
 
 ### 1995 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,785 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 18; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Headlights (exterior lighting) 9.
 
 ### 1996 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,796 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 35; Carburetor system (fuel system, gasoline) 16; Engine (engine and engine cooling) 16.
 
 ### 1997 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,796 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 55; Carburetor system (fuel system, gasoline) 25; Cooling system (engine and engine cooling) 21.
 
 ### 1998 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,796 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 9; Suspension 8; Vehicle speed control 8.
 
 ### 1999 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,796 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 12; Engine and engine cooling 11; Vehicle speed control 8.
 
 ### 2000 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Most-reported owner complaints (NHTSA): Exterior lighting 14; Electrical system 10; Vehicle speed control 10.
 
 ### 2001 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 23; Seat belts 16; Frontal (air bags) 12.
 
 ### 2002 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 16; Steering 9; Electrical system 8.
 
 ### 2003 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Most-reported owner complaints (NHTSA): Exterior lighting 188; Electrical system 46; Steering 27.
 
 ### 2004 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
 - Most-reported owner complaints (NHTSA): Exterior lighting 185; Steering 62; Electrical system 38.
 
 ### 2005 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
 - Most-reported owner complaints (NHTSA): Exterior lighting 261; Electrical system 70; Air bags 63.
 
 ### 2006 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 18.
 - Most-reported owner complaints (NHTSA): Air bags 37; Vehicle speed control 36; Seat belts 21.
 
 ### 2007 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 18.
 - Most-reported owner complaints (NHTSA): Tires 14; Body (structure) 12; Steering 9.
 
 ### 2008 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 18.
 - Most-reported owner complaints (NHTSA): Steering 24; Vehicle speed control 13; Electrical system 8.
 
 ### 2009 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 19.
 - Curb weight: 4,094 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 5; Electrical system 4; Service brakes 4.
 
 ### 2010 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 19.
 - Most-reported owner complaints (NHTSA): Steering 6; Body (structure) 4; Electrical system 3.
 
 ### 2011 Mercury Grand Marquis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 19.
 - Most-reported owner complaints (NHTSA): Electrical system 3.

@@ -5,139 +5,167 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,101-2,105 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 24; Front (suspension) 17; Lower arm (suspension) 16.
 
 ### 1996 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25-27; Man 5-spd, 4 cyl, 1.5 L: 27-28.
 - Curb weight: 2,101-2,105 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 18; Automatic transmission (power train) 15; Lower arm (suspension) 10.
 
 ### 1997 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,101-2,105 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 9; Automatic transmission (power train) 6; Air bags 4.
 
 ### 1998 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,101-2,105 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 10; Gasoline (engine and engine cooling) 8; Automatic transmission (power train) 6.
 
 ### 1999 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,101-2,119 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 13; Frontal (air bags) 8; Air bags 5.
 
 ### 2000 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,101-2,198 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 14; Frontal (air bags) 8; Manual transmission (power train) 6.
 
 ### 2001 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,101-2,187 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 17; Automatic transmission (power train) 16; Vehicle speed control 11.
 
 ### 2002 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,101-2,198 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 17; Fuel system, gasoline 14; Frontal (air bags) 11.
 
 ### 2003 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,187-2,198 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 8; Air bags 6; Automatic transmission (power train) 4.
 
 ### 2004 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,187-2,198 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6; Steering 4; Automatic transmission (power train) 3.
 
 ### 2005 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,187-2,198 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 13; Power train 12; Service brakes 7.
 
 ### 2006 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,198-2,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 18; Visibility/wiper 6; Visibility 4.
 
 ### 2007 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,332-2,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 36; Visibility/wiper 11; Exterior lighting 8.
 
 ### 2008 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,332-2,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 31; Visibility/wiper 17; Service brakes 10.
 
 ### 2009 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,332-2,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 27; Visibility/wiper 13; Service brakes 12.
 
 ### 2010 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.6 L: 30-31.
 - Curb weight: 2,332-2,381 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 17; Exterior lighting 16; Electrical system 12.
 
 ### 2011 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 29-30; Auto 4-spd, 4 cyl, 1.6 L: 30.
 - Curb weight: 2,332-2,381 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 10; Electrical system 9; Air bags 7.
 
 ### 2012 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 31; Man 6-spd, 4 cyl, 1.6 L: 32.
 - Curb weight: 2,480-2,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 36; Electrical system 22; Service brakes 20.
 
 ### 2013 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 31; Man 6-spd, 4 cyl, 1.6 L: 32.
 - Curb weight: 2,480-2,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 35; Service brakes, hydraulic 23; Electrical system 18.
 
 ### 2014 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 30; Man 6-spd, 4 cyl, 1.6 L: 31.
 - Curb weight: 2,480-2,635 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 18; Service brakes 12; Service brakes, hydraulic 12.
 
 ### 2015 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 30; Man 6-spd, 4 cyl, 1.6 L: 31.
 - Curb weight: 2,480-2,555 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 26; Engine 20; Electrical system 10.
 
 ### 2016 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 30; Man 6-spd, 4 cyl, 1.6 L: 31.
 - Curb weight: 2,480-2,555 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 33; Air bags 30; Electrical system 26.
 
 ### 2017 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 30; Man 6-spd, 4 cyl, 1.6 L: 31.
 - Curb weight: 2,480-2,555 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 24; Air bags 20; Electrical system 7.
 
 ### 2018 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 31; Auto (S6), 4 cyl, 1.6 L: 32.
 - Curb weight: 2,507-2,685 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 10; Electrical system 3.
 
 ### 2019 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 31; Auto (S6), 4 cyl, 1.6 L: 32.
 - Curb weight: 2,507-2,685 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 19; Air bags 4; Engine and engine cooling 3.
 
 ### 2020 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 33; Auto (variable gear ratios), 4 cyl, 1.6 L: 36.
 - Curb weight: 2,507-2,685 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4.
 
 ### 2021 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 33; Auto (AV-S1), 4 cyl, 1.6 L: 36.
 - Most-reported owner complaints (NHTSA): Seat belts 6; Wheels 5; Engine 4.
 
 ### 2022 Hyundai Accent
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 36.
 - Most-reported owner complaints (NHTSA): Electrical system 5; Seat belts 4; Engine 3.

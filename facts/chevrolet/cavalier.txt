@@ -8,108 +8,130 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,366-2,584 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 21-25; Man 4-spd, 4 cyl, 2.0 L: 24-27; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,366-2,584 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18-20; Man 4-spd, 6 cyl, 2.8 L: 18; Auto 3-spd, 4 cyl, 2.0 L: 22-24; Man 5-spd, 4 cyl, 2.0 L: 24; Man 4-spd, 4 cyl, 2.0 L: 25-26.
 - Curb weight: 2,324-2,513 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 6 cyl, 2.8 L: 19; Auto 3-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24; Man 4-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,299-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 6.
 
 ### 1987 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,299-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rack and pinion (steering) 4.
 
 ### 1988 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,359-2,520 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,359-2,520 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 5; Gasoline (engine and engine cooling) 4; Fuel pump (fuel system, gasoline) 3.
 
 ### 1990 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 24-25; Man 5-spd, 4 cyl, 2.2 L: 26.
 - Curb weight: 2,443-2,507 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Front underhood (electrical system) 8; Gasoline (engine and engine cooling) 4; Ignition (electrical system) 4.
 
 ### 1991 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24-25.
 - Curb weight: 2,443-2,507 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 5; Seats 4; Windshield wiper/washer (visibility) 4.
 
 ### 1992 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 26.
 - Curb weight: 2,443-2,507 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 38; Seats 7; Engine (engine and engine cooling) 5.
 
 ### 1993 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 26.
 - Curb weight: 2,443-2,507 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 27; Engine (engine and engine cooling) 15; Gasoline (engine and engine cooling) 12.
 
 ### 1994 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 23-24; Man 5-spd, 4 cyl, 2.2 L: 26.
 - Curb weight: 2,509-2,679 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 43; Engine (engine and engine cooling) 35; Cooling system (engine and engine cooling) 11.
 
 ### 1995 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.2 L: 26.
 - Curb weight: 2,538-2,601 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 49; Gasoline (engine and engine cooling) 18; Frontal (air bags) 17.
 
 ### 1996 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 3-spd, 4 cyl, 2.2 L: 24; Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 26.
 - Curb weight: 2,676-2,837 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 47; Engine (engine and engine cooling) 45; Gasoline (engine and engine cooling) 40.
 
 ### 1997 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24-26; Auto 4-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,676-2,837 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 47; Frontal (air bags) 43; Rack and pinion (steering) 35.
 
 ### 1998 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,573-2,899 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 33; Rack and pinion (steering) 31; Frontal (air bags) 22.
 
 ### 1999 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 22; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,584-2,899 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 25; Frontal (air bags) 18; Gasoline (engine and engine cooling) 17.
 
 ### 2000 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 22; Auto 3-spd, 4 cyl, 2.2 L, Gasoline or natural gas: 22; Auto 4-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 2,619-2,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 22; Switch (electrical system) 19; Gasoline (engine and engine cooling) 17.
 
 ### 2001 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 23; Auto 4-spd, 4 cyl, 2.2 L, Gasoline or natural gas: 23; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 2,619-2,676 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 26; Automatic transmission (power train) 17; Switch (electrical system) 13.
 
 ### 2002 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 4-spd, 4 cyl, 2.2 L, Gasoline or natural gas: 23; Man 5-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24-25.
 - Curb weight: 2,619-2,749 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 20; Power window devices and controls (visibility) 11; Steering 10.
 
 ### 2003 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L, Gasoline or natural gas: 24; Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,619-2,749 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 193; Fuel pump (fuel system, gasoline) 162; Electrical system 57.
 
 ### 2004 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L, Gasoline or natural gas: 24; Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 27.
 - Curb weight: 2,619-2,749 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 109; Instrument cluster/panel (electrical system) 67; Vehicle speed control 24.
 
 ### 2005 Chevrolet Cavalier
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 26.
 - Curb weight: 2,619-2,749 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 141; Instrument cluster/panel (electrical system) 69; Vehicle speed control 17.

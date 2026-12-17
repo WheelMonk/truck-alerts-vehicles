@@ -5,117 +5,145 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1985 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21.
 
 ### 1986 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
 
 ### 1987 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 20.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4.
 
 ### 1988 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4.
 
 ### 1989 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 21-23; Auto 4-spd, 4 cyl, 2.0 L: 22.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 6.
 
 ### 1990 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 19-22; Auto 4-spd, 4 cyl, 2.0 L: 20-21.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Column shift (power train) 5; Engine (engine and engine cooling) 5.
 
 ### 1991 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19-21; Man 5-spd, 4 cyl, 2.0 L: 19-22.
 - Most-reported owner complaints (NHTSA): Column shift (power train) 15; Automatic transmission (power train) 12; Axle assembly (power train) 4.
 
 ### 1992 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19-21; Man 5-spd, 4 cyl, 2.0 L: 19-23.
 - Most-reported owner complaints (NHTSA): Column shift (power train) 13; Transfer case (4-wheel drive) (power train) 7.
 
 ### 1993 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 20-22; Auto 4-spd, 4 cyl, 2.0 L: 21.
 
 ### 1994 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20-22; Man 5-spd, 4 cyl, 2.4 L: 22-23.
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 28; Frontal (air bags) 25; Automatic transmission (power train) 13.
 
 ### 1995 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 36; Frontal (air bags) 26; Automatic transmission (power train) 19.
 
 ### 1996 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 23; Lower ball joint (suspension) 13; Frontal (air bags) 12.
 
 ### 1997 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 11; Frontal (air bags) 7; Automatic transmission (power train) 6.
 
 ### 1998 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 11; Disc (service brakes, hydraulic) 4; Lower ball joint (suspension) 4.
 
 ### 1999 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 30; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 27; Disc (service brakes, hydraulic) 24.
 
 ### 2000 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Most-reported owner complaints (NHTSA): Body (structure) 15; Gasoline (engine and engine cooling) 11; Frontal (air bags) 9.
 
 ### 2001 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 17; Air bags 13; Rotor (service brakes, hydraulic) 12.
 
 ### 2002 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20-21; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 14; Electrical system 13; Heater core (visibility) 13.
 
 ### 2003 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Auto 4-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,031-3,252 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 21; Body (structure) 11; Electrical system 11.
 
 ### 2004 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,351-3,649 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 7; Body (structure) 6; Air bags 4.
 
 ### 2005 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,351-3,649 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 3.
 
 ### 2006 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,351-3,649 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Air bags 3; Service brakes, hydraulic 3.
 
 ### 2007 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 19; Auto (S4), 4 cyl, 2.4 L: 23.
 - Curb weight: 3,351-3,649 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7; Engine 3.
 
 ### 2008 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 20; Auto (S4), 4 cyl, 2.4 L: 23.
 - Curb weight: 3,351-3,649 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 19; Auto (S4), 4 cyl, 2.4 L: 23.
 - Curb weight: 3,351-3,649 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 10; Body (structure) 3; Wheels 3.
 
 ### 2010 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 24.
 - Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Seat belts 3.
 
 ### 2011 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 24.
 
 ### 2012 Mitsubishi Galant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 24.
 - Most-reported owner complaints (NHTSA): Wheels 3.

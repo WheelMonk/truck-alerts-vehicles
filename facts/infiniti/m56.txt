@@ -5,14 +5,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2011 Infiniti M56
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19.
 - Curb weight: 4,147 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 6; Engine 4; Electrical system 3.
 
 ### 2012 Infiniti M56
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19.
 - Curb weight: 4,147 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Infiniti M56
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19.
 - Curb weight: 4,147 lb (Transport Canada, across cab, bed and drive versions).

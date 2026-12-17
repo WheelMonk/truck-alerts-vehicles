@@ -5,34 +5,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2021 Kia Seltos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.6 L: 27; Auto (AV-S8), 4 cyl, 2.0 L: 29-31.
 - Curb weight: 2,892-3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 251; Power train 67; Engine and engine cooling 48.
 
 ### 2022 Kia Seltos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.6 L: 27; Auto (AV-S8), 4 cyl, 2.0 L: 29-31.
 - Curb weight: 2,892-3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 42; Power train 10; Engine and engine cooling 9.
 
 ### 2023 Kia Seltos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.6 L: 27; Auto (AV-S8), 4 cyl, 2.0 L: 29-31.
 - Curb weight: 2,892-3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 18; Electrical system 15; Power train 4.
 
 ### 2024 Kia Seltos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.6 L: 26; Auto (AV-S8), 4 cyl, 2.0 L: 29-31.
 - Curb weight: 2,892-3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 16; Engine 8; Power train 6.
 
 ### 2025 Kia Seltos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.6 L: 25; Auto (AV-S8), 4 cyl, 2.0 L: 29-31.
 - Curb weight: 2,892-3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Exterior lighting 3.
 
 ### 2026 Kia Seltos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.6 L: 25; Auto (AV-S8), 4 cyl, 2.0 L: 29.
 - Curb weight: 2,892-3,318 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Kia Seltos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.6 L: 26; Auto (AV-S1), 4 cyl, 2.0 L: 28-30; Auto (AM-S6), 4 cyl, 1.6 L: 40-43.
 - Most-reported owner complaints (NHTSA): Service brakes 3.

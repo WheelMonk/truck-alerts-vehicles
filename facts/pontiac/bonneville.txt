@@ -8,108 +8,130 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Pontiac Bonneville
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18-19; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 16-17; Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18-19.
 - Curb weight: 3,183-3,241 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
 - Curb weight: 3,217 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,322 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rack and pinion (steering) 4.
 
 ### 1988 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,223 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Alternator/generator/regulator (electrical system) 4.
 
 ### 1989 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,303 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5.
 
 ### 1990 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,565 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 16.
 
 ### 1991 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,565 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Foundation components (service brakes, hydraulic) 3.
 
 ### 1992 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-19.
 - Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 20; Foundation components (service brakes, hydraulic) 8; Drum (service brakes, hydraulic) 7.
 
 ### 1993 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20.
 - Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 25; Gasoline (engine and engine cooling) 11; Alternator/generator/regulator (electrical system) 7.
 
 ### 1994 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20.
 - Curb weight: 3,446-3,587 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Gasoline (engine and engine cooling) 8; Alternator/generator/regulator (electrical system) 7.
 
 ### 1995 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20.
 - Curb weight: 3,446-3,587 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 20; Air bags 15; Frontal (air bags) 15.
 
 ### 1996 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-21.
 - Curb weight: 3,417-3,534 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 12; Frontal (air bags) 12; Manifold/header/muffler/tail pipe (engine and engine cooling) 12.
 
 ### 1997 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20.
 - Curb weight: 3,417-3,534 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 17; Automatic transmission (power train) 13; Engine (engine and engine cooling) 12.
 
 ### 1998 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20.
 - Curb weight: 3,417-3,534 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 47; Engine and engine cooling 44; Gasoline (engine and engine cooling) 42.
 
 ### 1999 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20.
 - Curb weight: 3,446-3,587 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 18; Engine (engine and engine cooling) 13; Engine and engine cooling 12.
 
 ### 2000 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20.
 - Curb weight: 3,640-3,686 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 47; Steering 21; Engine and engine cooling 14.
 
 ### 2001 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,640-3,686 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 13; Automatic transmission (power train) 12; Steering 12.
 
 ### 2002 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21.
 - Curb weight: 3,640-3,686 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 12; Power window devices and controls (visibility) 11; Electrical system 8.
 
 ### 2003 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21.
 - Curb weight: 3,640-3,726 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Electrical system 7; Steering 7.
 
 ### 2004 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20-21.
 - Curb weight: 3,589-3,790 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 7; Electrical system 6; Instrument cluster/panel (electrical system) 3.
 
 ### 2005 Pontiac Bonneville
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,589-3,790 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 8; Engine 4.

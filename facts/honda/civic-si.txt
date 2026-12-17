@@ -35,9 +35,11 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Power train 3; Suspension 3.
 
 ### 2017 Honda Civic Si
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 32.
 
 ### 2018 Honda Civic Si
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 32.
 
 ### 2019 Honda Civic Si

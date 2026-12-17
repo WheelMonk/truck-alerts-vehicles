@@ -5,89 +5,109 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2008 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S6), 6 cyl, 3.0 L: 17.
 
 ### 2009 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S6), 6 cyl, 3.0 L: 17.
 - Curb weight: 4,894 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 8; Air bags 3.
 
 ### 2010 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14-15; Auto (S6), 6 cyl, 3.0 L: 17; Auto (S7), 8 cyl, 4.4 L: 18.
 - Curb weight: 4,894-5,368 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Fuel/propulsion system 4; Electrical system 3.
 
 ### 2011 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14; Auto (S8), 8 cyl, 4.4 L: 16; Auto (S7), 8 cyl, 4.4 L: 18; Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,894-5,368 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 15; Power train 10; Electrical system 3.
 
 ### 2012 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14; Auto (S8), 8 cyl, 4.4 L: 16; Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,894-5,324 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 15; Power train 9; Fuel/propulsion system 6.
 
 ### 2013 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14; Auto (S8), 8 cyl, 4.4 L: 16; Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,894-5,324 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 14; Engine 7; Power train 6.
 
 ### 2014 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 6 cyl, 3.0 L: 20.
 - Curb weight: 4,784-5,324 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6; Power train 4.
 
 ### 2015 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-17; Auto (S8), 6 cyl, 3.0 L: 21-22.
 - Curb weight: 4,751-5,324 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2016 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-17; Auto (S8), 6 cyl, 3.0 L: 20-21.
 - Curb weight: 4,751-5,324 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3.
 
 ### 2017 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-17; Auto (S8), 6 cyl, 3.0 L: 20-21.
 - Curb weight: 4,751-5,324 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-17; Auto (S8), 6 cyl, 3.0 L: 20-21.
 - Curb weight: 4,751-5,324 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-19; Auto (S8), 6 cyl, 3.0 L: 20.
 - Curb weight: 4,751-5,324 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-18; Auto (S8), 6 cyl, 3.0 L: 22-23.
 - Curb weight: 4,795-5,386 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5.
 
 ### 2021 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-18; Auto (S8), 6 cyl, 3.0 L: 23.
 - Curb weight: 4,795-5,386 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-18; Auto (S8), 6 cyl, 3.0 L: 23.
 - Curb weight: 4,795-5,386 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-18; Auto (S8), 6 cyl, 3.0 L: 23.
 - Curb weight: 4,795-5,386 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-19; Auto (S8), 6 cyl, 3.0 L: 24.
 - Curb weight: 4,795-5,386 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 6; Electronic stability control (esc) 5; Service brakes, hydraulic 5.
 
 ### 2025 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-19; Auto (S8), 6 cyl, 3.0 L: 24.
 - Curb weight: 4,795-5,386 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-19; Auto (S8), 6 cyl, 3.0 L: 23.
 - Curb weight: 5,278-5,628 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 BMW X6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-19; Auto (S8), 6 cyl, 3.0 L: 23.

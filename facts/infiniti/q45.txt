@@ -5,79 +5,96 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1990 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 17.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 8; Engine (engine and engine cooling) 3; Power train 3.
 
 ### 1991 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 15-17.
 - Curb weight: 3,951 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Radio/tape deck/cd etc. (equipment) 6; Pads (service brakes, hydraulic) 4; Front (suspension) 3.
 
 ### 1992 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 15-17.
 - Curb weight: 3,951 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6; Engine (engine and engine cooling) 5; Radio/tape deck/cd etc. (equipment) 3.
 
 ### 1993 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 15-17.
 - Curb weight: 3,948 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 16-17.
 - Curb weight: 4,083 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 5; 12v/24v/48v battery (electrical system) 4; Fuel injection system (fuel system, gasoline) 3.
 
 ### 1995 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 16-17.
 - Curb weight: 4,083 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.5 L: 17.
 - Curb weight: 4,083 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
 - Curb weight: 3,882 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 1998 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
 - Curb weight: 3,882 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 3.
 
 ### 1999 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
 - Curb weight: 3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 3.
 
 ### 2000 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
 - Curb weight: 4,043 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 4; Wheels 3.
 
 ### 2001 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 18.
 - Curb weight: 4,043 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,801 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Engine and engine cooling 3.
 
 ### 2003 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Electrical system 3; Steering 3.
 
 ### 2004 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,977 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2005 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Infiniti Q45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,20 +5,24 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2023 Lexus RZ
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-107.
 - Curb weight: 4,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2024 Lexus RZ
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-125.
 - Curb weight: 4,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2025 Lexus RZ
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-125.
 - Curb weight: 4,564 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Lexus RZ
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-126.
 - Curb weight: 4,414-4,685 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.

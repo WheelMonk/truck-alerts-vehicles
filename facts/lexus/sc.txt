@@ -5,78 +5,96 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1992 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 8 cyl, 4.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Headlights (exterior lighting) 5; Vehicle speed control 4.
 
 ### 1993 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 8 cyl, 4.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 8 cyl, 4.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 8 cyl, 4.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 8 cyl, 4.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 8 cyl, 4.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 5-spd, 8 cyl, 4.0 L: 19.
 
 ### 1999 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 5-spd, 8 cyl, 4.0 L: 19.
 
 ### 2000 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 5-spd, 8 cyl, 4.0 L: 19.
 
 ### 2002 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 20; Suspension 3; Tires 3.
 
 ### 2003 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13; Service brakes, hydraulic 4.
 
 ### 2004 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.
 
 ### 2005 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5.
 
 ### 2006 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.3 L: 19.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 5.
 
 ### 2007 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.3 L: 19.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 17.
 
 ### 2008 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.3 L: 19.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.
 
 ### 2009 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.3 L: 19.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Lexus SC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.3 L: 19.
 - Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).

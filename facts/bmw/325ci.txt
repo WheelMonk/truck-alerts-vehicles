@@ -5,31 +5,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2001 BMW 325Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 19-20; Man 5-spd, 6 cyl, 2.5 L: 20-21.
 - Curb weight: 3,252-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 11; Automatic transmission (power train) 4; Electrical system 3.
 
 ### 2002 BMW 325Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 19-20; Man 5-spd, 6 cyl, 2.5 L: 19-21.
 - Curb weight: 3,197-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 23.
 
 ### 2003 BMW 325Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.5 L: 19-21; Auto (S5), 6 cyl, 2.5 L: 20-21.
 - Curb weight: 3,197-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 9; Electrical system 5.
 
 ### 2004 BMW 325Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 19-20; Man 5-spd, 6 cyl, 2.5 L: 20-21; Auto (S6), 6 cyl, 2.5 L: 21-22.
 - Curb weight: 3,197-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 41; Automatic transmission (power train) 7; Electrical system 4.
 
 ### 2005 BMW 325Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 19-20; Man 5-spd, 6 cyl, 2.5 L: 20-21.
 - Curb weight: 3,197-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 20; Exterior lighting 4; Electrical system 3.
 
 ### 2006 BMW 325Ci
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 19-20; Man 5-spd, 6 cyl, 2.5 L: 20-21.
 - Curb weight: 3,197-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 23; Exterior lighting 4.

@@ -14,125 +14,151 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,200-2,227 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 21-23; Man 5-spd, 4 cyl, 2.2 L: 24-25; Man 4-spd, 4 cyl, 1.6 L: 29-30.
 - Curb weight: 2,200-2,227 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 20-23; Man 5-spd, 4 cyl, 2.2 L: 20-27; Man 4-spd, 4 cyl, 1.6 L: 30.
 - Curb weight: 2,216-2,366 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 20-26; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 4-spd, 4 cyl, 1.6 L: 27-30.
 - Curb weight: 2,229-2,359 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 20-26; Auto 3-spd, 4 cyl, 2.2 L: 22.
 - Curb weight: 2,282-2,482 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 5-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 3,821-4,160 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 388; Fuel/propulsion system 305; Fuel system, gasoline 210.
 
 ### 2007 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18-20; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 3,821-4,160 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 156; Engine 86; Air bags 77.
 
 ### 2008 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18-20; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 3,821-4,160 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 386; Air bags 122; Engine 94.
 
 ### 2009 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 3,821-4,160 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 45; Electrical system 43; Engine 32.
 
 ### 2010 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
 - Curb weight: 3,790-4,160 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 69; Air bags 59; Engine 48.
 
 ### 2011 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.6 L: 21; Auto 5-spd, 6 cyl, 3.6 L, Gasoline or E85: 21.
 - Curb weight: 3,962-4,449 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 362; Exterior lighting 143; Fuel/propulsion system 79.
 
 ### 2012 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.4 L: 17; Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.6 L: 21; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
 - Curb weight: 3,962-4,449 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 331; Air bags 109; Engine 98.
 
 ### 2013 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.4 L: 17; Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.6 L: 21; Auto 5-spd, 6 cyl, 3.6 L, Gasoline or E85: 21; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
 - Curb weight: 3,962-4,449 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 157; Engine 50; Power train 46.
 
 ### 2014 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.4 L: 17; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 5-spd, 6 cyl, 3.6 L: 21; Auto 5-spd, 6 cyl, 3.6 L, Gasoline or E85: 21; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
 - Curb weight: 3,962-4,449 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 106; Steering 62; Engine 61.
 
 ### 2015 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 16; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 30; Engine 24; Electrical system 21.
 
 ### 2016 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 16; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 42; Engine 25; Fuel/propulsion system 25.
 
 ### 2017 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 16; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 45; Engine 18; Power train 17.
 
 ### 2018 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 16; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 44; Body (structure) 13; Engine 11.
+- Most-reported owner complaints (NHTSA): Electrical system 44; Body (structure) 13; Engine 12.
 
 ### 2019 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 16; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 49; Electrical system 20; Service brakes 12.
 
 ### 2020 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 15; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 36; Electrical system 8; Engine 6.
 
 ### 2021 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 15; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 16; Power train 5; Engine 3.
 
 ### 2022 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 15; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Air bags 4; Power train 4.
 
 ### 2023 Dodge Charger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 15; Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Power train 9; Engine 5.
 
 ### 2024 Dodge Charger
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 70-98.
 - Curb weight: 3,935-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 16; Engine 4; Power train 4.
 
 ### 2025 Dodge Charger
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 70-98.
 - Curb weight: 5,838 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 29; Fuel/propulsion system 15; Power train 12.
 
 ### 2026 Dodge Charger
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20; Auto (A1), Electricity: 72-95.
 - Curb weight: 4,826-5,840 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Dodge Charger
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 75-86.
 - Curb weight: 5,840 lb (Transport Canada, across cab, bed and drive versions).

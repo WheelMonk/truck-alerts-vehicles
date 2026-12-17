@@ -5,10 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1987 Nissan Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18.
 
 ### 1988 Nissan Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18.
 
 ### 1990 Nissan Van
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 16; Man 5-spd, 4 cyl, 2.4 L: 18.

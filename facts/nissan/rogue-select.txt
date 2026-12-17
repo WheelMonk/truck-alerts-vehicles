@@ -5,7 +5,9 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 Nissan Rogue Select
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 24-25.
 
 ### 2015 Nissan Rogue Select
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.5 L: 24-25.

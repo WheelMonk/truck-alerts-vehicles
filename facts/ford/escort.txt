@@ -14,97 +14,117 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,079-2,180 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Ford Escort
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 23-24; Man 5-spd, 4 cyl, 1.6 L: 24-25; Man 4-spd, 4 cyl, 1.6 L: 26-32; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34-39.
 - Curb weight: 2,079-2,180 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 7; Engine (engine and engine cooling) 4.
 
 ### 1985 Ford Escort
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 23-24; Man 5-spd, 4 cyl, 1.6 L: 24-26; Auto 3-spd, 4 cyl, 1.9 L: 25; Man 4-spd, 4 cyl, 1.6 L: 27-33; Man 4-spd, 4 cyl, 1.9 L: 27-32; Man 5-spd, 4 cyl, 1.9 L: 27; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34-40.
 - Curb weight: 2,072-2,282 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 5; Gasoline (engine and engine cooling) 3.
 
 ### 1986 Ford Escort
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.9 L: 22-23; Man 5-spd, 4 cyl, 1.9 L: 24-26; Man 4-spd, 4 cyl, 1.9 L: 29; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34-38.
 - Curb weight: 2,158-2,363 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 9; Gasoline (engine and engine cooling) 5; Frame and members (structure) 4.
 
 ### 1987 Ford Escort
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.9 L: 25-28; Man 4-spd, 4 cyl, 1.9 L: 31; Man 5-spd, 4 cyl, 2.0 L, Diesel: 35.
 - Curb weight: 2,180-2,515 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 14; Gasoline (engine and engine cooling) 8; Ignition (electrical system) 5.
 
 ### 1988 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.9 L: 24; Man 5-spd, 4 cyl, 1.9 L: 25-28; Man 4-spd, 4 cyl, 1.9 L: 32.
 - Curb weight: 2,187-2,515 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 33; Gasoline (engine and engine cooling) 13; Interior/under dash (electrical system) 9.
 
 ### 1989 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.9 L: 24-25; Man 5-spd, 4 cyl, 1.9 L: 25-27; Man 4-spd, 4 cyl, 1.9 L: 32.
 - Curb weight: 2,242-2,452 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 31; Alternator/generator/regulator (electrical system) 9; Gasoline (engine and engine cooling) 9.
 
 ### 1990 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.9 L: 24-27; Auto 3-spd, 4 cyl, 1.9 L: 25-26; Man 4-spd, 4 cyl, 1.9 L: 32.
 - Curb weight: 2,302-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 16; Ignition (electrical system) 10; Front underhood (electrical system) 7.
 
 ### 1991 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.9 L: 28-30.
 - Curb weight: 2,302-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 45; Switch (electrical system) 42; Fuel pump (fuel system, gasoline) 24.
 
 ### 1992 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.9 L: 26; Man 5-spd, 4 cyl, 1.9 L: 29-30.
 - Curb weight: 2,302-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 20; Switch (electrical system) 17; Seat belts 14.
 
 ### 1993 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Auto 4-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.9 L: 28-30.
 - Curb weight: 2,302-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 54; Vehicle speed control 42; Tank assembly (fuel system, gasoline) 27.
 
 ### 1994 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.9 L: 26; Man 5-spd, 4 cyl, 1.9 L: 29.
 - Curb weight: 2,302-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 44; Frontal (air bags) 33; Air bags 15.
 
 ### 1995 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.9 L: 26; Man 5-spd, 4 cyl, 1.9 L: 29.
 - Curb weight: 2,302-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 98; Seat belts 78; Frontal (air bags) 48.
 
 ### 1996 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.9 L: 25; Man 5-spd, 4 cyl, 1.9 L: 30.
 - Curb weight: 2,302-2,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 32; Retractor (seat belts) 27; Gasoline (engine and engine cooling) 13.
 
 ### 1997 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 2,456-2,524 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 63; Air bags 55; Electrical system 32.
 
 ### 1998 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25-28.
 - Curb weight: 2,474-2,535 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 59; Engine (engine and engine cooling) 26; Automatic transmission (power train) 24.
 
 ### 1999 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25-28.
 - Curb weight: 2,474-2,535 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 51; Gasoline (engine and engine cooling) 30; Automatic transmission (power train) 28.
 
 ### 2000 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25-26; Man 5-spd, 4 cyl, 2.0 L: 25-27.
 - Curb weight: 2,482 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 13; Automatic transmission (power train) 12; Engine (engine and engine cooling) 7.
 
 ### 2001 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25-26; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 9; Frontal (air bags) 7; Suspension 5.
 
 ### 2002 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25-26; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 5; Engine (engine and engine cooling) 4; Automatic transmission (power train) 3.
 
 ### 2003 Ford Escort
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25.

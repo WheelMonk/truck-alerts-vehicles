@@ -5,56 +5,67 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Ford Tempo
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 21-23; Man 5-spd, 4 cyl, 2.3 L: 22-24; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34.
 - Curb weight: 2,394-2,443 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 5; Ignition (electrical system) 3.
 
 ### 1985 Ford Tempo
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 22-25; Auto 3-spd, 4 cyl, 2.3 L: 23-24; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34.
 - Curb weight: 2,381-2,493 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 5; Module (electrical system) 4; Engine (engine and engine cooling) 3.
 
 ### 1986 Ford Tempo
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 23-25; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34.
 - Curb weight: 2,339-2,522 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 4; Switch (electrical system) 4.
 
 ### 1987 Ford Tempo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-22; Man 5-spd, 4 cyl, 2.3 L: 22-25.
 - Curb weight: 2,339-2,399 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 10; Switch (electrical system) 8; Ignition (electrical system) 7.
 
 ### 1988 Ford Tempo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 21-24.
 - Curb weight: 2,460-2,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 18; Gasoline (engine and engine cooling) 15; Alternator/generator/regulator (electrical system) 13.
 
 ### 1989 Ford Tempo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 21-24.
 - Curb weight: 2,529-2,586 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 18; Headlights (exterior lighting) 14; Drum (service brakes, hydraulic) 12.
 
 ### 1990 Ford Tempo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 21-24.
 - Curb weight: 2,535-2,593 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 18; Seat belts 15; Switch (electrical system) 13.
 
 ### 1991 Ford Tempo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 21-23.
 - Curb weight: 2,535-2,593 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 19; Ignition (electrical system) 9; Engine (engine and engine cooling) 6.
 
 ### 1992 Ford Tempo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 20-21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,535-2,593 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 24; Seat belts 20; Ignition (electrical system) 16.
 
 ### 1993 Ford Tempo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,535-2,593 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 38; Gasoline (engine and engine cooling) 26; Engine (engine and engine cooling) 25.
 
 ### 1994 Ford Tempo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,529-2,586 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 20; Seat belts 17; Tank assembly (fuel system, gasoline) 13.

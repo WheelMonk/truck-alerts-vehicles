@@ -9,19 +9,23 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 3.
 
 ### 1986 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.6 L, Diesel: 35.
 - Curb weight: 2,130-2,152 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 3.
 
 ### 1987 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.6 L, Diesel: 33.
 - Curb weight: 2,136 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Volkswagen Golf
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25.
 - Curb weight: 2,194-2,247 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.6 L, Diesel: 34.
 - Curb weight: 2,194-2,286 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3; Heater core (visibility) 3.
@@ -58,41 +62,49 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 4; Automatic transmission (power train) 3.
 
 ### 1999 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.9 L, Diesel: 33; Man 5-spd, 4 cyl, 1.9 L, Diesel: 38.
 - Curb weight: 2,723-3,082 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 8; Engine (engine and engine cooling) 5; Fuel pump (fuel system, gasoline) 5.
 
 ### 2000 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.9 L, Diesel: 33; Man 5-spd, 4 cyl, 1.9 L, Diesel: 38.
 - Curb weight: 2,703-2,930 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 14; Air bags 6; Engine (engine and engine cooling) 5.
 
 ### 2001 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.9 L, Diesel: 33; Man 5-spd, 4 cyl, 1.9 L, Diesel: 38.
 - Curb weight: 2,703-2,943 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 16; Side/window (air bags) 10; Electrical system 8.
 
 ### 2002 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.9 L, Diesel: 33; Man 5-spd, 4 cyl, 1.9 L, Diesel: 38.
 - Curb weight: 2,771-2,976 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Side/window (air bags) 16; Switch (exterior lighting) 8; Air bags 6.
 
 ### 2003 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.9 L, Diesel: 33; Man 5-spd, 4 cyl, 1.9 L, Diesel: 38.
 - Curb weight: 2,771-2,976 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7; Side/window (air bags) 4; Seat heater/cooler (seats) 3.
 
 ### 2004 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto (S5), 4 cyl, 1.9 L, Diesel: 32; Man 5-spd, 4 cyl, 1.9 L, Diesel: 36.
 - Curb weight: 2,857-2,934 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Fuel/propulsion system 3.
 
 ### 2005 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto (S5), 4 cyl, 1.9 L, Diesel: 32; Man 5-spd, 4 cyl, 1.9 L, Diesel: 35.
 - Curb weight: 2,857-2,934 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6.
 
 ### 2006 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto (S5), 4 cyl, 1.9 L, Diesel: 32; Man 5-spd, 4 cyl, 1.9 L, Diesel: 34.
 - Curb weight: 2,857-2,934 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -106,60 +118,72 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,747 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.5 L: 25; Auto (S6), 5 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Curb weight: 2,815-3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, diesel 22; Air bags 11; Fuel/propulsion system 10.
 
 ### 2011 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.5 L: 26; Auto (S6), 5 cyl, 2.5 L: 27; Auto (S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Curb weight: 3,034-3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 30; Fuel system, diesel 19; Electrical system 16.
 
 ### 2012 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 26; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Curb weight: 3,034-3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 11; Air bags 10; Power train 9.
 
 ### 2013 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 26; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Curb weight: 3,034-3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 14; Fuel/propulsion system 11; Air bags 9.
 
 ### 2014 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 26; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Curb weight: 3,034-3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.
 
 ### 2015 Volkswagen Golf
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 29; Man 5-spd, 4 cyl, 1.8 L: 29; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 35; Man 6-spd, 4 cyl, 2.0 L, Diesel: 35.
 - Curb weight: 2,906-3,186 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 26; Air bags 20; Electrical system 17.
 
 ### 2016 Volkswagen Golf
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 29; Man 5-spd, 4 cyl, 1.8 L: 29.
 - Curb weight: 2,906-3,186 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 29; Engine 18; Air bags 10.
 
 ### 2017 Volkswagen Golf
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 29; Man 5-spd, 4 cyl, 1.8 L: 29.
 - Curb weight: 2,906-3,186 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 51; Engine 18; Electrical system 9.
 
 ### 2018 Volkswagen Golf
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 29.
 - Curb weight: 2,906-3,422 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 11; Power train 4; Body (structure) 3.
 
 ### 2019 Volkswagen Golf
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.4 L: 32; Man 6-spd, 4 cyl, 1.4 L: 32.
 - Curb weight: 2,906-3,422 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 34; Power train 13; Fuel/propulsion system 7.
 
 ### 2020 Volkswagen Golf
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.4 L: 31; Auto (S8), 4 cyl, 1.4 L: 32.
 - Curb weight: 2,906-3,422 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Volkswagen Golf
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.4 L: 32; Man 6-spd, 4 cyl, 1.4 L: 33.
 - Curb weight: 2,906-3,038 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.

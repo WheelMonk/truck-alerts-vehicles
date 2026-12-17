@@ -5,9 +5,11 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Mercury Marauder
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 17.
 - Most-reported owner complaints (NHTSA): Exterior lighting 14; Electrical system 6; Suspension 5.
 
 ### 2004 Mercury Marauder
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 17.
 - Most-reported owner complaints (NHTSA): Exterior lighting 9; Tires 5.

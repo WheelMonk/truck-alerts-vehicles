@@ -5,115 +5,138 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2001 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 26.
 - Curb weight: 2,081 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 20; Air bags 17; Automatic transmission (power train) 17.
 
 ### 2002 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 24; Man 5-spd, 4 cyl, 1.5 L: 26.
 - Curb weight: 2,154-2,198 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 17; Frontal (air bags) 14; Engine and engine cooling 13.
 
 ### 2003 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 26.
 - Curb weight: 2,403-2,447 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Engine and engine cooling 10; Automatic transmission (power train) 8.
 
 ### 2004 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24-25; Man 5-spd, 4 cyl, 1.6 L: 25-26.
 - Curb weight: 2,403-2,447 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 7; Electrical system 5; Engine (engine and engine cooling) 3.
 
 ### 2005 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 25.
 - Curb weight: 2,403-2,447 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 10; Engine 5; Electrical system 4.
 
 ### 2006 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,434-2,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 38; Frontal (air bags) 7; Sensor/control module (air bags) 5.
 
 ### 2007 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,434-2,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 18; Electrical system 8; Service brakes, hydraulic 4.
 
 ### 2008 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,434-2,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 26; Frontal (air bags) 4; Engine 3.
 
 ### 2009 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.6 L: 30.
 - Curb weight: 2,434-2,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 15; Engine 7; Seats 4.
 
 ### 2010 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.6 L: 31.
 - Curb weight: 2,434-2,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 10; Electrical system 4; Engine 4.
 
 ### 2011 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.6 L: 30.
 - Curb weight: 2,434-2,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Air bags 5; Electrical system 4.
 
 ### 2012 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 31; Man 6-spd, 4 cyl, 1.6 L: 32.
 - Curb weight: 2,599 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 24; Air bags 12; Fuel/propulsion system 7.
 
 ### 2013 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 31-32; Man 6-spd, 4 cyl, 1.6 L: 32.
 - Curb weight: 2,482 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 53; Air bags 34; Electrical system 26.
 
 ### 2014 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 30-31; Man 6-spd, 4 cyl, 1.6 L: 30.
 - Curb weight: 2,564-2,573 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 24; Air bags 7; Service brakes, hydraulic 7.
 
 ### 2015 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 30-31; Man 6-spd, 4 cyl, 1.6 L: 30.
 - Curb weight: 2,478-2,493 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 23; Service brakes, hydraulic 9; Electrical system 8.
 
 ### 2016 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 30-31; Man 6-spd, 4 cyl, 1.6 L: 31.
 - Curb weight: 2,478-2,493 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 39; Service brakes, hydraulic 12; Electrical system 8.
 
 ### 2017 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 30-31; Man 6-spd, 4 cyl, 1.6 L: 31.
 - Curb weight: 2,478-2,493 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 11; Service brakes, hydraulic 6; Air bags 3.
 
 ### 2018 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 32; Man 6-spd, 4 cyl, 1.6 L: 32.
 - Curb weight: 2,648 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 15; Air bags 5; Electrical system 4.
 
 ### 2019 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 32; Man 6-spd, 4 cyl, 1.6 L: 32.
 - Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Air bags 3.
 
 ### 2020 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.6 L: 36.
 - Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Engine 5; Power train 5.
 
 ### 2021 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 36.
 - Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 4; Service brakes 3.
 
 ### 2022 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 36.
 - Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Kia Rio
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 36.
 - Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3; Steering 3.

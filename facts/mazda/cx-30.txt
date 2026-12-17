@@ -5,35 +5,42 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 Mazda CX-30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-28.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 7; Engine 6; Electrical system 5.
 
 ### 2021 Mazda CX-30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 25-28.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 49; Electrical system 14; Visibility/wiper 9.
 
 ### 2022 Mazda CX-30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 25-26.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Electrical system 6; Steering 6.
 
 ### 2023 Mazda CX-30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 25-29.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 7; Automatic emergency braking (forward collision avoidance) 6; Electrical system 3.
 
 ### 2024 Mazda CX-30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 25-29.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Air bags 8; Automatic emergency braking (forward collision avoidance) 8.
 
 ### 2025 Mazda CX-30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 25-29.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 14; Engine 5; Fuel/propulsion system 5.
 
 ### 2026 Mazda CX-30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 25-27.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).

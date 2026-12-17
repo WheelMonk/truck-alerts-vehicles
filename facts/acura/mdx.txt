@@ -5,101 +5,121 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2001 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 86; Power train 42; Air bags 14.
 
 ### 2002 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 84; Power train 39; Air bags 21.
 
 ### 2003 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 56; Power train 49; Air bags 42.
 
 ### 2004 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 47; Automatic transmission (power train) 29; Air bags 25.
 
 ### 2005 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 43; Power train 43; Air bags 38.
 
 ### 2006 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 19; Automatic transmission (power train) 17; Air bags 15.
 
 ### 2007 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.7 L: 17.
 - Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 50; Suspension 12; Engine 11.
 
 ### 2008 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.7 L: 17.
 - Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Body (structure) 7; Suspension 6.
 
 ### 2009 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.7 L: 17.
 - Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 17; Engine 8; Power train 8.
 
 ### 2010 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 18.
 - Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 11; Electrical system 9; Steering 6.
 
 ### 2011 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 18.
 - Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 29; Electrical system 9; Power train 7.
 
 ### 2012 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 18.
 - Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 23; Electrical system 12; Power train 12.
 
 ### 2013 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 18.
 - Curb weight: 4,577 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Electrical system 8; Power train 4.
 
 ### 2014 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21-23.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 39; Power train 28; Electrical system 27.
 
 ### 2015 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 21-23.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 13; Power train 12; Steering 8.
 
 ### 2016 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-23.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 168; Power train 113; Electrical system 35.
 
 ### 2017 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-23; Auto (AM-S7), 6 cyl, 3.0 L: 27.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 81; Power train 72; Electrical system 45.
 
 ### 2018 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-23; Auto (AM-S7), 6 cyl, 3.0 L: 27.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 35; Fuel/propulsion system 28; Electrical system 27.
 
 ### 2019 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-23; Auto (AM-S7), 6 cyl, 3.0 L: 27.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 48; Electrical system 40; Power train 32.
 
 ### 2020 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-23; Auto (AM-S7), 6 cyl, 3.0 L: 27.
 - Curb weight: 4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 91; Electrical system 40; Power train 23.
@@ -108,26 +128,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,277 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 19; Auto (S10), 6 cyl, 3.5 L: 21-22.
 - Curb weight: 4,506-4,736 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 101; Electrical system 22; Steering 19.
+- Most-reported owner complaints (NHTSA): Power train 102; Electrical system 22; Steering 19.
 
 ### 2023 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 19; Auto (S10), 6 cyl, 3.5 L: 21-22.
 - Curb weight: 4,506-4,736 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 19; Electrical system 9; Steering 8.
 
 ### 2024 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 19; Auto (S10), 6 cyl, 3.5 L: 21-22.
 - Curb weight: 4,506-4,736 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Service brakes 12; Engine 9.
 
 ### 2025 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 19; Auto (S10), 6 cyl, 3.5 L: 21-22.
 - Curb weight: 4,506-4,736 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 91; Electrical system 73; Fuel/propulsion system 13.
 
 ### 2026 Acura MDX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 19; Auto (S10), 6 cyl, 3.5 L: 21-22.
 - Curb weight: 4,506-4,736 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Electrical system 8.

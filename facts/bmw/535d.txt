@@ -5,15 +5,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 BMW 535d
+- Fuel: Diesel.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Diesel: 29-30.
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 28; Fuel/propulsion system 20; Fuel system, diesel 8.
 
 ### 2015 BMW 535d
+- Fuel: Diesel.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Diesel: 30.
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 BMW 535d
+- Fuel: Diesel.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Diesel: 30.
 - Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Fuel system, diesel 3.

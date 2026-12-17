@@ -8,6 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,815 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 BMW 325iS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 15.
 
 ### 1992 BMW 325iS
@@ -17,16 +18,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Cooling system (engine and engine cooling) 5.
 
 ### 2001 BMW 325iS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21.
 
 ### 2002 BMW 325iS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21.
 
 ### 2003 BMW 325iS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21.
 
 ### 2004 BMW 325iS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 22.
 
 ### 2005 BMW 325iS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21.

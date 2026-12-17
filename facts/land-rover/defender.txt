@@ -5,54 +5,66 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1993 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 3.9 L: 10.
 - Curb weight: 4,850 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 3.9 L: 13.
 - Curb weight: 3,567-4,850 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 3.9 L: 13.
 
 ### 1997 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.0 L: 13.
 - Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 18-19; Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,819-4,945 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 23; Electrical system 17; Engine 9.
 
 ### 2021 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 18-19; Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,819-4,945 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 18; Visibility/wiper 12; Electrical system 7.
 
 ### 2022 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 16; Auto (S8), 4 cyl, 2.0 L: 18-19; Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,819-4,945 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 31; Exterior lighting 17; Visibility/wiper 13.
 
 ### 2023 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 16; Auto (S8), 4 cyl, 2.0 L: 18-19; Auto (S8), 6 cyl, 3.0 L: 19-20.
 - Curb weight: 4,819-5,525 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 49; Engine 15; Exterior lighting 14.
 
 ### 2024 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 16; Auto (S8), 6 cyl, 3.0 L: 17-20; Auto (S8), 4 cyl, 2.0 L: 19.
 - Curb weight: 4,819-5,525 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 27; Engine 9; Steering 5.
 
 ### 2025 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 16; Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 6 cyl, 3.0 L: 18-19; Auto (S8), 4 cyl, 2.0 L: 19.
 - Curb weight: 4,819-5,525 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 7; Power train 3.
 
 ### 2026 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 16; Auto (S8), 6 cyl, 3.0 L: 17-20; Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 4 cyl, 2.0 L: 19-20.
 - Curb weight: 4,819-5,525 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2027 Land Rover Defender
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-19; Auto (S8), 8 cyl, 4.4 L: 17.

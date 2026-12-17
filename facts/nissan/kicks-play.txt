@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2025 Nissan Kicks Play
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.6 L: 33.
 - Curb weight: 2,692 lb (Transport Canada, across cab, bed and drive versions).
 

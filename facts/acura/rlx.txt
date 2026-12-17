@@ -5,31 +5,38 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 Acura RLX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23; Auto (S7), 6 cyl, 3.5 L: 30.
 - Curb weight: 3,942-4,312 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 48; Suspension 16; Electronic stability control (esc) 12.
 
 ### 2015 Acura RLX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23.
 - Curb weight: 3,942-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 7.
 
 ### 2016 Acura RLX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23; Auto (AM7), 6 cyl, 3.5 L: 30.
 - Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Acura RLX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23; Auto (AM-S7), 6 cyl, 3.5 L: 29.
 - Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Acura RLX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 23; Auto (AM-S7), 6 cyl, 3.5 L: 28.
 - Curb weight: 4,354 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Acura RLX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 23; Auto (AM-S7), 6 cyl, 3.5 L: 28.
 
 ### 2020 Acura RLX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 23; Auto (AM-S7), 6 cyl, 3.5 L: 28.
 - Curb weight: 4,394 lb (Transport Canada, across cab, bed and drive versions).
 

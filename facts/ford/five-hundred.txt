@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Ford Five Hundred
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19-20; Auto 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 101; Electrical system 74; Power train 73.
 
 ### 2006 Ford Five Hundred
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19-20; Auto 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 118; Power train 71; Electrical system 44.
 
 ### 2007 Ford Five Hundred
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19; Auto 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,664-3,951 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 70; Power train 43; Engine 21.

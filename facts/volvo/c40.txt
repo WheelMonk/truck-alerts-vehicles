@@ -8,15 +8,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,817 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Volvo C40
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 87.
 - Curb weight: 4,817 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 5; Camera (back over prevention) 4.
 
 ### 2023 Volvo C40
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 87.
 - Curb weight: 4,817 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Power train 4; Steering 4.
 
 ### 2024 Volvo C40
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 99-107.
 - Curb weight: 4,817 lb (Transport Canada, across cab, bed and drive versions).

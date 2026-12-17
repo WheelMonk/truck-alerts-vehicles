@@ -5,215 +5,259 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Nissan Sentra
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25; Auto 3-spd, 4 cyl, 1.7 L, Diesel: 30; Man 5-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.7 L, Diesel: 35-37; Man 4-spd, 4 cyl, 1.7 L, Diesel: 40-41.
 
 ### 1985 Nissan Sentra
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24-25; Man 5-spd, 4 cyl, 1.6 L: 29-30; Man 4-spd, 4 cyl, 1.7 L, Diesel: 40.
 - Curb weight: 1,918-2,024 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Nissan Sentra
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 30; Man 4-spd, 4 cyl, 1.7 L, Diesel: 40.
 - Curb weight: 2,200-2,304 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 23-31; Auto 3-spd, 4 cyl, 1.6 L: 24-25.
 - Curb weight: 2,205-2,399 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 9; Anchorage (seat belts) 3; Door (structure) 3.
 
 ### 1988 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 24-28; Man 4-spd, 4 cyl, 1.6 L: 28.
 - Curb weight: 2,205-2,399 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 10; Engine (engine and engine cooling) 3; Gasoline (engine and engine cooling) 3.
 
 ### 1989 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 21-25; Man 5-spd, 4 cyl, 1.6 L: 24-27; Man 4-spd, 4 cyl, 1.6 L: 28.
 - Curb weight: 2,205-2,399 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 16; Anchorage (seat belts) 5; Engine (engine and engine cooling) 3.
 
 ### 1990 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 27; Man 4-spd, 4 cyl, 1.6 L: 28.
 - Curb weight: 2,205-2,399 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 5; Engine (engine and engine cooling) 5; Anchorage (seat belts) 3.
 
 ### 1991 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 3-spd, 4 cyl, 1.6 L: 26; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 7; Seat belts 6; Automatic transmission (power train) 5.
 
 ### 1992 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 3-spd, 4 cyl, 1.6 L: 26; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 7; Front underhood (electrical system) 5; Automatic transmission (power train) 4.
 
 ### 1993 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,288 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 5; Air bags 4; Foundation components (service brakes, hydraulic) 4.
 
 ### 1994 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 28.
 - Curb weight: 2,324-2,346 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 11; Anchorage (seat belts) 8; Retractor (seat belts) 7.
 
 ### 1995 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,315-2,324 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 29; Air bags 17; Foundation components (service brakes, hydraulic) 13.
 
 ### 1996 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,315-2,324 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 31; Air bags 18; Automatic transmission (power train) 7.
 
 ### 1997 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,324-2,361 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 20; Air bags 11; Foundation components (service brakes, hydraulic) 8.
 
 ### 1998 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,368 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 12; Windshield wiper/washer (visibility) 6; Linkages (visibility) 5.
 
 ### 1999 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 29.
 - Curb weight: 2,374-2,619 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 8; Frontal (air bags) 6; Tires 5.
 
 ### 2000 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26.
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 22; Engine and engine cooling 22; Electrical system 20.
 
 ### 2001 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26.
 - Curb weight: 2,568 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 38; Engine (engine and engine cooling) 24; Electrical system 23.
 
 ### 2002 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 23; Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 27.
 - Curb weight: 2,729-2,747 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 67; Engine (engine and engine cooling) 40; Electrical system 30.
 
 ### 2003 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 23; Man 6-spd, 4 cyl, 2.5 L: 23; Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 28.
 - Curb weight: 2,544-2,747 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 53; Electrical system 25; Engine 24.
 
 ### 2004 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.5 L: 23; Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 27.
 - Curb weight: 2,533-2,712 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 35; Air bags 29; Engine 26.
 
 ### 2005 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.5 L: 23; Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 27.
 - Curb weight: 2,533-2,712 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 33; Engine and engine cooling 26; Air bags 21.
 
 ### 2006 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 22; Man 6-spd, 4 cyl, 2.5 L: 23; Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 27.
 - Curb weight: 2,579-2,762 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 24; Engine 19; Engine and engine cooling 10.
 
 ### 2007 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27; Auto (variable gear ratios), 4 cyl, 2.0 L: 28.
 - Curb weight: 2,806-2,983 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 40; Steering 26; Electrical system 11.
 
 ### 2008 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27; Auto (variable gear ratios), 4 cyl, 2.0 L: 28.
 - Curb weight: 2,857-2,978 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 53; Engine 15; Power train 15.
 
 ### 2009 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27; Auto (variable gear ratios), 4 cyl, 2.0 L: 28-29.
 - Curb weight: 2,857-2,978 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 14; Steering 11; Service brakes 7.
 
 ### 2010 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27; Auto (variable gear ratios), 4 cyl, 2.0 L: 29.
 - Curb weight: 2,857-2,978 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 49; Engine 35; Air bags 31.
 
 ### 2011 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26; Auto (variable gear ratios), 4 cyl, 2.0 L: 29.
 - Curb weight: 2,857-2,978 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 31; Engine 30; Air bags 20.
 
 ### 2012 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26; Auto (variable gear ratios), 4 cyl, 2.0 L: 29.
 - Curb weight: 2,862-3,071 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 68; Engine 39; Vehicle speed control 22.
 
 ### 2013 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 33.
 - Curb weight: 2,829 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 308; Air bags 96; Service brakes 95.
 
 ### 2014 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 32-33.
 - Curb weight: 2,851 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 183; Engine 62; Air bags 51.
 
 ### 2015 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 32-33.
 - Curb weight: 2,851 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 170; Engine 69; Vehicle speed control 48.
 
 ### 2016 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 32-33.
 - Curb weight: 2,879 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 123; Engine 48; Electrical system 40.
 
 ### 2017 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.6 L: 27-29; Man 6-spd, 4 cyl, 1.6 L: 27-28; Man 6-spd, 4 cyl, 1.8 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 32.
 - Curb weight: 2,866-3,020 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 76; Engine 49; Electrical system 33.
 
 ### 2018 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.6 L: 27-29; Man 6-spd, 4 cyl, 1.6 L: 27-28; Man 6-spd, 4 cyl, 1.8 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 32.
 - Curb weight: 2,866-3,020 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 46; Service brakes 38; Electrical system 32.
 
 ### 2019 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.6 L: 27-29; Man 6-spd, 4 cyl, 1.6 L: 27; Man 6-spd, 4 cyl, 1.8 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 32.
 - Curb weight: 2,899 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 63; Power train 53; Service brakes 38.
 
 ### 2020 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 32-33.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 54; Automatic emergency braking (forward collision avoidance) 50; Electrical system 46.
 
 ### 2021 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 32-33.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 39; Steering 38; Automatic emergency braking (forward collision avoidance) 30.
 
 ### 2022 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 32-33.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 31; Electrical system 24; Warnings (forward collision avoidance) 11.
 
 ### 2023 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 32-33.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Engine 5; Automatic emergency braking (forward collision avoidance) 4.
 
 ### 2024 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 33-34.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Steering 10; Power train 9.
 
 ### 2025 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 33-34.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Power train 6; Engine 4.
 
 ### 2026 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 32-33.
 - Curb weight: 4,087 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Wheels 3.
 
 ### 2027 Nissan Sentra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 32-33.
 - Curb weight: 4,087 lb (Transport Canada, across cab, bed and drive versions).

@@ -19,16 +19,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 9; Automatic transmission (power train) 6; Fuel system, gasoline 6.
 
 ### 1999 Chrysler LHS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
 - Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 22; Air bags 9; Automatic transmission (power train) 9.
 
 ### 2000 Chrysler LHS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
 - Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 9; Rack and pinion (steering) 8; Air bags 5.
 
 ### 2001 Chrysler LHS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
 - Curb weight: 3,620 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6; Structure 5; Electrical system 4.

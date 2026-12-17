@@ -5,84 +5,101 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-18.
 - Curb weight: 4,312 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 37; Air bags 18; Power train 10.
 
 ### 2008 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 17-18.
 - Curb weight: 4,312 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 54; Air bags 27; Power train 25.
 
 ### 2009 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 17-18.
 - Curb weight: 4,312 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 17; Air bags 16; Power train 6.
 
 ### 2010 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 17-18.
 - Curb weight: 4,319-4,533 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 88; Engine 23; Power train 21.
 
 ### 2011 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
 - Curb weight: 4,319-4,533 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 97; Power train 25; Air bags 22.
 
 ### 2012 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
 - Curb weight: 4,319-4,533 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 139; Engine 25; Air bags 23.
 
 ### 2013 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
 - Curb weight: 4,319-4,533 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 17; Service brakes 16; Suspension 9.
 
 ### 2014 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
 - Curb weight: 4,248-4,546 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 19; Service brakes 9; Power train 7.
 
 ### 2015 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
 - Curb weight: 4,248-4,553 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 17; Power train 3; Service brakes 3.
 
 ### 2016 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23-24.
 - Curb weight: 4,050-4,341 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 69; Electrical system 15; Service brakes 11.
 
 ### 2017 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23-24.
 - Curb weight: 4,050-4,341 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 44; Fuel/propulsion system 6; Power train 4.
 
 ### 2018 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23-24.
 - Curb weight: 4,050-4,341 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 76; Electrical system 15; Power train 13.
 
 ### 2019 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23-24.
 - Curb weight: 4,050-4,381 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 26; Electrical system 7; Power train 5.
 
 ### 2020 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23-24.
 - Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Electrical system 4; Fuel/propulsion system 3.
 
 ### 2021 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23-24.
 - Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 21; Power train 5; Service brakes 4.
 
 ### 2022 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23.
 - Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Mazda CX-9
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 23.
 - Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).

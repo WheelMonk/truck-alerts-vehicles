@@ -11,5 +11,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,859 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Rivian R2
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 99-105.
 - Most-reported owner complaints (NHTSA): Service brakes 3.

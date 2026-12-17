@@ -122,151 +122,180 @@ A: Factory door-label pressure: 32 to 41 psi front, 35 to 41 psi rear, depending
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 169; Motor (visibility) 39; Windshield wiper/washer (visibility) 39.
 
 ### 1999 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 12; Man 5-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 8 cyl, 4.8 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 15-16; Man 5-spd, 8 cyl, 4.8 L: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 637; Service brakes, hydraulic 191; Service brakes 186.
 
 ### 2000 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 12; Auto 4-spd, 8 cyl, 5.3 L: 14-16; Auto 4-spd, 8 cyl, 4.8 L: 15-16; Man 5-spd, 6 cyl, 4.3 L: 15-17; Man 5-spd, 8 cyl, 4.8 L: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16.
 - Curb weight: 3,940-5,474 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 335; Service brakes, hydraulic 247; Service brakes 245.
 
 ### 2001 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 8 cyl, 5.3 L: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-16; Man 5-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17.
 - Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 279; Service brakes 265; Service brakes, hydraulic 194.
 
 ### 2002 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 11; Auto 4-spd, 8 cyl, 4.8 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-16; Man 5-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-16.
 - Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 356; Service brakes, hydraulic 253; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 200.
 
 ### 2003 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L, Gasoline or natural gas: 10; Auto 4-spd, 8 cyl, 6.0 L: 13; Auto 4-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 8 cyl, 4.8 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Man 5-spd, 6 cyl, 4.3 L: 14-16; Man 5-spd, 8 cyl, 4.8 L: 14-16.
 - Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 561; Service brakes, hydraulic 273; Electrical system 212.
 
 ### 2004 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L, CNG: 10; Auto 4-spd, 8 cyl, 6.0 L: 13-14; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15; Man 5-spd, 8 cyl, 4.8 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-16; Auto 4-spd, 8 cyl, 4.8 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 15-17; Man 5-spd, 6 cyl, 4.3 L: 15-16.
 - Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 465; Instrument cluster/panel (electrical system) 319; Electrical system 196.
 
 ### 2005 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L, CNG: 9; Auto 4-spd, 8 cyl, 6.0 L: 11-15; Auto 4-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 8 cyl, 4.8 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Man 5-spd, 6 cyl, 4.3 L: 15-16; Man 5-spd, 8 cyl, 4.8 L: 15-16.
 - Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 211; Service brakes 203; Instrument cluster/panel (electrical system) 139.
 
 ### 2006 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-16; Auto 4-spd, 8 cyl, 4.8 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Man 5-spd, 6 cyl, 4.3 L: 15-16; Man 5-spd, 8 cyl, 4.8 L: 15-16.
 - Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 258; Service brakes, hydraulic 79; Electrical system 74.
 
 ### 2007 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L: 15-17; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Man 5-spd, 6 cyl, 4.3 L: 16-17.
 - Curb weight: 4,048-6,678 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 608; Electrical system 110; Service brakes 84.
 
 ### 2008 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L: 16; Auto 4-spd, 8 cyl, 5.3 L: 16-17; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16-17.
 - Curb weight: 4,453-6,537 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 771; Electrical system 156; Body (structure) 61.
 
 ### 2009 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L: 15-16; Auto 6-spd, 8 cyl, 6.0 L: 15-16; Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 6-spd, 8 cyl, 5.3 L: 16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16-17; Auto (variable gear ratios), 8 cyl, 6.0 L: 20-21.
 - Curb weight: 4,559-6,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 273; Electrical system 68; Body (structure) 55.
 
 ### 2010 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 4.8 L, Gasoline or E85: 15-16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto (variable gear ratios), 8 cyl, 6.0 L: 21-22.
 - Curb weight: 4,559-6,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 211; Engine 44; Body (structure) 33.
 
 ### 2011 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14; Auto 4-spd, 8 cyl, 4.8 L, Gasoline or E85: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
 - Curb weight: 4,559-7,094 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 368; Body (structure) 68; Engine 60.
 
 ### 2012 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14; Auto 4-spd, 8 cyl, 4.8 L, Gasoline or E85: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
 - Curb weight: 4,559-7,094 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 87; Engine 43; Body (structure) 38.
 
 ### 2013 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14; Auto 4-spd, 8 cyl, 4.8 L, Gasoline or E85: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto (variable gear ratios), 8 cyl, 6.0 L: 21.
 - Curb weight: 4,460-7,110 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 94; Body (structure) 69; Engine 51.
 
 ### 2014 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 19-20.
 - Curb weight: 4,387-7,110 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 421; Electrical system 362; Service brakes 269.
 
 ### 2015 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 17-19; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-19; Auto 8-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 18-20.
 - Curb weight: 4,522-7,110 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 398; Electrical system 238; Steering 192.
+- Most-reported owner complaints (NHTSA): Service brakes 398; Electrical system 238; Steering 193.
 
 ### 2016 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 8 cyl, 5.3 L: 17-20; Auto 8-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 19-20.
 - Curb weight: 4,522-7,110 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 280; Power train 210; Steering 170.
 
 ### 2017 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 8 cyl, 5.3 L: 17-20; Auto 8-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 19-20.
 - Curb weight: 4,522-7,110 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 229; Service brakes 211; Electrical system 144.
 
 ### 2018 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 8 cyl, 5.3 L: 17-20; Auto 8-spd, 8 cyl, 6.2 L: 17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 4.3 L, Gasoline or E85: 19-20.
 - Curb weight: 4,522-7,110 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 176; Engine 123; Electrical system 112.
 
 ### 2019 Chevrolet Silverado
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 4.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 17; Auto 8-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 4 cyl, 2.7 L: 19-21.
 - Curb weight: 4,599-7,110 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 24 gal, GVWR 7,000 lb.
-- Most-reported owner complaints (NHTSA): Engine 421; Power train 345; Electrical system 213.
+- Most-reported owner complaints (NHTSA): Engine 422; Power train 345; Electrical system 213.
 
 ### 2020 Chevrolet Silverado
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 15-17; Auto 6-spd, 6 cyl, 4.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 10-spd, 8 cyl, 5.3 L: 18-19; Auto 8-spd, 8 cyl, 5.3 L: 18-20; Auto 8-spd, 4 cyl, 2.7 L: 20-21; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 25-27.
 - Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 24 gal, GVWR 7,000 lb.
 - Most-reported owner complaints (NHTSA): Power train 293; Engine 280; Electrical system 137.
 
 ### 2021 Chevrolet Silverado
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 14-17; Auto 6-spd, 6 cyl, 4.3 L: 15-17; Auto 10-spd, 8 cyl, 6.2 L: 16-18; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 8-spd, 8 cyl, 5.3 L: 16-19; Auto 10-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 4 cyl, 2.7 L: 20-21; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 24-27.
 - Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 24 gal, GVWR 7,000 lb.
 - Most-reported owner complaints (NHTSA): Engine 421; Power train 287; Electrical system 142.
 
 ### 2022 Chevrolet Silverado
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 14-17; Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Auto 8-spd, 8 cyl, 5.3 L: 15-18; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 21-26.
 - Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 24 gal, GVWR 7,000 lb.
 - Most-reported owner complaints (NHTSA): Engine 272; Power train 216; Electrical system 173.
 
 ### 2023 Chevrolet Silverado
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 15-17; Auto 10-spd, 8 cyl, 5.3 L: 16-19; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-26.
 - Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 24 gal, GVWR 7,000 lb.
 - Most-reported owner complaints (NHTSA): Engine 177; Power train 140; Electrical system 83.
 
 ### 2024 Chevrolet Silverado
+- Fuel: Gas or Diesel or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-17; Auto 8-spd, 4 cyl, 2.7 L: 16-20; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 21-26; Auto (A1), Electricity: 63-67.
 - Curb weight: 4,409-9,098 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 24 gal, GVWR 7,000 lb.
 - Most-reported owner complaints (NHTSA): Engine 180; Power train 153; Electrical system 117.
 
 ### 2025 Chevrolet Silverado
+- Fuel: Gas or Diesel or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-17; Auto 8-spd, 4 cyl, 2.7 L: 16-19; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 21-26; Auto (A1), Electricity: 64-70.
 - Curb weight: 4,409-9,098 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 24 gal, GVWR 7,000 lb.
 - Most-reported owner complaints (NHTSA): Engine 71; Electrical system 45; Power train 36.
 
 ### 2026 Chevrolet Silverado
+- Fuel: Gas or Diesel or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-17; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 21-25; Auto (A1), Electricity: 64-70.
 - Curb weight: 4,409-9,098 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 24 gal, GVWR 7,000 lb.
-- Most-reported owner complaints (NHTSA): Engine 91; Electrical system 39; Power train 34.
+- Most-reported owner complaints (NHTSA): Engine 92; Electrical system 40; Power train 35.
 
 ### 2027 Chevrolet Silverado
+- Fuel: Gas or Diesel or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.7 L: 14-17; Auto 10-spd, 8 cyl, 6.6 L: 14-15; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 21-24; Auto (A1), Electricity: 66-70.

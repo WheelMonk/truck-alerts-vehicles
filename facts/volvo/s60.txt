@@ -5,116 +5,140 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2001 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.3 L: 20; Auto (S5), 5 cyl, 2.4 L: 21; Auto 5-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.3 L: 21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 42; Fuel pump (fuel system, gasoline) 38; Fuel system, gasoline 28.
 
 ### 2002 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.4 L: 20; Man 5-spd, 5 cyl, 2.3 L: 20; Auto (S5), 5 cyl, 2.3 L: 21; Auto 5-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 28; Fuel system, gasoline 26; Fuel/propulsion system 25.
 
 ### 2003 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 19; Auto (S5), 5 cyl, 2.3 L: 21; Auto 5-spd, 5 cyl, 2.4 L: 21-23; Man 5-spd, 5 cyl, 2.3 L: 21; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,175-3,311 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 51; Vehicle speed control 18; Engine and engine cooling 10.
 
 ### 2004 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 19; Man 6-spd, 5 cyl, 2.5 L: 19; Auto 5-spd, 5 cyl, 2.5 L: 20-22; Auto (S5), 5 cyl, 2.3 L: 21; Man 5-spd, 5 cyl, 2.3 L: 21; Auto 5-spd, 5 cyl, 2.4 L: 22; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,175-3,609 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 49; Engine 22; Fuel system, gasoline 22.
 
 ### 2005 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 18-20; Man 6-spd, 5 cyl, 2.5 L: 19; Auto (S5), 5 cyl, 2.4 L: 21; Man 6-spd, 5 cyl, 2.4 L: 21; Auto 5-spd, 5 cyl, 2.4 L: 22; Auto 5-spd, 5 cyl, 2.5 L: 22; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,175-3,609 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Engine and engine cooling 5; Tires 5.
 
 ### 2006 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 18; Man 6-spd, 5 cyl, 2.5 L: 19; Auto (S5), 5 cyl, 2.5 L: 20-22; Auto 5-spd, 5 cyl, 2.5 L: 20-22; Auto (S5), 5 cyl, 2.4 L: 21; Man 6-spd, 5 cyl, 2.4 L: 21; Auto 5-spd, 5 cyl, 2.4 L: 22; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,208-3,532 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6; Engine 6; Fuel/propulsion system 4.
 
 ### 2007 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 18; Man 6-spd, 5 cyl, 2.5 L: 19; Auto 5-spd, 5 cyl, 2.5 L: 20-22; Auto (S5), 5 cyl, 2.4 L: 21; Auto (S5), 5 cyl, 2.5 L: 21-22; Man 6-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,208-3,532 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Air bags 5.
 
 ### 2008 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.4 L: 21; Auto (S5), 5 cyl, 2.5 L: 21-22; Auto 5-spd, 5 cyl, 2.5 L: 21-22; Man 6-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,208 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 4.
 
 ### 2009 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.4 L: 21; Auto (S5), 5 cyl, 2.5 L: 21-23; Auto 5-spd, 5 cyl, 2.5 L: 21-22.
 - Curb weight: 3,208 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21.
 - Curb weight: 3,772 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S6), 5 cyl, 2.5 L: 23.
 - Curb weight: 3,547-3,772 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 61; Electrical system 15; Seat belts 9.
 
 ### 2013 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S6), 5 cyl, 2.5 L: 23-24.
 - Curb weight: 3,547-3,772 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 36; Air bags 8; Electrical system 7.
 
 ### 2014 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S6), 5 cyl, 2.5 L: 23-24.
 - Curb weight: 3,547-3,772 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 12; Electrical system 3; Vehicle speed control 3.
 
 ### 2015 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21-22; Auto (S6), 5 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 27-29.
 - Curb weight: 3,655-3,856 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 24; Electrical system 8; Power train 5.
 
 ### 2016 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S6), 5 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.0 L: 25-30.
 - Curb weight: 3,655-3,874 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 10; Electrical system 5; Body (structure) 3.
 
 ### 2017 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-29.
 - Curb weight: 3,655-3,874 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 4.
 
 ### 2018 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-29.
 - Curb weight: 3,655-3,874 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-28; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 31.
 - Curb weight: 3,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Tires 4.
 
 ### 2020 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 30.
 - Curb weight: 3,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 5; Steering 3.
 
 ### 2021 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 30.
 - Curb weight: 3,719-4,482 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Visibility/wiper 3.
 
 ### 2022 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 30-31.
 - Curb weight: 3,719-4,482 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 3; Wheels 3.
 
 ### 2023 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 31.
 - Curb weight: 3,719-4,482 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 31.
 - Curb weight: 3,719-4,482 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Service brakes 5; Warnings (forward collision avoidance) 4.
 
 ### 2025 Volvo S60
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 31.
 - Curb weight: 3,719-4,482 lb (Transport Canada, across cab, bed and drive versions).

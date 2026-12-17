@@ -49,101 +49,120 @@ A: Factory door-label pressure: 39 psi front and rear. Use the label on your dri
 ## By model year
 
 ### 1984 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 10-11; Auto 3-spd, 8 cyl, 5.0 L: 11; Man 4-spd, 8 cyl, 5.8 L: 11-12; Man 4-spd, 8 cyl, 5.0 L: 12-13; Auto 3-spd, 6 cyl, 4.9 L: 13; Man 4-spd, 6 cyl, 4.9 L: 14-15.
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 3.
 
 ### 1985 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 6 cyl, 4.9 L: 12-13; Man 4-spd, 8 cyl, 5.0 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 6 cyl, 4.9 L: 13-16.
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 4; Ignition (electrical system) 3.
 
 ### 1986 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 8 cyl, 5.0 L: 13; Auto 3-spd, 6 cyl, 4.9 L: 14; Man 4-spd, 6 cyl, 4.9 L: 15-17.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 6; Alternator/generator/regulator (electrical system) 3; Buckle assembly (seat belts) 3.
 
 ### 1987 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 8 cyl, 5.0 L: 12; Auto 3-spd, 6 cyl, 4.9 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 6 cyl, 4.9 L: 14-15.
 - Curb weight: 4,392 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 8; Vehicle speed control 4.
 
 ### 1988 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 8 cyl, 5.0 L: 12; Man 4-spd, 8 cyl, 5.0 L: 12; Auto 3-spd, 6 cyl, 4.9 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 5-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14-15.
 - Curb weight: 4,389 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 8; Switch (electrical system) 7; Alternator/generator/regulator (electrical system) 4.
 
 ### 1989 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 8 cyl, 5.0 L: 12; Man 4-spd, 8 cyl, 5.0 L: 12; Auto 3-spd, 6 cyl, 4.9 L: 13; Man 5-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 4-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14-15.
 - Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 10; Gasoline (engine and engine cooling) 7; Front underhood (electrical system) 6.
 
 ### 1990 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 12; Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 5-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14.
 - Curb weight: 4,561 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Body (structure) 4.
 
 ### 1991 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 5-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14.
 - Curb weight: 4,425 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Interior/under dash (electrical system) 5; Switch (electrical system) 3; Tank assembly (fuel system, gasoline) 3.
 
 ### 1992 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 5-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14.
 - Curb weight: 4,561 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 4; Door (structure) 3.
 
 ### 1993 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Man 5-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14.
 - Curb weight: 4,440 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Tread/belt (tires) 5; Automatic transmission (power train) 3.
 
 ### 1994 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 5-spd, 8 cyl, 5.0 L: 14.
 - Curb weight: 4,440 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Rotor (service brakes, hydraulic) 9; Foundation components (service brakes, hydraulic) 8.
 
 ### 1995 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 5-spd, 8 cyl, 5.0 L: 14.
 - Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Vehicle speed control 10; Rotor (service brakes, hydraulic) 8.
 
 ### 1996 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 5-spd, 8 cyl, 5.0 L: 14.
 - Curb weight: 4,599 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 12; Cruise control (vehicle speed control) 10; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6.
 
 ### 2021 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.3 L: 17-21; Auto (S10), 6 cyl, 2.7 L: 17-19; Man 7-spd, 4 cyl, 2.3 L: 17-21.
 - Curb weight: 4,288-4,628 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 16.9 gal, GVWR 5,540 lb.
 - Most-reported owner complaints (NHTSA): Engine 70; Electrical system 28; Fuel/propulsion system 23.
 
 ### 2022 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 15; Auto (S10), 4 cyl, 2.3 L: 17-20; Auto (S10), 6 cyl, 2.7 L: 17-19; Man 7-spd, 4 cyl, 2.3 L: 17-20.
 - Curb weight: 4,288-4,628 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 16.9 gal, GVWR 5,540 lb.
 - Most-reported owner complaints (NHTSA): Visibility/wiper 65; Engine 53; Service brakes 43.
 
 ### 2023 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 15; Auto (S10), 4 cyl, 2.3 L: 17-20; Auto (S10), 6 cyl, 2.7 L: 17-20; Man 7-spd, 4 cyl, 2.3 L: 17-20.
 - Curb weight: 4,288-4,628 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 16.9 gal, GVWR 5,540 lb.
-- Most-reported owner complaints (NHTSA): Visibility/wiper 92; Electrical system 29; Power train 22.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 92; Electrical system 31; Power train 22.
 
 ### 2024 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 15; Auto (S10), 6 cyl, 2.7 L: 17-20; Man 7-spd, 4 cyl, 2.3 L: 17-20; Auto (S10), 4 cyl, 2.3 L: 18-20.
 - Curb weight: 4,288-5,732 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 16.9 gal, GVWR 5,540 lb.
 - Most-reported owner complaints (NHTSA): Electrical system 19; Body (structure) 14; Power train 10.
 
 ### 2025 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 15; Man 7-spd, 4 cyl, 2.3 L: 17-19; Auto (S10), 4 cyl, 2.3 L: 18-20; Auto (S10), 6 cyl, 2.7 L: 18-20.
 - Curb weight: 4,288-5,732 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 16.9 gal, GVWR 5,540 lb.
 - Most-reported owner complaints (NHTSA): Electrical system 19; Engine 9; Service brakes 9.
 
 ### 2026 Ford Bronco
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 15; Auto (S10), 6 cyl, 2.7 L: 17-20; Man 7-spd, 4 cyl, 2.3 L: 17-19; Auto (S10), 4 cyl, 2.3 L: 18-20.
 - Curb weight: 4,288-5,732 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 16.9 gal, GVWR 5,540 lb.

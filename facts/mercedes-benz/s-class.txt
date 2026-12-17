@@ -5,146 +5,180 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1994 Mercedes-Benz S-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 4.2 L: 15; Auto 5-spd, 6 cyl, 3.2 L: 18; Auto 4-spd, 6 cyl, 3.5 L, Diesel: 21.
 - Curb weight: 4,608-5,095 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Mercedes-Benz S-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 15; Auto 4-spd, 8 cyl, 4.2 L: 16; Auto 5-spd, 6 cyl, 3.2 L: 18; Auto 4-spd, 6 cyl, 3.5 L, Diesel: 21.
 - Curb weight: 4,603-5,095 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 4.2 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 4,475-4,960 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 4.2 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 4,475-4,960 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 13; Auto 5-spd, 8 cyl, 4.2 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 6 cyl, 3.2 L: 18; Auto 5-spd, 6 cyl, 5.0 L: 18.
 - Curb weight: 4,475-4,960 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 13; Auto 5-spd, 8 cyl, 4.2 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 4,475-4,960 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 8 cyl, 4.3 L: 18.
 - Curb weight: 4,090-4,134 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.8 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 8 cyl, 5.4 L: 17; Auto 5-spd, 8 cyl, 4.3 L: 18.
 - Curb weight: 4,090-4,486 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.8 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 8 cyl, 5.4 L: 17; Auto 5-spd, 8 cyl, 4.3 L: 18.
 - Curb weight: 4,090-4,486 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 15-16; Auto 5-spd, 8 cyl, 4.3 L: 17-18.
 - Curb weight: 4,090-4,608 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 13; Auto (S5), 8 cyl, 5.4 L: 15; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 8 cyl, 4.3 L: 17; Auto 7-spd, 8 cyl, 5.0 L: 17; Auto 7-spd, 8 cyl, 4.3 L: 19.
 - Curb weight: 4,090-4,608 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 13; Auto (S5), 8 cyl, 5.4 L: 15; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 8 cyl, 4.3 L: 17; Auto 7-spd, 8 cyl, 5.0 L: 17; Auto 7-spd, 8 cyl, 4.3 L: 19.
 - Curb weight: 4,090-4,608 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 13; Auto (S5), 12 cyl, 6.0 L: 14; Auto (S5), 8 cyl, 5.4 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 16; Auto 5-spd, 8 cyl, 4.3 L: 17; Auto 7-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 6 cyl, 3.7 L: 18; Auto 7-spd, 8 cyl, 4.3 L: 19.
 - Curb weight: 4,299-4,896 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 13; Auto (S5), 12 cyl, 6.0 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16-17.
 - Curb weight: 4,376-4,896 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 13; Auto (S7), 8 cyl, 6.2 L: 13; Auto 5-spd, 12 cyl, 5.5 L: 13; Auto 7-spd, 8 cyl, 5.5 L: 16.
 - Curb weight: 4,619-5,038 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 13; Auto (S7), 8 cyl, 6.2 L: 13; Auto 5-spd, 12 cyl, 5.5 L: 13; Auto 7-spd, 8 cyl, 5.5 L: 17.
 - Curb weight: 4,619-5,038 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 13; Auto 5-spd, 12 cyl, 6.0 L: 13; Auto 7-spd, 8 cyl, 6.3 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17-18; Auto 7-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 4,601-5,071 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Fuel/propulsion system 6; Suspension 6.
 
 ### 2011 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17-18; Auto 7-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 4,601-5,071 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 12 cyl, 6.0 L: 15; Auto 7-spd, 8 cyl, 4.7 L: 18-19; Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 7-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 4,453-5,016 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Fuel/propulsion system 3.
 
 ### 2013 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 12 cyl, 6.0 L: 15; Auto 7-spd, 8 cyl, 4.7 L: 18-19; Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 7-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 4,453-5,016 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 7-spd, 8 cyl, 4.7 L: 19-20.
 - Curb weight: 4,519-4,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 3.
 
 ### 2015 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 15-16; Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 7-spd, 8 cyl, 4.7 L: 19-20; Auto 7-spd, 6 cyl, 3.0 L, Premium and Electricity: 26.
 - Curb weight: 4,519-4,960 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 6; Body (structure) 5; Air bags 4.
 
 ### 2016 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 15-16; Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 7-spd, 8 cyl, 4.7 L: 19-20; Auto 7-spd, 6 cyl, 3.0 L, Premium and Electricity: 26.
 - Curb weight: 4,564-5,148 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 3.
 
 ### 2017 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 16; Auto 7-spd, 8 cyl, 5.5 L: 17-18; Auto 9-spd, 8 cyl, 4.7 L: 20-21; Auto 7-spd, 6 cyl, 3.0 L, Premium and Electricity: 26.
 - Curb weight: 4,564-5,148 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 3.
 
 ### 2018 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 16; Auto 9-spd, 8 cyl, 4.0 L: 18-21; Auto 9-spd, 6 cyl, 3.0 L: 22.
 - Curb weight: 4,564-5,148 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2019 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 16; Auto 9-spd, 8 cyl, 4.0 L: 18-21; Auto 9-spd, 6 cyl, 3.0 L: 22; Auto 9-spd, 4 cyl, 3.0 L, Premium and Electricity: 23.
 - Curb weight: 4,564-4,971 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 16; Auto 9-spd, 8 cyl, 4.0 L: 18-21; Auto 9-spd, 6 cyl, 3.0 L: 22; Auto 9-spd, 6 cyl, 3.0 L, Premium and Electricity: 23.
 - Curb weight: 4,564-4,969 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 17-20; Auto 9-spd, 6 cyl, 3.0 L: 24.
 - Curb weight: 4,564-4,817 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Wheels 6; Engine 5.
 
 ### 2022 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18-19; Auto 9-spd, 6 cyl, 3.0 L: 24.
 - Curb weight: 4,564-4,817 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Automatic emergency braking (forward collision avoidance) 8; Service brakes 7.
 
 ### 2023 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18-19; Auto 9-spd, 6 cyl, 3.0 L: 23; Auto 9-spd, 6 cyl, 3.0 L, Premium and Electricity: 23.
 - Curb weight: 4,564-4,817 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 21; Auto 9-spd, 6 cyl, 3.0 L: 24.
 - Curb weight: 4,564-5,501 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3.
 
 ### 2025 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L, Premium and Electricity: 18; Auto 9-spd, 8 cyl, 4.0 L: 20; Auto 9-spd, 6 cyl, 3.0 L, Premium and Electricity: 23; Auto 9-spd, 6 cyl, 3.0 L: 24.
 - Curb weight: 4,740-5,501 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 20; Auto 9-spd, 6 cyl, 3.0 L: 23.
 - Curb weight: 4,740-5,501 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Mercedes-Benz S-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18-19; Auto 9-spd, 6 cyl, 3.0 L: 23.

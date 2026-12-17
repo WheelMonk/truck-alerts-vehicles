@@ -5,10 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1987 Chrysler Conquest
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 18; Man 5-spd, 4 cyl, 2.6 L: 18.
 
 ### 1988 Chrysler Conquest
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 18; Man 5-spd, 4 cyl, 2.6 L: 18.
 
 ### 1989 Chrysler Conquest
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 18; Man 5-spd, 4 cyl, 2.6 L: 18.

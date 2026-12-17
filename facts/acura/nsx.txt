@@ -5,26 +5,32 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1991 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -32,33 +38,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 3,164 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 3,164 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 3,164 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 3,164 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
 
 ### 2003 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 3,153 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 3,153 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
 - Curb weight: 3,153 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -66,26 +80,32 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S9), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S9), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S9), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S9), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S9), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Acura NSX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S9), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 

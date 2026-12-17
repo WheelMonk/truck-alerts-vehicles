@@ -5,30 +5,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2021 Ford Mustang Mach-E
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 82-101.
 - Curb weight: 4,394-4,588 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 149; Warnings (forward collision avoidance) 83; Adaptive cruise control (forward collision avoidance) 71.
+- Most-reported owner complaints (NHTSA): Electrical system 150; Warnings (forward collision avoidance) 83; Adaptive cruise control (forward collision avoidance) 71.
 
 ### 2022 Ford Mustang Mach-E
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 82-103.
 - Curb weight: 4,394-4,588 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 77; Power train 29; Fuel/propulsion system 21.
 
 ### 2023 Ford Mustang Mach-E
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 82-103.
 - Curb weight: 4,394-4,588 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 51; Power train 25; Service brakes 23.
+- Most-reported owner complaints (NHTSA): Electrical system 51; Power train 26; Service brakes 23.
 
 ### 2024 Ford Mustang Mach-E
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-106.
 - Curb weight: 4,394-4,588 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 30; Power train 9; Fuel/propulsion system 8.
 
 ### 2025 Ford Mustang Mach-E
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-110.
 - Curb weight: 4,394-4,588 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Service brakes 4; Power train 3.
 
 ### 2026 Ford Mustang Mach-E
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 84-110.
 - Curb weight: 4,394-4,588 lb (Transport Canada, across cab, bed and drive versions).

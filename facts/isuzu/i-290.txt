@@ -5,8 +5,10 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Isuzu i-290
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.9 L: 18; Man 5-spd, 4 cyl, 2.9 L: 20.
 - Most-reported owner complaints (NHTSA): Electrical system 4; Engine 3; Engine and engine cooling 3.
 
 ### 2008 Isuzu i-290
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.9 L: 20; Man 5-spd, 4 cyl, 2.9 L: 20.

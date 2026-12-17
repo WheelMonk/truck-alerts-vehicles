@@ -5,10 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Dodge Conquest
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 19; Man 5-spd, 4 cyl, 2.6 L: 19.
 
 ### 1985 Dodge Conquest
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 18-19; Auto 4-spd, 4 cyl, 2.6 L: 19.
 
 ### 1986 Dodge Conquest
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 18; Auto 4-spd, 4 cyl, 2.6 L: 19.

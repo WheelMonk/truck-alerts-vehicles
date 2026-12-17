@@ -5,115 +5,143 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1985 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 24; Auto 3-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 30; Man 4-spd, 4 cyl, 1.5 L: 33-34.
 
 ### 1986 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 24; Auto 3-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 31; Man 4-spd, 4 cyl, 1.5 L: 33.
 
 ### 1987 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 25; Auto 3-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 30; Man 4-spd, 4 cyl, 1.5 L: 31.
 
 ### 1988 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 22; Auto 3-spd, 4 cyl, 1.5 L: 25-27; Man 5-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.5 L: 28-30; Man 4-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
 
 ### 1989 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 23; Auto 3-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 30.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Engine (engine and engine cooling) 3.
 
 ### 1990 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 23; Auto 3-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 27; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Most-reported owner complaints (NHTSA): Seat belts 9; Buckle assembly (seat belts) 5; Gasoline (engine and engine cooling) 3.
 
 ### 1991 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 23; Auto 4-spd, 4 cyl, 1.5 L: 25; Auto 3-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Most-reported owner complaints (NHTSA): Seat belts 10; Module (electrical system) 5; Engine (engine and engine cooling) 3.
 
 ### 1992 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 23; Auto 4-spd, 4 cyl, 1.5 L: 25; Auto 3-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28; Man 4-spd, 4 cyl, 1.5 L: 29.
 - Most-reported owner complaints (NHTSA): Seat belts 4; Retractor (seat belts) 3.
 
 ### 1993 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26; Auto 3-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Seat belts 37; Anchorage (seat belts) 8; Retractor (seat belts) 6.
 
 ### 1994 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 22; Air bags 8; Automatic transmission (power train) 4.
 
 ### 1995 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23-26; Man 5-spd, 4 cyl, 1.8 L: 24-25; Auto 3-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 27; Air bags 10; Front (suspension) 5.
 
 ### 1996 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25; Auto 3-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 9.
 
 ### 1997 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 26; Auto 4-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 10; Engine (engine and engine cooling) 9; Automatic transmission (power train) 7.
 
 ### 1998 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 9; Automatic transmission (power train) 6; Gasoline (engine and engine cooling) 3.
 
 ### 1999 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 9; Frontal (air bags) 7; Gasoline (engine and engine cooling) 7.
 
 ### 2000 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 27; Auto 4-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Frontal (air bags) 3; Gasoline (engine and engine cooling) 3.
 
 ### 2001 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.5 L: 30.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 7; Hinge and attachments (structure) 6; Frontal (air bags) 3.
 
 ### 2002 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25; Auto 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.5 L: 30.
 - Curb weight: 2,187 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,050 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 15; Service brakes 9; Engine 8.
 
 ### 2015 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 1,973 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 13; Air bags 8; Steering 5.
 
 ### 2017 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,072 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6; Electrical system 3; Vehicle speed control 3.
 
 ### 2018 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,072 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.
 
 ### 2019 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,072 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,072 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,072 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,072 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 36; Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,072 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Mitsubishi Mirage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.2 L: 39.
 - Curb weight: 2,072 lb (Transport Canada, across cab, bed and drive versions).
 

@@ -11,5 +11,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Lexus LFA
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 4.8 L: 13.
 - Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).

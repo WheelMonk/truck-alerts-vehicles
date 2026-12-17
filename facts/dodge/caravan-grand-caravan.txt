@@ -5,70 +5,93 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1987 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 18-19; Auto 3-spd, 4 cyl, 2.5 L: 18; Auto 3-spd, 4 cyl, 2.6 L: 18; Auto 3-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.2 L: 21-22.
 
 ### 1988 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 18; Auto 3-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21.
 
 ### 1989 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 17-20; Auto 3-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 4 cyl, 2.5 L: 18-21.
 
 ### 1990 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 4 cyl, 2.5 L: 19-20; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.5 L: 19-22.
 
 ### 1991 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 17-18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20.
 
 ### 1992 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 16-18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20.
 
 ### 1993 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L, CNG: 17; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
 
 ### 1994 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 16-17; Auto 4-spd, 6 cyl, 3.3 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L, CNG: 17; Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 3-spd, 4 cyl, 2.5 L: 19; Auto 3-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.5 L: 20.
 
 ### 1995 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L, CNG: 17; Auto 4-spd, 6 cyl, 3.8 L: 17; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
 
 ### 1996 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 16-18; Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 19; Auto 3-spd, 4 cyl, 2.4 L: 20.
 
 ### 1997 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 16-18; Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 19; Auto 3-spd, 4 cyl, 2.4 L: 20.
 
 ### 1998 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.4 L: 20.
 
 ### 1999 Dodge Caravan/Grand Caravan
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 16-18; Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.4 L: 20; Auto (A1), Electricity: 35.
 
 ### 2000 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19; Auto 3-spd, 4 cyl, 2.4 L: 20.
 
 ### 2001 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 18; Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.4 L: 19.
 
 ### 2002 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 18; Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.4 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 20.
 
 ### 2003 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-19; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 20; Auto 4-spd, 4 cyl, 2.4 L: 21.
 
 ### 2004 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-18; Auto 4-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 20.
 
 ### 2005 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19; Auto 4-spd, 4 cyl, 2.4 L: 20; Auto 4-spd, 6 cyl, 3.3 L: 20.
 
 ### 2006 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 4 cyl, 2.4 L: 20; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 20.
 
 ### 2007 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 4 cyl, 2.4 L: 20; Auto 4-spd, 6 cyl, 3.3 L: 20.
 
 ### 2008 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18; Auto 6-spd, 6 cyl, 4.0 L: 18; Auto 4-spd, 6 cyl, 3.3 L: 19; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19.
 
 ### 2009 Dodge Caravan/Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19; Auto 6-spd, 6 cyl, 4.0 L: 20.

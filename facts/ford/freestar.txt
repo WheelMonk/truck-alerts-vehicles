@@ -5,21 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 Ford Freestar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L: 17-18; Auto 4-spd, 6 cyl, 4.2 L: 17.
 - Curb weight: 4,275 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 495; Power train 310; Electrical system 115.
 
 ### 2005 Ford Freestar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.9 L: 18; Auto 4-spd, 6 cyl, 4.2 L: 18.
 - Curb weight: 4,275 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 376; Power train 265; Electrical system 84.
 
 ### 2006 Ford Freestar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 17; Auto 4-spd, 6 cyl, 3.9 L: 18.
 - Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 207; Automatic transmission (power train) 38; Electrical system 38.
 
 ### 2007 Ford Freestar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 17; Auto 4-spd, 6 cyl, 3.9 L: 18.
 - Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 26; Vehicle speed control 10; Automatic transmission (power train) 8.

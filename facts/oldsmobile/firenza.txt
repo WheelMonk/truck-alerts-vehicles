@@ -11,21 +11,26 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,456-2,507 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Oldsmobile Firenza
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 21-25; Auto 3-spd, 4 cyl, 1.8 L: 24; Man 4-spd, 4 cyl, 2.0 L: 24-25; Man 5-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 1.8 L: 26.
 - Curb weight: 2,456-2,507 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Oldsmobile Firenza
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 18; Auto 3-spd, 6 cyl, 2.8 L: 19; Auto 3-spd, 4 cyl, 2.0 L: 22-24; Auto 3-spd, 4 cyl, 1.8 L: 24; Man 4-spd, 4 cyl, 2.0 L: 25-26; Man 5-spd, 4 cyl, 1.8 L: 26.
 - Curb weight: 2,385-2,487 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Oldsmobile Firenza
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19; Man 4-spd, 6 cyl, 2.8 L: 19; Auto 3-spd, 4 cyl, 1.8 L: 20-24; Man 4-spd, 4 cyl, 1.8 L: 21; Auto 3-spd, 4 cyl, 2.0 L: 22; Man 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 1.8 L: 27.
 - Curb weight: 2,396-2,784 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Oldsmobile Firenza
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24-25; Man 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,332-2,617 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Oldsmobile Firenza
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 26-27.
 - Curb weight: 2,344-2,454 lb (Transport Canada, across cab, bed and drive versions).

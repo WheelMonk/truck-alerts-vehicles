@@ -5,25 +5,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1986 Mercedes-Benz 420
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 15.
 - Curb weight: 3,847 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Mercedes-Benz 420
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 15.
 - Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Mercedes-Benz 420
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 15.
 - Curb weight: 3,880 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Mercedes-Benz 420
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 15.
 - Curb weight: 3,880 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Mercedes-Benz 420
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 13-15.
 - Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Mercedes-Benz 420
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 13-15.
 - Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,24 +5,30 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2022 Audi RS e-tron GT
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 81.
 - Curb weight: 5,335 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi RS e-tron GT
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 81.
 - Curb weight: 5,335 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Audi RS e-tron GT
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 85.
 - Curb weight: 5,335 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Audi RS e-tron GT
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 84.
 - Curb weight: 5,335 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Audi RS e-tron GT
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 84.
 - Curb weight: 5,335 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi RS e-tron GT
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 84.

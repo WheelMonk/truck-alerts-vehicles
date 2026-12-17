@@ -20,6 +20,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,891 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Audi A4 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 14; Seats 8; Electrical system 4.
@@ -29,30 +30,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Air bags 3; Electrical system 3.
 
 ### 2019 Audi A4 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Audi A4 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,854 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 20; Warnings (back over prevention) 11; Rearview system braking (back over prevention) 4.
 
 ### 2021 Audi A4 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,854 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Audi A4 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,854 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi A4 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,854 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Audi A4 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,854 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Audi A4 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,854 lb (Transport Canada, across cab, bed and drive versions).

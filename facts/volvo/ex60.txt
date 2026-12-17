@@ -8,5 +8,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,828-5,181 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Volvo EX60
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 104-118.
 - Curb weight: 4,828-5,181 lb (Transport Canada, across cab, bed and drive versions).

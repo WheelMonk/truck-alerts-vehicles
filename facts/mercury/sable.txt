@@ -5,103 +5,125 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1986 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 20.
 - Curb weight: 2,932-3,210 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 8; Automatic transmission (power train) 6; Engine (engine and engine cooling) 4.
 
 ### 1987 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20.
 - Curb weight: 3,053-3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 10; Switch (electrical system) 10; Automatic transmission (power train) 8.
 
 ### 1988 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-19; Auto 4-spd, 6 cyl, 3.0 L: 19-21.
 - Curb weight: 3,097-3,208 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 20; Automatic transmission (power train) 17; Switch (electrical system) 12.
 
 ### 1989 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20; Auto 4-spd, 6 cyl, 3.0 L: 19-21.
 - Curb weight: 3,111-3,203 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 37; Gasoline (engine and engine cooling) 25; Frame and members (structure) 22.
 
 ### 1990 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20; Auto 4-spd, 6 cyl, 3.0 L: 19-21.
 - Curb weight: 3,137-3,267 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 25; Frame and members (structure) 20; Automatic transmission (power train) 14.
 
 ### 1991 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-19; Auto 4-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,137-3,267 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 82; Engine (engine and engine cooling) 44; Frame and members (structure) 16.
 
 ### 1992 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,159-3,292 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 107; Automatic transmission (power train) 48; Gasoline (engine and engine cooling) 27.
 
 ### 1993 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,159-3,292 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 268; Gasoline (engine and engine cooling) 63; Automatic transmission (power train) 36.
 
 ### 1994 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,126-3,274 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 91; Automatic transmission (power train) 70; Gasoline (engine and engine cooling) 32.
 
 ### 1995 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20; Auto 4-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,126-3,274 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 67; Engine (engine and engine cooling) 56; Gasoline (engine and engine cooling) 32.
 
 ### 1996 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20-21.
 - Curb weight: 3,389-3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 54; Gasoline (engine and engine cooling) 21; Engine (engine and engine cooling) 14.
 
 ### 1997 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-21.
 - Curb weight: 3,389-3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 30; Vehicle speed control 19; Gasoline (engine and engine cooling) 14.
 
 ### 1998 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-20.
 - Curb weight: 3,389-3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 23; Automatic transmission (power train) 19; Coil springs (suspension) 15.
 
 ### 1999 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20.
 - Curb weight: 3,389-3,536 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Coil springs (suspension) 36; Automatic transmission (power train) 13; Rack and pinion (steering) 13.
 
 ### 2000 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20.
 - Most-reported owner complaints (NHTSA): Coil springs (suspension) 104; Vehicle speed control 44; Pedals and linkages (service brakes, hydraulic) 20.
 
 ### 2001 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 6 cyl, 3.0 L, Gasoline or E85: 19.
 - Most-reported owner complaints (NHTSA): Coil springs (suspension) 123; Vehicle speed control 43; Rear (suspension) 40.
 
 ### 2002 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-21; Auto 4-spd, 6 cyl, 3.0 L, Gasoline or E85: 19-21.
 - Most-reported owner complaints (NHTSA): Coil springs (suspension) 97; Front (suspension) 67; Vehicle speed control 48.
 
 ### 2003 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-21; Auto 4-spd, 6 cyl, 3.0 L, Gasoline or E85: 19-20.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 25; Power train 22; Front (suspension) 19.
 
 ### 2004 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 6 cyl, 3.0 L, Gasoline or E85: 19-20.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 14; Service brakes 9; Power train 8.
 
 ### 2005 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19-20; Auto 4-spd, 6 cyl, 3.0 L, Gasoline or E85: 19-20.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 35; Power train 21; Service brakes 7.
 
 ### 2008 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 19-22.
 - Most-reported owner complaints (NHTSA): Steering 14; Vehicle speed control 10; Electrical system 9.
 
 ### 2009 Mercury Sable
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 19-21.
 - Most-reported owner complaints (NHTSA): Engine 5; Vehicle speed control 5; Power train 3.

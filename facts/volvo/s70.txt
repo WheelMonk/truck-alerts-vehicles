@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1998 Volvo S70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19; Man 5-spd, 5 cyl, 2.3 L: 19; Auto 4-spd, 5 cyl, 2.4 L: 20-21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,155-3,214 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 31; Electrical system 18; Control unit/module (service brakes, hydraulic) 16.
 
 ### 1999 Volvo S70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19-20; Auto 4-spd, 5 cyl, 2.4 L: 19-21; Man 5-spd, 5 cyl, 2.3 L: 20; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,034-3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 65; Electrical system 41; Engine and engine cooling 17.
 
 ### 2000 Volvo S70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.4 L: 19-20; Auto 4-spd, 5 cyl, 2.3 L: 20; Auto 5-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.3 L: 21; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,034-3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 70; Electrical system 26; Engine and engine cooling 7.

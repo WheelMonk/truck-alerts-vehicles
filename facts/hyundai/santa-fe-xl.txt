@@ -23,6 +23,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,946-4,339 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Hyundai Santa Fe XL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21.
 - Curb weight: 3,946-4,339 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 10; Electrical system 3; Service brakes, hydraulic 3.

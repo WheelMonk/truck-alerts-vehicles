@@ -78,159 +78,187 @@ A: Factory door-label pressure: 35 to 38 psi front and rear, depending on the or
 ## By model year
 
 ### 2000 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14-15; Auto 4-spd, 6 cyl, 3.4 L: 15-16; Man 5-spd, 6 cyl, 3.4 L: 15-16.
 - Curb weight: 3,860-4,542 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 343; Body (structure) 90; Underbody shields (structure) 71.
 
 ### 2001 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14-15; Auto 4-spd, 6 cyl, 3.4 L: 15-16; Man 5-spd, 6 cyl, 3.4 L: 15-16.
 - Curb weight: 3,860-4,542 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 82; Suspension 50; Body (structure) 48.
 
 ### 2002 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14-15; Auto 4-spd, 6 cyl, 3.4 L: 15-16; Man 5-spd, 6 cyl, 3.4 L: 15-16.
 - Curb weight: 3,860-4,542 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 76; Service brakes, hydraulic 54; Frame and members (structure) 45.
 
 ### 2003 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14-15; Auto 4-spd, 6 cyl, 3.4 L: 15-16; Man 5-spd, 6 cyl, 3.4 L: 16.
 - Curb weight: 3,860-4,542 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 91; Air bags 83; Suspension 50.
 
 ### 2004 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14; Auto 4-spd, 6 cyl, 3.4 L: 15-16; Man 5-spd, 6 cyl, 3.4 L: 16.
 - Curb weight: 3,860-5,029 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 141; Suspension 95; Air bags 49.
 
 ### 2005 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15; Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 18.
 - Curb weight: 3,860-5,029 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 79; Body (structure) 71; Suspension 57.
 
 ### 2006 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15; Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 18.
 - Curb weight: 3,860-5,029 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 132; Body (structure) 122; Suspension 72.
 
 ### 2007 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-16; Auto (S5), 8 cyl, 4.7 L: 15; Auto (S5), 6 cyl, 4.0 L: 17.
 - Curb weight: 4,989-5,690 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 50; Power train 48; Body (structure) 47.
 
 ### 2008 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-16; Auto (S5), 8 cyl, 4.7 L: 15; Auto (S5), 6 cyl, 4.0 L: 17.
 - Curb weight: 4,989-5,690 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 62; Body (structure) 43; Engine 36.
 
 ### 2009 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-16; Auto (S5), 8 cyl, 4.7 L: 15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S5), 6 cyl, 4.0 L: 16.
 - Curb weight: 4,989-5,690 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Engine 5; Electrical system 4.
 
 ### 2010 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-16; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S5), 6 cyl, 4.0 L: 16; Auto (S6), 8 cyl, 4.6 L: 16-17.
 - Curb weight: 4,989-5,690 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Suspension 28; Vehicle speed control 25; Body (structure) 20.
 
 ### 2011 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-16; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16-17; Auto (S5), 6 cyl, 4.0 L: 18.
 - Curb weight: 4,989-5,690 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Engine 35; Electrical system 20; Steering 19.
 
 ### 2012 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16-17; Auto (S5), 6 cyl, 4.0 L: 18.
 - Curb weight: 5,009-5,646 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Engine 57; Fuel/propulsion system 25; Power train 20.
 
 ### 2013 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16-17; Auto (S5), 6 cyl, 4.0 L: 17.
 - Curb weight: 4,910-5,659 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Engine 23; Fuel/propulsion system 13; Steering 10.
 
 ### 2014 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16-17; Auto (S5), 6 cyl, 4.0 L: 17.
 - Curb weight: 4,916-5,677 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Electrical system 16; Body (structure) 12; Air bags 7.
 
 ### 2015 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16-17.
 - Curb weight: 4,916-5,633 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Service brakes 8; Fuel/propulsion system 7; Electrical system 6.
 
 ### 2016 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16-17.
 - Curb weight: 4,916-5,633 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Service brakes 35; Electrical system 24; Body (structure) 17.
 
 ### 2017 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 4,916-5,633 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Electrical system 25; Exterior lighting 17; Fuel/propulsion system 14.
 
 ### 2018 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 4,916-5,633 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Electrical system 26; Service brakes 22; Fuel/propulsion system 17.
 
 ### 2019 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15; Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 4,916-5,633 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 17; Electrical system 12; Warnings (forward collision avoidance) 9.
 
 ### 2020 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15.
 - Curb weight: 5,291-5,633 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Engine 6; Fuel/propulsion system 6; Electrical system 5.
 
 ### 2021 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15.
 - Curb weight: 5,291-5,633 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 26 gal, GVWR 7,200 lb.
 - Most-reported owner complaints (NHTSA): Electrical system 4; Seats 4; Visibility/wiper 3.
 
 ### 2022 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-22.
 - Curb weight: 5,093-5,622 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 22.5 gal, GVWR 7,210 lb.
 - Most-reported owner complaints (NHTSA): Engine 167; Power train 104; Fuel/propulsion system 75.
 
 ### 2023 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-22.
 - Curb weight: 5,093-5,622 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 22.5 gal, GVWR 7,210 lb.
 - Most-reported owner complaints (NHTSA): Engine 180; Power train 88; Fuel/propulsion system 63.
 
 ### 2024 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-22.
 - Curb weight: 5,093-5,622 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 22.5 gal, GVWR 7,210 lb.
 - Most-reported owner complaints (NHTSA): Engine 163; Power train 86; Fuel/propulsion system 49.
 
 ### 2025 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-22.
 - Curb weight: 5,093-6,096 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 22.5 gal, GVWR 7,210 lb.
-- Most-reported owner complaints (NHTSA): Engine 50; Power train 40; Fuel/propulsion system 27.
+- Most-reported owner complaints (NHTSA): Engine 50; Power train 42; Fuel/propulsion system 27.
 
 ### 2026 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-22.
 - Curb weight: 5,093-6,096 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 22.5 gal, GVWR 7,210 lb.
 - Most-reported owner complaints (NHTSA): Engine 14; Power train 9; Fuel/propulsion system 8.
 
 ### 2027 Toyota Tundra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 19-20.

@@ -11,46 +11,55 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Engine (engine and engine cooling) 5.
 
 ### 1995 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,732 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 1161; Automatic transmission (power train) 705; Gasoline (engine and engine cooling) 317.
 
 ### 1996 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,732 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 300; Automatic transmission (power train) 149; Power train 138.
 
 ### 1997 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17; Auto 4-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 3,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Coil springs (suspension) 25; Engine (engine and engine cooling) 22; Power train 20.
 
 ### 1998 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 248; Gasoline (engine and engine cooling) 92; Coil springs (suspension) 83.
 
 ### 1999 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 6 cyl, 3.8 L: 17-18.
 - Curb weight: 3,732 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 182; Frame and members (structure) 156; Electrical system 109.
 
 ### 2000 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 6 cyl, 3.8 L: 17-18.
 - Curb weight: 3,732 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 172; Rear (suspension) 156; Automatic transmission (power train) 148.
 
 ### 2001 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 223; Electrical system 201; Service brakes 193.
 
 ### 2002 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 259; Electrical system 235; Service brakes 233.
 
 ### 2003 Ford Windstar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 296; Electrical system 262; Service brakes, hydraulic 209.

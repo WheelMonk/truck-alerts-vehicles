@@ -5,11 +5,14 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2011 BMW 335is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Most-reported owner complaints (NHTSA): Engine 6; Air bags 3.
 
 ### 2012 BMW 335is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21.
 
 ### 2013 BMW 335is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21.

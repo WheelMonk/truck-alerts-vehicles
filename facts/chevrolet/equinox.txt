@@ -5,115 +5,138 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.4 L: 19.
 - Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 123; Power train 57; Engine 55.
 
 ### 2006 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.4 L: 18-19.
 - Curb weight: 3,660-3,777 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Defroster/defogger/hvac system (visibility) 150; Electrical system 130; Visibility 86.
 
 ### 2007 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.4 L: 19-20.
 - Curb weight: 3,660-3,777 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 156; Air bags 127; Electrical system 87.
 
 ### 2008 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 19; Auto 5-spd, 6 cyl, 3.4 L: 19.
 - Curb weight: 3,741-3,909 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 108; Electrical system 64; Electronic stability control (esc) 46.
 
 ### 2009 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 19; Auto 5-spd, 6 cyl, 3.4 L: 20.
 - Curb weight: 3,741-3,909 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 26; Electrical system 22; Engine 18.
 
 ### 2010 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 20; Auto 6-spd, 4 cyl, 2.4 L: 23-26.
 - Curb weight: 3,777 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 271; Power train 173; Visibility/wiper 132.
 
 ### 2011 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 19; Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 19-20; Auto 6-spd, 4 cyl, 2.4 L: 23-26.
 - Curb weight: 3,761-3,929 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 386; Power train 139; Visibility/wiper 70.
 
 ### 2012 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 19-20; Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 19-20; Auto 6-spd, 4 cyl, 2.4 L: 23-26; Auto 6-spd, 4 cyl, 2.4 L, Gasoline or E85: 23-26.
 - Curb weight: 3,761-3,929 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 355; Visibility/wiper 121; Power train 82.
 
 ### 2013 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19-20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 6-spd, 4 cyl, 2.4 L: 23-26; Auto 6-spd, 4 cyl, 2.4 L, Gasoline or E85: 23-26.
 - Curb weight: 3,761-4,147 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 412; Visibility/wiper 144; Power train 79.
 
 ### 2014 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 6-spd, 4 cyl, 2.4 L: 23-26; Auto 6-spd, 4 cyl, 2.4 L, Gasoline or E85: 23-26.
 - Curb weight: 3,761-4,147 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 220; Visibility/wiper 167; Electrical system 45.
 
 ### 2015 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 6-spd, 4 cyl, 2.4 L: 23-26; Auto 6-spd, 4 cyl, 2.4 L, Gasoline or E85: 23-26.
 - Curb weight: 3,761-4,147 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 251; Engine 227; Power train 61.
 
 ### 2016 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-20; Auto 6-spd, 4 cyl, 2.4 L: 23-26; Auto 6-spd, 4 cyl, 2.4 L, Gasoline or E85: 23-26.
 - Curb weight: 3,761-4,147 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 204; Visibility/wiper 114; Power train 25.
 
 ### 2017 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-20; Auto 6-spd, 4 cyl, 2.4 L: 23-25; Auto 6-spd, 4 cyl, 2.4 L, Gasoline or E85: 23-25.
 - Curb weight: 3,761-4,147 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 182; Power train 32; Fuel/propulsion system 22.
 
 ### 2018 Chevrolet Equinox
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 24-25; Auto 6-spd, 4 cyl, 1.5 L: 26-28; Auto 6-spd, 4 cyl, 1.6 L, Diesel: 32.
 - Curb weight: 3,325-3,483 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 120; Engine 86; Power train 66.
 
 ### 2019 Chevrolet Equinox
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 24-25; Auto 6-spd, 4 cyl, 1.5 L: 27-28; Auto 6-spd, 4 cyl, 1.6 L, Diesel: 32.
 - Curb weight: 3,274-3,651 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 103; Service brakes 74; Electrical system 44.
+- Most-reported owner complaints (NHTSA): Engine 104; Service brakes 74; Electrical system 44.
 
 ### 2020 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 24-25; Auto 6-spd, 4 cyl, 1.5 L: 27-28.
 - Curb weight: 3,274-3,609 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 104; Engine 95; Fuel/propulsion system 52.
 
 ### 2021 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.5 L: 27-28.
 - Curb weight: 3,274-3,466 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 20; Power train 17; Engine 16.
 
 ### 2022 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.5 L: 27-28.
 - Curb weight: 3,274-3,466 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 81; Fuel system, gasoline 33; Engine 28.
 
 ### 2023 Chevrolet Equinox
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.5 L: 26-28.
 - Curb weight: 3,274-3,466 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 48; Engine 19; Electrical system 14.
 
 ### 2024 Chevrolet Equinox
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.5 L: 26-28; Auto (A1), Electricity: 96-108.
 - Curb weight: 3,274-3,466 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 58; Electrical system 25; Fuel/propulsion system 24.
 
 ### 2025 Chevrolet Equinox
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 1.5 L: 26; Auto (variable gear ratios), 4 cyl, 1.5 L: 27; Auto (A1), Electricity: 96-109.
 - Curb weight: 3,428-4,802 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 109; Electrical system 104; Service brakes 52.
 
 ### 2026 Chevrolet Equinox
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 1.5 L: 26; Auto (variable gear ratios), 4 cyl, 1.5 L: 27; Auto (A1), Electricity: 96-108.
 - Curb weight: 3,428-4,802 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 24; Service brakes 24; Power train 19.
 
 ### 2027 Chevrolet Equinox
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 1.5 L: 26-27; Auto (A1), Electricity: 103-108.
 - Most-reported owner complaints (NHTSA): Steering 3.

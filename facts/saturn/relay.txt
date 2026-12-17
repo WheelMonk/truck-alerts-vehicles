@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Saturn Relay
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-18.
 - Curb weight: 4,222-4,634 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 20; Service brakes, hydraulic 14; Service brakes 9.
 
 ### 2006 Saturn Relay
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-19; Auto 4-spd, 6 cyl, 3.9 L: 19.
 - Curb weight: 4,231-4,575 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4.
 
 ### 2007 Saturn Relay
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L: 19; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 19.
 - Curb weight: 4,231-4,308 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.

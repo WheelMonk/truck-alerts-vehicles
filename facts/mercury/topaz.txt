@@ -5,54 +5,65 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Mercury Topaz
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 21-22; Man 5-spd, 4 cyl, 2.3 L: 22-24; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34.
 - Curb weight: 2,445-2,529 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
 
 ### 1985 Mercury Topaz
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.3 L: 22-25; Auto 3-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34.
 - Curb weight: 2,381-2,507 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Drum (service brakes, hydraulic) 3.
 
 ### 1986 Mercury Topaz
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 23-25; Man 5-spd, 4 cyl, 2.0 L, Diesel: 34.
 - Curb weight: 2,441-2,531 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Mercury Topaz
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 22-25.
 - Curb weight: 2,502-2,557 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3; Switch (electrical system) 3.
 
 ### 1988 Mercury Topaz
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 21-24.
 - Curb weight: 2,564-2,606 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Mercury Topaz
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 21-24.
 - Curb weight: 2,566-2,606 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 7; Seat belts 6; Automatic transmission (power train) 4.
 
 ### 1990 Mercury Topaz
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 21-24.
 - Curb weight: 2,551-2,608 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 7; Alternator/generator/regulator (electrical system) 5; Gasoline (engine and engine cooling) 5.
 
 ### 1991 Mercury Topaz
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 19-21; Man 5-spd, 4 cyl, 2.3 L: 21-23.
 - Curb weight: 2,551-2,608 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Drum (service brakes, hydraulic) 5; Ignition (electrical system) 5; Seat belts 5.
 
 ### 1992 Mercury Topaz
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,551-2,608 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 8; Seat belts 8; Gasoline (engine and engine cooling) 7.
 
 ### 1993 Mercury Topaz
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,551-2,608 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 11; Ignition (electrical system) 8; Automatic transmission (power train) 4.
 
 ### 1994 Mercury Topaz
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,531-2,586 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6; Gasoline (engine and engine cooling) 6; Seat belts 6.

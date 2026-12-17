@@ -5,164 +5,197 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 20.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 25; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 16; Switch (electrical system) 16.
 
 ### 1996 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 19.
 - Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 15; Switch (electrical system) 8; Electrical system 7.
 
 ### 1997 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 20.
 - Curb weight: 3,382 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 5; Vehicle speed control 3.
 
 ### 1998 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 21.
 - Curb weight: 3,360 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 13; Automatic transmission (power train) 9; Electrical system 9.
 
 ### 1999 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
 - Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 132; Latch (latches/locks/linkages) 68; Door (structure) 63.
 
 ### 2000 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
 - Curb weight: 4,233 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 143; Door (structure) 92; Latch (latches/locks/linkages) 89.
 
 ### 2001 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.
 - Curb weight: 4,248 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 190; Power train 138; Door (structure) 46.
 
 ### 2002 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19.
 - Curb weight: 4,310-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 466; Power train 127; Air bags 77.
 
 ### 2003 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19.
 - Curb weight: 4,310-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 332; Power train 206; Air bags 124.
 
 ### 2004 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19.
 - Curb weight: 4,310-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 147; Air bags 107; Automatic transmission (power train) 75.
 
 ### 2005 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19-20.
 - Curb weight: 4,385-4,619 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 84; Air bags 78; Engine 68.
 
 ### 2006 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19-20.
 - Curb weight: 4,385-4,619 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 110; Engine 74; Power train 67.
 
 ### 2007 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 4,385-4,619 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 116; Steering 104; Service brakes 84.
 
 ### 2008 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-20.
 - Curb weight: 4,385-4,619 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 85; Body (structure) 75; Service brakes 62.
 
 ### 2009 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-20.
 - Curb weight: 4,385-4,619 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 42; Engine 34; Electrical system 20.
 
 ### 2010 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-20.
 - Curb weight: 4,392-4,643 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 46; Body (structure) 41; Electrical system 31.
 
 ### 2011 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21; Auto 6-spd, 6 cyl, 3.5 L: 22.
 - Curb weight: 4,336-4,500 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 62; Service brakes 39; Engine 25.
 
 ### 2012 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21; Auto 6-spd, 6 cyl, 3.5 L: 22.
 - Curb weight: 4,341-4,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 58; Engine 40; Electrical system 32.
 
 ### 2013 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21; Auto 6-spd, 6 cyl, 3.5 L: 22.
 - Curb weight: 4,341-4,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 70; Service brakes 55; Body (structure) 17.
 
 ### 2014 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 22.
 - Curb weight: 4,475-4,557 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 73; Engine 59; Service brakes 58.
 
 ### 2015 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 22.
 - Curb weight: 4,400-4,557 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 55; Power train 41; Body (structure) 24.
 
 ### 2016 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 22.
 - Curb weight: 4,400-4,557 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 94; Power train 39; Electrical system 37.
 
 ### 2017 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 22.
 - Curb weight: 4,400-4,557 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 11; Power train 7; Electrical system 6.
 
 ### 2018 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22; Auto (S9), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,418-4,511 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 270; Engine 199; Power train 168.
+- Most-reported owner complaints (NHTSA): Electrical system 270; Engine 200; Power train 168.
 
 ### 2019 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22; Auto (S9), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,418-4,511 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 226; Adaptive cruise control (forward collision avoidance) 177; Engine 143.
+- Most-reported owner complaints (NHTSA): Electrical system 227; Adaptive cruise control (forward collision avoidance) 177; Engine 143.
 
 ### 2020 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 6 cyl, 3.5 L: 22.
 - Curb weight: 4,418-4,511 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 180; Adaptive cruise control (forward collision avoidance) 139; Warnings (forward collision avoidance) 99.
 
 ### 2021 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,548 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 56; Engine 27; Air bags 16.
 
 ### 2022 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,548 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 42; Automatic emergency braking (forward collision avoidance) 25; Engine 18.
 
 ### 2023 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,548 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 33; Engine 18; Automatic emergency braking (forward collision avoidance) 14.
 
 ### 2024 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,548 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 71; Engine 64; Power train 19.
 
 ### 2025 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,548 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 294; Electrical system 267; Power train 51.
+- Most-reported owner complaints (NHTSA): Engine 295; Electrical system 268; Power train 51.
 
 ### 2026 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,548 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 57; Electrical system 42; Warnings (forward collision avoidance) 9.
 
 ### 2027 Honda Odyssey
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 22.

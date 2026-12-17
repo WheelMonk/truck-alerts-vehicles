@@ -5,36 +5,45 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1985 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,213 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,253 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,253 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 8.
 
 ### 1988 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,253 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 3.
 
 ### 1989 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 7.
 
 ### 1990 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25.
 - Most-reported owner complaints (NHTSA): Air bags 4; Tank assembly (fuel system, gasoline) 3.
 
 ### 1991 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25.
 
 ### 1992 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25.
 
 ### 1993 Volkswagen CABRIOLET
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.

@@ -5,34 +5,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Infiniti M45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,882 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 65; Engine 23; Electrical system 22.
 
 ### 2004 Infiniti M45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,882 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 23; Engine 7; Electrical system 5.
 
 ### 2006 Infiniti M45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,968 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 17; Steering 17; Seats 14.
 
 ### 2007 Infiniti M45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 18.
 - Curb weight: 3,968 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8; Engine 4; Seats 4.
 
 ### 2008 Infiniti M45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 16-18.
 - Curb weight: 4,006-4,176 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2009 Infiniti M45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 16-18.
 - Curb weight: 4,006-4,176 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Infiniti M45
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.5 L: 16-18.
 - Curb weight: 4,004-4,134 lb (Transport Canada, across cab, bed and drive versions).

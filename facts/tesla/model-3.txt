@@ -5,53 +5,64 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 126.
 - Most-reported owner complaints (NHTSA): Air bags 7; Adaptive cruise control (forward collision avoidance) 6; Seat belts 6.
 
 ### 2018 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 116-130.
 - Curb weight: 3,549-3,814 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 197; Electrical system 161; Air bags 143.
 
 ### 2019 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 116-133.
 - Curb weight: 3,627-4,072 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 128; Air bags 90; Electrical system 88.
 
 ### 2020 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 113-141.
 - Curb weight: 3,627-4,072 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 108; Automatic emergency braking (forward collision avoidance) 82; Vehicle speed control 69.
 
 ### 2021 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 113-142.
 - Curb weight: 3,627-4,072 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 284; Automatic emergency braking (forward collision avoidance) 234; Service brakes 126.
 
 ### 2022 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 113-132.
 - Curb weight: 3,627-4,072 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 389; Automatic emergency braking (forward collision avoidance) 310; Service brakes 170.
 
 ### 2023 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 113-132.
 - Curb weight: 3,627-4,072 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 120; Automatic emergency braking (forward collision avoidance) 101; Steering 94.
 
 ### 2024 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112-137.
 - Curb weight: 3,805-4,030 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 40; Steering 40; Adaptive cruise control (forward collision avoidance) 32.
 
 ### 2025 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 109-137.
 - Curb weight: 3,805-4,030 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 27; Adaptive cruise control (forward collision avoidance) 21; Electrical system 19.
 
 ### 2026 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 111-139.
 - Curb weight: 3,805-4,030 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 7; Warnings (back over prevention) 7; Automatic emergency braking (forward collision avoidance) 6.
 
 ### 2027 Tesla Model 3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 111-137.

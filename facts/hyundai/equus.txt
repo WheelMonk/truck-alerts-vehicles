@@ -5,28 +5,34 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2011 Hyundai Equus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 4,555 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 11; Service brakes 6; Electrical system 4.
 
 ### 2012 Hyundai Equus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,555 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4; Engine 3.
 
 ### 2013 Hyundai Equus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,564 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Hyundai Equus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 7; Electrical system 6; Seats 5.
 
 ### 2015 Hyundai Equus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,524 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Hyundai Equus
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18.
 - Curb weight: 4,524 lb (Transport Canada, across cab, bed and drive versions).

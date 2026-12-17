@@ -92,56 +92,67 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Electrical system 331; Air bags 137; Engine 42.
 
 ### 2010 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L, Gasoline or E85: 19; Auto 6-spd, 6 cyl, 4.0 L: 20.
 - Curb weight: 4,321-4,493 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 540; Air bags 142; Engine 137.
 
 ### 2011 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,321-4,511 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 327; Fuel/propulsion system 127; Engine 92.
 
 ### 2012 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,321 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 330; Engine 119; Fuel/propulsion system 68.
 
 ### 2013 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 250; Engine 71; Seats 40.
 
 ### 2014 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 125; Engine 80; Seats 54.
 
 ### 2015 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 76; Seats 45; Engine 38.
 
 ### 2016 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 310; Power train 220; Body (structure) 201.
+- Most-reported owner complaints (NHTSA): Electrical system 310; Power train 221; Body (structure) 201.
 
 ### 2017 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 142; Body (structure) 86; Engine 58.
 
 ### 2018 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 92; Body (structure) 56; Engine 34.
 
 ### 2019 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 59; Power train 48; Engine 43.
 
 ### 2020 Dodge Grand Caravan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 20.
 - Curb weight: 4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 8; Air bags 5; Electrical system 4.

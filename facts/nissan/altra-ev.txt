@@ -5,4 +5,5 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2000 Nissan Altra-EV
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Electricity: 85.

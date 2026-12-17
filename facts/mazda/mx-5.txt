@@ -5,40 +5,48 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1990 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 24.
 - Curb weight: 2,125 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4; Air bags 3; Engine (engine and engine cooling) 3.
 
 ### 1991 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 24.
 - Curb weight: 2,125 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8.
 
 ### 1992 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 24.
 - Curb weight: 2,125 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 1993 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 24.
 - Curb weight: 2,125 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 21; Auto 4-spd, 4 cyl, 1.8 L: 22.
 - Curb weight: 2,293 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 10.
 
 ### 1995 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,293 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 11; Air bags 5; Tires 4.
 
 ### 1996 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,125 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 14.
 
 ### 1997 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 22.
 - Curb weight: 2,125 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -46,124 +54,152 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,125 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 6-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,275 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Disc (service brakes, hydraulic) 11; Ignition (electrical system) 7; Manual transmission (power train) 6.
 
 ### 2000 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 6-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,308 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2001 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 6-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,350 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 3.
 
 ### 2002 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 6-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,350 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2003 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 6-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,350 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 20-22; Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,350 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 20-22; Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,350 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,469 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 4; Body (structure) 3; Structure 3.
 
 ### 2007 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,469 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Electrical system 3; Seats 3.
 
 ### 2008 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,469 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,469 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,469 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,469 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,524 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,524-2,632 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,524-2,632 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,524-2,632 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 30; Man 6-spd, 4 cyl, 2.0 L: 30.
 - Curb weight: 2,332 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 11; Air bags 5; Body (structure) 4.
 
 ### 2017 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 2,332 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 4.
 
 ### 2018 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 2,332 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 29; Auto (S6), 4 cyl, 2.0 L: 30.
 - Curb weight: 2,348-2,465 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2020 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 29; Auto (S6), 4 cyl, 2.0 L: 30.
 - Curb weight: 2,348-2,465 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 29; Auto (S6), 4 cyl, 2.0 L: 30.
 - Curb weight: 2,348-2,465 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 29; Auto (S6), 4 cyl, 2.0 L: 30.
 - Curb weight: 2,348-2,465 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3.
 
 ### 2023 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 29; Auto (S6), 4 cyl, 2.0 L: 30.
 - Curb weight: 2,348-2,465 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4.
 
 ### 2024 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 2,348-2,465 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 2,348-2,465 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mazda MX-5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29; Man 6-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 2,348-2,465 lb (Transport Canada, across cab, bed and drive versions).

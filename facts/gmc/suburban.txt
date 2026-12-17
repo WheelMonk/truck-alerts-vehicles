@@ -5,75 +5,91 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 GMC Suburban
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 4-spd, 8 cyl, 5.7 L: 12-13; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18.
 
 ### 1985 GMC Suburban
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 4-spd, 8 cyl, 5.7 L: 12-13; Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18.
 - Curb weight: 4,319-4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 GMC Suburban
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 4-spd, 8 cyl, 5.7 L: 12-13; Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18.
 - Curb weight: 4,288-4,696 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 GMC Suburban
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18.
 - Curb weight: 4,771-5,556 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 GMC Suburban
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-17.
 - Curb weight: 4,354-5,507 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 GMC Suburban
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-14; Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-17.
 - Curb weight: 4,449-5,137 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Recliner (seats) 3.
 
 ### 1990 GMC Suburban
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-17.
 - Curb weight: 4,449-5,139 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Seats 4; Linkage and cable (parking brake) 3.
 
 ### 1991 GMC Suburban
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-13; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-17.
 - Curb weight: 4,566-5,273 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Seats 8; Recliner (seats) 3.
 
 ### 1992 GMC Suburban
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-13.
 - Curb weight: 4,698-5,569 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 59; Foundation components (service brakes, hydraulic) 6; Windshield wiper/washer (visibility) 6.
 
 ### 1993 GMC Suburban
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-13.
 - Curb weight: 4,698-5,569 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 139; Foundation components (service brakes, hydraulic) 10; Motor (visibility) 10.
 
 ### 1994 GMC Suburban
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13.
 - Curb weight: 4,698-5,569 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 226; Motor (visibility) 41; Windshield wiper/washer (visibility) 26.
 
 ### 1995 GMC Suburban
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-13.
 - Curb weight: 4,810-5,730 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 83; Seats 35; Motor (visibility) 14.
 
 ### 1996 GMC Suburban
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14.
 - Curb weight: 4,936-5,825 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 52; Motor (visibility) 12; Windshield wiper/washer (visibility) 12.
 
 ### 1997 GMC Suburban
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-14.
 - Curb weight: 4,980-5,838 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 42; Steering 21; Automatic transmission (power train) 19.
 
 ### 1998 GMC Suburban
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14.
 - Curb weight: 5,031-5,886 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Motor (visibility) 10; 12v/24v/48v battery (electrical system) 9.
 
 ### 1999 GMC Suburban
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14.
 - Curb weight: 5,031-5,886 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 88; Tires 15; Disc (service brakes, hydraulic) 13.

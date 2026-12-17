@@ -5,59 +5,71 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2016 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 38; Service brakes 27; Fuel/propulsion system 18.
 
 ### 2017 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 20; Auto (S9), 4 cyl, 2.0 L: 24; Auto 9-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 4,001-4,145 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 37; Electrical system 17; Fuel/propulsion system 15.
 
 ### 2018 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18; Auto 9-spd, 6 cyl, 3.0 L: 20; Auto 9-spd, 4 cyl, 2.0 L: 24; Auto 7-spd, 4 cyl, 2.0 L, Premium and Electricity: 25.
 - Curb weight: 4,001-4,464 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 28; Electrical system 13; Seat belts 8.
 
 ### 2019 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18; Auto 9-spd, 6 cyl, 3.0 L: 21; Auto 9-spd, 4 cyl, 2.0 L: 23-24; Auto 7-spd, 4 cyl, 2.0 L, Premium and Electricity: 25.
 - Curb weight: 4,001-4,511 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 14; Electrical system 13; Power train 5.
 
 ### 2020 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18; Auto 9-spd, 6 cyl, 3.0 L: 21; Auto 9-spd, 4 cyl, 2.0 L: 24; Auto 9-spd, 4 cyl, 2.0 L, Premium and Electricity: 25.
 - Curb weight: 3,977-4,586 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 26; Electrical system 6; Steering 5.
 
 ### 2021 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 17; Auto 9-spd, 6 cyl, 3.0 L: 20; Auto 9-spd, 4 cyl, 2.0 L: 23-25.
 - Curb weight: 3,977-4,586 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 32; Exterior lighting 16; Fuel/propulsion system 10.
 
 ### 2022 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 19-21; Auto 9-spd, 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,977-4,586 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 14; Fuel/propulsion system 13; Electrical system 12.
 
 ### 2023 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 20; Auto 9-spd, 4 cyl, 2.0 L: 22-28.
 - Curb weight: 4,028-5,192 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 30; Engine 15; Exterior lighting 10.
 
 ### 2024 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 21-29.
 - Curb weight: 4,244-5,104 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 7; Electrical system 5; Power train 5.
 
 ### 2025 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L, Premium and Electricity: 20-25; Auto 9-spd, 4 cyl, 2.0 L: 21-27.
 - Curb weight: 4,244-5,104 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 26; Engine 6.
 
 ### 2026 Mercedes-Benz GLC-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 22-27.
 - Curb weight: 4,244-5,104 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2027 Mercedes-Benz GLC-Class
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 22; Auto 9-spd, 4 cyl, 2.0 L: 26-27; Auto (A1), Electricity: 102-119.

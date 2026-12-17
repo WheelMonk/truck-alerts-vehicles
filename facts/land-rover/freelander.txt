@@ -5,21 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2002 Land Rover Freelander
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 17.
 - Curb weight: 7,593 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 72; Engine and engine cooling 52; Engine (engine and engine cooling) 35.
 
 ### 2003 Land Rover Freelander
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 17.
 - Curb weight: 3,569-3,585 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 41; Engine (engine and engine cooling) 27; Cooling system (engine and engine cooling) 23.
 
 ### 2004 Land Rover Freelander
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 17.
 - Curb weight: 3,569-3,585 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 22; Engine (engine and engine cooling) 18; Cooling system (engine and engine cooling) 12.
 
 ### 2005 Land Rover Freelander
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 17.
 - Curb weight: 3,569-3,585 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 5; Cooling system (engine and engine cooling) 3; Engine (engine and engine cooling) 3.

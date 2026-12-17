@@ -5,29 +5,35 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2022 Toyota Corolla Cross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 30-32.
 - Curb weight: 3,097-3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 14; Electrical system 8; Power train 8.
 
 ### 2023 Toyota Corolla Cross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 30-32; Auto (AV-S6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,097-3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 104; Electrical system 69; Steering 44.
 
 ### 2024 Toyota Corolla Cross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 30-32; Auto (AV-S6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,097-3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 13; Engine 7; Service brakes 6.
 
 ### 2025 Toyota Corolla Cross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 30-32; Auto (AV-S6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,097-3,329 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4; Service brakes 4; Adaptive cruise control (forward collision avoidance) 3.
 
 ### 2026 Toyota Corolla Cross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 30-32; Auto (AV-S6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,097-3,329 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hybrid propulsion system 6; Power train 6; Visibility/wiper 4.
 
 ### 2027 Toyota Corolla Cross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 30-31; Auto (AV-S6), 4 cyl, 2.0 L: 42.

@@ -5,7 +5,9 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2002 Lincoln Blackwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13.
 
 ### 2003 Lincoln Blackwood
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13.

@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1988 Chevrolet Metro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.0 L: 47.
 
 ### 1992 Chevrolet Metro
@@ -26,17 +27,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 1,832-1,962 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Chevrolet Metro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 35; Man 5-spd, 3 cyl, 1.0 L: 40.
 - Curb weight: 1,792-1,922 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 3.
 
 ### 1999 Chevrolet Metro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 35; Man 5-spd, 3 cyl, 1.0 L: 37.
 - Curb weight: 1,792-1,922 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Chevrolet Metro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28; Man 5-spd, 4 cyl, 1.3 L: 34; Man 5-spd, 3 cyl, 1.0 L: 36.
 - Curb weight: 1,819-1,984 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Chevrolet Metro
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.3 L: 28.

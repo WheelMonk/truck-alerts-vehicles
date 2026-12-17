@@ -11,63 +11,76 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,532-4,048 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Chevrolet Caprice
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,532-4,048 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Chevrolet Caprice
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,499-3,986 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tread/belt (tires) 3.
 
 ### 1986 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 16-19; Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
 - Curb weight: 3,536-4,094 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 11; Master cylinder (service brakes, hydraulic) 4; Gasoline (engine and engine cooling) 3.
 
 ### 1987 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 17-18; Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
 - Curb weight: 3,536-4,114 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
 
 ### 1988 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 17-18; Auto 4-spd, 6 cyl, 4.3 L: 20.
 - Curb weight: 3,541-4,081 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 20.
 - Curb weight: 3,565-4,081 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4.
 
 ### 1990 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 20.
 - Curb weight: 3,717-4,195 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 17-18.
 - Curb weight: 3,607-4,436 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 20; Vehicle speed control 18; Tank assembly (fuel system, gasoline) 11.
 
 ### 1992 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 15-18; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
 - Curb weight: 3,607-4,436 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 25; Retractor (seat belts) 10; Frontal (air bags) 9.
 
 ### 1993 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 15-17; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
 - Curb weight: 3,907-4,436 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Horn (electrical system) 11; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Frontal (air bags) 4.
 
 ### 1994 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.3 L: 18-19; Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 3,990-4,471 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latch (latches/locks/linkages) 27; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Vehicle speed control 8.
 
 ### 1995 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 8 cyl, 4.3 L: 19.
 - Curb weight: 3,990-4,471 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering wheel/handle bar (steering) 7; Automatic transmission (power train) 6; Vehicle speed control 5.
 
 ### 1996 Chevrolet Caprice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 8 cyl, 4.3 L: 19.
 - Curb weight: 4,061-4,555 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Front (suspension) 4; Fuel pump (fuel system, gasoline) 4.

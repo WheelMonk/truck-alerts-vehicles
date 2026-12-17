@@ -5,31 +5,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 10-11; Auto 3-spd, 8 cyl, 5.2 L: 11-12; Man 4-spd, 8 cyl, 5.2 L: 11-14; Auto 3-spd, 6 cyl, 3.7 L: 13-15; Man 4-spd, 6 cyl, 3.7 L: 13-16.
 
 ### 1985 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 10-11; Man 4-spd, 8 cyl, 5.9 L: 10; Auto 3-spd, 8 cyl, 5.2 L: 11-13; Man 4-spd, 8 cyl, 5.2 L: 11-14; Man 4-spd, 6 cyl, 3.7 L: 13-18; Auto 3-spd, 6 cyl, 3.7 L: 14-15.
 
 ### 1986 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Man 4-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-13; Man 4-spd, 8 cyl, 5.2 L: 12-14; Auto 3-spd, 6 cyl, 3.7 L: 13-15; Man 4-spd, 6 cyl, 3.7 L: 14-16.
 
 ### 1987 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 10-11; Man 4-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-13; Man 4-spd, 8 cyl, 5.2 L: 12-13; Auto 3-spd, 6 cyl, 3.7 L: 13-15; Man 4-spd, 6 cyl, 3.7 L: 14-16.
 
 ### 1988 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Man 4-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-14; Man 4-spd, 8 cyl, 5.2 L: 12; Auto 4-spd, 8 cyl, 5.2 L: 14; Man 5-spd, 6 cyl, 3.9 L: 14; Auto 3-spd, 6 cyl, 3.9 L: 15; Man 4-spd, 6 cyl, 3.9 L: 15.
 
 ### 1989 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 10-11; Man 4-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 8 cyl, 5.2 L: 12-14; Auto 4-spd, 8 cyl, 5.2 L: 13; Man 4-spd, 8 cyl, 5.2 L: 13-14; Auto 3-spd, 6 cyl, 3.9 L: 14-15; Man 4-spd, 6 cyl, 3.9 L: 14; Man 5-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 6 cyl, 3.9 L: 15.
 
 ### 1990 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 11; Man 4-spd, 8 cyl, 5.9 L: 11; Auto 4-spd, 8 cyl, 5.2 L: 12-14; Man 4-spd, 8 cyl, 5.2 L: 12-14; Auto 3-spd, 8 cyl, 5.2 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14-15; Man 4-spd, 6 cyl, 3.9 L: 14-15; Man 5-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 6 cyl, 3.9 L: 16.
 
 ### 1991 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 11; Man 4-spd, 8 cyl, 5.9 L: 11; Auto 4-spd, 8 cyl, 5.2 L: 12-14; Man 4-spd, 8 cyl, 5.2 L: 12; Auto 3-spd, 8 cyl, 5.2 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14; Man 4-spd, 6 cyl, 3.9 L: 14; Man 5-spd, 6 cyl, 3.9 L: 14; Auto 4-spd, 6 cyl, 3.9 L: 16.
 
 ### 1992 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 11; Man 5-spd, 8 cyl, 5.9 L: 11; Auto 4-spd, 8 cyl, 5.2 L: 13; Man 5-spd, 8 cyl, 5.2 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14-15; Man 5-spd, 6 cyl, 3.9 L: 14-15; Auto 4-spd, 6 cyl, 3.9 L: 15.
 
 ### 1993 Dodge D-Series
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 12-13; Man 5-spd, 8 cyl, 5.9 L: 12; Auto 4-spd, 8 cyl, 5.2 L: 13; Man 5-spd, 6 cyl, 3.9 L: 13-15; Man 5-spd, 8 cyl, 5.2 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14-15; Auto 4-spd, 6 cyl, 3.9 L: 15.

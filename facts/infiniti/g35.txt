@@ -5,31 +5,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Infiniti G35
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 19; Man 6-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,386-3,419 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 218; Engine 62; Engine and engine cooling 53.
 
 ### 2004 Infiniti G35
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 18-19; Man 6-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,386-3,688 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 43; Electrical system 41; Exterior lighting 39.
 
 ### 2005 Infiniti G35
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 18-19; Man 6-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,386-3,688 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 43; Engine 38; Exterior lighting 28.
 
 ### 2006 Infiniti G35
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 18-19; Man 6-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,386-3,688 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 19; Exterior lighting 19; Electrical system 16.
 
 ### 2007 Infiniti G35
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 19-20; Man 6-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,419-3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 27; Electrical system 18; Engine 10.
 
 ### 2008 Infiniti G35
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 19-20; Man 6-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,704 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 28; Engine 10; Electrical system 9.

@@ -5,146 +5,175 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1998 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,560-3,759 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latch (latches/locks/linkages) 28; Tires 22; Door (structure) 20.
 
 ### 1999 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,560-3,880 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Door (structure) 21; Gasoline (engine and engine cooling) 19; Tires 18.
 
 ### 2000 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,759-3,880 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 47; Door (structure) 30; Gasoline (engine and engine cooling) 29.
 
 ### 2001 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Door (structure) 17; Electrical system 16; Latch (latches/locks/linkages) 16.
 
 ### 2002 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Door (structure) 19; Electrical system 19; Latches/locks/linkages 19.
 
 ### 2003 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 3,913 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latches/locks/linkages 11; Vehicle speed control 11; Latch (latches/locks/linkages) 9.
 
 ### 2004 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 18-20.
 - Curb weight: 4,123-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Door (structure) 354; Body (structure) 281; Latches/locks/linkages 228.
 
 ### 2005 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 18-19.
 - Curb weight: 4,123-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 178; Door (structure) 165; Latches/locks/linkages 110.
 
 ### 2006 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.3 L: 17-19.
 - Curb weight: 4,145-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 283; Body (structure) 100; Door (structure) 98.
 
 ### 2007 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 4,145-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 48; Engine 42; Air bags 36.
 
 ### 2008 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 4,145-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 64; Vehicle speed control 51; Electrical system 42.
 
 ### 2009 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 4,145-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 62; Electrical system 27; Door (structure) 15.
 
 ### 2010 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 4,145-4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 29; Electrical system 20; Vehicle speed control 18.
 
 ### 2011 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18-20; Auto (S6), 4 cyl, 2.7 L: 21.
 - Curb weight: 4,189-4,729 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 211; Body (structure) 95; Electrical system 67.
 
 ### 2012 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21; Auto (S6), 4 cyl, 2.7 L: 21.
 - Curb weight: 4,189-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 84; Body (structure) 55; Electrical system 24.
 
 ### 2013 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21; Auto (S6), 4 cyl, 2.7 L: 21.
 - Curb weight: 4,189-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 42; Air bags 22; Electrical system 20.
 
 ### 2014 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21.
 - Curb weight: 4,376-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 35; Electrical system 14; Air bags 13.
 
 ### 2015 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21.
 - Curb weight: 4,277-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 54; Electrical system 41; Engine 16.
 
 ### 2016 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21.
 - Curb weight: 4,277-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 23; Electrical system 8; Seat belts 6.
 
 ### 2017 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20-22.
 - Curb weight: 4,431-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 40; Electrical system 19; Wheels 16.
 
 ### 2018 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20-22.
 - Curb weight: 4,431-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 21; Fuel/propulsion system 10; Electrical system 7.
 
 ### 2019 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20-22.
 - Curb weight: 4,431-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 9; Fuel/propulsion system 7; Engine 5.
 
 ### 2020 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,431-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 8; Engine 7; Electrical system 6.
 
 ### 2021 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,621-4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 88; Air bags 29; Seats 23.
 
 ### 2022 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,621-4,740 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 67; Electrical system 16; Seats 14.
+- Most-reported owner complaints (NHTSA): Service brakes 67; Electrical system 17; Seats 14.
 
 ### 2023 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,621-4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 27; Electrical system 6; Visibility/wiper 6.
 
 ### 2024 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,621-4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 19; Engine 7; Vehicle speed control 7.
 
 ### 2025 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,621-4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 216; Body (structure) 14; Exterior (visibility) 10.
 
 ### 2026 Toyota Sienna
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,621-4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 5; Visibility/wiper 4; Body (structure) 3.

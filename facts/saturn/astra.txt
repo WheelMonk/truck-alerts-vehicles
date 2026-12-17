@@ -5,10 +5,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2008 Saturn Astra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 27.
 - Curb weight: 2,833-2,921 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 95; Electrical system 20; Power train 16.
 
 ### 2009 Saturn Astra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 27.
 - Curb weight: 2,833-2,921 lb (Transport Canada, across cab, bed and drive versions).

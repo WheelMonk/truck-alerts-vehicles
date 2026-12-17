@@ -5,61 +5,73 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2002 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 13-14.
 - Curb weight: 5,412-5,754 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 110; Service brakes, hydraulic 69; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 45.
 
 ### 2003 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 13-14; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14.
 - Curb weight: 5,437-6,643 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 84; Instrument cluster/panel (electrical system) 67; Electrical system 56.
 
 ### 2004 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14.
 - Curb weight: 5,437-6,643 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 69; Service brakes 57; Electrical system 45.
 
 ### 2005 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15.
 - Curb weight: 5,437-6,643 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 36; Electrical system 31; Air bags 18.
 
 ### 2006 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14.
 - Curb weight: 5,437-6,643 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 11; Service brakes 8; Air bags 6.
 
 ### 2007 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16.
 - Curb weight: 5,437-5,679 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 272; Body (structure) 40; Structure 35.
 
 ### 2008 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14; Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16.
 - Curb weight: 5,437-5,679 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 148; Body (structure) 31; Electrical system 28.
 
 ### 2009 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 6-spd, 8 cyl, 6.0 L: 16.
 - Curb weight: 5,437-6,643 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 50; Body (structure) 4; Electrical system 4.
 
 ### 2010 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
 - Curb weight: 5,437-6,643 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 57; Body (structure) 12; Electrical system 8.
 
 ### 2011 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
 - Curb weight: 5,437-5,679 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 66; Body (structure) 16; Engine 12.
 
 ### 2012 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
 - Curb weight: 5,437-5,679 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 9; Engine 3; Power train 3.
 
 ### 2013 Chevrolet Avalanche
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
 - Curb weight: 5,437-5,679 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 28; Body (structure) 20; Engine 4.

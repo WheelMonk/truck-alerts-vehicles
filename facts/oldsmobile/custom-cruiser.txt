@@ -8,37 +8,46 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,127 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Oldsmobile Custom Cruiser
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 4,127 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Oldsmobile Custom Cruiser
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 4,085 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Oldsmobile Custom Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,085 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 5.
 
 ### 1987 Oldsmobile Custom Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,145 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Oldsmobile Custom Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,085 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Oldsmobile Custom Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,136 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Oldsmobile Custom Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,222 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Oldsmobile Custom Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
 
 ### 1992 Oldsmobile Custom Cruiser
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Retractor (seat belts) 3.

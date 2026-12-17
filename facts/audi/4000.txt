@@ -14,17 +14,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,302 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Audi 4000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,302 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Audi 4000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,302 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Audi 4000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,302 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Audi 4000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 17; Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,546-2,837 lb (Transport Canada, across cab, bed and drive versions).

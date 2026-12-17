@@ -5,29 +5,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 BMW 760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 16.
 
 ### 2005 BMW 760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 16.
 
 ### 2006 BMW 760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 16.
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 4.
 
 ### 2023 BMW 760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 21.
 - Curb weight: 5,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electronic stability control (esc) 4; Service brakes 4; Service brakes, hydraulic 4.
 
 ### 2024 BMW 760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
 - Curb weight: 5,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3.
 
 ### 2025 BMW 760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
 - Curb weight: 5,095 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW 760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
 - Curb weight: 5,445 lb (Transport Canada, across cab, bed and drive versions).

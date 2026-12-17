@@ -23,5 +23,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,777 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Chevrolet Bolt
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 120.
 - Curb weight: 3,777 lb (Transport Canada, across cab, bed and drive versions).

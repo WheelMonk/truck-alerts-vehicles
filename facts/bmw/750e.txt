@@ -5,8 +5,10 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2025 BMW 750e
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 25.
 
 ### 2026 BMW 750e
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 24.
 - Curb weight: 5,741 lb (Transport Canada, across cab, bed and drive versions).

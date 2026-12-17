@@ -5,15 +5,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 Cadillac ELR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.4 L, Premium Gas or Electricity: 33.
 - Curb weight: 4,050 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6.
 
 ### 2015 Cadillac ELR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.4 L, Premium Gas or Electricity: 33.
 - Curb weight: 4,070 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Cadillac ELR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.4 L, Premium Gas or Electricity: 30-32.
 - Curb weight: 4,070 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.

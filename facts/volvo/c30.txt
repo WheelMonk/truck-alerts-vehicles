@@ -8,28 +8,34 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Volvo C30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 22; Auto (S5), 5 cyl, 2.4 L: 23; Man 5-spd, 5 cyl, 2.4 L: 23; Man 6-spd, 5 cyl, 2.5 L: 23.
 - Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Volvo C30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.4 L: 23; Auto (S5), 5 cyl, 2.5 L: 23; Man 5-spd, 5 cyl, 2.4 L: 23; Man 6-spd, 5 cyl, 2.5 L: 23.
 - Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Volvo C30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.4 L: 24; Auto (S5), 5 cyl, 2.5 L: 24; Man 5-spd, 5 cyl, 2.4 L: 24; Man 6-spd, 5 cyl, 2.5 L: 24.
 - Curb weight: 3,142 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 4.
 
 ### 2011 Volvo C30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 24; Man 6-spd, 5 cyl, 2.5 L: 24.
 - Curb weight: 3,139 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 7; Body (structure) 3.
 
 ### 2012 Volvo C30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 24; Man 6-spd, 5 cyl, 2.5 L: 24.
 - Curb weight: 3,139 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.
 
 ### 2013 Volvo C30
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 24; Man 6-spd, 5 cyl, 2.5 L: 24.
 - Curb weight: 3,212 lb (Transport Canada, across cab, bed and drive versions).

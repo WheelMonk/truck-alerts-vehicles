@@ -5,32 +5,42 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
 
 ### 2018 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
 
 ### 2019 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-25.
 
 ### 2020 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24.
 
 ### 2021 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24.
 
 ### 2022 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2023 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
 
 ### 2024 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
 
 ### 2025 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
 
 ### 2026 Volvo V90CC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.

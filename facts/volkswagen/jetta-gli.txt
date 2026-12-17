@@ -5,25 +5,32 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1986 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 25.
 
 ### 1987 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23-25.
 
 ### 1988 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 22.
 - Curb weight: 2,348 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 22.
 
 ### 1990 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 22.
 
 ### 1991 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 22.
 
 ### 1992 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 21.
 
 ### 2003 Volkswagen Jetta GLI
@@ -39,12 +46,14 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,124 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 28.
 
 ### 2020 Volkswagen Jetta GLI
 - Curb weight: 3,225 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Volkswagen Jetta GLI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 3,225 lb (Transport Canada, across cab, bed and drive versions).
 

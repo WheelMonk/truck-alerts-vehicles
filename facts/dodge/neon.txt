@@ -8,50 +8,61 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,321 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 2,321 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 210; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 81; Frontal (air bags) 81.
 
 ### 1996 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 2,385-2,416 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 245; Gasoline (engine and engine cooling) 82; Frontal (air bags) 36.
 
 ### 1997 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 2,385-2,399 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 148; Gasoline (engine and engine cooling) 45; Frontal (air bags) 31.
 
 ### 1998 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 29.
 - Curb weight: 2,471-2,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 130; Gasoline (engine and engine cooling) 42; Frontal (air bags) 28.
 
 ### 1999 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 2,471-2,513 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 39; Engine and engine cooling 8; Frontal (air bags) 8.
 
 ### 2000 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 49; Engine (engine and engine cooling) 21; Air bags 19.
 
 ### 2001 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 23; Gasoline (engine and engine cooling) 10; Air bags 9.
 
 ### 2002 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 23; Electrical system 14; Frontal (air bags) 13.
 
 ### 2003 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Most-reported owner complaints (NHTSA): Electrical system 46; Exterior lighting 29; Frontal (air bags) 12.
 
 ### 2004 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 12; Power train 12; Electrical system 10.
 
 ### 2005 Dodge Neon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 13; Electrical system 11; Body (structure) 9.

@@ -5,33 +5,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 Audi SQ8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 5,379 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Audi SQ8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 5,379 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Audi SQ8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 5,379 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2023 Audi SQ8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 5,379 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Audi SQ8
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17; Auto (A2), Electricity: 63-73.
 - Curb weight: 5,379-5,842 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Audi SQ8
+- Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17; Auto (A1), Electricity: 60-70.
 - Curb weight: 5,379-5,842 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Audi SQ8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 16.
 - Curb weight: 5,280 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi SQ8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 16.

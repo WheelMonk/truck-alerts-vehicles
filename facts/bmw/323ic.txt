@@ -5,12 +5,15 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1998 BMW 323iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,296 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 BMW 323iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 22.
 - Curb weight: 3,296 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 BMW 323iC
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 19.

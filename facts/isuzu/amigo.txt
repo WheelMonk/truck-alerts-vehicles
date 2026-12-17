@@ -5,30 +5,39 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1989 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 16-17; Man 5-spd, 4 cyl, 2.3 L: 18.
 
 ### 1990 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 16-17; Man 5-spd, 4 cyl, 2.3 L: 18.
 
 ### 1991 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 16-17; Man 5-spd, 4 cyl, 2.3 L: 18.
 
 ### 1992 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 16; Man 5-spd, 4 cyl, 2.6 L: 16; Man 5-spd, 4 cyl, 2.3 L: 18.
 
 ### 1993 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 17; Man 5-spd, 4 cyl, 2.3 L: 17; Man 5-spd, 4 cyl, 2.6 L: 17.
 
 ### 1994 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 16.
 
 ### 1998 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.2 L: 17; Man 5-spd, 4 cyl, 2.2 L: 19-20.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Sun/moon roof assembly (visibility) 7; Air bags 5.
 
 ### 1999 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 17; Man 5-spd, 6 cyl, 3.2 L: 17; Man 5-spd, 4 cyl, 2.2 L: 19-20.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Suspension 10; Rear (suspension) 7.
 
 ### 2000 Isuzu Amigo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 6 cyl, 3.2 L: 16; Man 5-spd, 4 cyl, 2.2 L: 19.

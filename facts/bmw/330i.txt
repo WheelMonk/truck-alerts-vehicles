@@ -5,78 +5,94 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2001 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 19; Automatic transmission (power train) 15; Electrical system 15.
 
 ### 2002 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 22.
 - Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 12; Exterior lighting 10; Electrical system 5.
 
 ### 2003 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 22.
 - Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 26; Air bags 24; Electrical system 7.
 
 ### 2004 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.0 L: 21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 80; Air bags 20; Electrical system 10.
 
 ### 2005 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.0 L: 21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 14; Air bags 4; Headlights (exterior lighting) 4.
 
 ### 2006 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 3,417 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 118; Electrical system 34; Seat belts 24.
 
 ### 2017 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 26-27.
 - Curb weight: 3,876-4,023 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 20; Electrical system 4; Seat belts 4.
 
 ### 2018 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,510-3,880 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 12; Fuel/propulsion system 4; Electrical system 3.
 
 ### 2019 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-30.
 - Curb weight: 3,494-3,880 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Electrical system 8; Air bags 4.
 
 ### 2020 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 21; Engine 19; Air bags 5.
 
 ### 2021 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Engine 9; Air bags 4.
 
 ### 2022 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-30.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 3.
 
 ### 2023 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-29.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-29.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2025 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 29-31.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW 330i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 29-31.
 - Curb weight: 3,494 lb (Transport Canada, across cab, bed and drive versions).

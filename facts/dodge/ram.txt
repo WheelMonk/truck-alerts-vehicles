@@ -53,94 +53,113 @@ A: About 15.9 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2010 Ram
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Gear box (other than rack and pinion) (steering) 7; Switch (exterior lighting) 5.
 
 ### 1994 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 12-13; Auto 4-spd, 8 cyl, 5.9 L: 12; Man 5-spd, 8 cyl, 5.2 L: 12-14; Man 5-spd, 8 cyl, 5.9 L: 13; Auto 4-spd, 6 cyl, 3.9 L: 15; Man 5-spd, 6 cyl, 3.9 L: 17.
 - Curb weight: 3,739-5,589 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 81; Automatic transmission (power train) 40; Switch (electrical system) 34.
 
 ### 1995 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 12-14; Auto 4-spd, 8 cyl, 5.9 L: 12; Man 5-spd, 8 cyl, 5.9 L: 12-13; Man 5-spd, 8 cyl, 5.2 L: 13-14; Auto 4-spd, 6 cyl, 3.9 L: 15; Man 5-spd, 6 cyl, 3.9 L: 16.
 - Curb weight: 3,735-5,858 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 136; Automatic transmission (power train) 81; Vehicle speed control 55.
 
 ### 1996 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 12-14; Auto 4-spd, 8 cyl, 5.9 L: 12-13; Man 5-spd, 8 cyl, 5.2 L: 12-15; Man 5-spd, 8 cyl, 5.9 L: 12; Auto 4-spd, 6 cyl, 3.9 L: 14; Man 5-spd, 6 cyl, 3.9 L: 16.
 - Curb weight: 3,746-5,858 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 162; Automatic transmission (power train) 136; Foundation components (service brakes, hydraulic) 46.
 
 ### 1997 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 12-13; Auto 4-spd, 8 cyl, 5.2 L: 13-14; Man 5-spd, 8 cyl, 5.2 L: 14; Auto 4-spd, 6 cyl, 3.9 L: 15; Man 5-spd, 6 cyl, 3.9 L: 16.
 - Curb weight: 3,746-5,858 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 87; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 78; Structure 61.
 
 ### 1998 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 12-13; Auto 4-spd, 8 cyl, 5.2 L: 13-14; Man 5-spd, 8 cyl, 5.2 L: 14; Auto 4-spd, 6 cyl, 3.9 L: 16; Man 5-spd, 6 cyl, 3.9 L: 16.
 - Curb weight: 3,794-6,283 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 111; Frontal (air bags) 103; Structure 100.
 
 ### 1999 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 12-13; Auto 4-spd, 8 cyl, 5.2 L: 13-14; Man 5-spd, 8 cyl, 5.2 L: 13-14; Auto 4-spd, 6 cyl, 3.9 L: 15; Man 5-spd, 6 cyl, 3.9 L: 16.
 - Curb weight: 4,074-6,283 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 280; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 99; Automatic transmission (power train) 76.
 
 ### 2000 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 13-14; Auto 4-spd, 8 cyl, 5.9 L: 13; Man 5-spd, 8 cyl, 5.2 L: 13-14; Man 5-spd, 6 cyl, 3.9 L: 15; Auto 4-spd, 6 cyl, 3.9 L: 16.
 - Curb weight: 4,074-6,226 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 270; Automatic transmission (power train) 45; Frontal (air bags) 41.
 
 ### 2001 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 13-14; Auto 4-spd, 8 cyl, 5.9 L: 13; Man 5-spd, 8 cyl, 5.2 L: 13-14; Man 5-spd, 6 cyl, 3.9 L: 15; Auto 4-spd, 6 cyl, 3.9 L: 16.
 - Curb weight: 4,184-6,177 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 709; Automatic transmission (power train) 111; Body (structure) 75.
 
 ### 2002 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 12; Auto 4-spd, 8 cyl, 4.7 L: 13-15; Man 5-spd, 8 cyl, 4.7 L: 14; Auto 4-spd, 6 cyl, 3.7 L: 15; Man 5-spd, 6 cyl, 3.7 L: 16.
 - Curb weight: 4,184-6,177 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 346; Electrical system 83; Power train 48.
 
 ### 2003 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 5-spd, 8 cyl, 5.7 L: 13-14; Auto 5-spd, 8 cyl, 4.7 L: 14-15; Man 5-spd, 8 cyl, 4.7 L: 14-15; Auto 4-spd, 6 cyl, 3.7 L: 16; Man 5-spd, 6 cyl, 3.7 L: 16.
 - Curb weight: 4,184-6,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 666; Structure 338; Steering 180.
 
 ### 2004 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 8.3 L: 10; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 12; Auto 5-spd, 8 cyl, 4.7 L: 14; Auto 5-spd, 8 cyl, 5.7 L: 14; Man 5-spd, 8 cyl, 4.7 L: 14; Auto 4-spd, 6 cyl, 3.7 L: 16; Man 5-spd, 6 cyl, 3.7 L: 16.
 - Curb weight: 4,184-6,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 487; Steering 172; Electrical system 137.
 
 ### 2005 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 10 cyl, 8.3 L: 9; Man 6-spd, 10 cyl, 8.3 L: 10; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 12; Auto 5-spd, 8 cyl, 5.7 L: 13-14; Auto 5-spd, 8 cyl, 4.7 L: 14; Man 6-spd, 8 cyl, 4.7 L: 14; Auto 4-spd, 6 cyl, 3.7 L: 16; Man 6-spd, 6 cyl, 3.7 L: 16.
 - Curb weight: 4,515-6,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 554; Air bags 471; Steering 252.
 
 ### 2006 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 10 cyl, 8.3 L: 9; Man 6-spd, 10 cyl, 8.3 L: 10; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 12; Auto 5-spd, 8 cyl, 4.7 L: 14; Auto 5-spd, 8 cyl, 5.7 L: 14-15; Man 6-spd, 8 cyl, 4.7 L: 14; Auto 4-spd, 6 cyl, 3.7 L: 16; Man 6-spd, 6 cyl, 3.7 L: 16.
 - Curb weight: 4,517-6,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 362; Electrical system 302; Air bags 296.
 
 ### 2007 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 14; Auto 5-spd, 8 cyl, 5.7 L: 14-15; Man 6-spd, 8 cyl, 4.7 L: 14; Auto 4-spd, 6 cyl, 3.7 L: 16; Man 6-spd, 6 cyl, 3.7 L: 16.
 - Curb weight: 4,517-6,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 327; Air bags 246; Suspension 147.
 
 ### 2008 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.7 L: 14-15; Man 6-spd, 8 cyl, 4.7 L: 14; Man 6-spd, 8 cyl, 4.7 L, Gasoline or E85: 14; Auto 5-spd, 8 cyl, 4.7 L: 15; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Auto 4-spd, 6 cyl, 3.7 L: 16; Man 6-spd, 6 cyl, 3.7 L: 17.
 - Curb weight: 4,517-6,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 366; Air bags 211; Electrical system 83.
 
 ### 2009 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Auto 5-spd, 8 cyl, 5.7 L: 15-16; Auto 4-spd, 6 cyl, 3.7 L: 16.
 - Curb weight: 4,517-6,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 223; Power train 217; Electrical system 110.
 
 ### 2010 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Auto 5-spd, 8 cyl, 5.7 L: 15-16; Auto 4-spd, 6 cyl, 3.7 L: 16.
 - Curb weight: 4,517-7,445 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 275; Power train 236; Electrical system 102.
 
 ### 2011 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Auto 5-spd, 8 cyl, 5.7 L: 15-16; Auto 4-spd, 6 cyl, 3.7 L: 16.
 - Most-reported owner complaints (NHTSA): Steering 430; Electrical system 251; Engine 205.
 
 ### 2012 Dodge Ram
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.7 L: 15-16; Auto 4-spd, 6 cyl, 3.7 L: 16; Auto 6-spd, 8 cyl, 4.7 L, Gasoline or E85: 16.
-- Most-reported owner complaints (NHTSA): Steering 351; Electrical system 266; Engine 245.
+- Most-reported owner complaints (NHTSA): Steering 351; Electrical system 267; Engine 245.

@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 Suzuki Verona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20.
 - Curb weight: 3,380 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 43; Engine (engine and engine cooling) 31; Vehicle speed control 16.
 
 ### 2005 Suzuki Verona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,380 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 10; Engine and engine cooling 7.
 
 ### 2006 Suzuki Verona
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20.
 - Curb weight: 3,380 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4; Automatic transmission (power train) 3; Electrical system 3.

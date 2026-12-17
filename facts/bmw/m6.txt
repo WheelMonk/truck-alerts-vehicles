@@ -11,58 +11,72 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,571 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.5 L: 12.
 - Curb weight: 3,527 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13.
 - Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13; Man 6-spd, 10 cyl, 5.0 L: 13.
 - Curb weight: 3,909-4,398 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 3.
 
 ### 2008 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13; Man 6-spd, 10 cyl, 5.0 L: 13.
 - Curb weight: 3,909-4,398 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13; Man 6-spd, 10 cyl, 5.0 L: 13.
 - Curb weight: 3,909-4,398 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13; Man 6-spd, 10 cyl, 5.0 L: 13.
 - Curb weight: 3,909-4,398 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 4.4 L: 16.
 
 ### 2013 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,255-4,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,255-4,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,255-4,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,255-4,508 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 3.
 
 ### 2017 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,255-4,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,255-4,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 BMW M6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,255-4,508 lb (Transport Canada, across cab, bed and drive versions).

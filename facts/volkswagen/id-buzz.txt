@@ -5,9 +5,10 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2025 Volkswagen ID. Buzz
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-83.
 - Curb weight: 6,109-6,261 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 5; Electrical system 3.
+- Most-reported owner complaints (NHTSA): Service brakes 6; Electrical system 4.
 
 ### 2026 Volkswagen ID. Buzz
 - Curb weight: 6,109-6,261 lb (Transport Canada, across cab, bed and drive versions).

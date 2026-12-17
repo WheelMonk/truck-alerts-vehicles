@@ -5,16 +5,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2011 BMW ActiveHybrid 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
 
 ### 2012 BMW ActiveHybrid 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
 
 ### 2013 BMW ActiveHybrid 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25.
 
 ### 2014 BMW ActiveHybrid 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25.
 
 ### 2015 BMW ActiveHybrid 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25.

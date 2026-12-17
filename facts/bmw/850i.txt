@@ -8,11 +8,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 BMW 850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13; Man 6-spd, 12 cyl, 5.0 L: 13.
 - Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 4.
 
 ### 1992 BMW 850i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13; Man 6-spd, 12 cyl, 5.0 L: 13.
 - Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
 

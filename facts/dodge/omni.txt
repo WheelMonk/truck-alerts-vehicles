@@ -14,27 +14,34 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,119 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Dodge OMNI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 21-23; Man 5-spd, 4 cyl, 2.2 L: 25-26; Man 4-spd, 4 cyl, 1.6 L: 29-30.
 - Curb weight: 2,119 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Dodge OMNI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 20-27; Auto 3-spd, 4 cyl, 2.2 L: 21-23; Man 4-spd, 4 cyl, 1.6 L: 27-30.
 - Curb weight: 2,154-2,222 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Dodge OMNI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 20-26; Auto 3-spd, 4 cyl, 2.2 L: 23; Man 4-spd, 4 cyl, 1.6 L: 27-30.
 - Curb weight: 2,172-2,348 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Dodge OMNI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 20-25; Auto 3-spd, 4 cyl, 2.2 L: 22.
 
 ### 1988 Dodge OMNI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
 
 ### 1989 Dodge OMNI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 26.
 
 ### 1990 Dodge OMNI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
 - Curb weight: 2,299 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 3.

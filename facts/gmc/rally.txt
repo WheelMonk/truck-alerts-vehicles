@@ -5,49 +5,61 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 11-13; Auto 3-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 3-spd, 6 cyl, 4.1 L: 14; Auto 4-spd, 6 cyl, 4.1 L: 14; Man 3-spd, 6 cyl, 4.1 L: 14; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-18; Man 4-spd, 8 cyl, 6.2 L, Diesel: 18-19.
 
 ### 1985 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 11-13; Auto 3-spd, 8 cyl, 5.0 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 3-spd, 6 cyl, 4.3 L: 14-15; Auto 3-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 6 cyl, 4.3 L: 15-16; Man 4-spd, 8 cyl, 6.2 L, Diesel: 17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 18.
 - Curb weight: 4,096 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 11-13; Auto 3-spd, 8 cyl, 5.0 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 3-spd, 6 cyl, 4.3 L: 14-15; Auto 3-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 6 cyl, 4.3 L: 15-16; Man 4-spd, 8 cyl, 6.2 L, Diesel: 17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 18.
 - Curb weight: 4,059 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 6 cyl, 4.3 L: 15; Man 3-spd, 6 cyl, 4.3 L: 15; Man 4-spd, 8 cyl, 6.2 L, Diesel: 17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 18.
 - Curb weight: 4,764 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.7 L: 13; Man 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 6 cyl, 4.3 L: 16; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 18.
 - Curb weight: 4,522-5,538 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16; Auto 4-spd, 6 cyl, 4.3 L: 17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 18.
 - Curb weight: 4,085-4,784 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 16; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17.
 - Curb weight: 4,085-4,782 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17.
 - Curb weight: 4,478-5,538 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16.
 - Curb weight: 4,495-5,637 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17.
 - Curb weight: 4,495-5,637 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 16.
 - Curb weight: 4,561-5,637 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 GMC Rally
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 6 cyl, 4.3 L: 14; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 16.
 - Curb weight: 4,848-5,657 lb (Transport Canada, across cab, bed and drive versions).
 

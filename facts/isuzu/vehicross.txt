@@ -5,13 +5,16 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1999 Isuzu VehiCross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 15.
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 20.
 
 ### 2000 Isuzu VehiCross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 15.
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 12.
 
 ### 2001 Isuzu VehiCross
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 15.
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 16; Glass, side/rear (visibility) 4.

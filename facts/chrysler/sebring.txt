@@ -5,81 +5,97 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-22; Auto 4-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,888 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 22; Lower ball joint (suspension) 22; Frontal (air bags) 11.
 
 ### 1996 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20-21; Auto 4-spd, 4 cyl, 2.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,888-3,243 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 49; Frontal (air bags) 25; Automatic transmission (power train) 21.
 
 ### 1997 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19-20; Auto 4-spd, 4 cyl, 2.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,959-3,351 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 18; Retractor (seat belts) 16; Frontal (air bags) 15.
 
 ### 1998 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,959-3,351 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Door (structure) 35; Vehicle speed control 21; Frontal (air bags) 16.
 
 ### 1999 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,967-3,428 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 27; Door (structure) 14; Seat belts 13.
 
 ### 2000 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19-20.
 - Curb weight: 3,155-3,331 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 14; Electrical system 11; Steering 7.
 
 ### 2001 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 20; Auto (S4), 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,100-3,490 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 79; Engine and engine cooling 57; Air bags 30.
 
 ### 2002 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 2.7 L: 20-21; Auto (S4), 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 20-21; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 21-22; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 3,201-3,492 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 43; Engine (engine and engine cooling) 33; Suspension 21.
 
 ### 2003 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 2.7 L: 20; Auto (S4), 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21-22; Auto 4-spd, 6 cyl, 2.7 L: 21; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,201-3,492 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13; Body (structure) 3; Electrical system 3.
 
 ### 2004 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.7 L: 20; Auto (S4), 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21-22; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21; Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,172-3,448 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 32; Air bags 25; Engine (engine and engine cooling) 25.
 
 ### 2005 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21-22; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21; Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,172-3,448 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 35; Electrical system 33; Horn (electrical system) 14.
 
 ### 2006 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 21; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21; Auto 4-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 3,153-3,402 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 83; Air bags 52; Horn (electrical system) 51.
 
 ### 2007 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 22; Auto 4-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,309-3,525 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 112; Air bags 64; Engine 42.
 
 ### 2008 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19; Auto 4-spd, 6 cyl, 2.7 L: 21-22; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21-22; Auto 4-spd, 4 cyl, 2.4 L: 23-24.
 - Curb weight: 3,311-3,957 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 115; Engine 57; Vehicle speed control 46.
 
 ### 2009 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21-22; Auto 4-spd, 4 cyl, 2.4 L: 23-24.
 - Curb weight: 3,311-3,957 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Air bags 6; Power train 6.
 
 ### 2010 Chrysler Sebring
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 21-22; Auto 4-spd, 4 cyl, 2.4 L: 23-24.
 - Curb weight: 3,311-3,957 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 34; Seat belts 21; Electrical system 17.

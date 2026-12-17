@@ -11,14 +11,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.5 L: 13.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.5 L: 14.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.5 L: 14.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -26,18 +29,22 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,957 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.9 L: 15.
 - Curb weight: 4,023 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.9 L: 15.
 - Curb weight: 4,023 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.9 L: 15.
 - Curb weight: 4,023 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.9 L: 15.
 - Curb weight: 4,023 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
@@ -46,24 +53,29 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 23; Seat belts 7; Electrical system 3.
 
 ### 2007 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13; Man 6-spd, 10 cyl, 5.0 L: 13.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.
 
 ### 2008 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13; Man 6-spd, 10 cyl, 5.0 L: 13.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13; Man 6-spd, 10 cyl, 5.0 L: 13.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 10 cyl, 5.0 L: 13; Man 6-spd, 10 cyl, 5.0 L: 13.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -71,45 +83,55 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,365 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Steering 3.
 
 ### 2014 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2019 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4.
 
 ### 2020 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -117,12 +139,15 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L, Premium and Electricity: 13-14.
 - Curb weight: 4,370-5,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L, Premium and Electricity: 13-14.
 - Curb weight: 4,370-5,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 BMW M5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L, Premium and Electricity: 13-14.

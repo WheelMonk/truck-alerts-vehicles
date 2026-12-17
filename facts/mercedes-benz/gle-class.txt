@@ -5,59 +5,71 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2016 Mercedes-Benz GLE-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 6 cyl, 3.5 L: 19-20; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 19; Auto 7-spd, 6 cyl, 3.0 L: 20; Auto 9-spd, 6 cyl, 3.0 L: 20; Auto 7-spd, 6 cyl, 3.0 L, Premium and Electricity: 21; Auto 7-spd, 4 cyl, 2.1 L, Diesel: 24; Auto 9-spd, 6 cyl, 3.0 L, Diesel: 25.
 - Curb weight: 4,696-5,170 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Fuel/propulsion system 15; Steering 14.
 
 ### 2017 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 6 cyl, 3.5 L: 19-20; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 19; Auto 9-spd, 6 cyl, 3.0 L: 20; Auto 7-spd, 6 cyl, 3.0 L, Premium and Electricity: 21.
 - Curb weight: 4,927-5,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 13; Exterior lighting 8; Vehicle speed control 8.
 
 ### 2018 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 7-spd, 6 cyl, 3.5 L: 19-20; Auto 7-spd, 6 cyl, 3.5 L, Premium or E85: 19; Auto 9-spd, 6 cyl, 3.0 L: 19; Auto 7-spd, 6 cyl, 3.0 L, Premium and Electricity: 21.
 - Curb weight: 4,927-5,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Power train 6; Service brakes 5.
 
 ### 2019 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14-15; Auto 9-spd, 6 cyl, 3.0 L: 19-20.
 - Curb weight: 4,927-5,456 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 7; Power train 4; Fuel/propulsion system 3.
 
 ### 2020 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 19; Auto 9-spd, 6 cyl, 3.0 L: 21; Auto 9-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 4,696-4,993 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 44; Electrical system 37; Vehicle speed control 7.
+- Most-reported owner complaints (NHTSA): Engine 45; Electrical system 37; Vehicle speed control 7.
 
 ### 2021 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-19; Auto 9-spd, 6 cyl, 3.0 L: 19-23; Auto 9-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 5,038-5,170 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 39; Electrical system 30; Power train 4.
 
 ### 2022 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-18; Auto 9-spd, 6 cyl, 3.0 L: 19-22; Auto 9-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 5,038-5,170 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 19; Electrical system 7; Fuel/propulsion system 4.
 
 ### 2023 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 17-18; Auto 9-spd, 6 cyl, 3.0 L: 19-22; Auto 9-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 5,038-5,170 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 7; Automatic emergency braking (forward collision avoidance) 3; Engine 3.
 
 ### 2024 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-17; Auto 9-spd, 6 cyl, 3.0 L: 20-22; Auto 9-spd, 4 cyl, 2.0 L: 23-24.
 - Curb weight: 5,038-5,838 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 8; Engine 4; Vehicle speed control 4.
 
 ### 2025 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-17; Auto 9-spd, 6 cyl, 3.0 L: 20-21; Auto 9-spd, 4 cyl, 2.0 L: 22-23; Auto 9-spd, 4 cyl, 2.0 L, Premium and Electricity: 23.
 - Curb weight: 5,038-5,838 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Engine 5; Seat belts 4.
 
 ### 2026 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 17-18; Auto 9-spd, 6 cyl, 3.0 L: 20-21; Auto 9-spd, 4 cyl, 2.0 L: 22-23.
 - Curb weight: 5,038-5,838 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 3.
+- Most-reported owner complaints (NHTSA): Electrical system 3; Engine 3.
 
 ### 2027 Mercedes-Benz GLE-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 17-18; Auto 9-spd, 6 cyl, 3.0 L: 21; Auto 9-spd, 4 cyl, 2.0 L: 23.

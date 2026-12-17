@@ -14,62 +14,75 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,937-3,944 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Oldsmobile Ninety Eight (98)
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 24.
 - Curb weight: 3,937-3,944 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Oldsmobile Ninety Eight (98)
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 23.
 - Curb weight: 3,232-3,287 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,267-3,320 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,285-3,303 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
 
 ### 1988 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,316 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rack and pinion (steering) 3.
 
 ### 1989 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,333 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Horn (electrical system) 3.
 
 ### 1990 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,371 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,371 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Master cylinder (service brakes, hydraulic) 6; Frontal (air bags) 4.
 
 ### 1992 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-19.
 - Curb weight: 3,371 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Automatic transmission (power train) 3; Ignition (electrical system) 3.
 
 ### 1993 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20.
 - Curb weight: 3,371 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
 
 ### 1994 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20.
 - Curb weight: 3,607 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 4.
 
 ### 1995 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,607 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Power window devices and controls (visibility) 3.
 
 ### 1996 Oldsmobile Ninety Eight (98)
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,607 lb (Transport Canada, across cab, bed and drive versions).
 

@@ -11,10 +11,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,488 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Chevrolet Impala
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 3-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 8 cyl, 5.0 L: 16-17; Auto 3-spd, 6 cyl, 3.8 L: 17; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,488 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Chevrolet Impala
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 17-18; Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 18-19; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -30,106 +32,127 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 9; Hydraulic power assist system (steering) 8; Tires 6.
 
 ### 2000 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 133; Engine 71; Steering 59.
 
 ### 2001 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20-21; Auto 4-spd, 6 cyl, 3.4 L: 22.
 - Curb weight: 3,422 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 187; Engine 68; Engine and engine cooling 53.
 
 ### 2002 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.4 L: 22.
 - Curb weight: 3,422 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 247; Engine 75; Exterior lighting 48.
 
 ### 2003 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.4 L: 22.
 - Curb weight: 3,422 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 231; Engine 88; Exterior lighting 57.
 
 ### 2004 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20-21; Auto 4-spd, 6 cyl, 3.4 L: 22.
 - Curb weight: 3,466-3,607 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 407; Instrument cluster/panel (electrical system) 252; Engine 72.
 
 ### 2005 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20-21; Auto 4-spd, 6 cyl, 3.4 L: 22.
 - Curb weight: 3,466-3,607 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 218; Instrument cluster/panel (electrical system) 91; Steering 52.
 
 ### 2006 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L: 19-20; Auto 4-spd, 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 22.
 - Curb weight: 3,594-3,713 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 121; Steering 111; Power train 80.
 
 ### 2007 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.9 L: 21; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 22.
 - Curb weight: 3,594-3,713 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 118; Steering 95; Engine 77.
 
 ### 2008 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 21; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 22.
 - Curb weight: 3,594-3,713 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 214; Engine 134; Steering 90.
 
 ### 2009 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 21; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 23.
 - Curb weight: 3,594-3,713 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 230; Electrical system 216; Engine 179.
 
 ### 2010 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 21; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 22.
 - Curb weight: 3,556-3,649 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 126; Air bags 101; Engine 88.
 
 ### 2011 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 21; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 23.
 - Curb weight: 3,556-3,649 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electronic stability control (esc) 132; Engine 125; Electrical system 91.
 
 ### 2012 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 22; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 22.
 - Curb weight: 3,655 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 56; Electronic stability control (esc) 54; Steering 48.
 
 ### 2013 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 22; Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 22.
 - Curb weight: 3,556 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electronic stability control (esc) 108; Service brakes 51; Electrical system 50.
 
 ### 2014 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22; Auto (S6), 4 cyl, 2.5 L: 24; Auto (S6), 4 cyl, 2.4 L: 28.
 - Curb weight: 3,682-3,867 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 217; Steering 140; Electronic stability control (esc) 104.
 
 ### 2015 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L, Gasoline or natural gas: 20; Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,662-3,785 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 94; Steering 44; Blind spot detection (lane departure) 39.
 
 ### 2016 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L, Gasoline or natural gas: 20; Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,662-3,785 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 30; Engine 21; Air bags 16.
 
 ### 2017 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 22; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,662-3,785 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 21; Air bags 17; Electrical system 13.
 
 ### 2018 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 22; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,662-3,785 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Power train 11; Engine 7.
 
 ### 2019 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 22; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,662-3,785 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Air bags 5; Power train 5.
 
 ### 2020 Chevrolet Impala
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 22; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22.
 - Curb weight: 3,662-3,785 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Steering 3.

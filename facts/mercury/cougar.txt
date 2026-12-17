@@ -14,88 +14,106 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,097 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16-17; Auto 3-spd, 6 cyl, 3.8 L: 17-18; Auto 3-spd, 4 cyl, 2.3 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19; Man 5-spd, 4 cyl, 2.3 L: 19.
 - Curb weight: 2,972-3,097 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 5; Gasoline (engine and engine cooling) 3.
 
 ### 1985 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Man 5-spd, 4 cyl, 2.3 L: 19.
 - Curb weight: 3,084-3,115 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 4.
 
 ### 1986 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 18; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 8 cyl, 5.0 L: 19; Man 5-spd, 4 cyl, 2.3 L: 20.
 - Curb weight: 3,084-3,157 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
 
 ### 1987 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 8 cyl, 5.0 L: 19.
 - Curb weight: 3,133-3,355 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 9; Switch (electrical system) 4; Foundation components (service brakes, hydraulic) 3.
 
 ### 1988 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,236-3,486 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 13; Switch (electrical system) 8; Vehicle speed control 7.
 
 ### 1989 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17-20; Man 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,554-3,719 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 15; Seat belts 8; Air conditioner (equipment) 6.
 
 ### 1990 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18-20; Man 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 15; Engine (engine and engine cooling) 8; Seat belts 6.
 
 ### 1991 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 12; Vehicle speed control 7; Seat belts 6.
 
 ### 1992 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,616 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 13; Headlights (exterior lighting) 12; Switch (exterior lighting) 12.
 
 ### 1993 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,801 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 81; Gasoline (engine and engine cooling) 17; Headlights (exterior lighting) 12.
 
 ### 1994 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,726 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 30; Engine (engine and engine cooling) 18; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10.
 
 ### 1995 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,726 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 15; Automatic transmission (power train) 14; Rotor (service brakes, hydraulic) 12.
 
 ### 1996 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 5; Manifold/header/muffler/tail pipe (engine and engine cooling) 5; Engine (engine and engine cooling) 4.
 
 ### 1997 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 10; Engine and engine cooling 8; Automatic transmission (power train) 5.
 
 ### 1999 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 6 cyl, 2.5 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 2,829-2,941 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 39; Sun/moon roof assembly (visibility) 33; Automatic transmission (power train) 31.
 
 ### 2000 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Most-reported owner complaints (NHTSA): Electrical system 25; Fuel pump (fuel system, gasoline) 23; Alternator/generator/regulator (electrical system) 20.
 
 ### 2001 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 8; Automatic transmission (power train) 7; Electrical system 7.
 
 ### 2002 Mercury Cougar
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 22; Fuel pump (fuel system, gasoline) 16; Engine 9.

@@ -5,20 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2023 BMW XM
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L, Premium and Electricity: 14.
 - Curb weight: 6,063 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 BMW XM
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L, Premium and Electricity: 14.
 - Curb weight: 6,063 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 BMW XM
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L, Premium and Electricity: 14.
 - Curb weight: 6,063 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 BMW XM
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L, Premium and Electricity: 14.
 - Curb weight: 6,127 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 BMW XM
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L, Premium and Electricity: 16.

@@ -5,94 +5,114 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1986 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 25.
 
 ### 1987 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 25.
 - Curb weight: 2,326 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 25.
 - Curb weight: 2,326 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 25.
 - Curb weight: 2,326 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4.
 
 ### 1990 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,515-2,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 6; Buckle assembly (seat belts) 5; Automatic transmission (power train) 3.
 
 ### 1991 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,515-2,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Retractor (seat belts) 4.
 
 ### 1992 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.7 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,515-2,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Ignition (electrical system) 4; Seat belts 3.
 
 ### 1993 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.7 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25.
 - Curb weight: 2,515-2,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 3; Seat belts 3.
 
 ### 1994 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 1.8 L: 24-25.
 - Curb weight: 2,529-2,617 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 13; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Automatic transmission (power train) 4.
 
 ### 1995 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 1.8 L: 24-25.
 - Curb weight: 2,529-2,617 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 13; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Air bags 5.
 
 ### 1996 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 1.8 L: 25.
 - Curb weight: 2,529-2,617 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Frontal (air bags) 4; Vehicle speed control 3.
 
 ### 1997 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 1.8 L: 25.
 - Curb weight: 2,529 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Sun/moon roof assembly (visibility) 4; Electrical system 3; Frontal (air bags) 3.
 
 ### 1998 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,529-2,639 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 1.8 L: 24-25.
 - Curb weight: 2,529-2,639 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,529-2,639 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Seat belts 3; Tires 3.
 
 ### 2001 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,529-2,639 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 30; Auto (AV-S7), 4 cyl, 1.5 L: 32-33.
 - Curb weight: 3,084 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 192; Assist (lane departure) 10; Electrical system 5.
 
 ### 2024 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 1.5 L: 30; Auto (AV-S7), 4 cyl, 1.5 L: 32-33.
 - Curb weight: 3,084-3,219 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 52; Automatic emergency braking (forward collision avoidance) 3.
 
 ### 2025 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 1.5 L: 30; Auto (AV-S7), 4 cyl, 1.5 L: 32-33.
 - Curb weight: 3,084-3,219 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 9.
 
 ### 2026 Acura Integra
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 1.5 L: 30; Auto (AV-S7), 4 cyl, 1.5 L: 32.
 - Curb weight: 3,084-3,219 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 4.

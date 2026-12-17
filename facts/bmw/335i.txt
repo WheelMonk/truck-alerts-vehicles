@@ -5,50 +5,60 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.0 L: 21.
 - Curb weight: 3,417-4,012 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 78; Electrical system 51; Air bags 38.
 
 ### 2008 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 3,571-3,946 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 47; Air bags 41; Electrical system 34.
 
 ### 2009 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 19-20; Auto (S6), 6 cyl, 3.0 L: 20.
 - Curb weight: 3,571-3,946 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 29; Fuel system, gasoline 23; Electrical system 15.
 
 ### 2010 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 19-20; Auto (S6), 6 cyl, 3.0 L: 20.
 - Curb weight: 3,571-4,001 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13; Electrical system 9; Fuel system, gasoline 7.
 
 ### 2011 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21-22; Man 6-spd, 6 cyl, 3.0 L: 21-22.
 - Curb weight: 3,571-4,001 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 37; Air bags 34; Electrical system 16.
 
 ### 2012 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21-22; Man 6-spd, 6 cyl, 3.0 L: 22-23; Auto (S8), 6 cyl, 3.0 L: 26.
 - Curb weight: 3,571-4,001 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 15; Engine 4; Seats 3.
 
 ### 2013 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Man 6-spd, 6 cyl, 3.0 L: 22-23; Auto (S8), 6 cyl, 3.0 L: 24-26.
 - Curb weight: 3,571-4,001 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 11; Engine 11.
 
 ### 2014 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 23; Auto (S8), 6 cyl, 3.0 L: 24-25.
 - Curb weight: 3,571-4,010 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Electrical system 4; Power train 4.
 
 ### 2015 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25; Man 6-spd, 6 cyl, 3.0 L: 23-24.
 - Curb weight: 3,545-4,010 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2016 BMW 335i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23.
 - Curb weight: 4,010 lb (Transport Canada, across cab, bed and drive versions).

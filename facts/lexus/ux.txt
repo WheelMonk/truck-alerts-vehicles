@@ -5,33 +5,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2019 Lexus UX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 33; Auto (AV-S6), 4 cyl, 2.0 L: 39-42.
 - Curb weight: 3,307-3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Lexus UX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 33; Auto (AV-S6), 4 cyl, 2.0 L: 39-42.
 - Curb weight: 3,307-3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Lexus UX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 32; Auto (AV-S6), 4 cyl, 2.0 L: 39-42.
 - Curb weight: 3,307-3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Lexus UX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 32; Auto (AV-S6), 4 cyl, 2.0 L: 39-42.
 - Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Lexus UX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.0 L: 39-42.
 - Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Lexus UX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.0 L: 39-42.
 - Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Lexus UX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.0 L: 42-43; Auto (variable gear ratios), 4 cyl, 2.0 L: 42-43.
 - Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Lexus UX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.0 L: 42-43; Auto (variable gear ratios), 4 cyl, 2.0 L: 42-43.
 - Curb weight: 3,516 lb (Transport Canada, across cab, bed and drive versions).

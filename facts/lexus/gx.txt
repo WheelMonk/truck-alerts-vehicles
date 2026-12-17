@@ -5,115 +5,140 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
 - Most-reported owner complaints (NHTSA): Driveshaft (power train) 5; Power train 4; Vehicle speed control 4.
 
 ### 2004 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 20; Body (structure) 14; Structure 7.
 
 ### 2005 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 10; Structure 5; Vehicle speed control 4.
 
 ### 2006 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 10; Air bags 8; Engine 3.
 
 ### 2007 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 7; Structure 4; Vehicle speed control 4.
 
 ### 2008 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes, hydraulic 3.
 
 ### 2009 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 17.
 - Curb weight: 5,309 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 9; Service brakes, hydraulic 3; Suspension 3.
 
 ### 2011 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 17.
 - Curb weight: 5,309 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 23; Engine 4.
 
 ### 2012 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 17.
 - Curb weight: 5,309 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8.
 
 ### 2013 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 17.
 - Curb weight: 5,179 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2014 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 17.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 6; Electrical system 5.
 
 ### 2015 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 17.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 17.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3.
 
 ### 2017 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 3.
 
 ### 2018 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 3.
 
 ### 2019 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3.
 
 ### 2023 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.6 L: 16.
 - Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 17.
 - Curb weight: 5,181-5,666 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Electrical system 4; Power train 3.
 
 ### 2025 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 17.
 - Curb weight: 5,666 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 17.
 - Curb weight: 5,666 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Lexus GX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 17.

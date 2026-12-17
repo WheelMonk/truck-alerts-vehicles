@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 BMW 435i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25; Man 6-spd, 6 cyl, 3.0 L: 23.
 - Curb weight: 3,609-3,754 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 10; Fuel/propulsion system 9; Power train 5.
 
 ### 2015 BMW 435i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-25; Man 6-spd, 6 cyl, 3.0 L: 23-24.
 - Curb weight: 3,580-4,270 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2016 BMW 435i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 22-23; Auto (S8), 6 cyl, 3.0 L: 23-24.
 - Curb weight: 3,580-4,270 lb (Transport Canada, across cab, bed and drive versions).
 

@@ -8,6 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,206-4,575 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Pontiac Montana SV6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-19; Auto 4-spd, 6 cyl, 3.9 L: 19.
 - Curb weight: 4,206-4,575 lb (Transport Canada, across cab, bed and drive versions).
 

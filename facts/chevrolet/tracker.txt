@@ -32,36 +32,43 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,194-2,694 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Chevrolet Tracker
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 21; Auto 4-spd, 4 cyl, 1.6 L: 21; Man 5-spd, 4 cyl, 1.6 L: 22.
 - Curb weight: 2,502-2,694 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 1999 Chevrolet Tracker
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 1.6 L: 23.
 - Curb weight: 2,723-2,987 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 9; Frontal (air bags) 5; Switch (electrical system) 5.
 
 ### 2000 Chevrolet Tracker
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 1.6 L: 23-24.
 - Curb weight: 2,723-2,987 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 18; Frame and members (structure) 15; Front (suspension) 13.
 
 ### 2001 Chevrolet Tracker
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 17-18; Auto 4-spd, 4 cyl, 2.0 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 21.
 - Curb weight: 2,723-2,987 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 7; Frontal (air bags) 6; Steering 6.
 
 ### 2002 Chevrolet Tracker
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 17-18; Auto 4-spd, 4 cyl, 2.0 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 2,723-2,987 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 11; Underbody shields (structure) 6; Front (suspension) 5.
 
 ### 2003 Chevrolet Tracker
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 17-18; Auto 4-spd, 4 cyl, 2.0 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 2,723-2,987 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 17; Air bags 4; Electrical system 4.
 
 ### 2004 Chevrolet Tracker
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18.
 - Curb weight: 2,987 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 5; Air bags 4.

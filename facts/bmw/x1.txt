@@ -8,72 +8,87 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,726 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 26-27.
 - Curb weight: 3,726-3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 31; Electrical system 28; Engine 25.
 
 ### 2014 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,726-3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 37; Electrical system 31; Engine 17.
 
 ### 2015 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,726-3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 31; Air bags 29; Engine 21.
 
 ### 2016 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 32; Visibility/wiper 18; Body (structure) 15.
 
 ### 2017 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 50; Service brakes 26; Electrical system 24.
 
 ### 2018 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 20; Electrical system 7; Air bags 6.
 
 ### 2019 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5.
 
 ### 2020 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
 - Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4; Engine 3.
 
 ### 2021 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
 - Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Electrical system 3.
 
 ### 2022 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27.
 - Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 28.
 - Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electronic stability control (esc) 31; Service brakes 31; Service brakes, hydraulic 21.
 
 ### 2024 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-28.
 - Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electronic stability control (esc) 10; Service brakes 10; Service brakes, hydraulic 9.
 
 ### 2025 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26-28.
 - Curb weight: 3,814 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Power train 6; Service brakes 4.
 
 ### 2026 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,827-3,856 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 BMW X1
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27-28.

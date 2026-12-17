@@ -11,39 +11,47 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,789 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Hyundai Elantra GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.8 L: 30; Man 6-spd, 4 cyl, 1.8 L: 30.
 - Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Hyundai Elantra GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6.
 
 ### 2015 Hyundai Elantra GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Hyundai Elantra GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5.
 
 ### 2017 Hyundai Elantra GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 2,855 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 21; Power train 5; Service brakes 3.
 
 ### 2018 Hyundai Elantra GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 25; Man 6-spd, 4 cyl, 2.0 L: 26; Auto (S6), 4 cyl, 2.0 L: 27; Auto (AM7), 4 cyl, 1.6 L: 28.
 - Curb weight: 2,943-3,067 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 30; Electrical system 4; Fuel/propulsion system 4.
 
 ### 2019 Hyundai Elantra GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 26; Auto (S6), 4 cyl, 2.0 L: 27; Auto (AM7), 4 cyl, 1.6 L: 28.
 - Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 10.
 
 ### 2020 Hyundai Elantra GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 26; Auto (S6), 4 cyl, 2.0 L: 27; Auto (AM-S7), 4 cyl, 1.6 L: 28.
 - Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6.

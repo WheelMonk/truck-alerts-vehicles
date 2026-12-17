@@ -32,5 +32,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Belts and associated pulleys (engine and engine cooling) 4.
 
 ### 1993 Chrysler FIFTH AVENUE
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 20.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8.

@@ -8,16 +8,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,474-2,540 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Volkswagen Quantum
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.1 L: 18; Man 5-spd, 5 cyl, 2.1 L: 18-19; Auto 3-spd, 4 cyl, 1.6 L, Diesel: 27; Man 5-spd, 4 cyl, 1.6 L, Diesel: 31-33.
 
 ### 1985 Volkswagen Quantum
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 17-19; Auto 3-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.6 L, Diesel: 31.
 
 ### 1986 Volkswagen Quantum
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 17-19; Auto 3-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 25.
 
 ### 1987 Volkswagen Quantum
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 17-19; Auto 3-spd, 5 cyl, 2.2 L: 18.
 
 ### 1988 Volkswagen Quantum
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 17-19; Auto 3-spd, 5 cyl, 2.2 L: 18.

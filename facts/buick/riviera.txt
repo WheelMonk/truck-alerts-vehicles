@@ -11,66 +11,81 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,697 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Buick Riviera
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 15; Auto 4-spd, 6 cyl, 4.1 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,697 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Buick Riviera
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,671-3,977 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,309 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,338 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,419 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 3.
 
 ### 1990 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,419 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Frontal (air bags) 3.
 
 ### 1991 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,419 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,419 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,419 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Automatic transmission (power train) 8.
 
 ### 1996 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-21.
 - Curb weight: 3,721 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Control module (tcm/pcm/tecm) (power train) 4; Cooling system (engine and engine cooling) 4.
 
 ### 1997 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19-20.
 - Curb weight: 3,721 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Electrical system 3; Rack and pinion (steering) 3.
 
 ### 1998 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,726 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Automatic transmission (power train) 3.
 
 ### 1999 Buick Riviera
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.

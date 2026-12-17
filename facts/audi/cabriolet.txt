@@ -5,17 +5,22 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1994 Audi Cabriolet
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
 
 ### 1995 Audi Cabriolet
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
 
 ### 1996 Audi Cabriolet
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 6.
 
 ### 1997 Audi Cabriolet
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.
 
 ### 1998 Audi Cabriolet
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19.

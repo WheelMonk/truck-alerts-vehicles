@@ -8,63 +8,77 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,305 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Oldsmobile Cutlass Supreme
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 8 cyl, 5.0 L: 16-17; Auto 3-spd, 6 cyl, 3.8 L: 18-19; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 22-23; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 23.
 
 ### 1985 Oldsmobile Cutlass Supreme
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18-19; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 23.
 - Curb weight: 3,181-3,254 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 8 cyl, 5.0 L: 19.
 - Curb weight: 3,181-3,254 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 3-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,159-3,232 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21.
 - Curb weight: 3,175-3,179 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 3; Structure 3.
 
 ### 1989 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21.
 - Curb weight: 2,959 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 5; Steering 3; Structure 3.
 
 ### 1990 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 3,133-3,508 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 7; Frame and members (structure) 5; Interior/under dash (electrical system) 5.
 
 ### 1991 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 21.
 - Curb weight: 3,133-3,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,133-3,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Man 5-spd, 6 cyl, 3.4 L: 18; Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,243-3,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,406-3,538 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Frontal (air bags) 4; Caliper (service brakes, hydraulic) 3.
 
 ### 1995 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 20.
 - Curb weight: 3,406-3,538 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 23; Air bags 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10.
 
 ### 1996 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,283-3,389 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Interior/under dash (electrical system) 3.
 
 ### 1997 Oldsmobile Cutlass Supreme
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Curb weight: 3,283-3,389 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rack and pinion (steering) 8; Rotor (service brakes, hydraulic) 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.

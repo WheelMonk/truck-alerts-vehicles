@@ -5,22 +5,29 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1989 BMW 325i/325is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
 
 ### 1990 BMW 325i/325is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
 
 ### 1991 BMW 325i/325is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
 
 ### 1992 BMW 325i/325is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 19.
 
 ### 1993 BMW 325i/325is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20.
 
 ### 1994 BMW 325i/325is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20.
 
 ### 1995 BMW 325i/325is
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20.

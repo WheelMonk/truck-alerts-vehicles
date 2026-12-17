@@ -5,43 +5,53 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1989 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,657-2,690 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Injectors (fuel system, gasoline) 6; Engine (engine and engine cooling) 3; Fuel injection system (fuel system, gasoline) 3.
 
 ### 1990 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,657-2,690 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Injectors (fuel system, gasoline) 12; Fuel injection system (fuel system, gasoline) 8; Engine (engine and engine cooling) 4.
 
 ### 1991 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 2,657-2,690 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 2,657-2,690 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 2,657-2,690 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20.
 
 ### 1995 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 2,813 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 8; Fuel/propulsion system 8; Frontal (air bags) 7.
 
 ### 1996 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 2,813 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 2,813 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Nissan 240SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 2,800 lb (Transport Canada, across cab, bed and drive versions).

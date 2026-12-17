@@ -5,60 +5,72 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 2.9 L: 16; Auto (S5), 5 cyl, 2.5 L: 18.
 - Curb weight: 4,511 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 39; Electrical system 13; Power train 7.
 
 ### 2004 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 2.9 L: 16; Auto (S5), 5 cyl, 2.5 L: 18-19.
 - Curb weight: 4,511 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 152; Automatic transmission (power train) 102; Power train 37.
 
 ### 2005 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S4), 6 cyl, 2.9 L: 16; Auto (S5), 5 cyl, 2.5 L: 17-18.
 - Curb weight: 4,268-4,610 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 50; Automatic transmission (power train) 38; Engine 29.
 
 ### 2006 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S5), 5 cyl, 2.5 L: 17-18.
 - Curb weight: 4,268-4,718 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Engine 6; Tread/belt (tires) 5.
 
 ### 2007 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S5), 5 cyl, 2.5 L: 17-18; Auto (S6), 6 cyl, 3.2 L: 17.
 - Curb weight: 4,376-4,489 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 13; Engine 4; Steering 4.
 
 ### 2008 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S6), 6 cyl, 3.2 L: 16.
 - Curb weight: 4,654-4,755 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Engine 6; Seat belts 4.
 
 ### 2009 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S6), 6 cyl, 3.2 L: 16-17.
 - Curb weight: 4,654-4,755 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2010 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 15; Auto (S6), 6 cyl, 3.2 L: 17-18.
 - Curb weight: 4,654-4,755 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2011 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16; Auto (S6), 6 cyl, 3.2 L: 18.
 - Curb weight: 4,542 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Engine 5.
 
 ### 2012 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 18-19.
 - Curb weight: 4,542 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 18-19.
 - Curb weight: 4,762 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2014 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 18-19.
 - Curb weight: 4,762 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -66,58 +78,70 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,762 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25.
 - Curb weight: 6,063 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 86; Electrical system 55; Body (structure) 21.
 
 ### 2017 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25.
 - Curb weight: 4,336-5,115 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 27; Electrical system 19; Service brakes 7.
 
 ### 2018 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
 - Curb weight: 4,336-5,115 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 17; Service brakes 12; Fuel/propulsion system 6.
 
 ### 2019 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25.
 - Curb weight: 4,336-5,115 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 12; Engine 10; Body (structure) 5.
 
 ### 2020 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 21-25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
 - Curb weight: 4,336-5,115 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Engine 7; Service brakes 5.
 
 ### 2021 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
 - Curb weight: 4,524-5,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 16; Engine 10; Service brakes 7.
 
 ### 2022 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 26-27.
 - Curb weight: 4,524-5,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Fuel/propulsion system 10; Engine 6.
 
 ### 2023 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-25; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
 - Curb weight: 4,524-5,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Rearview system braking (back over prevention) 8; Camera (back over prevention) 5.
 
 ### 2024 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
 - Curb weight: 4,524-5,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 17; Power train 5; Service brakes 5.
 
 ### 2025 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-26; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
 - Curb weight: 4,524-5,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Automatic emergency braking (forward collision avoidance) 7; Service brakes 7.
 
 ### 2026 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
 - Curb weight: 4,449-5,060 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Volvo XC90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23-25.

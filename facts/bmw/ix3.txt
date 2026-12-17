@@ -8,5 +8,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,038 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 BMW iX3
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-118.
 - Curb weight: 5,038 lb (Transport Canada, across cab, bed and drive versions).

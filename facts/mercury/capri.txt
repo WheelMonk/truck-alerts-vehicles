@@ -14,27 +14,34 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,776-2,989 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Mercury Capri
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 8 cyl, 5.0 L: 16-17; Auto 3-spd, 4 cyl, 2.3 L: 19-20; Auto 3-spd, 6 cyl, 3.8 L: 19; Man 5-spd, 4 cyl, 2.3 L: 19; Man 4-spd, 4 cyl, 2.3 L: 21-22.
 - Curb weight: 2,776-2,989 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Mercury Capri
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.3 L: 20; Man 4-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,873-2,937 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
 
 ### 1986 Mercury Capri
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 3-spd, 6 cyl, 3.8 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 20; Man 4-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,793-3,157 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Mercury Capri
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 23-24.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Engine (engine and engine cooling) 3; Frontal (air bags) 3.
 
 ### 1992 Mercury Capri
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 23-24.
 
 ### 1993 Mercury Capri
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 21; Man 5-spd, 4 cyl, 1.6 L: 23-24.
 
 ### 1994 Mercury Capri
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 21; Man 5-spd, 4 cyl, 1.6 L: 23-24.

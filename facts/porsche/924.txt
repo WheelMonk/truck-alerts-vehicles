@@ -8,9 +8,11 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,624-2,778 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Porsche 924
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 2,668 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Porsche 924
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 2,734 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,149 +5,179 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1998 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,009 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 13; Tires 7; Windshield (visibility) 6.
 
 ### 1999 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 14; Engine and engine cooling 11; Wheel bearing (suspension) 11.
 
 ### 2000 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,018 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 9; Wheel bearing (suspension) 9; Rear (suspension) 7.
 
 ### 2001 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,109 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 22; Frontal (air bags) 10; Clutch assembly (power train) 9.
 
 ### 2002 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,109 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 20; Automatic transmission (power train) 13; Suspension 8.
 
 ### 2003 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 21.
 - Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 29; Fuel/propulsion system 26; Air bags 20.
 
 ### 2004 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.5 L: 18-21; Auto 4-spd, 4 cyl, 2.5 L: 19-21.
 - Curb weight: 3,086-3,241 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 63; Fuel system, gasoline 58; Engine 23.
 
 ### 2005 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 19-22; Man 5-spd, 4 cyl, 2.5 L: 19-23.
 - Curb weight: 3,086-3,241 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 18; Vehicle speed control 16; Fuel/propulsion system 14.
 
 ### 2006 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 20-22; Man 5-spd, 4 cyl, 2.5 L: 20-22.
 - Curb weight: 3,142-3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 20; Engine 11; Suspension 11.
 
 ### 2007 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 20-22; Man 5-spd, 4 cyl, 2.5 L: 21-22.
 - Curb weight: 3,142-3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 11; Engine 9; Vehicle speed control 8.
 
 ### 2008 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 20-22; Man 5-spd, 4 cyl, 2.5 L: 21-22.
 - Curb weight: 3,142-3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 11; Engine 7; Vehicle speed control 6.
 
 ### 2009 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.5 L: 21-22; Man 5-spd, 4 cyl, 2.5 L: 22.
 - Curb weight: 3,269 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 39; Engine 27; Electrical system 22.
 
 ### 2010 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.5 L: 21-22; Man 5-spd, 4 cyl, 2.5 L: 22.
 - Curb weight: 3,269 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seats 76; Air bags 41; Engine 34.
 
 ### 2011 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.5 L: 21-23; Man 5-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 60; Air bags 29; Service brakes 17.
 
 ### 2012 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.5 L: 21-23; Man 5-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 3,307-3,461 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 27; Air bags 20; Vehicle speed control 17.
 
 ### 2013 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.5 L: 21-23; Man 5-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 3,307-3,461 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 27; Air bags 13; Service brakes 9.
 
 ### 2014 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (variable gear ratios), 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 27.
 - Curb weight: 3,417-3,677 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 93; Engine 69; Air bags 55.
 
 ### 2015 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.5 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 27.
 - Curb weight: 3,303-3,635 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 131; Air bags 103; Power train 95.
 
 ### 2016 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.5 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 27.
 - Curb weight: 3,303-3,635 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 100; Electrical system 90; Engine 60.
 
 ### 2017 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (AV-S8), 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 28.
 - Curb weight: 3,303-3,635 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 166; Electrical system 104; Visibility/wiper 104.
 
 ### 2018 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (AV-S8), 4 cyl, 2.0 L: 25; Auto (AV-S6), 4 cyl, 2.5 L: 28.
 - Curb weight: 3,303-3,635 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 135; Air bags 99; Electrical system 70.
 
 ### 2019 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.5 L: 29.
 - Curb weight: 3,459-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 370; Electrical system 134; Engine 109.
 
 ### 2020 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.5 L: 29.
 - Curb weight: 3,459-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 252; Electrical system 102; Engine 83.
 
 ### 2021 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.5 L: 29.
 - Curb weight: 3,459-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 76; Engine 36; Electrical system 35.
 
 ### 2022 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.5 L: 26; Auto (AV-S7), 4 cyl, 2.5 L: 29.
 - Curb weight: 3,459-3,549 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Visibility/wiper 20; Engine 12; Electrical system 11.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 20; Engine 12; Automatic emergency braking (forward collision avoidance) 11.
 
 ### 2023 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.5 L: 26; Auto (AV-S7), 4 cyl, 2.5 L: 29.
 - Curb weight: 3,459-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 11; Automatic emergency braking (forward collision avoidance) 8; Electrical system 7.
 
 ### 2024 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.5 L: 26-29.
 - Curb weight: 3,459-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 7; Automatic emergency braking (forward collision avoidance) 5; Visibility/wiper 5.
 
 ### 2025 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.5 L: 26-29; Auto (AV-S6), 4 cyl, 2.5 L: 35.
 - Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 15; Fuel/propulsion system 13; Automatic emergency braking (forward collision avoidance) 11.
 
 ### 2026 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.5 L: 26-29; Auto (AV-S6), 4 cyl, 2.5 L: 35.
 - Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Automatic emergency braking (forward collision avoidance) 7; Visibility/wiper 6.
 
 ### 2027 Subaru Forester
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.5 L: 26-29; Auto (AV-S6), 4 cyl, 2.5 L: 31-36.

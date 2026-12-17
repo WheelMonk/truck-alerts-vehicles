@@ -5,25 +5,33 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Mitsubishi Precis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 4-spd Doubled, 4 cyl, 1.6 L: 25; Auto 3-spd, 4 cyl, 1.6 L: 26; Man 4-spd Doubled, 4 cyl, 1.4 L: 31; Man 4-spd, 4 cyl, 1.4 L: 34.
 
 ### 1987 Mitsubishi Precis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 24; Man 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 27.
 
 ### 1988 Mitsubishi Precis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28.
 
 ### 1989 Mitsubishi Precis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28.
 
 ### 1990 Mitsubishi Precis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 
 ### 1991 Mitsubishi Precis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 
 ### 1992 Mitsubishi Precis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 
 ### 1993 Mitsubishi Precis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27.

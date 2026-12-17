@@ -5,25 +5,30 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Land Rover LR3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 4.0 L: 14; Auto (S6), 8 cyl, 4.4 L: 14.
 - Curb weight: 5,426 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 17; Suspension 13; Tires 12.
 
 ### 2006 Land Rover LR3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 4.0 L: 14; Auto (S6), 8 cyl, 4.4 L: 14.
 - Curb weight: 5,315-5,426 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 11; Electrical system 8; Tires 5.
 
 ### 2007 Land Rover LR3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.0 L: 14; Auto (S6), 8 cyl, 4.4 L: 14.
 - Curb weight: 5,315-5,426 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 5.
 
 ### 2008 Land Rover LR3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14.
 - Curb weight: 5,315-5,426 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 3.
 
 ### 2009 Land Rover LR3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14.
 - Curb weight: 5,315-5,426 lb (Transport Canada, across cab, bed and drive versions).

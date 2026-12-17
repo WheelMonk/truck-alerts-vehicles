@@ -5,26 +5,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Pontiac Fiero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 24; Man 4-spd, 4 cyl, 2.5 L: 24-25.
 - Curb weight: 2,449 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 9; Engine (engine and engine cooling) 7; Alternator/generator/regulator (electrical system) 3.
 
 ### 1985 Pontiac Fiero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18; Man 4-spd, 6 cyl, 2.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 25; Man 5-spd, 4 cyl, 2.5 L: 25.
 - Curb weight: 2,449-2,515 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 8; Engine (engine and engine cooling) 4; Conventional (parking brake) 3.
 
 ### 1986 Pontiac Fiero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 19; Man 4-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 25; Man 5-spd, 4 cyl, 2.5 L: 25.
 - Curb weight: 2,489-2,696 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 7; Conventional (parking brake) 3; Engine and engine cooling 3.
 
 ### 1987 Pontiac Fiero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 5-spd, 4 cyl, 2.5 L: 25.
 - Curb weight: 2,551-2,714 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Catalytic convertor (engine and engine cooling) 4; Gas recirculation valve (egr valve) (engine and engine cooling) 4; Manifold/header/muffler/tail pipe (engine and engine cooling) 4.
 
 ### 1988 Pontiac Fiero
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 5-spd, 4 cyl, 2.5 L: 25.
 - Curb weight: 2,604-2,791 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 4.

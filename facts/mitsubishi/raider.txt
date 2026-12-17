@@ -5,19 +5,24 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 Mitsubishi Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 15-17; Auto 5-spd, 8 cyl, 4.7 L: 15; Man 6-spd, 8 cyl, 4.7 L: 15; Man 6-spd, 6 cyl, 3.7 L: 16.
 - Most-reported owner complaints (NHTSA): Air bags 29; Electrical system 7; Power train 5.
 
 ### 2007 Mitsubishi Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 15-17; Auto 5-spd, 8 cyl, 4.7 L: 15; Man 6-spd, 8 cyl, 4.7 L: 15; Man 6-spd, 6 cyl, 3.7 L: 16.
 - Most-reported owner complaints (NHTSA): Air bags 20; Electrical system 4; Service brakes 3.
 
 ### 2008 Mitsubishi Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 15-17; Auto 5-spd, 8 cyl, 4.7 L: 15; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Man 6-spd, 6 cyl, 3.7 L: 18.
 - Most-reported owner complaints (NHTSA): Air bags 6.
 
 ### 2009 Mitsubishi Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 15-17; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Man 6-spd, 6 cyl, 3.7 L: 16-18.
 
 ### 2010 Mitsubishi Raider
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17.

@@ -5,21 +5,26 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Hyundai Entourage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,400 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 51; Suspension 32; Latches/locks/linkages 20.
 
 ### 2008 Hyundai Entourage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,400 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 12; Door (structure) 10; Suspension 10.
 
 ### 2009 Hyundai Entourage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,400 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Hyundai Entourage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 19.
 
 ### 2011 Hyundai Entourage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21.

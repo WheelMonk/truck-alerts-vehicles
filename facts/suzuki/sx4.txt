@@ -5,36 +5,43 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Suzuki SX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23-24; Auto 4-spd, 4 cyl, 2.0 L: 24-25.
 - Curb weight: 2,646-2,800 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 43; Frontal (air bags) 7; Sensor/control module (air bags) 7.
 
 ### 2008 Suzuki SX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23-25; Auto 4-spd, 4 cyl, 2.0 L: 24-26.
 - Curb weight: 2,646-2,800 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 68; Electrical system 12; Seat belts 10.
 
 ### 2009 Suzuki SX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 23-25; Auto 4-spd, 4 cyl, 2.0 L: 24-26.
 - Curb weight: 2,646-2,800 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 27; Electrical system 4; Engine 4.
 
 ### 2010 Suzuki SX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 25-28; Man 6-spd, 4 cyl, 2.0 L: 25-26.
 - Curb weight: 2,747-2,992 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 6; Electrical system 4; Vehicle speed control 4.
 
 ### 2011 Suzuki SX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 25-28; Man 6-spd, 4 cyl, 2.0 L: 25-26.
 - Curb weight: 2,747-2,992 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3; Electrical system 3.
 
 ### 2012 Suzuki SX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 25-28; Man 6-spd, 4 cyl, 2.0 L: 25-26.
 - Curb weight: 2,747-2,901 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 15; Air bags 14; Power train 5.
 
 ### 2013 Suzuki SX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 25-28; Man 6-spd, 4 cyl, 2.0 L: 25-26.
 - Curb weight: 2,747-3,000 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 4; Steering 4; Air bags 3.

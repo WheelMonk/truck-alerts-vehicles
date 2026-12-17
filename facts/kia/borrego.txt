@@ -5,14 +5,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Kia Borrego
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.6 L: 17-18; Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,469 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Service brakes 12; Power train 11.
 
 ### 2010 Kia Borrego
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.6 L: 17-18; Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,460-4,621 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Kia Borrego
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.6 L: 17-18; Auto 5-spd, 6 cyl, 3.8 L: 18.
 - Curb weight: 4,460-4,621 lb (Transport Canada, across cab, bed and drive versions).

@@ -14,15 +14,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,928-3,135 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Mercury MARQUIS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16-17; Auto 3-spd, 6 cyl, 3.8 L: 17-18; Auto 3-spd, 4 cyl, 2.3 L: 19-20; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 2,928-3,135 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 5.
 
 ### 1985 Mercury MARQUIS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.3 L: 20.
 - Curb weight: 3,000-3,298 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Mercury MARQUIS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.3 L: 20.
 - Curb weight: 2,930-3,115 lb (Transport Canada, across cab, bed and drive versions).
 

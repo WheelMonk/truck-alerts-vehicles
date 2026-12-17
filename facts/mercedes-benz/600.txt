@@ -5,11 +5,14 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1992 Mercedes-Benz 600
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 6.0 L: 12.
 
 ### 1993 Mercedes-Benz 600
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 6.0 L: 12-13.
 - Curb weight: 4,453-5,093 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Mercedes-Benz 600
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 15.

@@ -5,26 +5,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2001 Pontiac Aztek
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19-20.
 - Curb weight: 3,810-3,979 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 27; Air conditioner (equipment) 22; Air bags 16.
 
 ### 2002 Pontiac Aztek
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
 - Curb weight: 4,096 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Wheel bearing (suspension) 14; Air conditioner (equipment) 8.
 
 ### 2003 Pontiac Aztek
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
 - Curb weight: 4,096 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 19; Fuel/propulsion system 12; Fuel system, gasoline 10.
 
 ### 2004 Pontiac Aztek
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
 - Curb weight: 3,779 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Fuel/propulsion system 8; Wheel bearing (suspension) 8.
 
 ### 2005 Pontiac Aztek
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-19.
 - Curb weight: 3,779 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Engine 4; Fuel system, gasoline 3.

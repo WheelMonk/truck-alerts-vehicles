@@ -5,20 +5,24 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2019 Hyundai Veloster N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,106 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Hyundai Veloster N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,106 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 4.
 
 ### 2021 Hyundai Veloster N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 22; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,106 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Blind spot detection (lane departure) 7; Steering 6; Electrical system 3.
 
 ### 2022 Hyundai Veloster N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 22; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,106 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 21; Assist (lane departure) 13; Blind spot detection (lane departure) 13.

@@ -24,25 +24,30 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,535-2,734 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Mazda MX-6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,698 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 6; Gasoline (engine and engine cooling) 5; Automatic transmission (power train) 4.
 
 ### 1994 Mazda MX-6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,624-2,800 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 9; Electrical system 4; Frontal (air bags) 4.
 
 ### 1995 Mazda MX-6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,624-2,800 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7; Frontal (air bags) 7; Air bags 3.
 
 ### 1996 Mazda MX-6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,624-2,800 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 6.
 
 ### 1997 Mazda MX-6
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 2,624-2,800 lb (Transport Canada, across cab, bed and drive versions).

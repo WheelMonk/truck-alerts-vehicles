@@ -9,14 +9,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 4; Vehicle speed control 3.
 
 ### 2024 Mercedes-Benz EQE-Class Sedan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 73-96.
 - Curb weight: 5,456-5,600 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 5; Automatic emergency braking (forward collision avoidance) 3.
 
 ### 2025 Mercedes-Benz EQE-Class Sedan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 70-94.
 - Curb weight: 5,456-5,600 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mercedes-Benz EQE-Class Sedan
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 70-94.
 - Curb weight: 5,456-5,600 lb (Transport Canada, across cab, bed and drive versions).

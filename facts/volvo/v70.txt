@@ -5,64 +5,77 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1998 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19; Auto 4-spd, 5 cyl, 2.4 L: 19-21; Man 5-spd, 5 cyl, 2.3 L: 19; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,155-3,263 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 22; Headlights (exterior lighting) 11; Control unit/module (service brakes, hydraulic) 10.
 
 ### 1999 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 19-20; Auto 4-spd, 5 cyl, 2.4 L: 19-21; Man 5-spd, 5 cyl, 2.3 L: 20; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,034-3,735 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 79; Electrical system 52; Engine and engine cooling 10.
 
 ### 2000 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 5 cyl, 2.4 L: 18-21; Auto 4-spd, 5 cyl, 2.4 L: 19-20; Auto 4-spd, 5 cyl, 2.3 L: 20; Man 5-spd, 5 cyl, 2.3 L: 21; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,120-3,671 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 68; Electrical system 30; Fuel system, gasoline 8.
 
 ### 2001 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.4 L: 18-20; Auto (S5), 5 cyl, 2.3 L: 20; Auto 5-spd, 5 cyl, 2.4 L: 20-21; Man 5-spd, 5 cyl, 2.3 L: 21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,369-3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 94; Electrical system 48; Automatic transmission (power train) 47.
 
 ### 2002 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.3 L: 20; Auto (S5), 5 cyl, 2.4 L: 20; Auto 5-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.3 L: 21; Man 5-spd, 5 cyl, 2.4 L: 21.
 - Curb weight: 3,369-3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 16; Vehicle speed control 14; Fuel/propulsion system 11.
 
 ### 2003 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 19; Auto (S5), 5 cyl, 2.3 L: 20; Auto 5-spd, 5 cyl, 2.4 L: 20-22; Man 5-spd, 5 cyl, 2.3 L: 20; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 6; Air bags 3; Automatic transmission (power train) 3.
 
 ### 2004 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.3 L: 19; Auto (S5), 5 cyl, 2.5 L: 19; Man 6-spd, 5 cyl, 2.5 L: 19; Auto 5-spd, 5 cyl, 2.5 L: 20-21; Man 5-spd, 5 cyl, 2.3 L: 20; Auto 5-spd, 5 cyl, 2.4 L: 22; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,274-3,777 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine and engine cooling 19; Electrical system 11; Fuel system, gasoline 9.
 
 ### 2005 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 18-22; Man 6-spd, 5 cyl, 2.5 L: 19; Auto (S5), 5 cyl, 2.4 L: 20; Man 6-spd, 5 cyl, 2.4 L: 20; Auto 5-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,274-3,777 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 4.
 
 ### 2006 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 18; Man 6-spd, 5 cyl, 2.5 L: 19; Auto (S5), 5 cyl, 2.5 L: 20-21; Auto 5-spd, 5 cyl, 2.5 L: 20; Man 6-spd, 5 cyl, 2.4 L: 20; Auto (S5), 5 cyl, 2.4 L: 21; Auto 5-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,274-3,697 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Electrical system 3.
 
 ### 2007 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 18; Man 6-spd, 5 cyl, 2.5 L: 19; Auto 5-spd, 5 cyl, 2.5 L: 20; Man 6-spd, 5 cyl, 2.4 L: 20; Auto (S5), 5 cyl, 2.4 L: 21; Auto (S5), 5 cyl, 2.5 L: 21; Auto 5-spd, 5 cyl, 2.4 L: 21; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,274-3,697 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 3.
 
 ### 2008 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 19.
 - Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Engine 3.
 
 ### 2009 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 20.
 - Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Volvo V70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 21.
 - Curb weight: 3,896 lb (Transport Canada, across cab, bed and drive versions).

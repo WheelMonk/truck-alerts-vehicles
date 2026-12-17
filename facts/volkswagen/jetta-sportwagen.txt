@@ -5,28 +5,35 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2008 Volkswagen Jetta SportWagen
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 24; Man 5-spd, 5 cyl, 2.5 L: 24.
 
 ### 2009 Volkswagen Jetta SportWagen
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 24; Man 5-spd, 5 cyl, 2.5 L: 24; Auto (S6), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Most-reported owner complaints (NHTSA): Service brakes 10; Electronic stability control (esc) 6; Electrical system 5.
 
 ### 2010 Volkswagen Jetta SportWagen
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 25; Auto 6-spd, 5 cyl, 2.5 L: 25; Auto (S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Most-reported owner complaints (NHTSA): Service brakes 7; Air bags 6; Fuel/propulsion system 5.
 
 ### 2011 Volkswagen Jetta SportWagen
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.5 L: 26; Auto (S6), 5 cyl, 2.5 L: 27; Auto (S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Most-reported owner complaints (NHTSA): Electrical system 15; Exterior lighting 5; Fuel/propulsion system 4.
 
 ### 2012 Volkswagen Jetta SportWagen
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 26; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Most-reported owner complaints (NHTSA): Electrical system 6; Fuel/propulsion system 5; Engine 4.
 
 ### 2013 Volkswagen Jetta SportWagen
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 26; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 8; Air bags 5; Electrical system 5.
 
 ### 2014 Volkswagen Jetta SportWagen
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 26; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 32; Man 6-spd, 4 cyl, 2.0 L, Diesel: 32.
 - Most-reported owner complaints (NHTSA): Suspension 10; Engine 5; Fuel/propulsion system 5.

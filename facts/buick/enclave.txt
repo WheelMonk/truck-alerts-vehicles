@@ -8,97 +8,117 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,082 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 4,780 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 129; Air bags 102; Steering 98.
 
 ### 2009 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 4,780 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 107; Engine 35; Power train 33.
 
 ### 2010 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 4,780-4,985 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 125; Engine 72; Power train 30.
 
 ### 2011 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 4,780-4,985 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 41; Air bags 38; Engine 35.
 
 ### 2012 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 4,780-4,985 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 24; Air bags 21; Electrical system 20.
 
 ### 2013 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 4,647-4,923 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 14; Power train 14; Electrical system 12.
 
 ### 2014 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 4,744-4,941 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 205; Electrical system 26; Power train 21.
 
 ### 2015 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 4,725-4,923 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 104; Electrical system 14; Engine 12.
 
 ### 2016 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 17-18.
 - Curb weight: 4,725-4,923 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 111; Engine 10; Power train 10.
 
 ### 2017 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L: 17-18.
 - Curb weight: 4,725-4,923 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 143; Electrical system 7; Engine 6.
 
 ### 2018 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,614 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 20; Power train 15; Engine 13.
 
 ### 2019 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,614 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 18; Electrical system 13; Engine 12.
 
 ### 2020 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,614 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 17; Electrical system 10; Power train 9.
 
 ### 2021 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,614 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 7; Electrical system 6; Body (structure) 3.
 
 ### 2022 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,614 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3; Service brakes 3.
 
 ### 2023 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,614 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 6; Electrical system 3; Fuel/propulsion system 3.
 
 ### 2024 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,361-4,614 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-23.
 - Curb weight: 4,733 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 13; Electrical system 10; Engine 5.
 
 ### 2026 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-22.
 - Curb weight: 4,733 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Buick Enclave
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-22.

@@ -11,6 +11,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,895 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 BMW 325i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 15.
 
 ### 1992 BMW 325i
@@ -26,30 +27,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
 
 ### 2001 BMW 325i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,241 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 33; Exterior lighting 20; Electrical system 18.
 
 ### 2002 BMW 325i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,106-3,241 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 45; Exterior lighting 38; Electrical system 16.
 
 ### 2003 BMW 325i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,241-3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 60; Exterior lighting 43; Electrical system 36.
 
 ### 2004 BMW 325i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 22.
 - Curb weight: 3,241-3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 61; Exterior lighting 43; Electrical system 20.
 
 ### 2005 BMW 325i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21; Auto (S6), 6 cyl, 2.5 L: 22.
 - Curb weight: 3,241-3,362 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 33; Exterior lighting 17; Electrical system 10.
 
 ### 2006 BMW 325i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Man 6-spd, 6 cyl, 3.0 L: 21.
 - Most-reported owner complaints (NHTSA): Air bags 209; Electrical system 81; Engine 50.

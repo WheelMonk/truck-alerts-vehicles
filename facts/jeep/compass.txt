@@ -5,104 +5,125 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 22-23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 105; Fuel/propulsion system 83; Engine 37.
 
 ### 2008 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 22-23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24-25.
 - Curb weight: 3,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 58; Body (structure) 29; Fuel/propulsion system 19.
 
 ### 2009 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 22-23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,095 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 18; Electrical system 8; Body (structure) 6.
 
 ### 2010 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 22-23; Auto (variable gear ratios), 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,071-3,223 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 18; Body (structure) 12; Seat belts 11.
 
 ### 2011 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 21-23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24-25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,071-3,223 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 35; Engine 30; Suspension 27.
 
 ### 2012 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 21-23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24-25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,082-3,247 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 36; Fuel/propulsion system 34; Air bags 28.
 
 ### 2013 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 21-23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24-25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,082-3,247 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 27; Air bags 16; Electrical system 13.
 
 ### 2014 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 21; Auto 6-spd, 4 cyl, 2.4 L: 23-24; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Auto 6-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,192-3,344 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 91; Engine 91; Seat belts 53.
 
 ### 2015 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 21; Auto 6-spd, 4 cyl, 2.4 L: 23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24-25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,097-3,261 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 30; Electrical system 22; Air bags 16.
 
 ### 2016 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 21; Auto 6-spd, 4 cyl, 2.4 L: 22-23; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24-25; Man 5-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,097-3,261 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 136; Electrical system 62; Power train 44.
 
 ### 2017 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 21; Auto 6-spd, 4 cyl, 2.4 L: 22-25; Auto (variable gear ratios), 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24-25; Auto 9-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.4 L: 25-26.
 - Curb weight: 3,097-3,261 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 84; Engine 71; Power train 41.
 
 ### 2018 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25; Auto 9-spd, 4 cyl, 2.4 L: 25; Man 6-spd, 4 cyl, 2.4 L: 25-26.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 480; Electrical system 378; Power train 153.
 
 ### 2019 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25; Auto 9-spd, 4 cyl, 2.4 L: 25; Man 6-spd, 4 cyl, 2.4 L: 25-26.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 163; Electrical system 142; Service brakes 38.
 
 ### 2020 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25; Auto 9-spd, 4 cyl, 2.4 L: 25; Man 6-spd, 4 cyl, 2.4 L: 25-26.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 79; Electrical system 66; Power train 29.
 
 ### 2021 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25; Auto 9-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 35; Engine 19; Power train 9.
 
 ### 2022 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25; Auto 9-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 95; Exterior lighting 49; Engine 37.
 
 ### 2023 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Engine 9; Steering 9.
 
 ### 2024 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 19; Electrical system 19; Warnings (forward collision avoidance) 15.
 
 ### 2025 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 13; Automatic emergency braking (forward collision avoidance) 9; Warnings (forward collision avoidance) 6.
+- Most-reported owner complaints (NHTSA): Electrical system 14; Automatic emergency braking (forward collision avoidance) 9; Warnings (forward collision avoidance) 6.
 
 ### 2026 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2027 Jeep Compass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 24.

@@ -5,28 +5,34 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 Cadillac XLR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.6 L: 18.
 - Curb weight: 3,646 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 8; Electrical system 3; Electronic stability control (esc) 3.
 
 ### 2005 Cadillac XLR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.6 L: 18.
 - Curb weight: 3,646 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 10; Fuel system, gasoline 3.
 
 ### 2006 Cadillac XLR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16; Auto (S5), 8 cyl, 4.6 L: 18.
 - Curb weight: 3,646-3,805 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3.
 
 ### 2007 Cadillac XLR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16; Auto (S6), 8 cyl, 4.6 L: 18.
 - Curb weight: 3,646-3,805 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Cadillac XLR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16; Auto (S6), 8 cyl, 4.6 L: 18.
 - Curb weight: 3,646-3,805 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Cadillac XLR
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 17; Auto (S6), 8 cyl, 4.6 L: 18.
 - Curb weight: 3,646-3,805 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,40 +5,48 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 Mitsubishi Endeavor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18.
 - Curb weight: 5,049-5,249 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 40; Body (structure) 14; Air bags 10.
 
 ### 2005 Mitsubishi Endeavor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18.
 - Curb weight: 5,049-5,249 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 7; Electrical system 7; Service brakes 4.
 
 ### 2006 Mitsubishi Endeavor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18.
 - Curb weight: 3,847-4,156 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 6; Electrical system 5.
 
 ### 2007 Mitsubishi Endeavor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18.
 - Curb weight: 3,847-4,156 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 4.
 
 ### 2008 Mitsubishi Endeavor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18.
 - Curb weight: 3,968-4,167 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2009 Mitsubishi Endeavor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18.
 - Curb weight: 3,968-4,167 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Mitsubishi Endeavor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18.
 - Curb weight: 4,079 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 5; Air bags 3.
 
 ### 2011 Mitsubishi Endeavor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.8 L: 17-18.
 - Curb weight: 4,079 lb (Transport Canada, across cab, bed and drive versions).
 

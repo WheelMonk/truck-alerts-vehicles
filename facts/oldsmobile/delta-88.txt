@@ -14,22 +14,27 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,492-3,532 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Oldsmobile Delta 88
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 16; Auto 4-spd, 8 cyl, 5.0 L: 16; Auto 3-spd, 6 cyl, 3.8 L: 17; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,492-3,532 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Oldsmobile Delta 88
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.8 L: 17; Auto 3-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 - Curb weight: 3,490-3,876 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Oldsmobile Delta 88
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,170-3,876 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Oldsmobile Delta 88
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,170-3,179 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Oldsmobile Delta 88
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,115-3,188 lb (Transport Canada, across cab, bed and drive versions).
 

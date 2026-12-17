@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Cadillac Brougham
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.1 L: 16; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
 
 ### 1985 Cadillac Brougham
@@ -14,27 +15,33 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,021 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Cadillac Brougham
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,045 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Cadillac Brougham
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,156 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Cadillac Brougham
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,191 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Cadillac Brougham
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 18.
 - Curb weight: 4,284 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Anchorage (seat belts) 3.
 
 ### 1991 Cadillac Brougham
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 16; Auto 4-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,284 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Cadillac Brougham
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,284 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.

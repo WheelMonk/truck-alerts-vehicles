@@ -5,27 +5,34 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1985 Volkswagen Golf GTI
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25-26; Man 5-spd, 4 cyl, 1.6 L, Diesel: 35.
 
 ### 1990 Volkswagen Golf GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25.
 
 ### 1991 Volkswagen Golf GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25.
 
 ### 1992 Volkswagen Golf GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 25.
 
 ### 1993 Volkswagen Golf GTI
 - Curb weight: 2,712 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Volkswagen Golf GTI
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 1.9 L, Diesel: 38.
 
 ### 1997 Volkswagen Golf GTI
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 1.9 L, Diesel: 37.
 
 ### 1998 Volkswagen Golf GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
 
 ### 2024 Volkswagen Golf GTI
@@ -38,4 +45,5 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,177 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Volkswagen Golf GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 28.

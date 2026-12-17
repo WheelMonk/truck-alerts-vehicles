@@ -5,56 +5,70 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1992 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19.
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 6; Frontal (air bags) 5; Rotor (service brakes, hydraulic) 4.
 
 ### 1993 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 8; Foundation components (service brakes, hydraulic) 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
 
 ### 1994 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19.
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 4.
 
 ### 1995 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
 
 ### 1996 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19.
 
 ### 1997 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 10; Rotor (service brakes, hydraulic) 5; Foundation components (service brakes, hydraulic) 4.
 
 ### 1998 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 13.
 
 ### 1999 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 8.
 
 ### 2000 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 20; Defroster/defogger/hvac system (visibility) 4.
 
 ### 2001 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 51; Cooling system (engine and engine cooling) 6; Engine and engine cooling 5.
 
 ### 2002 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.
 - Curb weight: 3,439-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 62; Engine and engine cooling 18; Cooling system (engine and engine cooling) 16.
 
 ### 2003 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.
 - Most-reported owner complaints (NHTSA): Heater core (visibility) 24; Cooling system (engine and engine cooling) 11; Engine and engine cooling 5.
 
 ### 2004 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.5 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 18.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Mitsubishi Diamante
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.

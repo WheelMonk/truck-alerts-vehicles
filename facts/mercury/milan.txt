@@ -5,25 +5,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 Mercury Milan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23; Auto 5-spd, 4 cyl, 2.3 L: 24.
 - Most-reported owner complaints (NHTSA): Air bags 128; Power train 20; Body (structure) 14.
 
 ### 2007 Mercury Milan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 19-21; Auto 5-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Most-reported owner complaints (NHTSA): Air bags 230; Service brakes 113; Power train 18.
 
 ### 2008 Mercury Milan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 20-21; Auto 5-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Most-reported owner complaints (NHTSA): Air bags 210; Service brakes 178; Vehicle speed control 19.
 
 ### 2009 Mercury Milan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L: 20-21; Auto 5-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Most-reported owner complaints (NHTSA): Service brakes 99; Air bags 85; Service brakes, hydraulic 15.
 
 ### 2010 Mercury Milan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L, Gasoline or E85: 21; Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 22; Man 6-spd, 4 cyl, 2.5 L: 24-25; Auto 6-spd, 4 cyl, 2.5 L: 25-27; Auto (variable gear ratios), 4 cyl, 2.5 L: 39.
 - Most-reported owner complaints (NHTSA): Steering 262; Vehicle speed control 176; Engine 165.
 
 ### 2011 Mercury Milan
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L, Gasoline or E85: 20-23; Man 6-spd, 4 cyl, 2.5 L: 24-25; Auto 6-spd, 4 cyl, 2.5 L: 26; Auto (variable gear ratios), 4 cyl, 2.5 L: 38.
 - Most-reported owner complaints (NHTSA): Steering 77; Power train 31; Exterior lighting 26.

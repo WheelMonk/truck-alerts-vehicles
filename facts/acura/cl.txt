@@ -5,16 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1997 Acura CL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L: 22; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 3,009-3,243 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 13; Air bags 7; Electrical system 5.
 
 ### 1998 Acura CL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 3,003-3,232 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Air bags 7; Switch (electrical system) 6.
 
 ### 1999 Acura CL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 3,003-3,232 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 11; Electrical system 7; Air bags 5.
@@ -23,16 +26,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7.
 
 ### 2001 Acura CL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 20.
 - Curb weight: 3,470-3,510 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 169; Power train 30; Air bags 27.
 
 ### 2002 Acura CL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 21.
 - Curb weight: 3,470-3,510 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 28; Air bags 5; Electrical system 3.
 
 ### 2003 Acura CL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 20; Auto (S5), 6 cyl, 3.2 L: 21.
 - Curb weight: 3,470-3,510 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 17; Power train 15; Air bags 9.

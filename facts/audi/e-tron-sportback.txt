@@ -5,19 +5,23 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 Audi e-tron Sportback
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 77.
 - Curb weight: 5,633 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Audi e-tron Sportback
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 77.
 - Curb weight: 5,633 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5.
 
 ### 2022 Audi e-tron Sportback
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 77.
 - Curb weight: 5,721 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Fuel/propulsion system 4; Power train 4.
 
 ### 2023 Audi e-tron Sportback
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A2), Electricity: 78.
 - Curb weight: 5,721 lb (Transport Canada, across cab, bed and drive versions).

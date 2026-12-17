@@ -11,7 +11,9 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,968-3,988 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Dodge Ram Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 12-14; Auto 4-spd, 8 cyl, 5.2 L, CNG: 12; Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14.
 
 ### 2002 Dodge Ram Wagon
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 12; Auto 4-spd, 8 cyl, 5.2 L, CNG: 13; Auto 3-spd, 6 cyl, 3.9 L: 14.

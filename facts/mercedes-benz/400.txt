@@ -5,9 +5,11 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1992 Mercedes-Benz 400
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 14-16.
 - Curb weight: 3,858 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Mercedes-Benz 400
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 14-18.
 - Curb weight: 3,858-4,938 lb (Transport Canada, across cab, bed and drive versions).

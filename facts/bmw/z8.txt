@@ -5,17 +5,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2000 BMW Z8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.9 L: 15.
 
 ### 2001 BMW Z8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.9 L: 15.
 - Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 BMW Z8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.9 L: 15.
 - Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 BMW Z8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.9 L: 15.
 - Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
 

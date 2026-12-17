@@ -8,56 +8,67 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Service brakes 145; Service brakes, hydraulic 69; Rotor (service brakes, hydraulic) 53.
 
 ### 2005 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
 - Curb weight: 5,520 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 109; Service brakes, hydraulic 76; Fuel/propulsion system 43.
 
 ### 2006 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
 - Curb weight: 5,540 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 138; Service brakes, hydraulic 45; Air bags 21.
 
 ### 2007 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14.
 - Curb weight: 5,710 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 41; Air bags 5; Fuel system, gasoline 5.
 
 ### 2008 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14.
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 57; Body (structure) 22; Electrical system 22.
 
 ### 2009 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14.
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 6; Electrical system 3; Engine 3.
 
 ### 2010 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Air bags 5; Engine 5.
 
 ### 2011 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Electrical system 6; Service brakes 6.
 
 ### 2012 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 4; Electrical system 3.
 
 ### 2013 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 7; Air bags 3; Electrical system 3.
 
 ### 2014 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2015 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14-15; Auto 5-spd, 8 cyl, 5.6 L, Gasoline or E85: 14-15.
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 9; Seat belts 4.
@@ -66,54 +77,65 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 15-16.
 - Curb weight: 5,917 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 32; Engine 16; Power train 16.
 
 ### 2018 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 15-16.
 - Curb weight: 5,917 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 39; Service brakes 15; Engine 14.
 
 ### 2019 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 15-16.
 - Curb weight: 5,917 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 43; Service brakes 13; Engine 11.
 
 ### 2020 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 15-16.
 - Curb weight: 5,917 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Service brakes 6; Automatic emergency braking (forward collision avoidance) 5.
 
 ### 2021 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 15-16.
 - Curb weight: 5,917 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 6; Engine 5; Electrical system 4.
 
 ### 2022 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 15-16.
 - Curb weight: 5,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Automatic emergency braking (forward collision avoidance) 3; Engine 3.
 
 ### 2023 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 15-16.
 - Curb weight: 5,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 3.
 
 ### 2024 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 15-16.
 - Curb weight: 5,999 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 3.
+- Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2025 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 16-18.
 - Curb weight: 5,964-6,080 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Power train 3; Service brakes 3.
 
 ### 2026 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 16-18.
 - Curb weight: 5,964-6,080 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Power train 3.
 
 ### 2027 Nissan Armada
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 16-18.

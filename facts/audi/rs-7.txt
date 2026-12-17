@@ -5,23 +5,28 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 19.
 - Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5.
 
 ### 2015 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
 - Curb weight: 4,475 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
 - Curb weight: 4,475 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
 - Curb weight: 4,475 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,475 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -32,25 +37,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Audi RS 7
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 16.
 - Curb weight: 4,718 lb (Transport Canada, across cab, bed and drive versions).

@@ -11,10 +11,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,624 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Audi 90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.3 L: 18; Man 5-spd, 5 cyl, 2.3 L: 18-20.
 - Curb weight: 2,734-3,175 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Audi 90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.3 L: 18.
 - Curb weight: 2,734-3,175 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -22,15 +24,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Audi 90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17; Man 5-spd, 6 cyl, 2.8 L: 17-20.
 - Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 5.
 
 ### 1994 Audi 90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 19-20.
 - Curb weight: 3,097-3,296 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
 
 ### 1995 Audi 90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19-20; Man 5-spd, 6 cyl, 2.8 L: 19.
 - Curb weight: 3,131-3,364 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 7; Door (structure) 4.

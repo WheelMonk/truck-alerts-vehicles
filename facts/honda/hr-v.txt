@@ -5,59 +5,71 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2016 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 28; Auto (AV-S7), 4 cyl, 1.8 L: 29-31; Auto (variable gear ratios), 4 cyl, 1.8 L: 29-31.
 - Curb weight: 2,910-3,062 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 79; Electrical system 56; Engine 24.
 
 ### 2017 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 28; Auto (AV-S7), 4 cyl, 1.8 L: 29-31; Auto (variable gear ratios), 4 cyl, 1.8 L: 29-31.
 - Curb weight: 2,910-3,062 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 34; Electrical system 28; Body (structure) 15.
 
 ### 2018 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 28; Auto (AV-S7), 4 cyl, 1.8 L: 29-31; Auto (variable gear ratios), 4 cyl, 1.8 L: 29-31.
 - Curb weight: 2,910-3,062 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 47; Fuel system, gasoline 27; Power train 18.
 
 ### 2019 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.8 L: 28-30; Auto (variable gear ratios), 4 cyl, 1.8 L: 29-30.
 - Curb weight: 2,910-3,071 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 68; Fuel system, gasoline 35; Fuel/propulsion system 30.
 
 ### 2020 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.8 L: 28-30; Auto (variable gear ratios), 4 cyl, 1.8 L: 29-30.
 - Curb weight: 2,910-3,071 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 20; Power train 15; Fuel system, gasoline 14.
+- Most-reported owner complaints (NHTSA): Electrical system 20; Power train 16; Fuel system, gasoline 14.
 
 ### 2021 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.8 L: 28-30; Auto (variable gear ratios), 4 cyl, 1.8 L: 29-30.
 - Curb weight: 2,910-3,071 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 20; Electrical system 13; Power train 7.
 
 ### 2022 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 1.8 L: 28-30; Auto (variable gear ratios), 4 cyl, 1.8 L: 29-30.
 - Curb weight: 2,910-3,071 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 25; Power train 21; Engine 18.
 
 ### 2023 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,197-3,311 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Visibility/wiper 320; Steering 80; Body (structure) 33.
 
 ### 2024 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,197-3,311 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 53; Electrical system 13; Service brakes 12.
 
 ### 2025 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,197-3,311 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 18; Service brakes 6; Automatic emergency braking (forward collision avoidance) 5.
 
 ### 2026 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,197-3,311 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 5; Electrical system 4; Adaptive cruise control (forward collision avoidance) 3.
 
 ### 2027 Honda HR-V
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 27-28.

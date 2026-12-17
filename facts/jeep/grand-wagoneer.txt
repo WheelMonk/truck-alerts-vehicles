@@ -8,34 +8,42 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,231 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 6 cyl, 4.2 L: 15; Man 4-spd, 6 cyl, 4.2 L: 16.
 - Curb weight: 4,231 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 6 cyl, 4.2 L: 14.
 - Curb weight: 4,228 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 6 cyl, 4.2 L: 14; Man 4-spd, 6 cyl, 4.2 L: 15.
 - Curb weight: 4,262 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11; Auto 3-spd, 6 cyl, 4.2 L: 14; Man 4-spd, 6 cyl, 4.2 L: 15.
 - Curb weight: 4,517 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11.
 - Curb weight: 4,497 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11.
 - Curb weight: 4,497 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11.
 - Curb weight: 4,508 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.9 L: 11.
 - Curb weight: 4,389 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -46,27 +54,33 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,554 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 6 cyl, 3.0 L: 17.
 - Curb weight: 6,340 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 22; Steering 12; Engine 9.
 
 ### 2023 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 6 cyl, 3.0 L: 17.
 - Curb weight: 6,340 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 18; Engine 15; Seats 7.
 
 ### 2024 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 6 cyl, 3.0 L: 17.
 - Curb weight: 6,340 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 23; Engine 16; Steering 5.
 
 ### 2025 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 17.
 - Curb weight: 6,340 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 6,340 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Jeep Grand Wagoneer
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 18-19.

@@ -5,63 +5,77 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,409 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 3; Steering 3.
 
 ### 2015 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,409 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 4; Body (structure) 3.
 
 ### 2016 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,409 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 19.
 - Curb weight: 4,409 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 6 cyl, 3.0 L: 21.
 - Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Engine 7; Power train 4.
 
 ### 2019 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21.
 - Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Service brakes 4; Electrical system 3.
 
 ### 2020 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 20.
 - Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 3.
 
 ### 2021 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 20.
 - Curb weight: 4,266-4,398 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Engine 5; Power train 3.
 
 ### 2022 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21.
 - Curb weight: 4,266-4,398 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21.
 - Curb weight: 4,266-4,398 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21.
 - Curb weight: 4,266-4,398 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (AM-S7), 6 cyl, 3.0 L: 22.
 - Curb weight: 4,266-4,663 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 3.
 
 ### 2026 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 23.
 - Curb weight: 4,663 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Audi SQ5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 23.

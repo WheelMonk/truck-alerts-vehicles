@@ -14,9 +14,11 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,449-2,553 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Chevrolet Citation
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19; Man 4-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 4-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,449-2,553 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Chevrolet Citation
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 4-spd, 4 cyl, 2.5 L: 25.
 - Curb weight: 2,504-2,601 lb (Transport Canada, across cab, bed and drive versions).

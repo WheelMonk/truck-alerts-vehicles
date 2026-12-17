@@ -5,49 +5,59 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 22; Auto (S6), 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 12; Automatic transmission (power train) 5; Body (structure) 4.
 
 ### 2008 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 22; Auto (S6), 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 17; Power train 9; Electrical system 7.
 
 ### 2009 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 27; Service brakes 22; Electrical system 15.
 
 ### 2010 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 25; Power train 21; Engine 9.
 
 ### 2011 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 10.
 
 ### 2012 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 64; Engine 13; Electrical system 6.
 
 ### 2013 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,516 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 17; Engine 3.
 
 ### 2014 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,516 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 31; Electrical system 4.
 
 ### 2015 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,497 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Volkswagen Eos
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,497 lb (Transport Canada, across cab, bed and drive versions).

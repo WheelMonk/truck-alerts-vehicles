@@ -5,41 +5,49 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2009 Hyundai Genesis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.6 L: 19; Auto 6-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,439-3,821 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 110; Electrical system 26; Steering 21.
 
 ### 2010 Hyundai Genesis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.6 L: 19; Auto 6-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,303-4,006 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 25; Electrical system 13; Exterior lighting 11.
 
 ### 2011 Hyundai Genesis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 4.6 L: 20; Auto 6-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,303-4,006 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 19; Service brakes 15; Vehicle speed control 15.
 
 ### 2012 Hyundai Genesis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 4.6 L: 19; Auto 8-spd, 8 cyl, 5.0 L: 19-20; Auto 8-spd, 6 cyl, 3.8 L: 22.
 - Curb weight: 3,303-4,154 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 68; Electrical system 49; Power train 38.
 
 ### 2013 Hyundai Genesis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.0 L: 19; Auto 8-spd, 6 cyl, 3.8 L: 22.
 - Curb weight: 3,461-4,154 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 41; Power train 20; Service brakes 20.
 
 ### 2014 Hyundai Genesis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.0 L: 18; Auto 8-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,461-4,154 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 6; Vehicle speed control 5; Electrical system 4.
 
 ### 2015 Hyundai Genesis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.0 L: 18; Auto 8-spd, 6 cyl, 3.8 L: 19-22.
 - Curb weight: 3,589-4,687 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 108; Exterior lighting 42; Engine 41.
 
 ### 2016 Hyundai Genesis
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18; Auto (S8), 6 cyl, 3.8 L: 19-22.
 - Curb weight: 3,589-4,687 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 29; Engine 28; Exterior lighting 11.

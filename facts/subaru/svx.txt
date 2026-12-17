@@ -8,28 +8,34 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
 
 ### 1992 Subaru SVX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18.
 - Curb weight: 3,583 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 175; Axle shaft (power train) 24; Wheel bearing (suspension) 10.
 
 ### 1993 Subaru SVX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18-19.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
 
 ### 1994 Subaru SVX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18.
 - Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 21; Axle shaft (power train) 3.
 
 ### 1995 Subaru SVX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18.
 - Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 13; Axle shaft (power train) 3.
 
 ### 1996 Subaru SVX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18.
 - Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Subaru SVX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18.
 - Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).

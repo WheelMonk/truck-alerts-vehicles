@@ -5,99 +5,119 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.5 L: 20.
 
 ### 1996 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Auto 4-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,263-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 3.
 
 ### 1997 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Auto 4-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,263-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Vehicle speed control 3.
 
 ### 1998 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Auto 4-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,263-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 7.
 
 ### 1999 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 20.
 - Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 34; Automatic transmission (power train) 25; Switch (electrical system) 17.
 
 ### 2000 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 20.
 - Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 80; Air bags 48; Power train 31.
 
 ### 2001 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 20.
 - Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 87; Air bags 15; Power train 14.
 
 ### 2002 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 21.
 - Curb weight: 3,492-3,558 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 173; Power train 37; Air bags 32.
 
 ### 2003 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 21.
 - Curb weight: 3,492-3,558 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 175; Power train 69; Air bags 41.
 
 ### 2004 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 21; Man 6-spd, 6 cyl, 3.2 L: 21.
 - Curb weight: 3,494-3,578 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 177; Air bags 155; Body (structure) 50.
 
 ### 2005 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 21; Man 6-spd, 6 cyl, 3.2 L: 21.
 - Curb weight: 3,494-3,578 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 134; Structure 115; Body (structure) 38.
 
 ### 2006 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 21; Man 6-spd, 6 cyl, 3.2 L: 21.
 - Curb weight: 3,494-3,578 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 82; Structure 46; Electrical system 30.
 
 ### 2007 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 20; Auto (S5), 6 cyl, 3.2 L: 21; Man 6-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 3,620 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 41; Electrical system 23; Steering 15.
 
 ### 2008 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 20; Auto (S5), 6 cyl, 3.2 L: 21; Man 6-spd, 6 cyl, 3.5 L: 21.
 - Curb weight: 3,620 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 33; Steering 24; Electrical system 15.
 
 ### 2009 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.7 L: 20; Auto (S5), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,717 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 19; Power train 5; Visibility 5.
 
 ### 2010 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.7 L: 20; Man 6-spd, 6 cyl, 3.7 L: 20; Auto (S5), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,708-3,971 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 34; Power train 8; Wheels 4.
 
 ### 2011 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.7 L: 20; Man 6-spd, 6 cyl, 3.7 L: 20; Auto (S5), 6 cyl, 3.5 L: 21.
 - Curb weight: 3,708-3,971 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 13; Engine 3.
 
 ### 2012 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20; Auto (S6), 6 cyl, 3.7 L: 21; Auto (S6), 6 cyl, 3.5 L: 23.
 - Curb weight: 3,737-3,984 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 44; Power train 27; Steering 25.
 
 ### 2013 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20; Auto (S6), 6 cyl, 3.7 L: 21; Auto (S6), 6 cyl, 3.5 L: 23.
 - Curb weight: 3,737-3,984 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 28; Air bags 19; Electrical system 6.
 
 ### 2014 Acura TL
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 20; Auto (S6), 6 cyl, 3.7 L: 21; Auto (S6), 6 cyl, 3.5 L: 23.
 - Curb weight: 3,737-3,984 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8.

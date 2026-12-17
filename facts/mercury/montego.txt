@@ -5,13 +5,16 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2005 Mercury Montego
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19-20; Auto 6-spd, 6 cyl, 3.0 L: 21.
 - Most-reported owner complaints (NHTSA): Electrical system 25; Power train 25; Vehicle speed control 24.
 
 ### 2006 Mercury Montego
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19-20; Auto 6-spd, 6 cyl, 3.0 L: 21.
 - Most-reported owner complaints (NHTSA): Power train 19; Engine 18; Vehicle speed control 13.
 
 ### 2007 Mercury Montego
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19; Auto 6-spd, 6 cyl, 3.0 L: 21.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 12; Power train 8; Electrical system 6.

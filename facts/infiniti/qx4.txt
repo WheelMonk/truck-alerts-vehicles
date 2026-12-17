@@ -5,36 +5,43 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1997 Infiniti QX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15.
 - Curb weight: 4,275 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 15; Steering 10; Front (suspension) 3.
 
 ### 1998 Infiniti QX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15.
 - Curb weight: 4,275 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 6; Filler pipe and cap (fuel system, gasoline) 4; Front (suspension) 4.
 
 ### 1999 Infiniti QX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15.
 - Curb weight: 4,275 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 9; Front (suspension) 7; Suspension 7.
 
 ### 2000 Infiniti QX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15.
 - Curb weight: 4,334 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 7; Suspension 7; Steering 5.
 
 ### 2001 Infiniti QX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 15.
 - Curb weight: 4,352 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Radio/tape deck/cd etc. (equipment) 12; Suspension 10; Body (structure) 9.
 
 ### 2002 Infiniti QX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 15.
 - Curb weight: 4,352 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 10; Steering 7; Air bags 5.
 
 ### 2003 Infiniti QX4
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 15-16.
 - Curb weight: 4,352 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 3; Front (suspension) 3; Macpherson strut (suspension) 3.

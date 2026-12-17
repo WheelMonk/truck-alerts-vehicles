@@ -5,65 +5,78 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-22; Auto 4-spd, 6 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,822-3,084 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 27; Gasoline (engine and engine cooling) 13; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 12.
 
 ### 1996 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,879-3,124 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 27; Automatic transmission (power train) 15; Control arm (suspension) 11.
 
 ### 1997 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,888-3,124 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 10; Lower ball joint (suspension) 10; Disc (service brakes, hydraulic) 5.
 
 ### 1998 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,888-2,989 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 11; Front (suspension) 4; Frontal (air bags) 4.
 
 ### 1999 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,897-2,989 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 10; Frontal (air bags) 6; Rotor (service brakes, hydraulic) 6.
 
 ### 2000 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
 
 ### 2008 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 18-19; Auto 4-spd, 6 cyl, 2.7 L: 22; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 22; Auto 4-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,400 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 217; Power train 145; Vehicle speed control 134.
 
 ### 2009 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 22; Auto 4-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,400 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 11; Air bags 10; Electrical system 10.
 
 ### 2010 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L, Gasoline or E85: 22; Auto 4-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,400-3,567 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 37; Electrical system 37; Vehicle speed control 27.
 
 ### 2011 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 22; Auto 6-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,393 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 40; Engine 38; Air bags 35.
 
 ### 2012 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 22; Auto 6-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,393-3,607 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 108; Electrical system 108; Visibility/wiper 95.
 
 ### 2013 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 22; Auto 4-spd, 4 cyl, 2.4 L: 23; Auto 6-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,393-3,607 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 154; Engine 120; Electrical system 97.
 
 ### 2014 Dodge Avenger
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 22; Auto 6-spd, 4 cyl, 2.4 L: 23; Auto 4-spd, 4 cyl, 2.4 L: 24.
 - Curb weight: 3,393-3,607 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 69; Engine 42; Seat belts 38.

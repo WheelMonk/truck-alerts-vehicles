@@ -5,22 +5,27 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Nissan 200SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 24-26; Man 5-spd, 4 cyl, 2.0 L: 25.
 
 ### 1985 Nissan 200SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 1.8 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 2,513-2,535 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Nissan 200SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,601-2,767 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Nissan 200SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,734-2,822 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Injectors (fuel system, gasoline) 4; Fuel injection system (fuel system, gasoline) 3.
 
 ### 1988 Nissan 200SX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,734-2,822 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 3.

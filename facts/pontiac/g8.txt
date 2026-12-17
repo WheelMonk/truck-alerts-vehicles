@@ -5,11 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2008 Pontiac G8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.0 L: 18; Auto (S5), 6 cyl, 3.6 L: 20.
 - Curb weight: 3,885-3,995 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 25; Electrical system 13; Steering 8.
 
 ### 2009 Pontiac G8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 15; Man 6-spd, 8 cyl, 6.2 L: 15; Auto (S6), 8 cyl, 6.0 L: 18; Auto (S5), 6 cyl, 3.6 L: 20.
 - Curb weight: 3,885-3,995 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 65; Electrical system 18; Suspension 13.

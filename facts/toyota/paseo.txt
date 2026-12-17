@@ -5,36 +5,44 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1992 Toyota Paseo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 27.
 - Curb weight: 2,070 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
 
 ### 1993 Toyota Paseo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 27.
 - Curb weight: 2,070 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 6.
 
 ### 1994 Toyota Paseo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 27.
 - Curb weight: 2,070 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 3.
 
 ### 1995 Toyota Paseo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,070 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1996 Toyota Paseo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,039 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1997 Toyota Paseo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28-29.
 - Curb weight: 2,039 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Toyota Paseo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 27-28.
 - Curb weight: 2,075 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Toyota Paseo
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,075 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,59 +5,71 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2000 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 21.
 - Most-reported owner complaints (NHTSA): Vehicle speed control 17; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Service brakes, hydraulic 10.
 
 ### 2001 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 1.9 L: 23.
 - Curb weight: 2,767 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 9; Electrical system 7; Service brakes, hydraulic 7.
 
 ### 2002 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 1.9 L: 22.
 - Curb weight: 2,767 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Headlights (exterior lighting) 3.
 
 ### 2003 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 1.9 L: 22.
 - Curb weight: 2,767 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
 
 ### 2004 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.4 L: 22; Auto 5-spd, 4 cyl, 1.9 L: 22; Auto (S5), 5 cyl, 2.5 L: 23.
 - Curb weight: 2,767 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Air bags 6; Service brakes, hydraulic 4.
 
 ### 2005 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 20-22; Man 6-spd, 5 cyl, 2.5 L: 20-22; Auto (S5), 5 cyl, 2.4 L: 22; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 2,965-3,084 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 19; Engine and engine cooling 8; Fuel system, gasoline 8.
 
 ### 2006 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 20-22; Man 6-spd, 5 cyl, 2.5 L: 21-23; Auto (S5), 5 cyl, 2.4 L: 22; Man 5-spd, 5 cyl, 2.4 L: 22.
 - Curb weight: 3,016-3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 23; Fuel/propulsion system 7; Structure 6.
 
 ### 2007 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 21-22; Man 6-spd, 5 cyl, 2.5 L: 21-22; Man 5-spd, 5 cyl, 2.4 L: 22; Auto (S5), 5 cyl, 2.4 L: 23.
 - Curb weight: 3,016-3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Service brakes, hydraulic 3.
 
 ### 2008 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 5 cyl, 2.5 L: 20-23; Auto (S5), 5 cyl, 2.5 L: 21-22; Auto (S5), 5 cyl, 2.4 L: 23; Man 5-spd, 5 cyl, 2.4 L: 23.
 - Curb weight: 3,230-3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Engine 4; Steering 4.
 
 ### 2009 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 5 cyl, 2.5 L: 20-23; Auto (S5), 5 cyl, 2.5 L: 21-23; Man 5-spd, 5 cyl, 2.4 L: 23; Auto (S5), 5 cyl, 2.4 L: 24.
 - Curb weight: 3,230-3,318 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 3.
 
 ### 2010 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 22-24; Man 6-spd, 5 cyl, 2.5 L: 22-24; Auto (S5), 5 cyl, 2.4 L: 24; Man 5-spd, 5 cyl, 2.4 L: 24.
 - Curb weight: 3,234-3,441 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Volvo S40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 24.
 - Curb weight: 3,386 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.

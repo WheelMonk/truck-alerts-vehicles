@@ -8,15 +8,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,211-4,409 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Toyota bZ4X
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-119.
 - Curb weight: 4,211-4,409 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Tires 3; Underbody shields (structure) 3.
 
 ### 2024 Toyota bZ4X
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-119.
 - Curb weight: 4,211-4,409 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Body (structure) 4; Service brakes 3.
 
 ### 2025 Toyota bZ4X
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-119.
 - Curb weight: 4,211-4,409 lb (Transport Canada, across cab, bed and drive versions).

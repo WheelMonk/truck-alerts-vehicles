@@ -16,48 +16,56 @@ A: GL-5 75W-85, 5.9 pt (5.7 pt limited slip). Brake fluid is DOT 4 LV. [Source: 
 ## By model year
 
 ### 2015 Ford Transit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 16; Auto (S6), 6 cyl, 3.7 L, Gasoline or E85: 16.
 - Curb weight: 5,000-6,649 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 25 gal, GVWR 8,670 lb.
 - Most-reported owner complaints (NHTSA): Power train 73; Engine 35; Fuel/propulsion system 26.
 
 ### 2016 Ford Transit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 16; Auto (S6), 6 cyl, 3.7 L, Gasoline or E85: 16.
 - Curb weight: 5,000-6,649 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 25 gal, GVWR 8,670 lb.
 - Most-reported owner complaints (NHTSA): Power train 55; Engine 20; Body (structure) 11.
 
 ### 2017 Ford Transit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 16; Auto (S6), 6 cyl, 3.7 L, Gasoline or E85: 16.
 - Curb weight: 5,000-6,649 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 25 gal, GVWR 8,670 lb.
 - Most-reported owner complaints (NHTSA): Power train 37; Engine 17; Electrical system 11.
 
 ### 2018 Ford Transit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 16; Auto (S6), 6 cyl, 3.7 L: 16; Auto (S6), 6 cyl, 3.7 L, Gasoline or E85: 16.
 - Curb weight: 5,000-6,649 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 25 gal, GVWR 8,670 lb.
 - Most-reported owner complaints (NHTSA): Engine 14; Power train 11; Body (structure) 7.
 
 ### 2019 Ford Transit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 15; Auto (S6), 6 cyl, 3.7 L, Gasoline or E85: 15; Auto (S6), 6 cyl, 3.5 L: 16.
 - Curb weight: 4,985-6,865 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 25 gal, GVWR 8,670 lb.
 - Most-reported owner complaints (NHTSA): Service brakes 6; Body (structure) 4; Engine 3.
 
 ### 2020 Ford Transit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L, Gasoline or E85: 16-17.
 - Curb weight: 4,985-6,865 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 25 gal, GVWR 8,670 lb.
 - Most-reported owner complaints (NHTSA): Seats 27; Power train 20; Electrical system 13.
 
 ### 2021 Ford Transit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L, Gasoline or E85: 16.
 - Curb weight: 4,985-6,865 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 25 gal, GVWR 8,670 lb.
 - Most-reported owner complaints (NHTSA): Power train 5; Wheels 4; Suspension 3.
 
 ### 2022 Ford Transit
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L, Gasoline or E85: 16-17.
 - Curb weight: 4,985-6,865 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 25 gal, GVWR 8,670 lb.

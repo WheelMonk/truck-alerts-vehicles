@@ -5,39 +5,47 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 Mazda RX-8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 2 cyl, 1.3 L: 18; Man 6-spd, 2 cyl, 1.3 L: 18.
 - Curb weight: 3,073 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 80; Manual transmission (power train) 75; Air bags 49.
 
 ### 2005 Mazda RX-8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 2 cyl, 1.3 L: 18; Man 6-spd, 2 cyl, 1.3 L: 18.
 - Curb weight: 3,073 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 22; Air bags 21; Power train 21.
 
 ### 2006 Mazda RX-8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 2 cyl, 1.3 L: 18; Auto (S6), 2 cyl, 1.3 L: 19.
 - Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 17; Visibility 9; Power train 8.
 
 ### 2007 Mazda RX-8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 2 cyl, 1.3 L: 18; Auto (S6), 2 cyl, 1.3 L: 19.
 - Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 14; Power train 5; Body (structure) 4.
 
 ### 2008 Mazda RX-8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 2 cyl, 1.3 L: 18; Auto (S6), 2 cyl, 1.3 L: 19.
 - Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8; Steering 4.
 
 ### 2009 Mazda RX-8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 2 cyl, 1.3 L: 18; Auto (S6), 2 cyl, 1.3 L: 19.
 - Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.
 
 ### 2010 Mazda RX-8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 2 cyl, 1.3 L: 18; Auto (S6), 2 cyl, 1.3 L: 19.
 - Curb weight: 3,109 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Mazda RX-8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 2 cyl, 1.3 L: 18; Auto (S6), 2 cyl, 1.3 L: 19.
 - Curb weight: 3,109 lb (Transport Canada, across cab, bed and drive versions).

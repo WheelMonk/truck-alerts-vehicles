@@ -8,31 +8,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Mercedes-Benz GLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 18.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 149; Fuel/propulsion system 26; Suspension 14.
 
 ### 2011 Mercedes-Benz GLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 18.
 - Curb weight: 3,977-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 92; Fuel/propulsion system 20; Steering 6.
 
 ### 2012 Mercedes-Benz GLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 18.
 - Curb weight: 3,977-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 132; Fuel/propulsion system 12; Service brakes 6.
 
 ### 2013 Mercedes-Benz GLK-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 21; Auto 7-spd, 4 cyl, 2.1 L, Diesel: 27.
 - Curb weight: 4,068-4,244 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 100; Steering 8; Electrical system 6.
 
 ### 2014 Mercedes-Benz GLK-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 21-22; Auto 7-spd, 4 cyl, 2.1 L, Diesel: 27.
 - Curb weight: 4,068-4,244 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 77; Fuel/propulsion system 5; Electrical system 4.
 
 ### 2015 Mercedes-Benz GLK-Class
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 6 cyl, 3.5 L: 20-22; Auto 7-spd, 4 cyl, 2.1 L, Diesel: 27.
 - Curb weight: 4,068-4,244 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 91; Electrical system 10; Fuel/propulsion system 5.

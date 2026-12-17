@@ -56,13 +56,16 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Frontal (air bags) 13; Air bags 9.
 
 ### 1997 Oldsmobile Cutlass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
 - Most-reported owner complaints (NHTSA): Rack and pinion (steering) 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Electrical system 8.
 
 ### 1998 Oldsmobile Cutlass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 24.
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 16; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Engine (engine and engine cooling) 10.
 
 ### 1999 Oldsmobile Cutlass
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23.
 - Most-reported owner complaints (NHTSA): Tread/belt (tires) 10; Rotor (service brakes, hydraulic) 9; Coil springs (suspension) 5.

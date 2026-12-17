@@ -5,21 +5,26 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Volkswagen Golf SportWagen
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 28; Auto (S6), 4 cyl, 1.8 L: 29; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 35; Man 6-spd, 4 cyl, 2.0 L, Diesel: 35.
 - Most-reported owner complaints (NHTSA): Electrical system 18; Air bags 13; Power train 6.
 
 ### 2016 Volkswagen Golf SportWagen
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 28; Auto (S6), 4 cyl, 1.8 L: 29.
 - Most-reported owner complaints (NHTSA): Air bags 16; Engine 9; Electrical system 6.
 
 ### 2017 Volkswagen Golf SportWagen
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.8 L: 25; Man 6-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 28; Auto (S6), 4 cyl, 1.8 L: 29.
 - Most-reported owner complaints (NHTSA): Suspension 14; Electrical system 7; Engine 5.
 
 ### 2018 Volkswagen Golf SportWagen
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.8 L: 24; Man 6-spd, 4 cyl, 1.8 L: 25; Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 29.
 - Most-reported owner complaints (NHTSA): Power train 4.
 
 ### 2019 Volkswagen Golf SportWagen
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.8 L: 24; Man 6-spd, 4 cyl, 1.8 L: 25; Auto (S8), 4 cyl, 1.4 L: 31; Man 6-spd, 4 cyl, 1.4 L: 32.
 - Most-reported owner complaints (NHTSA): Suspension 4; Electrical system 3; Engine 3.

@@ -5,19 +5,23 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2007 Saturn Sky
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.0 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,859 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 226; Electrical system 27; Seats 19.
 
 ### 2008 Saturn Sky
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.0 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,859 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 93; Service brakes, hydraulic 26; Electrical system 16.
 
 ### 2009 Saturn Sky
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.0 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,859 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 38; Electrical system 5; Seats 5.
 
 ### 2010 Saturn Sky
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 21; Auto 5-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.

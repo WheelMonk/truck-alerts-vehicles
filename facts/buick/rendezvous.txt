@@ -5,31 +5,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2002 Buick Rendezvous
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
 - Curb weight: 3,951-4,167 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 82; Engine and engine cooling 50; Fuel/propulsion system 33.
 
 ### 2003 Buick Rendezvous
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
 - Curb weight: 3,951 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 43; Electrical system 31; Engine and engine cooling 23.
 
 ### 2004 Buick Rendezvous
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20; Auto 4-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 3,951 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 47; Fuel/propulsion system 20; Ignition (electrical system) 14.
 
 ### 2005 Buick Rendezvous
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-19; Auto 4-spd, 6 cyl, 3.6 L: 18-19.
 - Curb weight: 3,951 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 27; Engine 18; Steering 17.
 
 ### 2006 Buick Rendezvous
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18-19; Auto 4-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 3,951 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 19; Engine 14; Fuel/propulsion system 13.
 
 ### 2007 Buick Rendezvous
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18-19.
 - Curb weight: 3,951 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Power train 8; Engine 5.

@@ -5,10 +5,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2004 Porsche Carrera GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 5.7 L: 11.
 - Curb weight: 3,042 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Porsche Carrera GT
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 10 cyl, 5.7 L: 11.
 - Curb weight: 3,042 lb (Transport Canada, across cab, bed and drive versions).
 

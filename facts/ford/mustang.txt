@@ -15,215 +15,258 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 3.
 
 ### 1984 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 8 cyl, 5.0 L: 16-17; Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 3-spd, 4 cyl, 2.3 L: 19-20; Man 5-spd, 4 cyl, 2.3 L: 19; Man 4-spd, 4 cyl, 2.3 L: 21-22.
 - Curb weight: 2,668-3,003 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3; Ignition (electrical system) 3; Switch (electrical system) 3.
 
 ### 1985 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 8 cyl, 5.0 L: 17; Auto 3-spd, 6 cyl, 3.8 L: 18; Man 5-spd, 4 cyl, 2.3 L: 19; Auto 3-spd, 4 cyl, 2.3 L: 20; Man 4-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,813-3,285 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 3-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20; Man 4-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,712-3,243 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 6; Buckle assembly (seat belts) 4; Gasoline (engine and engine cooling) 3.
 
 ### 1987 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 19; Auto 4-spd, 4 cyl, 2.3 L: 21-22; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,725-3,115 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 6; Headlights (exterior lighting) 3; Ignition (electrical system) 3.
 
 ### 1988 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 19; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 2,749-2,952 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 29; Ignition (electrical system) 9; Alternator/generator/regulator (electrical system) 8.
 
 ### 1989 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 22.
 - Curb weight: 2,754-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 14; Ignition (electrical system) 13; Retractor (seat belts) 13.
 
 ### 1990 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 23.
 - Curb weight: 2,765-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 12; Frontal (air bags) 7; Gasoline (engine and engine cooling) 7.
 
 ### 1991 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 19; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 22.
 - Curb weight: 2,765-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 14; Automatic transmission (power train) 6; Electrical system 6.
 
 ### 1992 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 19; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 22.
 - Curb weight: 2,765-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 9; Frontal (air bags) 6; Ignition (electrical system) 6.
 
 ### 1993 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 22.
 - Curb weight: 2,765-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 12; Alternator/generator/regulator (electrical system) 6; Switch (electrical system) 6.
 
 ### 1994 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 2,773 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 119; Automatic transmission (power train) 32; Gasoline (engine and engine cooling) 29.
 
 ### 1995 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.8 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 2,758-3,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 195; Gasoline (engine and engine cooling) 55; Fan (engine and engine cooling) 42.
 
 ### 1996 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 21; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,040-3,446 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 33; Cooling system (engine and engine cooling) 23; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 16.
 
 ### 1997 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18-19; Auto 4-spd, 6 cyl, 3.8 L: 21; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,040-3,446 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Conventional (parking brake) 13; Engine (engine and engine cooling) 13; Gasoline (engine and engine cooling) 12.
 
 ### 1998 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,031-3,571 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 24; Gasoline (engine and engine cooling) 15; Vehicle speed control 15.
 
 ### 1999 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 4.6 L: 17-18; Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,045-3,565 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 22; Vehicle speed control 20; Gasoline (engine and engine cooling) 18.
 
 ### 2000 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 14; Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,045-3,565 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 25; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 19; Retractor (seat belts) 16.
 
 ### 2001 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,069-3,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 28; Fuel/propulsion system 10; Vehicle speed control 10.
 
 ### 2002 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,210-3,624 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 12; Seat belts 12; Vehicle speed control 10.
 
 ### 2003 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.6 L: 17; Auto 4-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18-19; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,210-3,781 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 35; Seat belts 17; Engine and engine cooling 11.
 
 ### 2004 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 17-18; Man 6-spd, 8 cyl, 4.6 L: 17; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Auto 4-spd, 6 cyl, 3.9 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21; Man 5-spd, 6 cyl, 3.9 L: 21.
 - Curb weight: 3,210-3,781 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Accelerator pedal (vehicle speed control) 26; Air bags 5; Tires 5.
 
 ### 2005 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 5-spd, 6 cyl, 4.0 L: 19; Man 5-spd, 6 cyl, 4.0 L: 20.
 - Curb weight: 3,300-3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 277; Electrical system 213; Instrument cluster/panel (electrical system) 68.
 
 ### 2006 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 5-spd, 6 cyl, 4.0 L: 19; Man 5-spd, 6 cyl, 4.0 L: 20.
 - Curb weight: 3,342-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 288; Vehicle speed control 53; Body (structure) 31.
 
 ### 2007 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 16; Auto 5-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 5-spd, 6 cyl, 4.0 L: 19; Man 5-spd, 6 cyl, 4.0 L: 20.
 - Curb weight: 3,342-3,613 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 340; Vehicle speed control 43; Electrical system 32.
 
 ### 2008 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 16; Auto 5-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 5-spd, 6 cyl, 4.0 L: 19; Man 5-spd, 6 cyl, 4.0 L: 20.
 - Curb weight: 3,342-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 236; Vehicle speed control 18; Power train 17.
 
 ### 2009 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 16; Auto 5-spd, 8 cyl, 4.6 L: 18; Man 5-spd, 8 cyl, 4.6 L: 18; Auto 5-spd, 6 cyl, 4.0 L: 19; Man 5-spd, 6 cyl, 4.0 L: 20.
 - Curb weight: 3,342-3,488 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 133; Vehicle speed control 21; Electrical system 6.
 
 ### 2010 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 17; Auto 5-spd, 6 cyl, 4.0 L: 19; Auto 5-spd, 8 cyl, 4.6 L: 19; Man 5-spd, 8 cyl, 4.6 L: 19; Man 5-spd, 6 cyl, 4.0 L: 21.
 - Curb weight: 3,602-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 176; Body (structure) 12; Electrical system 11.
 
 ### 2011 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 17; Auto 6-spd, 8 cyl, 5.0 L: 20; Man 6-spd, 8 cyl, 5.0 L: 20; Man 6-spd, 6 cyl, 3.7 L: 22; Auto 6-spd, 6 cyl, 3.7 L: 23.
 - Curb weight: 3,602-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 125; Power train 100; Manual transmission (power train) 95.
 
 ### 2012 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.4 L: 18; Auto 6-spd, 8 cyl, 5.0 L: 20; Man 6-spd, 8 cyl, 5.0 L: 20; Man 6-spd, 6 cyl, 3.7 L: 22; Auto 6-spd, 6 cyl, 3.7 L: 23.
 - Curb weight: 3,602-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 159; Power train 157; Vehicle speed control 35.
 
 ### 2013 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.8 L: 18; Man 6-spd, 8 cyl, 5.0 L: 19; Auto 6-spd, 8 cyl, 5.0 L: 20; Man 6-spd, 6 cyl, 3.7 L: 22; Auto 6-spd, 6 cyl, 3.7 L: 23.
 - Curb weight: 3,602-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 145; Power train 46; Engine 22.
 
 ### 2014 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.8 L: 18; Man 6-spd, 8 cyl, 5.0 L: 19; Auto 6-spd, 8 cyl, 5.0 L: 20; Man 6-spd, 6 cyl, 3.7 L: 22; Auto 6-spd, 6 cyl, 3.7 L: 23.
 - Curb weight: 3,602-3,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 245; Power train 28; Steering 22.
 
 ### 2015 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.0 L: 18; Auto 6-spd, 8 cyl, 5.0 L: 19; Man 6-spd, 8 cyl, 5.0 L: 19; Man 6-spd, 6 cyl, 3.7 L: 21; Auto 6-spd, 6 cyl, 3.7 L: 22; Auto (S6), 4 cyl, 2.3 L: 24-25; Man 6-spd, 4 cyl, 2.3 L: 25.
 - Curb weight: 3,523-3,871 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 67; Engine 51; Service brakes 46.
 
 ### 2016 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.0 L: 18-19; Man 6-spd, 8 cyl, 5.0 L: 19; Man 6-spd, 6 cyl, 3.7 L: 21; Auto (S6), 6 cyl, 3.7 L: 22; Auto (S6), 4 cyl, 2.3 L: 23-25; Man 6-spd, 4 cyl, 2.3 L: 25.
 - Curb weight: 3,523-3,871 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 76; Electrical system 70; Back over prevention 32.
 
 ### 2017 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto (S6), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.7 L: 21; Man 6-spd, 6 cyl, 3.7 L: 21; Auto (S6), 4 cyl, 2.3 L: 23-24; Man 6-spd, 4 cyl, 2.3 L: 23-24.
 - Curb weight: 3,543-3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Back over prevention 48; Body (structure) 39; Electrical system 33.
 
 ### 2018 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 18-19; Man 6-spd, 8 cyl, 5.0 L: 18; Auto (S10), 4 cyl, 2.3 L: 23-25; Man 6-spd, 4 cyl, 2.3 L: 23-25.
 - Curb weight: 3,543-3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 61; Power train 43; Electrical system 27.
 
 ### 2019 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 18-19; Man 6-spd, 8 cyl, 5.0 L: 18; Auto (S10), 4 cyl, 2.3 L: 23-25; Man 6-spd, 4 cyl, 2.3 L: 23-25.
 - Curb weight: 3,543-3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 57; Electrical system 33; Power train 26.
 
 ### 2020 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto (S10), 8 cyl, 5.0 L: 18-19; Man 6-spd, 4 cyl, 2.3 L: 22-24; Auto (S10), 4 cyl, 2.3 L: 23-25.
 - Curb weight: 3,543-3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 26; Engine 26; Power train 25.
 
 ### 2021 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto (S10), 8 cyl, 5.0 L: 18-19; Man 6-spd, 4 cyl, 2.3 L: 21-24; Auto (S10), 4 cyl, 2.3 L: 22-25; Auto 10-spd, 4 cyl, 2.3 L: 23-25.
 - Curb weight: 3,543-4,182 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 10; Power train 9; Engine 8.
 
 ### 2022 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto (S10), 8 cyl, 5.0 L: 18-19; Man 6-spd, 4 cyl, 2.3 L: 21-24; Auto (S10), 4 cyl, 2.3 L: 22-25; Auto 10-spd, 4 cyl, 2.3 L: 23-25.
 - Curb weight: 3,543-4,182 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Fuel system, gasoline 8; Steering 8.
 
 ### 2023 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto (S10), 8 cyl, 5.0 L: 18-19; Man 6-spd, 4 cyl, 2.3 L: 21-24; Auto (S10), 4 cyl, 2.3 L: 22-24; Auto 10-spd, 4 cyl, 2.3 L: 23-25.
 - Curb weight: 3,543-3,891 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Steering 5; Service brakes 4.
 
 ### 2024 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 17-19; Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto (S10), 4 cyl, 2.3 L: 24; Auto 10-spd, 4 cyl, 2.3 L: 26.
 - Curb weight: 3,587-3,990 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 42; Engine 11; Power train 10.
+- Most-reported owner complaints (NHTSA): Electrical system 43; Engine 11; Power train 10.
 
 ### 2025 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 17-19; Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto 10-spd, 4 cyl, 2.3 L: 26.
 - Curb weight: 3,587-3,990 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Engine 6; Exterior lighting 5.
 
 ### 2026 Ford Mustang
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 5.2 L: 14; Auto (S10), 8 cyl, 5.0 L: 17-19; Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto (S10), 4 cyl, 2.3 L: 25; Auto 10-spd, 4 cyl, 2.3 L: 26.
 - Curb weight: 3,587-3,990 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Electrical system 3.

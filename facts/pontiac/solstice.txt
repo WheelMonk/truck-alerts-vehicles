@@ -5,24 +5,29 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 Pontiac Solstice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 2,859 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 172; Electrical system 25; Differential unit (power train) 10.
 
 ### 2007 Pontiac Solstice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.0 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,859 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 217; Electrical system 25; Power train 18.
 
 ### 2008 Pontiac Solstice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.0 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,859 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 96; Electrical system 15; Service brakes, hydraulic 13.
 
 ### 2009 Pontiac Solstice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.0 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,859-3,014 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 31; Electrical system 5; Seats 3.
 
 ### 2010 Pontiac Solstice
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 21; Auto 5-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.

@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2019 Audi e-tron
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 74.
 - Curb weight: 5,490 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 38; Fuel/propulsion system 18; Engine 10.
@@ -13,15 +14,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 5,490 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Audi e-tron
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 78.
 - Curb weight: 5,490 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 23; Power train 9; Engine 7.
 
 ### 2022 Audi e-tron
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 63-78.
 - Curb weight: 5,721-6,019 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 17; Service brakes 7; Engine 5.
 
 ### 2023 Audi e-tron
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 63-75; Auto (A2), Electricity: 79.
 - Curb weight: 5,721-6,019 lb (Transport Canada, across cab, bed and drive versions).

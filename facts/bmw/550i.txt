@@ -5,56 +5,68 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 16-18; Man 6-spd, 8 cyl, 4.8 L: 16.
 - Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 11; Electrical system 3.
 
 ### 2007 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 16-18; Man 6-spd, 8 cyl, 4.8 L: 18.
 - Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8; Exterior lighting 6; Steering 6.
 
 ### 2008 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 18; Man 6-spd, 8 cyl, 4.8 L: 18.
 - Curb weight: 3,946 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 9; Exterior lighting 7; Air bags 6.
 
 ### 2009 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 18; Man 6-spd, 8 cyl, 4.8 L: 18.
 - Curb weight: 3,946 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 18; Auto (S8), 8 cyl, 4.4 L: 18; Man 6-spd, 8 cyl, 4.8 L: 18.
 - Curb weight: 3,946-4,707 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Engine 4; Power train 3.
 
 ### 2011 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.4 L: 17; Auto (S8), 8 cyl, 4.4 L: 18-20.
 - Curb weight: 4,365-4,519 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 32; Electrical system 20; Fuel/propulsion system 14.
 
 ### 2012 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17-18; Man 6-spd, 8 cyl, 4.4 L: 17.
 - Curb weight: 4,365-5,060 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 14; Fuel/propulsion system 11; Tires 8.
 
 ### 2013 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.4 L: 17; Auto (S8), 8 cyl, 4.4 L: 19-20.
 - Curb weight: 4,365-5,060 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 8; Fuel/propulsion system 4; Power train 3.
 
 ### 2014 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
 - Curb weight: 4,365-4,969 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
 - Curb weight: 4,365-4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2016 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19-20.
 - Curb weight: 4,431 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 BMW 550i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18.

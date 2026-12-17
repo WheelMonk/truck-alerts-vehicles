@@ -8,34 +8,41 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,654-2,855 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Chevrolet Celebrity
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 4-spd, 4 cyl, 2.5 L: 23; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 24-25; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 24.
 - Curb weight: 2,654-2,701 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Chevrolet Celebrity
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18-20; Auto 4-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 4-spd, 4 cyl, 2.5 L: 24; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 26.
 - Curb weight: 2,690-2,884 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3; Gasoline (engine and engine cooling) 3.
 
 ### 1986 Chevrolet Celebrity
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 4-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,690-2,851 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 4; Rack and pinion (steering) 3; Steering 3.
 
 ### 1987 Chevrolet Celebrity
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19-20; Auto 4-spd, 6 cyl, 2.8 L: 20-21; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,690-2,853 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 5; Hydraulic power assist system (steering) 5; Latch (latches/locks/linkages) 4.
 
 ### 1988 Chevrolet Celebrity
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20-21; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,685-2,846 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rack and pinion (steering) 6; Steering wheel/handle bar (steering) 4; Engine (engine and engine cooling) 3.
 
 ### 1989 Chevrolet Celebrity
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,846 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4; Tires 4; Drum (service brakes, hydraulic) 3.
 
 ### 1990 Chevrolet Celebrity
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,888 lb (Transport Canada, across cab, bed and drive versions).

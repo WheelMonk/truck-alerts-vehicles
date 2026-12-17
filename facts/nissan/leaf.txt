@@ -5,79 +5,95 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2011 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 99.
 - Most-reported owner complaints (NHTSA): Air bags 35; Electrical system 28; Service brakes 16.
 
 ### 2012 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 99.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 22; Electrical system 14; Air bags 11.
 
 ### 2013 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 115.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 32; Electrical system 18; Air bags 17.
 
 ### 2014 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 114.
 - Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 18; Electrical system 6; Air bags 4.
 
 ### 2015 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 114.
 - Curb weight: 3,265 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 84; Electrical system 17; Vehicle speed control 9.
 
 ### 2016 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112-114.
 - Curb weight: 3,265-3,397 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 16; Electrical system 12; Fuel/propulsion system 9.
 
 ### 2017 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.
 - Curb weight: 3,265-3,397 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Electrical system 4; Fuel/propulsion system 3.
 
 ### 2018 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 19; Service brakes 19; Fuel/propulsion system 14.
 
 ### 2019 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 104-112.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 180; Fuel/propulsion system 35; Power train 14.
+- Most-reported owner complaints (NHTSA): Electrical system 181; Fuel/propulsion system 35; Power train 14.
 
 ### 2020 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 104-111.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 122; Fuel/propulsion system 36; Power train 14.
 
 ### 2021 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 104-111.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 35; Fuel/propulsion system 11; Engine 6.
 
 ### 2022 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 104-111.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 66; Fuel/propulsion system 22; Power train 13.
 
 ### 2023 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 109-111.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 8; Electrical system 4; Service brakes 3.
 
 ### 2024 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 109-111.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 109-111.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2026 Nissan Leaf
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 103-121.
 - Curb weight: 4,213 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.

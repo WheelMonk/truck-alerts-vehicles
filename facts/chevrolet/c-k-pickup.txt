@@ -5,73 +5,88 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-13; Man 4-spd, 8 cyl, 5.7 L: 12; Man 4-spd, 8 cyl, 5.0 L: 13-16; Auto 3-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.1 L: 14-16; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 4-spd, 6 cyl, 4.1 L: 14-17; Auto 3-spd, 6 cyl, 4.1 L: 15; Man 3-spd, 6 cyl, 4.1 L: 15-17; Man 3-spd, 8 cyl, 5.0 L: 15; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19; Man 4-spd, 8 cyl, 6.2 L, Diesel: 17-20.
 
 ### 1985 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 4-spd, 8 cyl, 5.7 L: 12; Man 4-spd, 8 cyl, 5.0 L: 12-14; Auto 3-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 13-15; Man 4-spd, 6 cyl, 4.3 L: 13-17; Man 3-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 15-19; Man 3-spd, 6 cyl, 4.3 L: 16-17; Auto 3-spd, 6 cyl, 4.3 L: 17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19.
 - Curb weight: 3,444-4,008 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 3-spd, 8 cyl, 5.0 L: 12-15; Auto 4-spd, 8 cyl, 5.7 L: 12-13; Man 4-spd, 8 cyl, 5.0 L: 12-15; Man 4-spd, 6 cyl, 4.3 L: 13-17; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 3-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 3-spd, 6 cyl, 4.3 L: 16-17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-19; Auto 3-spd, 6 cyl, 4.3 L: 17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19.
 - Curb weight: 3,439-4,090 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Auxillary tank (fuel system, gasoline) 3; Tank assembly (fuel system, gasoline) 3.
 
 ### 1988 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 12-14; Man 4-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-15; Man 5-spd, 8 cyl, 5.0 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 3-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-19; Man 5-spd, 6 cyl, 4.3 L: 16-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19.
 - Curb weight: 3,668-5,071 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 12; Foundation components (service brakes, hydraulic) 4; Gasoline (engine and engine cooling) 3.
 
 ### 1989 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 12-13; Man 4-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-15; Man 5-spd, 8 cyl, 5.0 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 3-spd, 6 cyl, 4.3 L: 15; Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-17; Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19.
 - Curb weight: 3,699-5,033 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Brake lights (exterior lighting) 3; Buckle assembly (seat belts) 3.
 
 ### 1990 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 7.4 L: 9; Auto 3-spd, 8 cyl, 5.0 L: 12-14; Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.7 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 3-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 5-spd, 8 cyl, 5.0 L: 14-15; Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 6 cyl, 4.3 L: 16; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-18.
 - Curb weight: 3,699-5,033 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Buckle assembly (seat belts) 3.
 
 ### 1991 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 7.4 L: 10; Man 4-spd, 8 cyl, 5.7 L: 12-13; Man 5-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 5-spd, 8 cyl, 5.0 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 8 cyl, 6.2 L, Diesel: 17-20.
 - Curb weight: 3,699-5,368 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Tires 4; Buckle assembly (seat belts) 3.
 
 ### 1992 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 7.4 L: 10; Man 4-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 5-spd, 6 cyl, 4.3 L: 15-18; Man 4-spd, 6 cyl, 4.3 L: 16; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-18; Man 5-spd, 8 cyl, 6.2 L, Diesel: 18-20.
 - Curb weight: 3,726-5,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Motor (visibility) 6; Windshield wiper/washer (visibility) 6; Automatic transmission (power train) 4.
 
 ### 1993 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 7.4 L: 10; Man 5-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 5-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-18; Man 5-spd, 8 cyl, 6.2 L, Diesel: 17.
 - Curb weight: 3,726-5,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Motor (visibility) 30; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 24; Seats 24.
 
 ### 1994 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15-17; Man 5-spd, 6 cyl, 4.3 L: 15-18; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 8 cyl, 6.5 L, Diesel: 17-19.
 - Curb weight: 3,726-5,302 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Motor (visibility) 94; Windshield wiper/washer (visibility) 65; Seats 36.
 
 ### 1995 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13-14; Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-14; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15-17; Man 5-spd, 6 cyl, 4.3 L: 15-17; Man 5-spd, 8 cyl, 6.5 L, Diesel: 16-19.
 - Curb weight: 3,843-5,999 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Motor (visibility) 137; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 97; Windshield wiper/washer (visibility) 84.
 
 ### 1996 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 5.7 L: 14-15; Man 5-spd, 8 cyl, 5.0 L: 14-16; Man 5-spd, 8 cyl, 5.7 L: 14-15; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15-16; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 16-18.
 - Curb weight: 3,922-6,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 69; Motor (visibility) 65; Windshield wiper/washer (visibility) 34.
 
 ### 1997 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.7 L: 13-15; Auto 4-spd, 8 cyl, 5.0 L: 14-16; Auto 4-spd, 8 cyl, 5.7 L: 14-15; Man 5-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 6 cyl, 4.3 L: 15-16; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15; Man 5-spd, 6 cyl, 4.3 L: 15-17.
 - Curb weight: 3,957-6,261 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 21; Motor (visibility) 17; Hydraulic power assist system (steering) 10.
 
 ### 1998 Chevrolet C/K Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 13-14; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 5-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 6.5 L, Diesel: 15; Auto 4-spd, 6 cyl, 4.3 L: 16; Man 5-spd, 6 cyl, 4.3 L: 16-18.
 - Curb weight: 3,946-6,312 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Motor (visibility) 19; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Windshield wiper/washer (visibility) 11.
 
 ### 1999 Chevrolet C/K Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 5.7 L: 14.
 - Curb weight: 4,385-6,312 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Control unit/module (service brakes, hydraulic) 6; Control unit/module (service brakes, air) 3.

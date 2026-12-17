@@ -17,14 +17,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 11; Electrical system 9; Seats 5.
 
 ### 2001 Ford Explorer Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Auto 5-spd, 6 cyl, 4.0 L, Gasoline or E85: 15-17; Man 5-spd, 6 cyl, 4.0 L: 16-18.
 - Most-reported owner complaints (NHTSA): Suspension 18; Automatic transmission (power train) 15; Vehicle speed control 12.
 
 ### 2002 Ford Explorer Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-17; Man 5-spd, 6 cyl, 4.0 L: 15-17.
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 18; Body (structure) 10; Hinge and attachments (structure) 9.
 
 ### 2003 Ford Explorer Sport
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 15-17.
 - Most-reported owner complaints (NHTSA): Body (structure) 13; Hinge and attachments (structure) 8; Visibility/wiper 7.
 

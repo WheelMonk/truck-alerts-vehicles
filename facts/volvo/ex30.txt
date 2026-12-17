@@ -8,10 +8,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,034-4,328 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Volvo EX30
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 109-116.
 - Curb weight: 4,034-4,328 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Automatic emergency braking (forward collision avoidance) 3.
 
 ### 2026 Volvo EX30
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89-116.
 - Curb weight: 4,034-4,328 lb (Transport Canada, across cab, bed and drive versions).

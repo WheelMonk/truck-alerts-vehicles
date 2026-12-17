@@ -5,19 +5,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 BMW M760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.6 L: 16.
 
 ### 2018 BMW M760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.6 L: 16.
 
 ### 2019 BMW M760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.6 L: 16.
 
 ### 2020 BMW M760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.6 L: 16.
 
 ### 2021 BMW M760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.6 L: 16.
 
 ### 2022 BMW M760i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.6 L: 16.

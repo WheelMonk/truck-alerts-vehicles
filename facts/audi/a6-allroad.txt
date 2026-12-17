@@ -5,31 +5,38 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 Audi A6 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 22.
 - Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6.
 
 ### 2021 Audi A6 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 22.
 - Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2022 Audi A6 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 23.
 - Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi A6 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24.
 - Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Audi A6 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 25.
 - Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Audi A6 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 25.
 - Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Audi A6 allroad
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24.
 - Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).

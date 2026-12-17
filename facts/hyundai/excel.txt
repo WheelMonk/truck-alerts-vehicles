@@ -9,40 +9,48 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 4.
 
 ### 1987 Hyundai Excel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 24; Man 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 27.
 - Curb weight: 2,150-2,167 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Hyundai Excel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,150-2,167 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 9; Alternator/generator/regulator (electrical system) 4; Exhaust system (engine and engine cooling) 4.
 
 ### 1989 Hyundai Excel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 26; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,150-2,167 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 11; Heater core (visibility) 11; Defroster/defogger/hvac system (visibility) 8.
 
 ### 1990 Hyundai Excel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,127-2,196 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 4; Fuel pump (fuel system, gasoline) 3; Windshield (visibility) 3.
 
 ### 1991 Hyundai Excel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Auto 4-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27-28; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,127-2,196 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 8; Windshield (visibility) 3.
 
 ### 1992 Hyundai Excel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 26; Auto 4-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27-28; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,127-2,196 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 13.
 
 ### 1993 Hyundai Excel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 26; Man 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 28.
 - Curb weight: 2,127-2,196 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6.
 
 ### 1994 Hyundai Excel
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 27; Man 5-spd, 4 cyl, 1.5 L: 27.
 - Curb weight: 2,147-2,196 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 4; Engine (engine and engine cooling) 3; Wheels 3.

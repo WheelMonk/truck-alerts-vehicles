@@ -5,49 +5,61 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2003 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 16.
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 5.
 
 ### 2004 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 16.
 - Curb weight: 4,872 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 16.
 - Curb weight: 4,872 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 16.
 - Curb weight: 4,905 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2007 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 15.
 - Curb weight: 4,905 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 12 cyl, 6.0 L: 15.
 - Curb weight: 4,905 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.0 L: 15.
 
 ### 2011 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.0 L: 15.
 - Curb weight: 5,027 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.0 L: 15.
 - Curb weight: 5,027 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.0 L: 15.
 - Curb weight: 5,016 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.0 L: 15.
 - Curb weight: 5,016 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 BMW 760Li
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 12 cyl, 6.0 L: 15.
 - Curb weight: 5,016 lb (Transport Canada, across cab, bed and drive versions).

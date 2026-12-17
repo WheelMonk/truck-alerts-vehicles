@@ -5,23 +5,28 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1990 Subaru Loyale
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-22; Auto 4-spd, 4 cyl, 1.8 L: 20; Man 5-spd, 4 cyl, 1.8 L: 23-25.
 - Curb weight: 2,273-2,403 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Subaru Loyale
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-22; Man 5-spd, 4 cyl, 1.8 L: 23-25.
 - Curb weight: 2,273-2,403 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
 
 ### 1992 Subaru Loyale
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-22; Man 5-spd, 4 cyl, 1.8 L: 23-25.
 - Curb weight: 2,273-2,403 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 5; Air conditioner (equipment) 3; Automatic transmission (power train) 3.
 
 ### 1993 Subaru Loyale
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-22; Man 5-spd, 4 cyl, 1.8 L: 23-25.
 - Curb weight: 2,273-2,403 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Subaru Loyale
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20; Man 5-spd, 4 cyl, 1.8 L: 23.
 - Curb weight: 2,489-2,635 lb (Transport Canada, across cab, bed and drive versions).

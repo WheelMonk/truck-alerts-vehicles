@@ -67,4 +67,4 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2026 Ram 3500
 - Curb weight: 6,069-7,077 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 20; Service brakes 11; Vehicle speed control 6.
+- Most-reported owner complaints (NHTSA): Electrical system 20; Service brakes 11; Power train 6.

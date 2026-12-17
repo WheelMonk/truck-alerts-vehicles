@@ -5,10 +5,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2022 Hyundai Kona N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 23.
 - Most-reported owner complaints (NHTSA): Electrical system 4; Engine 3.
 
 ### 2023 Hyundai Kona N
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 23.
 - Most-reported owner complaints (NHTSA): Engine 3.
 

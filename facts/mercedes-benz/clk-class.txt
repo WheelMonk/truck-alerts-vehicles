@@ -5,49 +5,61 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1998 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 22.
 - Curb weight: 3,241 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 19; Auto 5-spd, 6 cyl, 3.2 L: 20-21.
 - Curb weight: 3,241-3,649 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18-19; Auto 5-spd, 6 cyl, 3.2 L: 20-21.
 - Curb weight: 3,263-3,748 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.3 L: 18-19; Auto 5-spd, 8 cyl, 5.4 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 20-21.
 - Curb weight: 3,212-3,664 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 17-18; Auto 5-spd, 8 cyl, 4.3 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 20.
 - Curb weight: 3,263-3,847 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2003 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 8 cyl, 4.3 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 20.
 - Curb weight: 3,514-3,748 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2004 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 6 cyl, 3.2 L: 20.
 - Curb weight: 3,514-3,902 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 5.4 L: 16-17; Auto 7-spd, 8 cyl, 5.0 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 20-21.
 - Curb weight: 3,514-3,902 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 5.4 L: 17; Auto 7-spd, 8 cyl, 5.0 L: 18; Auto 7-spd, 6 cyl, 3.5 L: 19-20.
 - Curb weight: 3,583-3,902 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17; Auto 7-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,583-3,902 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2008 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17; Auto 7-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,583-3,902 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Mercedes-Benz CLK-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 17; Auto 7-spd, 6 cyl, 3.5 L: 20.
 - Curb weight: 3,583-3,902 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,11 +5,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2025 Mazda CX-70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L, Premium and Electricity: 25; Auto (S8), 6 cyl, 3.3 L: 25.
 - Curb weight: 4,755-5,168 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Blind spot detection (lane departure) 14; Assist (lane departure) 7; Power train 7.
 
 ### 2026 Mazda CX-70
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 25; Auto (S8), 4 cyl, 2.5 L, Premium and Electricity: 26.
 - Curb weight: 4,755-5,168 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Blind spot detection (lane departure) 3.

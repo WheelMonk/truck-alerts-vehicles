@@ -5,40 +5,50 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1985 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 36; Man 5-spd, 3 cyl, 1.0 L: 42.
 - Curb weight: 1,488 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 35-36; Man 5-spd, 3 cyl, 1.0 L: 40.
 - Curb weight: 1,488 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 34; Man 5-spd, 3 cyl, 1.0 L: 34-39.
 - Curb weight: 1,567 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 34; Man 5-spd, 3 cyl, 1.0 L: 34-39.
 - Curb weight: 1,565-1,620 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 34; Man 5-spd, 3 cyl, 1.0 L: 34-41.
 - Curb weight: 1,592-1,640 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 34-41.
 - Curb weight: 1,620-1,757 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 40.
 - Curb weight: 1,620-1,757 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 40.
 
 ### 1993 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 41.
 
 ### 1994 Pontiac Firefly
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 33; Man 5-spd, 3 cyl, 1.0 L: 41.
 - Curb weight: 1,653-1,900 lb (Transport Canada, across cab, bed and drive versions).
 

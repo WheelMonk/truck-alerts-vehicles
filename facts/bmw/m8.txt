@@ -5,26 +5,32 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 BMW M8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,303-4,570 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 BMW M8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,303-4,570 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 BMW M8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,303-4,570 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW M8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,303-4,570 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 BMW M8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,303-4,570 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 BMW M8
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
 - Curb weight: 4,303-4,570 lb (Transport Canada, across cab, bed and drive versions).
 

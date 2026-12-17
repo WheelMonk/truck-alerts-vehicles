@@ -5,49 +5,59 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.6 L: 21-22.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 26; Engine 24; Electrical system 20.
 
 ### 2018 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.6 L: 21-22.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 15; Steering 13; Electrical system 12.
 
 ### 2019 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.6 L: 21-22.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 13; Engine 7; Air bags 4.
 
 ### 2020 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.6 L: 20-21; Auto (S9), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 7; Steering 6; Engine 4.
 
 ### 2021 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 21-24; Auto (S9), 6 cyl, 3.6 L: 21.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Steering 6; Engine 5.
 
 ### 2022 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 21-24; Auto (S9), 6 cyl, 3.6 L: 21.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 21-24; Auto (S9), 6 cyl, 3.6 L: 21.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 8; Engine 4.
 
 ### 2024 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 21-24; Auto (S9), 6 cyl, 3.6 L: 21.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 6; Engine 3.
 
 ### 2025 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.6 L: 21; Auto (S9), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Warnings (forward collision avoidance) 3.
 
 ### 2026 Cadillac XT5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.6 L: 21; Auto (S9), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,999-4,277 lb (Transport Canada, across cab, bed and drive versions).

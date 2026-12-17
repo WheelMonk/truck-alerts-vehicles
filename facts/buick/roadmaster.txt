@@ -5,30 +5,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1991 Buick Roadmaster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
 - Curb weight: 4,061-4,416 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Buick Roadmaster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,061-4,416 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 16; Frontal (air bags) 8; Automatic transmission (power train) 6.
 
 ### 1993 Buick Roadmaster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17.
 - Curb weight: 4,061-4,416 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Windshield (visibility) 4.
 
 ### 1994 Buick Roadmaster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,191-4,572 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Frontal (air bags) 6; Vehicle speed control 6.
 
 ### 1995 Buick Roadmaster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,191-4,572 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 6; Automatic transmission (power train) 3; Front (suspension) 3.
 
 ### 1996 Buick Roadmaster
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18.
 - Curb weight: 4,211-4,564 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Cooling system (engine and engine cooling) 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Fuel pump (fuel system, gasoline) 3.

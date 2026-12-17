@@ -11,95 +11,114 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,864-3,100 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 19; Man 4-spd, 4 cyl, 2.5 L: 21; Auto 4-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 2,864-3,100 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Conventional (parking brake) 3; Frame and members (structure) 3.
 
 ### 1985 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 6 cyl, 2.8 L: 19; Man 4-spd, 4 cyl, 2.5 L: 22; Auto 4-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,864-3,100 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 5; Anchorage (seat belts) 3.
 
 ### 1986 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 2,884-3,100 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 8; Anchorage (seat belts) 3.
 
 ### 1987 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17; Man 5-spd, 8 cyl, 5.0 L: 17-18; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 20.
 - Curb weight: 3,111-3,280 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
 
 ### 1988 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17-18; Man 5-spd, 8 cyl, 5.0 L: 17-18; Auto 4-spd, 8 cyl, 5.7 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 20.
 - Curb weight: 3,078-3,309 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 6 cyl, 2.8 L: 20.
 - Curb weight: 3,078-3,336 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4.
 
 ### 1990 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 3.1 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 19.
 - Curb weight: 3,217-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 3.
 
 ### 1991 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17; Auto 4-spd, 8 cyl, 5.0 L: 18; Man 5-spd, 6 cyl, 3.1 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 19.
 - Curb weight: 3,217-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 5; Frontal (air bags) 3.
 
 ### 1992 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 8 cyl, 5.7 L: 18; Man 5-spd, 6 cyl, 3.1 L: 18; Man 5-spd, 8 cyl, 5.0 L: 18; Auto 4-spd, 6 cyl, 3.1 L: 19.
 - Curb weight: 3,217-3,342 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 4; Frame and members (structure) 3.
 
 ### 1993 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.4 L: 20; Man 5-spd, 6 cyl, 3.4 L: 20.
 - Curb weight: 3,241-3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
 
 ### 1994 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.4 L: 20; Man 5-spd, 6 cyl, 3.4 L: 20.
 - Curb weight: 3,239-3,609 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Hoses, lines/piping, and fittings (fuel system, gasoline) 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Delivery (fuel system, gasoline) 4.
 
 ### 1995 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.4 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.4 L: 20.
 - Curb weight: 3,239-3,609 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Frontal (air bags) 8; Automatic transmission (power train) 6.
 
 ### 1996 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,364-3,605 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Automatic transmission (power train) 3; Gasoline (engine and engine cooling) 3.
 
 ### 1997 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,364-3,605 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Gasoline (engine and engine cooling) 4; Accelerator pedal (vehicle speed control) 3.
 
 ### 1998 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,309-3,613 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Disc (service brakes, hydraulic) 8; Frontal (air bags) 7.
 
 ### 1999 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 6-spd, 8 cyl, 5.7 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,340-3,605 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 8; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Power window devices and controls (visibility) 5.
 
 ### 2000 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 18; Man 6-spd, 8 cyl, 5.7 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 20; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,336-3,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Tires 4.
 
 ### 2001 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 19; Man 6-spd, 8 cyl, 5.7 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,336-3,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Gasoline (engine and engine cooling) 3; Rotor (service brakes, hydraulic) 3.
 
 ### 2002 Pontiac Firebird
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 19; Man 6-spd, 8 cyl, 5.7 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21; Man 5-spd, 6 cyl, 3.8 L: 21.
 - Curb weight: 3,336-3,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Rim (wheels) 3; Service brakes, hydraulic 3.

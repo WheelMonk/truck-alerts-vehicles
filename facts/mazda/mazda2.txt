@@ -5,24 +5,29 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2000 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
 
 ### 2011 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,299 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 8; Seats 4.
 
 ### 2012 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 30; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,299 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 3.
 
 ### 2013 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 30; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,299 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 4.
 
 ### 2014 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 30; Man 5-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,370 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 3; Suspension 3.
@@ -31,19 +36,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,370 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 36.
 
 ### 2017 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.
 
 ### 2018 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.
 
 ### 2019 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.
 
 ### 2020 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.
 
 ### 2021 Mazda Mazda2
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 34; Auto (S6), 4 cyl, 1.5 L: 35.

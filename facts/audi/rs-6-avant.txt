@@ -8,26 +8,32 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Audi RS 6 Avant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2022 Audi RS 6 Avant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Audi RS 6 Avant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Audi RS 6 Avant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Audi RS 6 Avant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Audi RS 6 Avant
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 16.
 - Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).

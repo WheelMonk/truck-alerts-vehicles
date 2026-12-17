@@ -5,73 +5,88 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2012 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89.
 - Most-reported owner complaints (NHTSA): Electrical system 38; Suspension 9; Exterior lighting 6.
 
 ### 2013 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89-95.
 - Curb weight: 4,751 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 190; Suspension 92; Power train 33.
+- Most-reported owner complaints (NHTSA): Electrical system 191; Suspension 92; Power train 33.
 
 ### 2014 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89-95.
 - Curb weight: 4,647 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 132; Suspension 89; Exterior lighting 27.
 
 ### 2015 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89-101.
 - Curb weight: 4,420-4,936 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 266; Suspension 150; Steering 51.
 
 ### 2016 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89-104.
 - Curb weight: 4,420-4,936 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 211; Electrical system 148; Steering 87.
 
 ### 2017 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 95-104.
 - Curb weight: 4,656-4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 107; Suspension 107; Adaptive cruise control (forward collision avoidance) 51.
 
 ### 2018 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 98-103.
 - Curb weight: 4,656-4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 33; Adaptive cruise control (forward collision avoidance) 31; Vehicle speed control 28.
 
 ### 2019 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 97-111.
 - Curb weight: 4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 9; Suspension 8; Service brakes 7.
 
 ### 2020 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 97-117.
 - Curb weight: 4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 14; Suspension 14; Automatic emergency braking (forward collision avoidance) 11.
 
 ### 2021 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 96-120.
 - Curb weight: 4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 29; Automatic emergency braking (forward collision avoidance) 27; Adaptive cruise control (forward collision avoidance) 26.
 
 ### 2022 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 101-120.
 - Curb weight: 4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 26; Steering 22; Automatic emergency braking (forward collision avoidance) 16.
 
 ### 2023 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 120.
 - Curb weight: 4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 21; Adaptive cruise control (forward collision avoidance) 13; Automatic emergency braking (forward collision avoidance) 9.
 
 ### 2024 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 96-122.
 - Curb weight: 4,969 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Assist (lane departure) 17; Warning (lane departure) 15; Electrical system 4.
 
 ### 2025 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 93-124.
 - Curb weight: 4,969 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Tesla Model S
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 93-124.
 - Curb weight: 4,969 lb (Transport Canada, across cab, bed and drive versions).

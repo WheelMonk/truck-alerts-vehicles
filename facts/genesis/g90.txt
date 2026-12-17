@@ -5,44 +5,54 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 20.
 - Curb weight: 4,793-4,914 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Engine 5; Engine and engine cooling 4.
 
 ### 2018 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 20.
 - Curb weight: 4,793-4,914 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 5; Engine 4.
 
 ### 2019 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 20.
 - Curb weight: 4,793-4,914 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2020 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 20.
 - Curb weight: 4,815 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 19-20.
 - Curb weight: 4,815 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 19-20.
 - Curb weight: 4,815 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,859 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,859 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,859 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Genesis G90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,859 lb (Transport Canada, across cab, bed and drive versions).

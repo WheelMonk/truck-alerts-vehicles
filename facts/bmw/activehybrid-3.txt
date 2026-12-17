@@ -5,14 +5,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2013 BMW ActiveHybrid 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 28.
 - Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4.
 
 ### 2014 BMW ActiveHybrid 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 28.
 - Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 BMW ActiveHybrid 3
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 28.
 - Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).

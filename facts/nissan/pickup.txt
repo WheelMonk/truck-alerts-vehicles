@@ -5,66 +5,80 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Nissan Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 13-22; Auto 3-spd, 4 cyl, 2.4 L: 19; Man 5-spd, 4 cyl, 2.5 L, Diesel: 26-28; Man 5-spd, 4 cyl, 2.0 L: 27.
 
 ### 1985 Nissan Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 13-21; Auto 3-spd, 4 cyl, 2.4 L: 19; Man 5-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.5 L, Diesel: 26-27.
 - Curb weight: 2,624-3,137 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Nissan Pickup
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 11-18; Man 5-spd, 6 cyl, 3.0 L: 13-18; Man 5-spd, 4 cyl, 2.4 L: 14-21; Auto 3-spd, 4 cyl, 2.4 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.5 L, Diesel: 27.
 - Curb weight: 2,721-3,486 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 11-17; Man 5-spd, 6 cyl, 3.0 L: 13-17; Auto 3-spd, 6 cyl, 3.0 L: 14; Man 5-spd, 4 cyl, 2.4 L: 16-21; Auto 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,721-3,488 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 11-17; Man 5-spd, 6 cyl, 3.0 L: 13-18; Man 5-spd, 4 cyl, 2.4 L: 17-21; Auto 4-spd, 4 cyl, 2.4 L: 20; Man 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,515-3,993 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4.
 
 ### 1989 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 11-17; Man 5-spd, 6 cyl, 3.0 L: 13-18; Man 5-spd, 4 cyl, 2.4 L: 17-21; Auto 4-spd, 4 cyl, 2.4 L: 20; Man 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,721-3,563 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 7.
 
 ### 1990 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15-19; Auto 4-spd, 6 cyl, 3.0 L: 16-18; Man 5-spd, 4 cyl, 2.4 L: 18-22; Auto 4-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 2,721-3,768 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
 
 ### 1991 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15-19; Auto 4-spd, 6 cyl, 3.0 L: 16-18; Man 5-spd, 4 cyl, 2.4 L: 18-22; Auto 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,745-3,768 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 6; Anchorage (seat belts) 3.
 
 ### 1992 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15-19; Auto 4-spd, 6 cyl, 3.0 L: 16-18; Man 5-spd, 4 cyl, 2.4 L: 18-22; Auto 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,745-3,768 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Tread/belt (tires) 3.
 
 ### 1993 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15-18; Man 5-spd, 6 cyl, 3.0 L: 15-18; Man 5-spd, 4 cyl, 2.4 L: 18-22; Auto 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,745-3,768 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tread/belt (tires) 4; Engine (engine and engine cooling) 3; Frame and members (structure) 3.
 
 ### 1994 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 15-19; Auto 4-spd, 6 cyl, 3.0 L: 16-18; Man 5-spd, 4 cyl, 2.4 L: 18-22; Auto 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,756-3,814 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 13; Tread/belt (tires) 5; Tires 4.
 
 ### 1995 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 15-17; Man 5-spd, 6 cyl, 3.0 L: 15-18; Man 5-spd, 4 cyl, 2.4 L: 17-21; Auto 4-spd, 4 cyl, 2.4 L: 20.
 - Curb weight: 2,824-3,904 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 18; Tail lights (exterior lighting) 9; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7.
 
 ### 1996 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 16-21; Auto 4-spd, 4 cyl, 2.4 L: 19.
 - Curb weight: 2,815-3,904 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 7; Air bags 6; Front (suspension) 6.
 
 ### 1997 Nissan Pickup
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 16-20; Auto 4-spd, 4 cyl, 2.4 L: 19.
 - Curb weight: 2,815-3,644 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 18; Front (suspension) 3; Tires 3.

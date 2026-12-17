@@ -5,52 +5,63 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 14; Auto 9-spd, 8 cyl, 4.7 L: 16; Auto 9-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 5,335-5,754 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Engine 8; Exterior lighting 6.
 
 ### 2018 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 9-spd, 8 cyl, 4.7 L: 16; Auto 9-spd, 6 cyl, 3.0 L: 19.
 - Curb weight: 5,335-5,754 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3; Suspension 3.
 
 ### 2019 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 15; Auto 9-spd, 8 cyl, 4.7 L: 16; Auto 9-spd, 6 cyl, 3.0 L: 18.
 - Curb weight: 5,335-5,754 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Engine and engine cooling 3; Power train 3.
 
 ### 2020 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 18; Auto 9-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 5,467-5,939 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 19; Engine 11; Fuel/propulsion system 7.
 
 ### 2021 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-18; Auto 9-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 5,467-5,939 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 13; Engine 3.
 
 ### 2022 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 15-18; Auto 9-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 5,467-5,939 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Power train 4; Automatic emergency braking (forward collision avoidance) 3.
 
 ### 2023 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-18; Auto 9-spd, 6 cyl, 3.0 L: 20.
 - Curb weight: 5,467-5,939 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 4; Engine 3.
 
 ### 2024 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16; Auto 9-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 5,467-6,074 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 4; Electrical system 3.
 
 ### 2025 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 15-16; Auto 9-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 5,467-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 15-17; Auto 9-spd, 6 cyl, 3.0 L: 21.
 - Curb weight: 5,467-6,074 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Mercedes-Benz GLS-Class
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 16-17; Auto 9-spd, 6 cyl, 3.0 L: 21.

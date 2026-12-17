@@ -5,46 +5,55 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 22.
 - Curb weight: 3,333 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 16; Suspension 12; Steering 9.
 
 ### 2007 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 22.
 - Curb weight: 3,333 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 20; Suspension 7; Tires 6.
 
 ### 2008 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 3,424 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 36; Suspension 6; Tires 5.
 
 ### 2009 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 3,424 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 16; Suspension 8; Tires 8.
 
 ### 2010 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 24.
 - Curb weight: 3,424 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 11; Engine 8; Steering 5.
 
 ### 2012 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.5 L: 24; Man 6-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 3,459 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 8; Tires 7; Body (structure) 5.
 
 ### 2013 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.5 L: 24; Man 6-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 3,459 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 5; Engine 4; Steering 4.
 
 ### 2014 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.5 L: 24; Man 6-spd, 4 cyl, 2.5 L: 24.
 - Curb weight: 3,459 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 4.
 
 ### 2015 Mazda Mazda5
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.5 L: 24.
 - Curb weight: 3,419 lb (Transport Canada, across cab, bed and drive versions).
 

@@ -5,15 +5,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2014 BMW 228i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 26; Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,300 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 BMW 228i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 3,219-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Engine and engine cooling 5; Engine 3.
 
 ### 2016 BMW 228i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 2.0 L: 26.
 - Curb weight: 3,219-3,549 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 10; Engine and engine cooling 9.
@@ -22,22 +25,27 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,219-3,774 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 BMW 228i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27.
 - Curb weight: 3,541 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 BMW 228i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,541 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 BMW 228i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,541 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW 228i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,541 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 BMW 228i
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,541 lb (Transport Canada, across cab, bed and drive versions).
 

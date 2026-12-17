@@ -8,9 +8,11 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 1,488-1,565 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Suzuki Forsa
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 34; Man 5-spd, 3 cyl, 1.0 L: 34-39.
 - Curb weight: 1,565-1,609 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Suzuki Forsa
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 3 cyl, 1.0 L: 34; Man 5-spd, 3 cyl, 1.0 L: 34-39.
 - Curb weight: 1,609-1,664 lb (Transport Canada, across cab, bed and drive versions).

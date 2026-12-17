@@ -5,31 +5,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2006 Buick Lucerne
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,763-3,990 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 70; Steering 38; Air bags 33.
 
 ### 2007 Buick Lucerne
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 20.
 - Curb weight: 3,763-3,990 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 35; Instrument cluster/panel (electrical system) 22; Air bags 19.
 
 ### 2008 Buick Lucerne
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,763-3,968 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 107; Fuel/propulsion system 50; Engine 24.
 
 ### 2009 Buick Lucerne
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.9 L: 20; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 21.
 - Curb weight: 3,763-3,968 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 66; Fuel/propulsion system 36; Body (structure) 8.
 
 ### 2010 Buick Lucerne
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.9 L: 20; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 20.
 - Curb weight: 3,763-3,968 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 17; Fuel/propulsion system 12; Steering 9.
 
 ### 2011 Buick Lucerne
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 21.
 - Curb weight: 3,763-3,997 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 23; Fuel/propulsion system 4; Service brakes 4.

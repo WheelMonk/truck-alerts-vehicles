@@ -17,4 +17,5 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 BMW 635CSi
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 15; Man 5-spd, 6 cyl, 3.4 L: 16.

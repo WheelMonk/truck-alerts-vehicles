@@ -8,15 +8,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,079-2,143 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1984 Pontiac T1000
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24-26; Man 4-spd, 4 cyl, 1.6 L: 25-27; Man 5-spd, 4 cyl, 1.6 L: 27; Auto 3-spd, 4 cyl, 1.8 L, Diesel: 30; Man 5-spd, 4 cyl, 1.8 L, Diesel: 36.
 - Curb weight: 2,079-2,143 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Pontiac T1000
+- Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 25-26; Man 4-spd, 4 cyl, 1.6 L: 26-27; Man 5-spd, 4 cyl, 1.6 L: 26-27; Man 5-spd, 4 cyl, 1.8 L, Diesel: 36.
 - Curb weight: 2,079-2,143 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Pontiac T1000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.6 L: 26; Man 4-spd, 4 cyl, 1.6 L: 27.
 
 ### 1987 Pontiac T1000
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 27.

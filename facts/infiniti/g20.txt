@@ -5,42 +5,52 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1991 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,745 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,745 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,745 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,877 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,877 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Body (structure) 3; Frontal (air bags) 3.
 
 ### 1996 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,877 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1999 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
 - Curb weight: 2,937 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2000 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,937 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2001 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,937 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2002 Infiniti G20
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Curb weight: 2,937 lb (Transport Canada, across cab, bed and drive versions).

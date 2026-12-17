@@ -5,5 +5,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Infiniti Q40
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 20-22.
 - Most-reported owner complaints (NHTSA): Air bags 3.

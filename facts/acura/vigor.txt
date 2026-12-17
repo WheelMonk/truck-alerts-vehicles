@@ -5,14 +5,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1992 Acura Vigor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.5 L: 20; Man 5-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,150 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 3.
 
 ### 1993 Acura Vigor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.5 L: 20; Man 5-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,150 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Acura Vigor
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.5 L: 20; Man 5-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,150 lb (Transport Canada, across cab, bed and drive versions).

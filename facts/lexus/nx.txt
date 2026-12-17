@@ -5,61 +5,73 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2015 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 31-32.
 - Curb weight: 3,869-4,045 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 8; Fuel/propulsion system 4; Power train 4.
 
 ### 2016 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 31-32.
 - Curb weight: 3,869-4,045 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 5; Fuel/propulsion system 5; Service brakes 4.
 
 ### 2017 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 31.
 - Curb weight: 3,869-4,045 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3; Tires 3; Wheels 3.
 
 ### 2018 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 31.
 - Curb weight: 3,869-4,045 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 7; Engine 4.
 
 ### 2019 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 31.
 - Curb weight: 3,869-4,045 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 11; Fuel system, gasoline 8; Service brakes 5.
 
 ### 2020 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 31.
 - Curb weight: 3,869-4,045 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 9; Fuel/propulsion system 8.
 
 ### 2021 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 31.
 - Curb weight: 3,869-4,045 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Fuel/propulsion system 3.
 
 ### 2022 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 25; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L, Premium and Electricity: 36; Auto (AV-S6), 4 cyl, 2.5 L: 39.
 - Curb weight: 3,704-4,387 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Service brakes 4.
 
 ### 2023 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 25; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L, Premium and Electricity: 36; Auto (AV-S6), 4 cyl, 2.5 L: 39.
 - Curb weight: 3,704-4,387 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3.
 
 ### 2024 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 24; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L, Premium and Electricity: 36; Auto (AV-S6), 4 cyl, 2.5 L: 39.
 - Curb weight: 3,704-4,387 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 17; Body (structure) 7; Power train 4.
 
 ### 2025 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 24; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L, Premium and Electricity: 36; Auto (AV-S6), 4 cyl, 2.5 L: 39.
 - Curb weight: 3,704-4,387 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Wheels 3.
 
 ### 2026 Lexus NX
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 39-40.
 - Curb weight: 3,880-4,387 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3.

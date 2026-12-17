@@ -5,28 +5,35 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2012 Audi TT RS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Audi TT RS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Audi TT RS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 22.
 
 ### 2019 Audi TT RS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 
 ### 2020 Audi TT RS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 - Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Audi TT RS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 24.
 - Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Audi TT RS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 5 cyl, 2.5 L: 23.
 - Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
 

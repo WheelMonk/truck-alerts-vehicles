@@ -5,24 +5,29 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2023 Cadillac Lyriq
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89.
 - Curb weight: 5,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 10; Automatic emergency braking (forward collision avoidance) 3; Electrical system 3.
 
 ### 2024 Cadillac Lyriq
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 88-89.
 - Curb weight: 5,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 39; Automatic emergency braking (forward collision avoidance) 30; Service brakes 25.
 
 ### 2025 Cadillac Lyriq
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-92.
 - Curb weight: 5,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 7; Automatic emergency braking (forward collision avoidance) 3.
 
 ### 2026 Cadillac Lyriq
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-92.
 - Curb weight: 5,611 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 3; Service brakes 3.
 
 ### 2027 Cadillac Lyriq
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 76-92.

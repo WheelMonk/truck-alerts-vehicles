@@ -5,15 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2024 Mercedes-Benz CLE
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 23-26; Auto 9-spd, 4 cyl, 2.0 L: 26-28.
 
 ### 2025 Mercedes-Benz CLE
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 22-26; Auto 9-spd, 4 cyl, 2.0 L: 26-27.
 - Curb weight: 4,134-4,652 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mercedes-Benz CLE
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 22-26; Auto 9-spd, 4 cyl, 2.0 L: 26-27.
 - Curb weight: 4,134-4,652 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Mercedes-Benz CLE
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 22-26; Auto 9-spd, 4 cyl, 2.0 L: 27.

@@ -8,6 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,480 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 BMW 318iS
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 19-21.
 - Curb weight: 2,480 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 5.

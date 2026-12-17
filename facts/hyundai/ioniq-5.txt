@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2022 Hyundai Ioniq 5
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 98-114.
 - Curb weight: 3,968-4,464 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 302; Fuel/propulsion system 90; Power train 86.
@@ -14,19 +15,23 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Electrical system 276; Power train 74; Fuel/propulsion system 68.
 
 ### 2024 Hyundai Ioniq 5
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 99-114.
 - Curb weight: 3,968-4,464 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 183; Fuel/propulsion system 52; Power train 37.
 
 ### 2025 Hyundai Ioniq 5
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 71-115.
 - Curb weight: 3,968-4,464 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 236; Fuel/propulsion system 69; Power train 58.
 
 ### 2026 Hyundai Ioniq 5
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 71-115.
 - Curb weight: 3,968-4,464 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 12; Assist (lane departure) 3; Seats 3.
 
 ### 2027 Hyundai Ioniq 5
+- Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 71-115.

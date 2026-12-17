@@ -8,155 +8,194 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,200 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 25.
 - Curb weight: 2,202 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23-25.
 - Curb weight: 2,202 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 22.
 - Curb weight: 2,266 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1989 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 22.
 - Curb weight: 2,266 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1990 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,266 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 2,266 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 21.
 - Curb weight: 2,266 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 19.
 
 ### 1996 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 19.
 
 ### 1997 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 19.
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 1998 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 19.
 
 ### 1999 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 19-21; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
 
 ### 2000 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 21; Auto 4-spd, 4 cyl, 1.8 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Man 5-spd, 4 cyl, 2.0 L: 24.
 - Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 19; Emission control (engine and engine cooling) 5; Manual transmission (power train) 4.
 
 ### 2001 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 21; Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Most-reported owner complaints (NHTSA): Air bags 12; Ignition (electrical system) 12; Power window devices and controls (visibility) 9.
 
 ### 2002 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 21; Auto (S5), 4 cyl, 1.8 L: 22; Man 6-spd, 6 cyl, 2.8 L: 22; Man 6-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,932 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 31; Wheels 14; Side/window (air bags) 12.
 
 ### 2003 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.8 L: 22; Man 6-spd, 6 cyl, 2.8 L: 22; Man 6-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,932 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Clutch assembly (power train) 9; Frontal (air bags) 7; Side/window (air bags) 6.
 
 ### 2004 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.8 L: 22; Man 6-spd, 6 cyl, 2.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,932 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2005 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.8 L: 22; Man 6-spd, 6 cyl, 2.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
 - Curb weight: 2,932 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2006 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 25.
 - Most-reported owner complaints (NHTSA): Air bags 7; Automatic transmission (power train) 7; Electrical system 5.
 
 ### 2007 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 24; Power train 14; Air bags 11.
 
 ### 2008 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 33; Exterior lighting 7; Power train 6.
 
 ### 2009 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 94; Electronic stability control (esc) 69; Electrical system 31.
 
 ### 2010 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S6), 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 17; Power train 9; Electrical system 7.
 
 ### 2011 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S6), 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 20; Power train 14; Electrical system 8.
 
 ### 2012 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S6), 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 13; Power train 7; Service brakes 5.
 
 ### 2013 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (AM-S6), 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 11; Fuel/propulsion system 7; Power train 5.
 
 ### 2014 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (AM-S6), 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 4.
 
 ### 2015 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 28.
 - Most-reported owner complaints (NHTSA): Engine 40; Fuel/propulsion system 13; Power train 12.
 
 ### 2016 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 28.
 - Most-reported owner complaints (NHTSA): Engine 18; Fuel/propulsion system 13; Power train 8.
 
 ### 2017 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 28.
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 15; Engine 14; Power train 7.
 
 ### 2018 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 28.
 - Most-reported owner complaints (NHTSA): Service brakes 6; Engine 4; Power train 3.
 
 ### 2019 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 133; Power train 62; Fuel/propulsion system 23.
 
 ### 2020 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 4.
 
 ### 2021 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 26; Auto (AM-S7), 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2022 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 28.
 - Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 10; Assist (lane departure) 7; Electrical system 7.
 
 ### 2023 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 27; Auto (AM-S7), 4 cyl, 2.0 L: 28.
 
 ### 2024 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
 - Most-reported owner complaints (NHTSA): Service brakes 7; Power train 6; Adaptive cruise control (forward collision avoidance) 3.
 
 ### 2025 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27.
 
 ### 2026 Volkswagen GTI
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27.

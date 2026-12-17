@@ -5,29 +5,35 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2008 Infiniti G37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.7 L: 20; Man 6-spd, 6 cyl, 3.7 L: 20.
 - Most-reported owner complaints (NHTSA): Air bags 21; Electrical system 12; Power train 11.
 
 ### 2009 Infiniti G37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 19-20; Auto (S7), 6 cyl, 3.7 L: 20-21.
 - Most-reported owner complaints (NHTSA): Air bags 86; Engine 21; Electrical system 16.
 
 ### 2010 Infiniti G37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 19-20; Auto (S7), 6 cyl, 3.7 L: 20-22.
 - Curb weight: 3,622-3,854 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 33; Body (structure) 9; Vehicle speed control 9.
 
 ### 2011 Infiniti G37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 19; Auto (S7), 6 cyl, 3.7 L: 20-22.
 - Curb weight: 3,642-4,109 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 49; Electrical system 9; Vehicle speed control 9.
 
 ### 2012 Infiniti G37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 19; Auto (S7), 6 cyl, 3.7 L: 20-22.
 - Curb weight: 3,642-4,109 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 33; Seats 11; Electrical system 10.
 
 ### 2013 Infiniti G37
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.7 L: 19-20; Auto (S7), 6 cyl, 3.7 L: 20-22.
 - Curb weight: 3,642-4,189 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 35; Body (structure) 8; Electrical system 7.

@@ -5,100 +5,120 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2001 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 6 cyl, 2.5 L: 21.
 - Curb weight: 3,153 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 21; Air bags 17; Front (suspension) 17.
 
 ### 2002 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 18; Man 5-spd, 6 cyl, 2.7 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.4 L: 21.
 - Curb weight: 3,153 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Suspension 18; Air bags 13; Frame and members (structure) 13.
 
 ### 2003 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 21; Man 5-spd, 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,153-3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latches/locks/linkages 49; Electrical system 20; Body (structure) 13.
 
 ### 2004 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 21; Man 5-spd, 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,153-3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latches/locks/linkages 73; Electrical system 41; Body (structure) 28.
 
 ### 2005 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 21; Man 5-spd, 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
 - Curb weight: 3,278 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Latches/locks/linkages 62; Electrical system 29; Air bags 19.
 
 ### 2006 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 22; Auto 5-spd, 6 cyl, 2.7 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23-25; Auto 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,278 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 32; Latches/locks/linkages 24; Electrical system 20.
 
 ### 2007 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 23; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,142-3,287 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 49; Exterior lighting 25; Visibility/wiper 20.
 
 ### 2008 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 23; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,142-3,287 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 44; Engine 19; Power train 16.
 
 ### 2009 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 23; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,142-3,287 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 29; Air bags 28; Service brakes 17.
 
 ### 2010 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 23; Auto 5-spd, 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
 - Curb weight: 3,157-3,294 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 24; Air bags 16; Electrical system 13.
 
 ### 2011 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 26; Auto 6-spd, 4 cyl, 2.4 L: 27-36; Man 6-spd, 4 cyl, 2.4 L: 27.
 - Most-reported owner complaints (NHTSA): Engine 277; Steering 99; Exterior lighting 82.
 
 ### 2012 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 26; Auto 6-spd, 4 cyl, 2.4 L: 27-36; Man 6-spd, 4 cyl, 2.4 L: 27.
 - Curb weight: 3,206-3,490 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 472; Steering 196; Electrical system 143.
 
 ### 2013 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 26; Auto 6-spd, 4 cyl, 2.4 L: 27; Man 6-spd, 4 cyl, 2.4 L: 27; Auto (AM6), 4 cyl, 2.4 L: 36-37.
 - Curb weight: 3,206-3,490 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 630; Steering 213; Electrical system 167.
 
 ### 2014 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 24; Auto 6-spd, 4 cyl, 2.4 L: 26; Auto (AM6), 4 cyl, 2.4 L: 36-37.
 - Curb weight: 3,272-3,560 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 300; Steering 96; Electrical system 68.
 
 ### 2015 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.4 L: 26; Auto (AM6), 4 cyl, 2.4 L: 36-37.
 - Curb weight: 3,236-3,497 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 634; Electrical system 133; Body (structure) 75.
 
 ### 2016 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Auto (S6), 4 cyl, 2.4 L: 28-29; Auto (AM7), 4 cyl, 1.6 L: 31; Auto (AM6), 4 cyl, 2.4 L: 36-37.
 - Curb weight: 3,225-3,594 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 429; Electrical system 101; Power train 74.
 
 ### 2017 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Auto (S6), 4 cyl, 2.4 L: 28-29; Auto (AM7), 4 cyl, 1.6 L: 31; Auto (AM6), 4 cyl, 2.0 L, Regular Gas and Electricity: 40; Auto (AM6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,225-3,792 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 195; Electrical system 37; Power train 25.
 
 ### 2018 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25; Auto (S6), 4 cyl, 2.4 L: 26-29; Auto (AM7), 4 cyl, 1.6 L: 31; Auto (AM6), 4 cyl, 2.0 L, Regular Gas and Electricity: 40; Auto (AM6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,225-3,792 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 138; Electrical system 31; Power train 21.
 
 ### 2019 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.4 L: 27-29; Auto (AM7), 4 cyl, 1.6 L: 31; Auto (AM6), 4 cyl, 2.0 L, Regular Gas and Electricity: 40; Auto (AM6), 4 cyl, 2.0 L: 41.
 - Curb weight: 3,230-3,792 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 95; Warnings (forward collision avoidance) 30; Electrical system 22.
 
 ### 2020 Kia Optima
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.4 L: 27-29; Auto (AM7), 4 cyl, 1.6 L: 31; Auto (AM6), 4 cyl, 2.0 L, Regular Gas and Electricity: 41; Auto (AM6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,230-3,792 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 105; Power train 29; Electrical system 13.

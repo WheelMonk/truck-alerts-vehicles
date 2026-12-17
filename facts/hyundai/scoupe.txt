@@ -8,23 +8,28 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,119 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Hyundai Scoupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 26.
 - Curb weight: 2,119 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5.
 
 ### 1992 Hyundai Scoupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 26.
 - Curb weight: 2,119 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.
 
 ### 1993 Hyundai Scoupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 25-27.
 - Curb weight: 2,119 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1994 Hyundai Scoupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 25.
 - Curb weight: 2,119-2,438 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1995 Hyundai Scoupe
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.5 L: 25; Man 5-spd, 4 cyl, 1.5 L: 26-27.
 - Curb weight: 2,119 lb (Transport Canada, across cab, bed and drive versions).

@@ -5,49 +5,59 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1986 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 27.
 - Curb weight: 2,039-2,176 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 27.
 - Curb weight: 2,061-2,172 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 20-27; Auto 3-spd, 4 cyl, 1.6 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 25.
 - Curb weight: 2,099-2,599 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 20; Engine (engine and engine cooling) 4; Seat belts 3.
 
 ### 1989 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 20-27; Auto 3-spd, 4 cyl, 1.6 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 24; Man 4-spd, 4 cyl, 1.6 L: 25.
 - Curb weight: 2,099-2,599 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 19; Engine (engine and engine cooling) 3; Retractor (seat belts) 3.
 
 ### 1990 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21-24; Man 5-spd, 4 cyl, 1.8 L: 23-27; Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 28.
 - Curb weight: 2,194-2,326 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Retractor (seat belts) 3; Webbing (seat belts) 3.
 
 ### 1991 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21-24; Man 5-spd, 4 cyl, 1.8 L: 23-27; Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 28.
 - Curb weight: 2,194-2,326 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 6.
 
 ### 1992 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 28.
 - Curb weight: 2,194-2,326 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Retractor (seat belts) 4; Seat belts 3.
 
 ### 1993 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 27-28.
 - Curb weight: 2,194-2,326 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 4.
 
 ### 1994 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 27-28.
 - Curb weight: 2,194-2,326 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 4.
 
 ### 1995 Mazda 323
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 28.
 - Curb weight: 2,194-2,480 lb (Transport Canada, across cab, bed and drive versions).
 

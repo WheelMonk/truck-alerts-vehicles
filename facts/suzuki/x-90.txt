@@ -5,14 +5,17 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1996 Suzuki X-90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 24.
 - Curb weight: 2,260 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 4.
 
 ### 1997 Suzuki X-90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 24.
 - Curb weight: 2,304 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1998 Suzuki X-90
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 23.
 - Curb weight: 2,469 lb (Transport Canada, across cab, bed and drive versions).

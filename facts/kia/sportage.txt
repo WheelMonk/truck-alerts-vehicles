@@ -5,150 +5,181 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1995 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18; Man 5-spd, 4 cyl, 2.0 L: 18-19.
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Engine (engine and engine cooling) 4.
 
 ### 1996 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18; Man 5-spd, 4 cyl, 2.0 L: 18-19.
 - Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Frontal (air bags) 9; Gasoline (engine and engine cooling) 8.
 
 ### 1997 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18; Man 5-spd, 4 cyl, 2.0 L: 18-19.
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 39; Frontal (air bags) 21; Vehicle speed control 20.
 
 ### 1998 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19; Man 5-spd, 4 cyl, 2.0 L: 19.
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 46; Foundation components (service brakes, hydraulic) 21; Column shift (power train) 18.
 
 ### 1999 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19; Man 5-spd, 4 cyl, 2.0 L: 19.
 - Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 41; Exhaust system (engine and engine cooling) 19; Automatic transmission (power train) 16.
 
 ### 2000 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18; Man 5-spd, 4 cyl, 2.0 L: 19.
 - Curb weight: 3,360 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 33; Tank assembly (fuel system, gasoline) 22; Service brakes, hydraulic 13.
 
 ### 2001 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 17-18; Man 5-spd, 4 cyl, 2.0 L: 18-19.
 - Curb weight: 3,360 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 24; Engine (engine and engine cooling) 15; Electrical system 13.
 
 ### 2002 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18; Man 5-spd, 4 cyl, 2.0 L: 19.
 - Curb weight: 3,360 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 35; Fan (engine and engine cooling) 22; Fuel/propulsion system 20.
 
 ### 2005 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19-20; Man 5-spd, 4 cyl, 2.0 L: 21-22; Auto 4-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 3,527 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 11; Electrical system 7; Body (structure) 6.
 
 ### 2006 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19-20; Man 5-spd, 4 cyl, 2.0 L: 21-22; Auto 4-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 3,254-3,527 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 37; Electrical system 20; Engine 15.
 
 ### 2007 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19-20; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 3,254-3,527 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 13; Electronic stability control (esc) 11; Air bags 10.
 
 ### 2008 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19-20; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21-22.
 - Curb weight: 3,254-3,527 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 26; Engine 17; Service brakes 15.
 
 ### 2009 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21-22; Auto 4-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 3,254-3,527 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 16; Electrical system 16; Steering 14.
 
 ### 2010 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21-22; Auto 4-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 3,254-3,527 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 4; Service brakes, hydraulic 4; Seat belts 3.
 
 ### 2011 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22-23; Auto 6-spd, 4 cyl, 2.0 L: 23-24; Auto 6-spd, 4 cyl, 2.4 L: 23-25.
 - Curb weight: 3,157 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 77; Electrical system 37; Power train 23.
 
 ### 2012 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 21-23; Auto 6-spd, 4 cyl, 2.0 L: 22-24; Auto 6-spd, 4 cyl, 2.4 L: 23-25.
 - Curb weight: 3,157-3,466 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 329; Electrical system 23; Power train 22.
 
 ### 2013 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 21-23; Auto 6-spd, 4 cyl, 2.0 L: 22-24; Auto 6-spd, 4 cyl, 2.4 L: 23-25.
 - Curb weight: 3,157-3,534 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 301; Electrical system 22; Service brakes, hydraulic 19.
 
 ### 2014 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 21-23; Auto 6-spd, 4 cyl, 2.4 L: 22-23.
 - Curb weight: 3,157-3,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 73; Service brakes, hydraulic 19; Electrical system 7.
 
 ### 2015 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-22; Auto 6-spd, 4 cyl, 2.0 L: 21-23; Auto 6-spd, 4 cyl, 2.4 L: 22-23.
 - Curb weight: 3,243-3,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 84; Service brakes, hydraulic 27; Electrical system 17.
 
 ### 2016 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-22; Auto (S6), 4 cyl, 2.4 L: 22-23.
 - Curb weight: 3,243-3,664 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 63; Service brakes, hydraulic 30; Electrical system 16.
 
 ### 2017 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-23; Auto (S6), 4 cyl, 2.4 L: 22-26.
 - Curb weight: 3,596-3,997 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 223; Electrical system 59; Power train 40.
 
 ### 2018 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-23; Auto (S6), 4 cyl, 2.4 L: 22-26.
 - Curb weight: 3,596-3,997 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 92; Electrical system 30; Power train 18.
 
 ### 2019 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-23; Auto (S6), 4 cyl, 2.4 L: 22-25.
 - Curb weight: 3,596-3,997 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 40; Electrical system 10; Fuel/propulsion system 8.
 
 ### 2020 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-23; Auto (S6), 4 cyl, 2.4 L: 23-26.
 - Curb weight: 3,596-3,997 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 82; Electrical system 17; Body (structure) 11.
 
 ### 2021 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-23; Auto (S6), 4 cyl, 2.4 L: 23-26.
 - Curb weight: 3,596-3,997 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 24; Engine and engine cooling 7; Electrical system 6.
 
 ### 2022 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 21-23; Auto (S6), 4 cyl, 2.4 L: 23-26.
 - Curb weight: 3,596-3,997 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 22; Electrical system 7; Warnings (forward collision avoidance) 5.
 
 ### 2023 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 25-28; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 35; Auto (AM-S6), 4 cyl, 1.6 L: 38-43.
 - Curb weight: 3,373-3,543 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 86; Engine 73; Service brakes 43.
 
 ### 2024 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 25-28; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 35; Auto (AM-S6), 4 cyl, 1.6 L: 38-43.
 - Curb weight: 3,373-3,543 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 25; Engine 12; Vehicle speed control 12.
 
 ### 2025 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 25-28; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 35; Auto (AM-S6), 4 cyl, 1.6 L: 38-43.
 - Curb weight: 3,373-3,543 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 21; Engine 10; Power train 10.
 
 ### 2026 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 24-28; Auto (AM-S6), 4 cyl, 1.6 L: 35-42; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 36.
 - Curb weight: 3,486-3,618 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 11; Service brakes 9; Fuel/propulsion system 5.
 
 ### 2027 Kia Sportage
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 24-28; Auto (AM-S6), 4 cyl, 1.6 L: 35-41; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 36.
 - Curb weight: 3,486-3,618 lb (Transport Canada, across cab, bed and drive versions).

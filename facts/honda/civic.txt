@@ -15,218 +15,262 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 7.
 
 ### 1984 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 25-27; Man 5-spd, 4 cyl, 1.5 L: 28-30; Man 4-spd, 4 cyl, 1.3 L: 33-35; Man 5-spd, 4 cyl, 1.3 L: 39-41.
 - Curb weight: 1,788-2,008 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1985 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 24-27; Man 5-spd, 4 cyl, 1.5 L: 24-43; Man 4-spd, 4 cyl, 1.3 L: 34.
 - Curb weight: 1,825-2,004 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3.
 
 ### 1986 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 24-46; Auto 4-spd, 4 cyl, 1.5 L: 26-28; Man 4-spd, 4 cyl, 1.3 L: 34.
 - Curb weight: 1,814-2,050 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4; Retractor (seat belts) 3.
 
 ### 1987 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 24-46; Auto 4-spd, 4 cyl, 1.5 L: 26-27; Man 4-spd, 4 cyl, 1.3 L: 34.
 - Curb weight: 1,834-2,050 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 13; Vehicle speed control 4; Retractor (seat belts) 3.
 
 ### 1988 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 23-28; Auto 4-spd, 4 cyl, 1.5 L: 26-29; Man 5-spd, 4 cyl, 1.5 L: 29-44; Man 4-spd, 4 cyl, 1.5 L: 32.
 - Curb weight: 1,922-2,196 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 7; Buckle assembly (seat belts) 6; Cruise control (vehicle speed control) 6.
 
 ### 1989 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 23-26; Auto 4-spd, 4 cyl, 1.5 L: 26-28; Man 5-spd, 4 cyl, 1.5 L: 29-44; Man 4-spd, 4 cyl, 1.5 L: 31.
 - Curb weight: 2,013-2,262 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 8; Vehicle speed control 8; Ignition (electrical system) 6.
 
 ### 1990 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22-24; Man 5-spd, 4 cyl, 1.6 L: 22-27; Auto 4-spd, 4 cyl, 1.5 L: 26-28; Man 5-spd, 4 cyl, 1.5 L: 29-43; Man 4-spd, 4 cyl, 1.5 L: 30.
 - Curb weight: 2,013-2,262 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 10; Seat belts 9; Anchorage (seat belts) 8.
 
 ### 1991 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 22-27; Auto 4-spd, 4 cyl, 1.6 L: 23; Auto 4-spd, 4 cyl, 1.5 L: 26-27; Man 5-spd, 4 cyl, 1.5 L: 29-43; Man 4-spd, 4 cyl, 1.5 L: 30.
 - Curb weight: 2,048-2,262 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Seat belts 18; Ignition (electrical system) 13; Anchorage (seat belts) 7.
 
 ### 1992 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 28; Auto 4-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 32-43.
 - Curb weight: 2,147-2,264 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Ignition (electrical system) 22; Frontal (air bags) 15; Tires 6.
 
 ### 1993 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27-28; Auto 4-spd, 4 cyl, 1.5 L: 28-29; Man 5-spd, 4 cyl, 1.5 L: 31-43.
 - Curb weight: 2,147-2,396 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 23; Ignition (electrical system) 14; Tires 6.
 
 ### 1994 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 25-28; Auto 4-spd, 4 cyl, 1.6 L: 26; Auto 4-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.5 L: 32-43.
 - Curb weight: 2,147-2,396 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 39; Air bags 16; Vehicle speed control 8.
 
 ### 1995 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 24-28; Auto 4-spd, 4 cyl, 1.6 L: 26; Auto 4-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.5 L: 32-43.
 - Curb weight: 2,147-2,396 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 63; Air bags 12; Air conditioner (equipment) 12.
 
 ### 1996 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 27-28; Man 5-spd, 4 cyl, 1.6 L: 28-36; Auto (variable gear ratios), 4 cyl, 1.6 L: 32.
 - Curb weight: 2,222-2,414 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 39; Air bags 26; Vehicle speed control 17.
 
 ### 1997 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 27-28; Man 5-spd, 4 cyl, 1.6 L: 28-34; Auto (variable gear ratios), 4 cyl, 1.6 L: 31.
 - Curb weight: 2,286-2,414 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 68; Frontal (air bags) 53; Vehicle speed control 22.
 
 ### 1998 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 27-28; Auto 4-spd, 4 cyl, 1.6 L, CNG: 27; Man 5-spd, 4 cyl, 1.6 L: 28-34; Auto (variable gear ratios), 4 cyl, 1.6 L: 31.
 - Curb weight: 2,286-2,346 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 60; Switch (electrical system) 38; Automatic transmission (power train) 37.
 
 ### 1999 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 25-33; Auto 4-spd, 4 cyl, 1.6 L: 27; Auto 4-spd, 4 cyl, 1.6 L, CNG: 27; Auto (variable gear ratios), 4 cyl, 1.6 L: 31.
 - Curb weight: 2,328-2,606 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 63; Switch (electrical system) 42; Frontal (air bags) 33.
 
 ### 2000 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 25-33; Auto 4-spd, 4 cyl, 1.6 L: 27; Auto 4-spd, 4 cyl, 1.6 L, CNG: 27; Auto (variable gear ratios), 4 cyl, 1.6 L: 31.
 - Curb weight: 2,328-2,606 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frontal (air bags) 42; Air bags 40; Electrical system 23.
 
 ### 2001 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.7 L, CNG: 28; Auto 4-spd, 4 cyl, 1.7 L: 29; Man 5-spd, 4 cyl, 1.7 L: 30-34; Auto (variable gear ratios), 4 cyl, 1.7 L: 32.
 - Curb weight: 2,414 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 288; Air bags 199; Power train 89.
 
 ### 2002 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 1.7 L, CNG: 28; Auto 4-spd, 4 cyl, 1.7 L: 29-30; Man 5-spd, 4 cyl, 1.7 L: 30-34; Auto (variable gear ratios), 4 cyl, 1.7 L: 32.
 - Curb weight: 2,414-2,515 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 177; Automatic transmission (power train) 102; Power train 73.
 
 ### 2003 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 1.7 L, CNG: 28; Auto 4-spd, 4 cyl, 1.7 L: 29; Man 5-spd, 4 cyl, 1.7 L: 30-34; Auto (variable gear ratios), 4 cyl, 1.7 L: 32; Auto (variable gear ratios), 4 cyl, 1.3 L: 40-41; Man 5-spd, 4 cyl, 1.3 L: 40-41.
 - Curb weight: 2,449-2,732 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 129; Automatic transmission (power train) 72; Electrical system 43.
 
 ### 2004 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 1.7 L, CNG: 28; Auto 4-spd, 4 cyl, 1.7 L: 29-30; Man 5-spd, 4 cyl, 1.7 L: 30-34; Auto (variable gear ratios), 4 cyl, 1.7 L: 32; Auto (variable gear ratios), 4 cyl, 1.3 L: 40-41; Man 5-spd, 4 cyl, 1.3 L: 40-41.
 - Curb weight: 2,463-2,732 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 124; Power train 42; Automatic transmission (power train) 28.
 
 ### 2005 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 25; Auto (variable gear ratios), 4 cyl, 1.7 L, CNG: 28; Auto 4-spd, 4 cyl, 1.7 L: 29-30; Man 5-spd, 4 cyl, 1.7 L: 30-34; Auto (variable gear ratios), 4 cyl, 1.7 L: 32; Auto (variable gear ratios), 4 cyl, 1.3 L: 40-41; Man 5-spd, 4 cyl, 1.3 L: 40-41.
 - Curb weight: 2,463-2,732 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 129; Power train 38; Electrical system 31.
 
 ### 2006 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23; Auto 5-spd, 4 cyl, 1.8 L, CNG: 28; Man 5-spd, 4 cyl, 1.8 L: 29; Auto 5-spd, 4 cyl, 1.8 L: 30; Auto (variable gear ratios), 4 cyl, 1.3 L: 42.
 - Curb weight: 2,698-2,881 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 227; Visibility 195; Air bags 162.
 
 ### 2007 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23; Auto 5-spd, 4 cyl, 1.8 L, CNG: 28; Auto 5-spd, 4 cyl, 1.8 L: 29; Man 5-spd, 4 cyl, 1.8 L: 29; Auto (variable gear ratios), 4 cyl, 1.3 L: 42.
 - Curb weight: 2,698-2,881 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 179; Visibility 169; Air bags 149.
 
 ### 2008 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto 5-spd, 4 cyl, 1.8 L, CNG: 28; Auto 5-spd, 4 cyl, 1.8 L: 29; Man 5-spd, 4 cyl, 1.8 L: 29; Auto (variable gear ratios), 4 cyl, 1.3 L: 42.
 - Curb weight: 2,597-2,888 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 177; Engine 156; Visibility 109.
 
 ### 2009 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto 5-spd, 4 cyl, 1.8 L, CNG: 28; Auto 5-spd, 4 cyl, 1.8 L: 29; Man 5-spd, 4 cyl, 1.8 L: 29; Auto (variable gear ratios), 4 cyl, 1.3 L: 42.
 - Curb weight: 2,597-2,888 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 97; Electrical system 40; Body (structure) 36.
 
 ### 2010 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto 5-spd, 4 cyl, 1.8 L, CNG: 28; Auto 5-spd, 4 cyl, 1.8 L: 29; Man 5-spd, 4 cyl, 1.8 L: 29; Auto (variable gear ratios), 4 cyl, 1.3 L: 42.
 - Curb weight: 2,597-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 97; Service brakes 65; Body (structure) 35.
 
 ### 2011 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto 5-spd, 4 cyl, 1.8 L, CNG: 28; Auto 5-spd, 4 cyl, 1.8 L: 29; Man 5-spd, 4 cyl, 1.8 L: 29; Auto (variable gear ratios), 4 cyl, 1.3 L: 41.
 - Curb weight: 2,597-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 52; Service brakes 26; Electrical system 13.
 
 ### 2012 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 25; Auto 5-spd, 4 cyl, 1.8 L: 31-32; Auto 5-spd, 4 cyl, 1.8 L, CNG: 31; Man 5-spd, 4 cyl, 1.8 L: 31; Auto (variable gear ratios), 4 cyl, 1.5 L: 44.
 - Curb weight: 2,650-2,890 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 150; Steering 73; Electrical system 60.
 
 ### 2013 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 25; Auto 5-spd, 4 cyl, 1.8 L, CNG: 31; Man 5-spd, 4 cyl, 1.8 L: 31; Auto 5-spd, 4 cyl, 1.8 L: 32-33; Auto (variable gear ratios), 4 cyl, 1.5 L: 44.
 - Curb weight: 2,617-2,877 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 116; Steering 38; Service brakes 37.
 
 ### 2014 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 25; Auto 5-spd, 4 cyl, 1.8 L, CNG: 31; Man 5-spd, 4 cyl, 1.8 L: 31; Auto (AV-S7), 4 cyl, 1.8 L: 32; Auto (variable gear ratios), 4 cyl, 1.8 L: 33-34; Auto (variable gear ratios), 4 cyl, 1.5 L: 44.
 - Curb weight: 2,712-3,018 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 97; Air bags 56; Electrical system 37.
 
 ### 2015 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 25; Auto 5-spd, 4 cyl, 1.8 L, CNG: 31; Man 5-spd, 4 cyl, 1.8 L: 31; Auto (AV-S7), 4 cyl, 1.8 L: 32; Auto (variable gear ratios), 4 cyl, 1.8 L: 33-34; Auto (variable gear ratios), 4 cyl, 1.5 L: 44.
 - Curb weight: 2,712-3,000 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Power train 175; Air bags 57; Engine 31.
 
 ### 2016 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 30-31; Auto (variable gear ratios), 4 cyl, 2.0 L: 34; Auto (variable gear ratios), 4 cyl, 1.5 L: 35.
 - Curb weight: 2,743-2,919 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 444; Electrical system 115; Engine 97.
 
 ### 2017 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25-32; Auto (AV-S7), 4 cyl, 1.5 L: 32; Man 6-spd, 4 cyl, 1.5 L: 33-35; Auto (variable gear ratios), 4 cyl, 1.5 L: 34-36; Auto (variable gear ratios), 4 cyl, 2.0 L: 34.
 - Curb weight: 2,743-2,919 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 173; Electrical system 101; Engine 66.
 
 ### 2018 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25-32; Auto (AV-S7), 4 cyl, 1.5 L: 32; Man 6-spd, 4 cyl, 1.5 L: 33-35; Auto (variable gear ratios), 4 cyl, 1.5 L: 34-36; Auto (variable gear ratios), 4 cyl, 2.0 L: 34.
 - Curb weight: 2,743-2,919 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 317; Fuel system, gasoline 98; Fuel/propulsion system 81.
 
 ### 2019 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25-29; Auto (AV-S7), 4 cyl, 1.5 L: 32-33; Auto (AV-S7), 4 cyl, 2.0 L: 32; Man 6-spd, 4 cyl, 1.5 L: 32-33; Auto (variable gear ratios), 4 cyl, 2.0 L: 33; Auto (variable gear ratios), 4 cyl, 1.5 L: 34-36.
 - Curb weight: 2,760-2,917 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 112; Fuel/propulsion system 72; Fuel system, gasoline 61.
 
 ### 2020 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25-29; Man 6-spd, 4 cyl, 1.5 L: 30-32; Auto (AV-S7), 4 cyl, 1.5 L: 32-33; Auto (AV-S7), 4 cyl, 2.0 L: 32; Auto (variable gear ratios), 4 cyl, 2.0 L: 33; Auto (variable gear ratios), 4 cyl, 1.5 L: 34-36.
 - Curb weight: 2,760-2,917 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 37; Steering 34; Power train 32.
 
 ### 2021 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (AV-S7), 4 cyl, 1.5 L: 32-33; Auto (AV-S7), 4 cyl, 2.0 L: 32; Man 6-spd, 4 cyl, 1.5 L: 32; Auto (variable gear ratios), 4 cyl, 2.0 L: 33; Auto (variable gear ratios), 4 cyl, 1.5 L: 34-36.
 - Curb weight: 2,760-2,917 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 67; Automatic emergency braking (forward collision avoidance) 26; Electrical system 17.
+- Most-reported owner complaints (NHTSA): Steering 68; Automatic emergency braking (forward collision avoidance) 26; Electrical system 17.
 
 ### 2022 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 29; Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AV-S7), 4 cyl, 2.0 L: 32-33; Auto (AV-S7), 4 cyl, 1.5 L: 33-34; Auto (variable gear ratios), 4 cyl, 2.0 L: 33-35; Auto (variable gear ratios), 4 cyl, 1.5 L: 35-36.
 - Curb weight: 2,895-3,067 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 740; Assist (lane departure) 59; Adaptive cruise control (forward collision avoidance) 51.
 
 ### 2023 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24-29; Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AV-S7), 4 cyl, 2.0 L: 32-33; Auto (AV-S7), 4 cyl, 1.5 L: 33-34; Auto (variable gear ratios), 4 cyl, 2.0 L: 33-35; Auto (variable gear ratios), 4 cyl, 1.5 L: 35-36.
 - Curb weight: 2,895-3,067 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 198; Electrical system 19; Assist (lane departure) 16.
+- Most-reported owner complaints (NHTSA): Steering 199; Electrical system 19; Assist (lane departure) 16.
 
 ### 2024 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24-29; Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AV-S7), 4 cyl, 2.0 L: 32-33; Auto (AV-S7), 4 cyl, 1.5 L: 33-34; Auto (variable gear ratios), 4 cyl, 2.0 L: 33-35; Auto (variable gear ratios), 4 cyl, 1.5 L: 35-36.
 - Curb weight: 2,895-3,067 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 76; Automatic emergency braking (forward collision avoidance) 11; Assist (lane departure) 10.
 
 ### 2025 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AV-S7), 4 cyl, 2.0 L: 34; Auto (variable gear ratios), 4 cyl, 2.0 L: 36-49.
 - Curb weight: 2,895-3,223 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 39; Fuel/propulsion system 9; Assist (lane departure) 7.
+- Most-reported owner complaints (NHTSA): Steering 41; Fuel/propulsion system 9; Assist (lane departure) 7.
 
 ### 2026 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AV-S7), 4 cyl, 2.0 L: 34; Auto (variable gear ratios), 4 cyl, 2.0 L: 36-49.
 - Curb weight: 2,895-3,223 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 10; Electrical system 7; Automatic emergency braking (forward collision avoidance) 6.
 
 ### 2027 Honda Civic
+- Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (AV-S7), 4 cyl, 2.0 L: 34; Auto (variable gear ratios), 4 cyl, 2.0 L: 36-49.
