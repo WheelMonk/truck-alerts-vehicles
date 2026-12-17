@@ -6,7 +6,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2014 BMW 428i
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 25-27; Man 6-spd, 4 cyl, 2.0 L: 26.
-- Curb weight: 3,470-3,635 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,470-3,739 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 16; Engine 10; Engine and engine cooling 9.
 
 ### 2015 BMW 428i

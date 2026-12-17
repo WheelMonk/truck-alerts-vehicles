@@ -12,7 +12,8 @@ from any manual. facts/index.json lists every sheet.
 Sheets are keyed by NHTSA vPIC model names, the same names the app's model dropdown shows.
 EPA, Transport Canada and NHTSA spell models their own way ("F150 Pickup 4WD",
 "TACOMA DOUBLE CAB 4WD"), so each is matched to the vPIC model that is its longest prefix
-once case, spaces and punctuation are dropped.
+once case, spaces and punctuation are dropped. Names no prefix can catch ("C300 4matic" is
+vPIC's "C-Class", "B4000 2WD" is "B-Series") are mapped by the rules in manual/aliases.csv.
 
 Run after scripts/build.py. Standard library only.
 Usage: python3 scripts/build_facts.py [--makes Toyota,Ford] [--offline]
@@ -68,11 +69,32 @@ def load_vpic_models(makes, offline):
     return out, notes
 
 
-class Matcher:
-    """Maps any spelling of a model to a vPIC model name (longest normalized prefix)."""
+def load_aliases():
+    """{make (lower): [(compiled pattern, model template)]} from manual/aliases.csv, in file order."""
+    path = os.path.join(ROOT, "manual", "aliases.csv")
+    out = {}
+    if not os.path.exists(path):
+        return out
+    with open(path, newline="", encoding="utf-8") as f:
+        for n, row in enumerate(csv.DictReader(f), start=2):
+            make, pat, model = (row.get(k, "").strip() for k in ("make", "pattern", "model"))
+            if not make or not pat or not model:
+                sys.exit(f"manual/aliases.csv line {n}: make, pattern and model are all needed")
+            try:
+                rx = re.compile(pat, re.IGNORECASE)
+            except re.error as e:
+                sys.exit(f"manual/aliases.csv line {n}: bad pattern ({e})")
+            out.setdefault(make.lower(), []).append((rx, model))
+    return out
 
-    def __init__(self, names, make=""):
+
+class Matcher:
+    """Maps any spelling of a model to a vPIC model name: a rule from manual/aliases.csv first,
+    else the longest normalized prefix."""
+
+    def __init__(self, names, make="", aliases=()):
         self.make = make
+        self.aliases = list(aliases)
         self.cache = {}
         self.by_norm = {}
         for n in names:
@@ -87,6 +109,13 @@ class Matcher:
         return self.cache[text]
 
     def _match(self, text):
+        for rx, template in self.aliases:
+            m = rx.match(text.strip())
+            if m:
+                name = m.expand(template)
+                # vPIC's spelling when it has the name ("740Le" falls back to its prefix "740");
+                # otherwise the alias names a sheet of its own.
+                return self.by_norm.get(norm(name)) or self._prefix(name) or name
         found = self._prefix(text)
         if found:
             return found
@@ -246,6 +275,7 @@ def main():
     os.makedirs(FACTS, exist_ok=True)
     vpic, notes = load_vpic_models(makes, a.offline)
     all_facts = load_facts()
+    aliases = load_aliases()
     try:
         with open(os.path.join(FACTS, "index.json"), encoding="utf-8") as f:
             old_index = {m["make"]: m for m in json.load(f).get("makes", [])}
@@ -261,7 +291,8 @@ def main():
             data = {}
         facts = [f for f in all_facts if f["make"].lower() == make.lower()]
         # Hand-entered model names join the vPIC list, so a typo or a missing vPIC model still gets a sheet.
-        match = Matcher(list(vpic.get(make, [])) + [f["model"] for f in facts], make)
+        match = Matcher(list(vpic.get(make, [])) + [f["model"] for f in facts], make,
+                        aliases.get(make.lower(), []))
         models = {}
         for f in facts:
             models.setdefault(match(f["model"]), {"facts": [], "years": []})["facts"].append(f)

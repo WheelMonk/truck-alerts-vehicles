@@ -21,36 +21,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2007 Mazda Mazda3
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 21; Auto (S5), 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.3 L: 25; Auto (S4), 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
-- Curb weight: 2,754-2,802 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 88; Air bags 28; Engine 22.
+- Curb weight: 2,754-3,157 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 88; Air bags 28; Engine 25.
 
 ### 2008 Mazda Mazda3
-- Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.3 L: 25; Auto (S4), 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
-- Curb weight: 2,754-2,802 lb (Transport Canada, across cab, bed and drive versions).
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 20; Auto (S5), 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.3 L: 25; Auto (S4), 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,754-3,157 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 109; Wheels 33; Tires 27.
 
 ### 2009 Mazda Mazda3
-- Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 24; Auto (S4), 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.3 L: 25; Man 5-spd, 4 cyl, 2.0 L: 27.
-- Curb weight: 2,754-2,802 lb (Transport Canada, across cab, bed and drive versions).
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 20; Auto (S5), 4 cyl, 2.3 L: 24; Auto (S4), 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.3 L: 25; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,754-3,157 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 34; Wheels 19; Tires 13.
 
 ### 2010 Mazda Mazda3
-- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 21; Man 6-spd, 4 cyl, 2.5 L: 24; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 2,855-3,221 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Structure 115; Seats 106; Visibility/wiper 100.
+- Most-reported owner complaints (NHTSA): Seats 124; Structure 119; Visibility/wiper 103.
 
 ### 2011 Mazda Mazda3
-- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 21; Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 2,855-3,221 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 28; Seats 21; Electrical system 15.
 
 ### 2012 Mazda Mazda3
-- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L: 31-32.
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 21; Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L: 31-32.
 - Curb weight: 2,875-3,221 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 38; Engine 32; Exterior lighting 31.
+- Most-reported owner complaints (NHTSA): Power train 41; Engine 32; Exterior lighting 31.
 
 ### 2013 Mazda Mazda3
-- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L: 31-32.
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 21; Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L: 31-32.
 - Curb weight: 2,875-3,221 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 34; Electrical system 32; Power train 18.
 

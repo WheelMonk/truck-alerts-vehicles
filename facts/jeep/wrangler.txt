@@ -20,78 +20,97 @@ A: About 11.2 qt. Brake fluid is DOT 3 (DOT 4 acceptable). [Source: AMSOIL vehic
 
 ### 1987 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 15; Man 5-spd, 4 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 4.2 L: 17.
+- Curb weight: 2,901 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 5; Gasoline (engine and engine cooling) 4; Buckle assembly (seat belts) 3.
 
 ### 1988 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 14; Man 5-spd, 4 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 4.2 L: 17.
+- Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 9; Conventional (parking brake) 5; Buckle assembly (seat belts) 4.
 
 ### 1989 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 14; Man 5-spd, 4 cyl, 2.5 L: 16-17; Man 5-spd, 6 cyl, 4.2 L: 16.
+- Curb weight: 2,937 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Carburetor system (fuel system, gasoline) 6; Conventional (parking brake) 5; Ignition (electrical system) 5.
 
 ### 1990 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 14; Man 5-spd, 4 cyl, 2.5 L: 16-17; Man 5-spd, 6 cyl, 4.2 L: 16.
+- Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Conventional (parking brake) 8; Parking brake 7; Recliner (seats) 6.
 
 ### 1991 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 4 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 2,943-3,082 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 8; Tank assembly (fuel system, gasoline) 8; Conventional (parking brake) 7.
 
 ### 1992 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 4 cyl, 2.5 L: 17; Man 5-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 2,943-3,183 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 11; Fuel pump (fuel system, gasoline) 8; Buckle assembly (seat belts) 4.
 
 ### 1993 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Curb weight: 2,943-3,082 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 13; Tank assembly (fuel system, gasoline) 10; Catalytic convertor (engine and engine cooling) 7.
 
 ### 1994 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 6 cyl, 4.0 L: 15; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Curb weight: 2,943-3,082 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 13; Tank assembly (fuel system, gasoline) 12; Conventional (parking brake) 10.
 
 ### 1995 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 6 cyl, 4.0 L: 15; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Curb weight: 2,943-4,299 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Conventional (parking brake) 26; Parking brake 26; Manual transmission (power train) 13.
 
 ### 1997 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto (L3), 6 cyl, 4.0 L: 15; Auto (L3), 4 cyl, 2.5 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 18.
+- Curb weight: 3,093-3,230 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 42; Air bags 23; Exhaust system (engine and engine cooling) 23.
 
 ### 1998 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Curb weight: 3,045-3,256 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 28; Interior/under dash (electrical system) 23; Electrical system 21.
 
 ### 1999 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 15; Auto 3-spd, 6 cyl, 4.0 L: 15; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Curb weight: 3,045-3,267 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 34; Electrical system 26; Air bags 16.
 
 ### 2000 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 15; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Curb weight: 3,060-3,217 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manual transmission (power train) 49; Body (structure) 27; Suspension 20.
 
 ### 2001 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 15; Auto 3-spd, 6 cyl, 4.0 L: 15; Man 5-spd, 6 cyl, 4.0 L: 15; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Curb weight: 3,060-3,217 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 24; Electrical system 15; Suspension 14.
 
 ### 2002 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.0 L: 14; Man 5-spd, 6 cyl, 4.0 L: 15; Auto 3-spd, 4 cyl, 2.5 L: 16; Man 5-spd, 4 cyl, 2.5 L: 17.
+- Curb weight: 3,060 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 22; Suspension 16; Frontal (air bags) 10.
 
 ### 2003 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 17.
+- Curb weight: 3,234-3,717 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 12; Suspension 12; Fuel system, gasoline 8.
 
 ### 2004 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 6 cyl, 4.0 L: 16; Auto 4-spd, 4 cyl, 2.4 L: 17; Man 5-spd, 4 cyl, 2.4 L: 17.
+- Curb weight: 3,234-3,717 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Steering 66; Suspension 50; Electrical system 10.
 
 ### 2005 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 14; Man 6-spd, 6 cyl, 4.0 L: 15; Man 6-spd, 4 cyl, 2.4 L: 17.
+- Curb weight: 3,234-3,724 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 337; Fuel/propulsion system 99; Steering 57.
 
 ### 2006 Jeep Wrangler
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 14; Man 6-spd, 6 cyl, 4.0 L: 15; Man 6-spd, 4 cyl, 2.4 L: 17.
+- Curb weight: 3,234-3,724 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, gasoline 355; Fuel/propulsion system 118; Steering 83.
 
 ### 2007 Jeep Wrangler

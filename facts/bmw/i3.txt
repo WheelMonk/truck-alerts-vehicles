@@ -25,7 +25,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Steering 11; Body (structure) 10; Electrical system 8.
 
 ### 2018 BMW i3
-- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 35; Auto (A1), Electricity: 118.
+- Fuel economy, EPA combined mpg: Auto (A1), 2 cyl, 0.6 L, Premium Gas or Electricity: 35; Auto (A1), Electricity: 112-118.
 - Curb weight: 2,635-2,899 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 3; Fuel/propulsion system 3; Steering 3.
 

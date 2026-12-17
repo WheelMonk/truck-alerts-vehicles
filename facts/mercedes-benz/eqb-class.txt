@@ -4,13 +4,21 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 2022 Mercedes-Benz EQB-Class
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 96-101.
+- Most-reported owner complaints (NHTSA): Electrical system 22; Fuel/propulsion system 6.
+
 ### 2023 Mercedes-Benz EQB-Class
 - Curb weight: 4,497-4,795 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 76; Fuel/propulsion system 15; Engine 9.
 
 ### 2024 Mercedes-Benz EQB-Class
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 87-107.
 - Curb weight: 4,497-4,795 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9.
 
 ### 2025 Mercedes-Benz EQB-Class
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 87-107.
 - Curb weight: 4,497-4,795 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mercedes-Benz EQB-Class

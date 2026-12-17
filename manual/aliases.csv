@@ -1,0 +1,63 @@
+make,pattern,model,note
+Mercedes-Benz,(?:AMG\s*)?(GLA|GLB|GLC|GLE|GLK|GLS|GL|CLA|CLK|CLS|CL|SLC|SLK|SLR|SLS|SL|ML|A|B|C|E|G|R|S)\s?-?\d,\1-Class,"EPA and NHTSA use badge names (C300, AMG E63, GLE350); vPIC uses classes"
+Mercedes-Benz,(?:AMG\s*)?EQ(B|C)\b,EQ\1-Class,
+Mercedes-Benz,(?:AMG\s*)?EQS.*SUV,EQS-Class SUV,
+Mercedes-Benz,(?:AMG\s*)?EQS,EQS-Class Sedan,
+Mercedes-Benz,(?:AMG\s*)?EQE.*SUV,EQE-Class SUV,
+Mercedes-Benz,(?:AMG\s*)?EQE,EQE-Class Sedan,
+BMW,[1-8][ -]?SERIES\b.*?\b(M?\d{3}[a-z]*)\b,\1,"Transport Canada: ""3 SERIES COUPE 328i RWD"" is vPIC's 328i"
+BMW,X([1-7])\s?M\b,X\1,X5 M and the other M SUVs share the X5 and others' sheets
+BMW,i3s\b,i3,
+Chevrolet,ASTRO,Astro Van,
+Chevrolet,S-?10\b(?!.*BLAZER),S-10 Pickup,
+Chevrolet,(?:CHEVY )?VAN\b,G-Series,Full-size vans before the Express
+Chevrolet,[CK]-?\d{2}(?:\d{2})?\b(?!.*(?:SUBURBAN|BLAZER|SILVERADO|TAHOE)),C/K Pickup,"C10, C1500, K2500... pickups before the Silverado name"
+Chevrolet,(?:C|C/K) SERIES,C/K Pickup,
+GMC,HUMMER EV.*PICKUP,Hummer EV Pickup,
+GMC,HUMMER EV,Hummer EV SUV,
+GMC,K-?JIMMY,Jimmy,
+GMC,S15 (?:Cab|Pickup),S15 Pickup,
+GMC,[CK]-?\d{2}(?:\d{2})?\b(?!.*(?:SUBURBAN|JIMMY|YUKON|SIERRA)),C/K Pickup,"C15, C1500, K2500... pickups before the Sierra name"
+GMC,C (?:PICKUP|SERIES),C/K Pickup,
+Volvo,(240|260|740|760|780|850|940|960)\b,\1 Series,
+Mazda,B ?\d{4},B-Series,"B2000, B2300, B4000 pickups"
+Mazda,(?:MAZDA)?SPEED ?3,Mazda3,
+Mazda,(?:MAZDA)?SPEED ?6,Mazda6,
+Nissan,(?:Truck|Hardbody|D21|(?:P/U )?(?:KING CAB|REGULAR BED|LONG BED|REGULAR BOX|LONG BOX))\b,Pickup,Hardbody and earlier pickups before the Frontier
+Nissan,ARMANDA,Armada,typo in the source
+Nissan,QASHQAI,Rogue Sport,Sold as the Rogue Sport in the US
+Toyota,MATRIX,Corolla Matrix,
+Toyota,SOLARA,Camry Solara,
+Toyota,TIOO,T100,typo in the source
+Toyota,(?:Truck \dWD/)?T100,T100,
+Toyota,(?:1[ -]Ton )?Truck|P/U|XTRACAB|(?:STANDARD|LONG) BED|PRERUNNER|Cab.?Chassis|1 TON,Pickup,Pickups before the Tacoma (vPIC has no name for them)
+Dodge,"B ?(?:SERIES|\d{3,4})(?!.*WAGON)",Ram Van,"B150, B250, B350 vans"
+Dodge,D\d{3},D-Series,
+Dodge,W\d{3},W-Series,
+Jeep,(?:JEEP )?(?:TJ|YJ)\b,Wrangler,
+Jeep,COMM?ANCHE,Comanche,
+Jeep,CJ-?8|SCRAMBLER,CJ-8 Scrambler,
+Chrysler,TOWN ?& ?COUNTRY,Town and Country,
+Porsche,CARRERA GT,Carrera GT,
+Porsche,Carrera|Targa|Turbo,911,
+Oldsmobile,(?:88|EIGHTY-EIGHT)\b,Eighty Eight (88),
+Oldsmobile,(?:98|NINETY-EIGHT)\b,Ninety Eight (98),
+Oldsmobile,CALAIS,Cutlass Calais,
+Oldsmobile,CIERA,Cutlass Ciera,
+Oldsmobile,CUTLESS SUPREME,Cutlass Supreme,typo in the source
+Subaru,TRIBECA,B9 Tribeca,
+Acura,\d\.\dTL,TL,
+Acura,\d\.\dCL,CL,
+Acura,\d\.\dRL,RL,
+Kia,MAGENTIS,Optima,Canadian name for the Optima
+Hyundai,PALASADE,Palisade,typo in the source
+Hyundai,J-Car/Elantra,Elantra,
+Infiniti,EX37|EX\b,EX35,
+Infiniti,JX\b,JX35,
+Land Rover,EVOQUE,Range Rover Evoque,
+Saturn,L100/200|L\d00/L\d00,L200,
+Mitsubishi,Nativa,Montero Sport,Puerto Rico name for the Montero Sport
+Volkswagen,SCIRR?OCC?O,Scirocco,typo in the source
+Pontiac,1000\b,T1000,
+Mercury,GRAND \d DR MARQUIS,Grand Marquis,
+Isuzu,SPACECAB,Pickup,

@@ -48,7 +48,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2010 BMW 535i
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 18-20; Auto (S6), 6 cyl, 3.0 L: 19-20; Auto (S8), 6 cyl, 3.0 L: 22.
-- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,902-4,101 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 19; Fuel system, gasoline 12; Engine 11.
 
 ### 2011 BMW 535i

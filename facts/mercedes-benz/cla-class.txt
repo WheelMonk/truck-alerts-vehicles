@@ -4,41 +4,70 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 2012 Mercedes-Benz CLA-Class
+- Most-reported owner complaints (NHTSA): Air bags 3; Engine 3.
+
+### 2013 Mercedes-Benz CLA-Class
+- Most-reported owner complaints (NHTSA): Air bags 5.
+
 ### 2014 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 26-30.
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 66; Electrical system 46; Vehicle speed control 36.
 
 ### 2015 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 26-30; Auto (AM7), 4 cyl, 2.0 L, Premium or E85: 27.
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Air bags 8; Electrical system 6.
 
 ### 2016 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 26-30; Auto (AM7), 4 cyl, 2.0 L, Premium or E85: 27.
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 15; Air bags 14; Electrical system 8.
 
 ### 2017 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 26-29; Auto (AM7), 4 cyl, 2.0 L, Premium or E85: 27.
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Air bags 5; Engine 4.
 
 ### 2018 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 26-29; Auto (AM7), 4 cyl, 2.0 L, Premium or E85: 27.
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 9; Electrical system 8; Air bags 7.
 
 ### 2019 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 26-29; Auto (AM7), 4 cyl, 2.0 L, Premium or E85: 27.
 - Curb weight: 3,263-3,494 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Fuel/propulsion system 4; Electrical system 3.
 
 ### 2020 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23; Auto (AM7), 4 cyl, 2.0 L: 25-28.
 - Curb weight: 4,597-4,729 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 5; Back over prevention 3.
 
 ### 2021 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23; Auto (AM7), 4 cyl, 2.0 L: 25-29.
 - Curb weight: 4,597-4,729 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23; Auto (AM7), 4 cyl, 2.0 L: 24-29.
 - Curb weight: 4,597-4,729 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23; Auto (AM7), 4 cyl, 2.0 L: 24-29.
 - Curb weight: 4,597-4,729 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-30.
 - Curb weight: 4,597-4,729 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-30.
 - Curb weight: 4,597-4,729 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-30; Auto (A1), Electricity: 109-126; Auto (A2), Electricity: 118.
 - Curb weight: 4,597-4,729 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Mercedes-Benz CLA-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 1.5 L: 33; Auto (A1), Electricity: 109-126; Auto (A2), Electricity: 118.

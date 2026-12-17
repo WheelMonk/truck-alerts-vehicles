@@ -5,6 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1992 Hyundai Elantra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.6 L: 22.
 - Curb weight: 2,524 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 8; Engine (engine and engine cooling) 4; Ignition (electrical system) 3.
 

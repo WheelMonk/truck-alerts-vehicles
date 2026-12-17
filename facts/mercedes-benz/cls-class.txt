@@ -4,35 +4,87 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
-### 2008 Mercedes-Benz CLS-Class
+### 2005 Mercedes-Benz CLS-Class
+- Curb weight: 3,990-4,233 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 5.4 L: 15; Auto 7-spd, 8 cyl, 5.0 L: 16.
+- Curb weight: 3,990-4,068 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 19; Fuel system, gasoline 6; Service brakes 3.
+
+### 2007 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
 - Curb weight: 3,990-4,068 lb (Transport Canada, across cab, bed and drive versions).
 
+### 2008 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
+- Curb weight: 3,990-4,068 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Wheels 3.
+
 ### 2009 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 6.2 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
 - Curb weight: 3,990-4,068 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 6.3 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
 - Curb weight: 4,023-4,211 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 6.3 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
 - Curb weight: 4,023-4,211 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 4.7 L: 19-20; Auto 7-spd, 8 cyl, 5.5 L: 19.
 - Curb weight: 4,123-4,277 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 8; Engine 4; Electrical system 3.
 
 ### 2013 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 4.7 L: 19-20; Auto 7-spd, 8 cyl, 5.5 L: 19.
 - Curb weight: 4,123-4,277 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18-19; Auto 7-spd, 8 cyl, 4.7 L: 19-20.
 - Curb weight: 4,123-4,277 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 7-spd, 8 cyl, 4.7 L: 19; Auto 9-spd, 8 cyl, 4.7 L: 20; Auto 7-spd, 6 cyl, 3.0 L: 22-24.
 - Curb weight: 4,045-4,277 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2016 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 9-spd, 8 cyl, 4.7 L: 20; Auto 7-spd, 6 cyl, 3.0 L: 22-24.
 - Curb weight: 4,045-4,277 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 9-spd, 8 cyl, 4.7 L: 20-21.
 - Curb weight: 4,123-4,277 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 18; Auto 9-spd, 8 cyl, 4.7 L: 20-21.
 - Curb weight: 4,123-4,277 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 23-26.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Wheels 7; Electrical system 4; Steering 3.
+
+### 2020 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 23-26.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4.
+
+### 2021 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 23-26.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 25.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Mercedes-Benz CLS-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 25.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Wheels 3.
+
+### 2024 Mercedes-Benz CLS-Class
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).

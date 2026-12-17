@@ -4,59 +4,106 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 2002 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 12.
+- Curb weight: 5,423 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 12; Auto 5-spd, 8 cyl, 5.5 L: 13.
+- Curb weight: 5,423-5,538 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 12; Auto 5-spd, 8 cyl, 5.4 L: 13.
+- Curb weight: 5,269-5,388 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 12; Auto 5-spd, 8 cyl, 5.4 L: 12.
+- Curb weight: 5,269-5,388 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 12; Auto 5-spd, 8 cyl, 5.4 L: 12.
+
+### 2007 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 12; Auto 7-spd, 8 cyl, 5.0 L: 13.
+- Curb weight: 5,269-5,388 lb (Transport Canada, across cab, bed and drive versions).
+
 ### 2008 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 12; Auto 7-spd, 8 cyl, 5.0 L: 13.
 - Curb weight: 5,269-5,388 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 12.
 - Curb weight: 5,269-5,388 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 12; Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,512-5,721 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.4 L: 12; Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,512-5,721 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,512 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,578 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 12 cyl, 6.0 L: 12; Auto 7-spd, 8 cyl, 4.0 L: 13; Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 4.0 L: 11-13; Auto 7-spd, 12 cyl, 6.0 L: 12; Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 4.0 L: 11-13; Auto 7-spd, 12 cyl, 6.0 L: 12; Auto 7-spd, 8 cyl, 5.5 L: 13.
 - Curb weight: 5,622 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 14.
 - Curb weight: 5,666 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 14.
 - Curb weight: 5,478-5,820 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 14-18.
 - Curb weight: 5,478-5,820 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Engine 3.
 
 ### 2022 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 14-16.
 - Curb weight: 5,478-5,820 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 11-14.
 - Curb weight: 5,478-5,820 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2024 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 11-14.
 - Curb weight: 5,478-5,820 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 15; Auto 9-spd, 6 cyl, 3.0 L: 18; Auto (A2), Electricity: 62.
 - Curb weight: 5,478-6,801 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 15; Auto 9-spd, 6 cyl, 3.0 L: 18; Auto (A2), Electricity: 62.
 - Curb weight: 5,478-6,801 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Mercedes-Benz G-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 15; Auto 9-spd, 6 cyl, 3.0 L: 19; Auto (A2), Electricity: 71.

@@ -20,3 +20,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2020 BMW 440i
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21-22; Auto (S8), 6 cyl, 3.0 L: 23-25.
 - Curb weight: 3,721-4,330 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW 440i
+- Curb weight: 3,933 lb (Transport Canada, across cab, bed and drive versions).

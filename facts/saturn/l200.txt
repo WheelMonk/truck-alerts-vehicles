@@ -4,6 +4,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 2001 Saturn L200
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+
+### 2002 Saturn L200
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,945 lb (Transport Canada, across cab, bed and drive versions).
+
 ### 2003 Saturn L200
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24.
 - Curb weight: 2,945 lb (Transport Canada, across cab, bed and drive versions).

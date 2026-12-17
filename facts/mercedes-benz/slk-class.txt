@@ -4,17 +4,81 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 1997 Mercedes-Benz SLK-Class
+- Curb weight: 2,921 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 Mercedes-Benz SLK-Class
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 22.
+- Curb weight: 2,972 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2000 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 22.
+- Curb weight: 2,972 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 19; Auto 5-spd, 6 cyl, 3.2 L: 21; Man 6-spd, 4 cyl, 2.3 L: 21; Auto 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,053-3,097 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 18-20; Man 6-spd, 6 cyl, 3.2 L: 18; Man 6-spd, 4 cyl, 2.3 L: 21; Auto 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 3,053-3,219 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 17-20; Man 6-spd, 6 cyl, 3.2 L: 18; Man 6-spd, 4 cyl, 2.3 L: 20; Auto 5-spd, 4 cyl, 2.3 L: 22.
+- Curb weight: 3,053-3,219 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 17-20; Man 6-spd, 6 cyl, 3.2 L: 19; Man 6-spd, 4 cyl, 2.3 L: 21; Auto 5-spd, 4 cyl, 2.3 L: 22.
+- Curb weight: 3,053-3,219 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.4 L: 16; Auto 7-spd, 6 cyl, 3.5 L: 19; Man 6-spd, 6 cyl, 3.5 L: 19.
+- Curb weight: 3,230-3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.4 L: 16; Auto 7-spd, 6 cyl, 3.5 L: 19; Man 6-spd, 6 cyl, 3.5 L: 19; Man 6-spd, 6 cyl, 3.0 L: 20; Auto 7-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,208-3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.4 L: 16; Auto 7-spd, 6 cyl, 3.5 L: 19; Man 6-spd, 6 cyl, 3.5 L: 19; Auto 7-spd, 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,208-3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.4 L: 16; Auto 7-spd, 6 cyl, 3.5 L: 19; Man 6-spd, 6 cyl, 3.5 L: 19; Auto 7-spd, 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,208-3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.4 L: 17; Man 6-spd, 6 cyl, 3.0 L: 20; Auto 7-spd, 6 cyl, 3.0 L: 21; Auto 7-spd, 6 cyl, 3.5 L: 21; Man 6-spd, 6 cyl, 3.5 L: 21.
+- Curb weight: 3,208-3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 17; Auto 7-spd, 6 cyl, 3.5 L: 20-21; Man 6-spd, 6 cyl, 3.5 L: 20; Man 6-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,285-3,461 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.5 L: 20; Auto 7-spd, 6 cyl, 3.0 L: 21; Auto 7-spd, 6 cyl, 3.5 L: 21.
+- Curb weight: 3,285-3,461 lb (Transport Canada, across cab, bed and drive versions).
+
 ### 2012 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 22; Auto 7-spd, 6 cyl, 3.5 L: 23; Auto 7-spd, 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 26.
 - Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
 
 ### 2013 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 22; Auto 7-spd, 6 cyl, 3.5 L: 24; Auto 7-spd, 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 26.
 - Curb weight: 3,307-3,549 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 22; Auto 7-spd, 6 cyl, 3.5 L: 24; Auto 7-spd, 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 26.
 - Curb weight: 3,307-3,549 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2015 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 22; Auto 7-spd, 6 cyl, 3.5 L: 24; Auto 7-spd, 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 26.
 - Curb weight: 3,252-3,549 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Mercedes-Benz SLK-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 8 cyl, 5.5 L: 22; Auto 7-spd, 6 cyl, 3.5 L: 24; Auto 9-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,252-3,549 lb (Transport Canada, across cab, bed and drive versions).

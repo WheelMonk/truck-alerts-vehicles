@@ -31,25 +31,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2020 BMW X4
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 16-23; Auto (S8), 4 cyl, 2.0 L: 25.
-- Curb weight: 4,147-4,323 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,147-4,599 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Air bags 3; Suspension 3.
 
 ### 2021 BMW X4
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 16-23; Auto (S8), 4 cyl, 2.0 L: 25.
-- Curb weight: 4,147-4,323 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,147-4,599 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2022 BMW X4
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24.
-- Curb weight: 4,147-4,323 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,147-4,599 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 BMW X4
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24.
-- Curb weight: 4,147-4,323 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,147-4,599 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2024 BMW X4
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24.
-- Curb weight: 4,147-4,323 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,147-4,599 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 BMW X4
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24.
-- Curb weight: 4,147-4,323 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,147-4,599 lb (Transport Canada, across cab, bed and drive versions).

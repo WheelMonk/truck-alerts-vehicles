@@ -5,22 +5,36 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2020 Mercedes-Benz GLB-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 16; Engine 11; Body (structure) 10.
 
 ### 2021 Mercedes-Benz GLB-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-26.
 - Curb weight: 3,759-3,869 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 7; Body (structure) 5.
 
 ### 2022 Mercedes-Benz GLB-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 22-27.
 - Curb weight: 3,759-3,869 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 3; Automatic emergency braking (forward collision avoidance) 3; Electrical system 3.
 
 ### 2023 Mercedes-Benz GLB-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-27.
 - Curb weight: 3,759-3,869 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Service brakes 3.
 
 ### 2024 Mercedes-Benz GLB-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-28.
 - Curb weight: 3,759-3,869 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2025 Mercedes-Benz GLB-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-28.
 - Curb weight: 3,759-3,869 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2026 Mercedes-Benz GLB-Class
+- Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-28.
 - Curb weight: 3,759-3,869 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Mercedes-Benz GLB-Class
+- Fuel economy, EPA combined mpg: Auto (A2), Electricity: 95-111.

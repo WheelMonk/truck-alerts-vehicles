@@ -10,13 +10,28 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 1984 Oldsmobile Cutlass Calais
 - Curb weight: 3,203 lb (Transport Canada, across cab, bed and drive versions).
 
+### 1985 Oldsmobile Cutlass Calais
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 5-spd, 4 cyl, 2.5 L: 25.
+- Curb weight: 2,511-2,513 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Oldsmobile Cutlass Calais
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 24.
+- Curb weight: 2,493-2,560 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Oldsmobile Cutlass Calais
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,476-2,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3.
+
 ### 1988 Oldsmobile Cutlass Calais
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 24; Auto 3-spd, 4 cyl, 2.3 L: 25; Man 5-spd, 4 cyl, 2.3 L: 26.
 - Curb weight: 2,498-2,540 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 7; Gasoline (engine and engine cooling) 4; Starter assembly (electrical system) 3.
 
 ### 1989 Oldsmobile Cutlass Calais
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23; Auto 3-spd, 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.5 L: 24; Man 5-spd, 4 cyl, 2.3 L: 25.
 - Curb weight: 2,575-2,701 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4; Gasoline (engine and engine cooling) 4.
 
 ### 1990 Oldsmobile Cutlass Calais
 - Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 23; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.5 L: 23.

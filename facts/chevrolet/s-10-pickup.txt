@@ -5,65 +5,102 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 20; Man 4-spd, 4 cyl, 2.0 L: 20-24; Man 5-spd, 4 cyl, 2.0 L: 20-26; Man 4-spd, 4 cyl, 2.2 L, Diesel: 28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 28-29.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 13-19; Man 4-spd, 6 cyl, 2.8 L: 13-18; Man 4-spd, 4 cyl, 2.0 L: 15-24; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 20-26; Man 4-spd, 4 cyl, 2.2 L, Diesel: 28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 28-29.
 
 ### 1985 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17-19; Man 4-spd, 6 cyl, 2.8 L: 17-19; Man 5-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 19-21; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21-22; Man 4-spd, 4 cyl, 1.9 L: 23; Man 4-spd, 4 cyl, 2.2 L, Diesel: 27-28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 27-28.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 13-19; Man 4-spd, 6 cyl, 2.8 L: 13-19; Man 4-spd, 4 cyl, 2.5 L: 17-21; Man 5-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 19-21; Man 5-spd, 4 cyl, 2.5 L: 21-22; Man 4-spd, 4 cyl, 1.9 L: 23; Man 4-spd, 4 cyl, 2.2 L, Diesel: 27-28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 27-28.
+- Curb weight: 2,504-3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3.
 
 ### 1986 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16-18; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 4-spd, 4 cyl, 2.5 L: 21-22; Man 5-spd, 4 cyl, 2.5 L: 21-24.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 13-18; Man 4-spd, 6 cyl, 2.8 L: 13-18; Man 4-spd, 4 cyl, 2.5 L: 17-22; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21-24.
+- Curb weight: 2,579-3,038 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 16; Auto 4-spd, 6 cyl, 2.8 L: 16-18; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18-21; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20-22; Man 4-spd, 4 cyl, 2.5 L: 21.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 13-18; Man 4-spd, 6 cyl, 2.8 L: 13-18; Auto 3-spd, 6 cyl, 2.8 L: 16; Man 4-spd, 4 cyl, 2.5 L: 17-21; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18-21; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20-22.
+- Curb weight: 2,573-3,049 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 4; Gasoline (engine and engine cooling) 3; Tank assembly (fuel system, gasoline) 3.
 
 ### 1988 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 6 cyl, 2.8 L: 18; Man 4-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-23.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 14-18; Man 4-spd, 6 cyl, 2.8 L: 14-19; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-23.
+- Curb weight: 2,575-2,926 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 3; Tank assembly (fuel system, gasoline) 3.
 
 ### 1989 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 17; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 2,652-3,239 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 4; Door (structure) 3; Retractor (seat belts) 3.
 
 ### 1990 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 3-spd, 4 cyl, 2.5 L: 17; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 2,654-3,239 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Service brakes, hydraulic 3.
 
 ### 1991 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
-- Most-reported owner complaints (NHTSA): Tires 3.
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 3-spd, 4 cyl, 2.5 L: 17; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 2,676-3,373 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 58; Buckle assembly (seat belts) 9; Tank assembly (fuel system, gasoline) 8.
 
 ### 1992 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 2,670-3,494 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 99; Foundation components (service brakes, hydraulic) 6; Tank assembly (fuel system, gasoline) 6.
 
 ### 1993 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 2,641-3,373 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 119; Vehicle speed control 9; Foundation components (service brakes, hydraulic) 8.
 
 ### 1994 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-19; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 2,641-3,373 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 436; Motor (visibility) 104; Windshield wiper/washer (visibility) 98.
 
 ### 1995 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 5.2 L: 17; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 2,934-3,933 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 232; Windshield wiper/washer (visibility) 112; Frontal (air bags) 90.
 
 ### 1996 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-19; Man 5-spd, 6 cyl, 4.3 L: 17-19; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 3,073-3,801 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 168; Frontal (air bags) 63; Motor (visibility) 59.
 
 ### 1997 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-19; Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 3,031-3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 63; Motor (visibility) 62; Windshield wiper/washer (visibility) 38.
 
 ### 1998 Chevrolet S-10 Pickup
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22; Auto (A1), Electricity: 28-55.
+- Curb weight: 3,082-4,125 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Motor (visibility) 85; Windshield wiper/washer (visibility) 70; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 47.
 
 ### 1999 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 3,082-4,081 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Recliner (seats) 26; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 23; Automatic transmission (power train) 15.
 
 ### 2000 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22-23.
+- Curb weight: 3,082-4,081 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 71; Hinge and attachments (structure) 66; Recliner (seats) 27.
 
 ### 2001 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 4 cyl, 2.2 L, Gasoline or E85: 19; Man 5-spd, 4 cyl, 2.2 L, Gasoline or E85: 22.
+- Curb weight: 3,073-3,794 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 54; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 31; Automatic transmission (power train) 11.
 
 ### 2002 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 4 cyl, 2.2 L, Gasoline or E85: 19; Man 5-spd, 4 cyl, 2.2 L, Gasoline or E85: 22.
+- Curb weight: 3,073-4,039 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 39; Latch (latches/locks/linkages) 10; Automatic transmission (power train) 8.
 
 ### 2003 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 6 cyl, 4.3 L: 15-18; Auto 4-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 3,073-4,039 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Service brakes 12; Service brakes, hydraulic 12.
 
 ### 2004 Chevrolet S-10 Pickup
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15.
+- Most-reported owner complaints (NHTSA): Electrical system 3.

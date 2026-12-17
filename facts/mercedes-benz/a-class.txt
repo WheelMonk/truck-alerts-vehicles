@@ -5,15 +5,22 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2019 Mercedes-Benz A-Class
+- Fuel economy, EPA combined mpg: Auto 7-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 3,186-3,318 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Engine 9; Air bags 5.
 
 ### 2020 Mercedes-Benz A-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 27; Auto 7-spd, 4 cyl, 2.0 L: 28.
 - Curb weight: 3,318-3,428 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 9; Electrical system 8; Fuel/propulsion system 5.
 
 ### 2021 Mercedes-Benz A-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 25-29.
 - Curb weight: 3,318-3,428 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2022 Mercedes-Benz A-Class
+- Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 2.0 L: 25-28.
 - Curb weight: 3,318-3,428 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2023 Mercedes-Benz A-Class

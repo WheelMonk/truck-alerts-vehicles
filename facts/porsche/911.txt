@@ -5,7 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1981 Porsche 911
-- Curb weight: 2,557 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 2,557-2,862 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1983 Porsche 911
 - Curb weight: 2,756-2,866 lb (Transport Canada, across cab, bed and drive versions).
@@ -38,7 +38,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 2,976 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1991 Porsche 911
-- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.3 L: 14; Auto (S4), 6 cyl, 3.6 L: 16; Man 5-spd, 6 cyl, 3.6 L: 16-17.
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.3 L: 14; Man 5-spd, 6 cyl, 3.6 L: 14-17; Auto (S4), 6 cyl, 3.6 L: 16; Man 5-spd, 6 cyl, 3.2 L: 16.
 - Curb weight: 2,976-3,274 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Porsche 911
@@ -90,33 +90,35 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Engine 17.
 
 ### 2003 Porsche 911
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 16-19; Man 6-spd, 6 cyl, 3.6 L: 16-19.
 - Curb weight: 2,954-3,397 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 11; Engine and engine cooling 3.
 
 ### 2004 Porsche 911
-- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 15-16; Man 6-spd, 6 cyl, 3.6 L: 16.
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 15-19; Man 6-spd, 6 cyl, 3.6 L: 16-19.
 - Curb weight: 2,954-3,395 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 32; Cooling system (engine and engine cooling) 3; Power train 3.
 
 ### 2005 Porsche 911
-- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 15-16; Man 6-spd, 6 cyl, 3.6 L: 16.
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 15-19; Man 6-spd, 6 cyl, 3.6 L: 16-19; Auto 5-spd, 6 cyl, 3.8 L: 19; Man 6-spd, 6 cyl, 3.8 L: 19.
 - Curb weight: 3,075-3,660 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 3.
 
 ### 2006 Porsche 911
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.8 L: 18-19; Auto 5-spd, 6 cyl, 3.6 L: 19; Auto 5-spd, 6 cyl, 3.8 L: 19; Man 6-spd, 6 cyl, 3.6 L: 19.
 - Curb weight: 3,075-3,384 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2007 Porsche 911
-- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18.
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18-20; Man 6-spd, 6 cyl, 3.6 L: 18-19; Man 6-spd, 6 cyl, 3.8 L: 18-19; Auto 5-spd, 6 cyl, 3.8 L: 19-20.
 - Curb weight: 3,075-3,494 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 38; Cooling system (engine and engine cooling) 4.
 
 ### 2008 Porsche 911
-- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18-19.
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18-20; Man 6-spd, 6 cyl, 3.6 L: 18-21; Auto 5-spd, 6 cyl, 3.8 L: 19-20; Man 6-spd, 6 cyl, 3.8 L: 19-20.
 - Curb weight: 3,075-3,494 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Porsche 911
-- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18-19.
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.6 L: 18; Man 6-spd, 6 cyl, 3.6 L: 18-21; Man 6-spd, 6 cyl, 3.8 L: 20-21; Auto 7-spd, 6 cyl, 3.6 L: 21-22; Auto 7-spd, 6 cyl, 3.8 L: 21-22.
 - Curb weight: 3,075-3,494 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Porsche 911

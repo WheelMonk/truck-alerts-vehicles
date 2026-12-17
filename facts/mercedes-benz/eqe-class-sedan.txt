@@ -1,0 +1,22 @@
+# Mercedes-Benz EQE-Class Sedan fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2023 Mercedes-Benz EQE-Class Sedan
+- Curb weight: 5,192-5,567 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 4; Vehicle speed control 3.
+
+### 2024 Mercedes-Benz EQE-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 73-96.
+- Curb weight: 5,456-5,600 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 5; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2025 Mercedes-Benz EQE-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 70-94.
+- Curb weight: 5,456-5,600 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Mercedes-Benz EQE-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 70-94.
+- Curb weight: 5,456-5,600 lb (Transport Canada, across cab, bed and drive versions).

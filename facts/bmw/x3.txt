@@ -86,27 +86,27 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2020 BMW X3
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 16-23; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 24; Auto (S8), 4 cyl, 2.0 L: 26-27.
-- Curb weight: 4,151-4,597 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,151-4,630 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 35; Engine 27; Power train 11.
 
 ### 2021 BMW X3
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 16-23; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 24; Auto (S8), 4 cyl, 2.0 L: 25-27.
-- Curb weight: 4,151-4,597 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,151-4,630 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 38; Engine 28; Vehicle speed control 9.
 
 ### 2022 BMW X3
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24-25.
-- Curb weight: 4,151-4,597 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,151-4,630 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 20; Engine 13; Power train 9.
 
 ### 2023 BMW X3
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24-25.
-- Curb weight: 4,151-4,597 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,151-4,630 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 6; Engine 5; Body (structure) 3.
 
 ### 2024 BMW X3
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24-25.
-- Curb weight: 4,151-4,597 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 4,151-4,630 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 15; Engine 8; Rearview system braking (back over prevention) 5.
 
 ### 2025 BMW X3

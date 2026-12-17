@@ -10,20 +10,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2018 Nissan Rogue Sport
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,232-3,347 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 19; Engine 17; Service brakes 17.
 
 ### 2019 Nissan Rogue Sport
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,232-3,347 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 24; Electrical system 22; Engine 20.
 
 ### 2020 Nissan Rogue Sport
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,232-3,347 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 22; Electrical system 13; Automatic emergency braking (forward collision avoidance) 10.
 
 ### 2021 Nissan Rogue Sport
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,232-3,347 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 8; Automatic emergency braking (forward collision avoidance) 7; Engine 6.
 
 ### 2022 Nissan Rogue Sport
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,232-3,347 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2023 Nissan Rogue Sport
+- Curb weight: 3,232-3,347 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Nissan Rogue Sport
+- Curb weight: 3,232-3,347 lb (Transport Canada, across cab, bed and drive versions).

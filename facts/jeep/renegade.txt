@@ -4,15 +4,6 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
-### 1991 Jeep Renegade
-- Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).
-
-### 1992 Jeep Renegade
-- Curb weight: 3,183 lb (Transport Canada, across cab, bed and drive versions).
-
-### 1993 Jeep Renegade
-- Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).
-
 ### 2015 Jeep Renegade
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24; Auto 9-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 6-spd, 4 cyl, 1.4 L: 26-27.
 - Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).

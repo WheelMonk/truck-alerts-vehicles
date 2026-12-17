@@ -5,15 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 2017 Mercedes-Benz SLC-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 23; Auto 9-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,318-3,516 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2018 Mercedes-Benz SLC-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 23; Auto 9-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,318-3,516 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2019 Mercedes-Benz SLC-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 23; Auto 9-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,318-3,516 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2020 Mercedes-Benz SLC-Class
+- Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.0 L: 23; Auto 9-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,318-3,516 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2021 Mercedes-Benz SLC-Class

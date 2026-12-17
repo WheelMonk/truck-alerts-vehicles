@@ -9,6 +9,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2005 Nissan Armada
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 5,520 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Service brakes 109; Service brakes, hydraulic 76; Fuel/propulsion system 43.
 
 ### 2006 Nissan Armada

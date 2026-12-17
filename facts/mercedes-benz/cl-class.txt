@@ -4,23 +4,70 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 1998 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 16.
+- Curb weight: 4,696-4,960 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 16.
+- Curb weight: 4,696-4,960 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2000 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.0 L: 17.
+- Curb weight: 4,116 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.8 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 8 cyl, 5.4 L: 17.
+- Curb weight: 4,112-4,310 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.8 L: 16; Auto 5-spd, 8 cyl, 5.0 L: 17; Auto 5-spd, 8 cyl, 5.4 L: 17.
+- Curb weight: 4,112-4,310 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 8 cyl, 5.0 L: 15-16.
+- Curb weight: 4,068-4,387 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto (S5), 8 cyl, 5.4 L: 15; Auto 7-spd, 8 cyl, 5.0 L: 17.
+- Curb weight: 4,068-4,387 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 13; Auto 5-spd, 12 cyl, 5.5 L: 14; Auto (S5), 8 cyl, 5.4 L: 15; Auto 7-spd, 8 cyl, 5.0 L: 17.
+- Curb weight: 4,085-4,654 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 6.0 L: 14; Auto 5-spd, 12 cyl, 5.5 L: 14; Auto (S5), 8 cyl, 5.4 L: 16; Auto 7-spd, 8 cyl, 5.0 L: 17.
+- Curb weight: 4,085-4,654 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 16.
+- Curb weight: 4,359-4,709 lb (Transport Canada, across cab, bed and drive versions).
+
 ### 2008 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 5.5 L: 13; Auto 5-spd, 12 cyl, 5.5 L: 13; Auto (S7), 8 cyl, 6.2 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17.
 - Curb weight: 4,486-5,016 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2009 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto (S5), 12 cyl, 5.5 L: 13; Auto 5-spd, 12 cyl, 5.5 L: 13; Auto (S7), 8 cyl, 6.2 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17.
 - Curb weight: 4,486-5,016 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2010 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 6.0 L: 13; Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 7-spd, 8 cyl, 6.3 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17.
 - Curb weight: 4,619-5,016 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2011 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 7-spd, 8 cyl, 5.5 L: 17; Auto 7-spd, 8 cyl, 4.7 L: 18.
 - Curb weight: 4,674-4,949 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2012 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 18; Auto 7-spd, 8 cyl, 5.5 L: 18.
 - Curb weight: 4,674-4,949 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2013 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 18; Auto 7-spd, 8 cyl, 5.5 L: 18.
 - Curb weight: 4,674-4,949 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2014 Mercedes-Benz CL-Class
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.5 L: 14; Auto 5-spd, 12 cyl, 6.0 L: 14; Auto 7-spd, 8 cyl, 4.7 L: 18; Auto 7-spd, 8 cyl, 5.5 L: 18.
 - Curb weight: 4,674-4,949 lb (Transport Canada, across cab, bed and drive versions).

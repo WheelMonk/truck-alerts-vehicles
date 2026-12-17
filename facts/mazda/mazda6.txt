@@ -19,18 +19,18 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2005 Mazda Mazda6
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Auto (S4), 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23.
-- Curb weight: 3,051-3,415 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,051-3,589 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Air bags 73; Automatic transmission (power train) 11; Electrical system 11.
 
 ### 2006 Mazda Mazda6
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 19; Auto (S6), 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Auto (S5), 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 24.
-- Curb weight: 3,058-3,437 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 89; Power train 17; Engine 10.
+- Curb weight: 3,058-3,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 89; Power train 21; Engine 14.
 
 ### 2007 Mazda Mazda6
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 19; Auto (S6), 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Auto (S5), 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 24.
-- Curb weight: 3,058-3,437 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 93; Electrical system 10; Power train 10.
+- Curb weight: 3,058-3,589 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 93; Power train 15; Electrical system 10.
 
 ### 2008 Mazda Mazda6
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20; Auto (S5), 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.3 L: 24.

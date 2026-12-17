@@ -1,0 +1,23 @@
+# Mercedes-Benz EQE-Class SUV fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2023 Mercedes-Benz EQE-Class SUV
+- Curb weight: 5,688 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Mercedes-Benz EQE-Class SUV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 74-94.
+- Curb weight: 5,644-5,789 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Mercedes-Benz EQE-Class SUV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 74-93.
+- Curb weight: 5,644-5,789 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Mercedes-Benz EQE-Class SUV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 74-93.
+- Curb weight: 5,644-5,789 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Mercedes-Benz EQE-Class SUV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 81-93.

@@ -5,7 +5,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1993 Toyota T100
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16-18; Man 5-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 22.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 13-18; Man 5-spd, 6 cyl, 3.0 L: 15-17; Auto 4-spd, 4 cyl, 2.4 L: 17-21; Man 5-spd, 4 cyl, 2.4 L: 18-22.
 - Curb weight: 3,406-3,889 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Pedal/hand lever(motorcycle) (power train) 4.
 
@@ -26,7 +26,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 1997 Toyota T100
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 15-16; Man 5-spd, 6 cyl, 3.4 L: 16; Man 5-spd, 4 cyl, 2.7 L: 18; Auto 4-spd, 4 cyl, 2.7 L: 19.
 - Curb weight: 3,430-4,039 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Body (structure) 12; Power train 8; Frame and members (structure) 7.
+- Most-reported owner complaints (NHTSA): Body (structure) 12; Frame and members (structure) 11; Power train 8.
 
 ### 1998 Toyota T100
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 15-17; Man 5-spd, 6 cyl, 3.4 L: 16-17; Auto 4-spd, 4 cyl, 2.7 L: 19; Man 5-spd, 4 cyl, 2.7 L: 19.

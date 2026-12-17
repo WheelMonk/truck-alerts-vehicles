@@ -9,15 +9,15 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 1985 GMC Jimmy
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-17; Man 4-spd, 6 cyl, 2.8 L: 16-19; Man 5-spd, 6 cyl, 2.8 L: 16-19; Auto 4-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 19-20; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21-22.
-- Curb weight: 2,899-3,146 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 2,899-4,418 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1986 GMC Jimmy
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 2.8 L: 16-17; Man 4-spd, 6 cyl, 2.8 L: 16-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17; Man 5-spd, 6 cyl, 2.8 L: 17; Auto 4-spd, 4 cyl, 2.5 L: 19-20; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-22.
-- Curb weight: 2,903-3,159 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 2,903-4,425 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1987 GMC Jimmy
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.7 L: 13; Man 4-spd, 8 cyl, 5.0 L: 13; Auto 3-spd, 6 cyl, 2.8 L: 16; Auto 4-spd, 6 cyl, 2.8 L: 16-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16; Man 4-spd, 6 cyl, 2.8 L: 16-17; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18-19; Auto 3-spd, 4 cyl, 2.5 L: 19; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-21.
-- Curb weight: 2,888-3,155 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 2,888-4,702 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 GMC Jimmy
 - Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
