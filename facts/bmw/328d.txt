@@ -11,20 +11,20 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2015 BMW 328d
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Diesel: 34-36.
-- Curb weight: 3,620 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,620-3,790 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel/propulsion system 8; Engine 7; Fuel system, diesel 6.
 
 ### 2016 BMW 328d
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Diesel: 34-35.
-- Curb weight: 3,620 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,620-3,790 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Fuel/propulsion system 3.
 
 ### 2017 BMW 328d
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Diesel: 34-36.
-- Curb weight: 3,620 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,620-3,790 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 4; Fuel/propulsion system 4.
 
 ### 2018 BMW 328d
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Diesel: 34-36.
-- Curb weight: 3,695 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,695-3,896 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Fuel system, diesel 4; Fuel/propulsion system 4.

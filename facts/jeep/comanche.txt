@@ -23,13 +23,16 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 1990 Jeep Comanche
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16; Man 5-spd, 6 cyl, 4.0 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18; Man 4-spd, 4 cyl, 2.5 L: 19-21; Man 5-spd, 4 cyl, 2.5 L: 19-20.
+- Curb weight: 2,901-3,188 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 3.
 
 ### 1991 Jeep Comanche
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 17; Man 4-spd, 4 cyl, 2.5 L: 18-19; Man 5-spd, 4 cyl, 2.5 L: 18.
+- Curb weight: 2,901-3,188 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1992 Jeep Comanche
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 17-18; Man 4-spd, 4 cyl, 2.5 L: 19-20; Man 5-spd, 4 cyl, 2.5 L: 19.
+- Curb weight: 2,903-3,194 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1993 Jeep Comanche
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 15-16; Man 5-spd, 6 cyl, 4.0 L: 16-17; Man 5-spd, 4 cyl, 2.5 L: 18-19; Man 4-spd, 4 cyl, 2.5 L: 19.

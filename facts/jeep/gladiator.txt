@@ -2,6 +2,11 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 2020 Jeep Gladiator: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 36 to 37 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Jeep Gladiator tire pressure by year]
+
 ## 2021 Jeep Gladiator: specifications
 
 Q: What engine oil does it take and how much? (3.6 L V6)
@@ -15,6 +20,21 @@ A: Front: GL-5 75W-85, 2.1 pt. Rear: GL-5 75W-85, 3.2 pt (locker) or 3 pt (limit
 
 Q: How much coolant does it hold? (3.6 L V6)
 A: About 11.2 qt. Brake fluid is DOT 3 (DOT 4 acceptable). [Source: AMSOIL vehicle lookup, 2021 Gladiator 3.6L]
+
+## 2021-2023 Jeep Gladiator: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 36 to 38 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Jeep Gladiator tire pressure by year]
+
+## 2024 Jeep Gladiator: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 36 to 37 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Jeep Gladiator tire pressure by year]
+
+## 2025-2026 Jeep Gladiator: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 36 to 38 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Jeep Gladiator tire pressure by year]
 
 ## By model year
 

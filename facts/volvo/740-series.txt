@@ -1,0 +1,43 @@
+# Volvo 740 Series fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 Volvo 740 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18-21; Auto 4-spd, 6 cyl, 2.9 L: 18; Man 4-spd, 4 cyl, 2.3 L: 19-22; Auto 4-spd, 6 cyl, 2.4 L, Diesel: 23; Man 4-spd, 6 cyl, 2.4 L, Diesel: 24.
+- Curb weight: 2,952-3,049 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Volvo 740 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18-21; Auto 4-spd, 6 cyl, 2.8 L: 18; Man 4-spd, 4 cyl, 2.3 L: 20-22; Auto 4-spd, 6 cyl, 2.4 L, Diesel: 23; Man 4-spd, 6 cyl, 2.4 L, Diesel: 24.
+- Curb weight: 2,952-3,097 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3.
+
+### 1987 Volvo 740 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17; Auto 4-spd, 4 cyl, 2.3 L: 18-21; Man 4-spd, 4 cyl, 2.3 L: 20-22.
+- Curb weight: 2,928-3,097 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Front underhood (electrical system) 3.
+
+### 1988 Volvo 740 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16; Auto 4-spd, 4 cyl, 2.3 L: 18-20; Man 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21-22.
+- Curb weight: 2,928-3,089 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Cables (electrical system) 3.
+
+### 1989 Volvo 740 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18-20; Man 4-spd, 4 cyl, 2.3 L: 19-20; Man 5-spd, 4 cyl, 2.3 L: 20-21.
+- Curb weight: 2,954-3,082 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 8; Cables (electrical system) 7; 12v/24v/48v battery (electrical system) 4.
+
+### 1990 Volvo 740 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18-20; Man 4-spd, 4 cyl, 2.3 L: 19-20; Man 5-spd, 4 cyl, 2.3 L: 20-21.
+- Curb weight: 2,954-3,082 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 14; Air bags 4; Frontal (air bags) 4.
+
+### 1991 Volvo 740 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18-20; Man 5-spd, 4 cyl, 2.3 L: 20-22.
+- Curb weight: 2,954-3,082 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 6; Air bags 3.
+
+### 1992 Volvo 740 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18-20.
+- Curb weight: 3,082 lb (Transport Canada, across cab, bed and drive versions).

@@ -7,37 +7,66 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 1981 Toyota Pick-Up
 - Curb weight: 2,518-2,562 lb (Transport Canada, across cab, bed and drive versions).
 
+### 1984 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Man 4-spd, 4 cyl, 2.4 L: 15-24; Man 5-spd, 4 cyl, 2.4 L: 17-21; Auto 4-spd, 4 cyl, 2.4 L: 18-20; Man 5-spd, 4 cyl, 2.4 L, Diesel: 25-29; Man 4-spd, 4 cyl, 2.4 L, Diesel: 30.
+- Curb weight: 2,665 lb (Transport Canada, across cab, bed and drive versions).
+
 ### 1985 Toyota Pick-Up
-- Curb weight: 2,520-2,721 lb (Transport Canada, across cab, bed and drive versions).
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 14-21; Man 4-spd, 4 cyl, 2.4 L: 15-26; Man 5-spd, 4 cyl, 2.4 L: 18-22; Man 5-spd, 4 cyl, 2.4 L, Diesel: 23-28; Man 4-spd, 4 cyl, 2.4 L, Diesel: 30.
+- Curb weight: 2,520-3,336 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 3.
 
 ### 1986 Toyota Pick-Up
-- Curb weight: 2,520-2,725 lb (Transport Canada, across cab, bed and drive versions).
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 12-21; Man 4-spd, 4 cyl, 2.4 L: 14-26; Man 5-spd, 4 cyl, 2.4 L: 18-23.
+- Curb weight: 2,520-3,296 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Tires 5; Body (structure) 3.
 
 ### 1987 Toyota Pick-Up
-- Curb weight: 2,520-2,721 lb (Transport Canada, across cab, bed and drive versions).
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 12-21; Man 4-spd, 4 cyl, 2.4 L: 15-25; Man 5-spd, 4 cyl, 2.4 L: 18-23.
+- Curb weight: 2,520-3,166 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 1988 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 12-20; Man 4-spd, 4 cyl, 2.4 L: 14-22; Auto 4-spd, 6 cyl, 3.0 L: 15; Man 5-spd, 6 cyl, 3.0 L: 16; Man 5-spd, 4 cyl, 2.4 L: 18-22.
+- Curb weight: 2,767-2,846 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
 
 ### 1989 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 10-19; Man 5-spd, 6 cyl, 3.0 L: 12-19; Auto 4-spd, 4 cyl, 2.4 L: 17-21; Man 5-spd, 4 cyl, 2.4 L: 18-21; Man 4-spd, 4 cyl, 2.4 L: 20-21.
+- Curb weight: 2,765-2,965 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Clutch assembly (power train) 3; Engine (engine and engine cooling) 3.
 
 ### 1990 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 10-19; Man 5-spd, 6 cyl, 3.0 L: 11-19; Auto 4-spd, 4 cyl, 2.4 L: 17-21; Man 5-spd, 4 cyl, 2.4 L: 18-21; Man 4-spd, 4 cyl, 2.4 L: 20-23.
+- Curb weight: 2,571-3,082 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 8; Buckle assembly (seat belts) 3; Tread/belt (tires) 3.
 
 ### 1991 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 10-18; Man 5-spd, 6 cyl, 3.0 L: 11-18; Auto 4-spd, 4 cyl, 2.4 L: 17-20; Man 5-spd, 4 cyl, 2.4 L: 18-21.
+- Curb weight: 2,626-3,732 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 5; Connecting (steering) 3; Fan (engine and engine cooling) 3.
 
 ### 1992 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 10-18; Man 5-spd, 6 cyl, 3.0 L: 11-18; Auto 4-spd, 4 cyl, 2.4 L: 17-20; Man 5-spd, 4 cyl, 2.4 L: 18-21.
+- Curb weight: 2,736-3,783 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 7; Frame and members (structure) 6; Steering 4.
 
 ### 1993 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 10; Man 5-spd, 6 cyl, 3.0 L: 11.
+- Curb weight: 2,646-3,814 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Body (structure) 8; Retractor (seat belts) 7; Frame and members (structure) 5.
 
 ### 1994 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 13-18; Man 5-spd, 6 cyl, 3.0 L: 15-16; Auto 4-spd, 4 cyl, 2.4 L: 17-21; Man 5-spd, 4 cyl, 2.4 L: 18-22.
+- Curb weight: 2,696-3,823 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Frame and members (structure) 16; Engine (engine and engine cooling) 9; Seat belts 6.
 
 ### 1995 Toyota Pick-Up
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 14-18; Man 5-spd, 6 cyl, 3.0 L: 15-18; Auto 4-spd, 4 cyl, 2.4 L: 17-21; Man 5-spd, 4 cyl, 2.4 L: 18-22.
+- Curb weight: 2,639-3,754 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4; Gasoline (engine and engine cooling) 4; Automatic transmission (power train) 3.
+
+### 2001 Toyota Pick-Up
+- Most-reported owner complaints (NHTSA): Body (structure) 3.
+
+### 2002 Toyota Pick-Up
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3.

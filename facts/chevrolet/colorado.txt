@@ -2,6 +2,21 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 2004-2008 Chevrolet Colorado: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Colorado tire pressure by year]
+
+## 2009-2012 Chevrolet Colorado: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 32 to 33 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Colorado tire pressure by year]
+
+## 2015-2024 Chevrolet Colorado: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Colorado tire pressure by year]
+
 ## 2018 Chevrolet Colorado: specifications
 
 Q: What engine oil does it take and how much? (3.6 L V6)
@@ -15,6 +30,11 @@ A: Front: 2.7 pt (1.9 pt on ZR2). Rear: about 3 to 3.2 pt. Transfer case: 4 pt. 
 
 Q: How much coolant does it hold? (3.6 L V6)
 A: About 13.1 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2018 Colorado 3.6L]
+
+## 2025-2026 Chevrolet Colorado: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 38 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Chevrolet Colorado tire pressure by year]
 
 ## By model year
 

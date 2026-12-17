@@ -2,6 +2,16 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 2006-2014 Honda Ridgeline: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 32 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Honda Ridgeline tire pressure by year]
+
+## 2017-2026 Honda Ridgeline: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Honda Ridgeline tire pressure by year]
+
 ## 2020 Honda Ridgeline: specifications
 
 Q: What engine oil does it take and how much? (3.5 L V6)

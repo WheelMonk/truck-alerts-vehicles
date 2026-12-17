@@ -1,0 +1,8 @@
+# BMW 520d fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 BMW 520d
+- Curb weight: 3,560-3,737 lb (Transport Canada, across cab, bed and drive versions).

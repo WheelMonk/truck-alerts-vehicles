@@ -1,0 +1,20 @@
+# Jeep CJ-8 Scrambler fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Jeep CJ-8 Scrambler
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Jeep CJ-8 Scrambler
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Jeep CJ-8 Scrambler
+- Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 4.2 L: 16-17; Auto 3-spd, 6 cyl, 4.2 L: 17-18; Man 5-spd, 6 cyl, 4.2 L: 17; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21.
+
+### 1985 Jeep CJ-8 Scrambler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 15-16; Man 4-spd, 6 cyl, 4.2 L: 16; Man 4-spd, 4 cyl, 2.5 L: 17-18; Man 5-spd, 4 cyl, 2.5 L: 17-18; Man 5-spd, 6 cyl, 4.2 L: 17.
+
+### 1986 Jeep CJ-8 Scrambler
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.2 L: 15; Man 4-spd, 6 cyl, 4.2 L: 16; Man 5-spd, 6 cyl, 4.2 L: 17.

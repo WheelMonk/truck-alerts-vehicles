@@ -7,4 +7,4 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2013 Infiniti JX35
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,420 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 85; Power train 77; Electrical system 35.
+- Most-reported owner complaints (NHTSA): Air bags 91; Power train 81; Electrical system 35.

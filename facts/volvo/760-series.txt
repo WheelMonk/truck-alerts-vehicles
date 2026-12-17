@@ -1,0 +1,32 @@
+# Volvo 760 Series fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Volvo 760 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18; Auto 4-spd, 6 cyl, 2.9 L: 18; Man 5-spd, 4 cyl, 2.3 L: 19; Auto 4-spd, 6 cyl, 2.4 L, Diesel: 22-23; Man 5-spd, 6 cyl, 2.4 L, Diesel: 25.
+- Curb weight: 2,996-3,122 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Volvo 760 Series
+- Curb weight: 3,012-3,062 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Volvo 760 Series
+- Curb weight: 3,012-3,199 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Volvo 760 Series
+- Curb weight: 2,928-3,097 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Volvo 760 Series
+- Curb weight: 3,298-3,300 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 1989 Volvo 760 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17; Auto 4-spd, 4 cyl, 2.3 L: 18.
+- Curb weight: 3,272-3,303 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 4.
+
+### 1990 Volvo 760 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17; Auto 4-spd, 4 cyl, 2.3 L: 18.
+- Curb weight: 3,272-3,303 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 8; Automatic transmission (power train) 3.

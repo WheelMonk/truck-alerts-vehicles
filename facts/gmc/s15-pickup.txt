@@ -5,19 +5,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ## By model year
 
 ### 1984 GMC S15 Pickup
-- Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 20; Man 4-spd, 4 cyl, 2.0 L: 20-24; Man 5-spd, 4 cyl, 2.0 L: 20-26; Man 4-spd, 4 cyl, 2.2 L, Diesel: 28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 28-29.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 13-19; Man 4-spd, 6 cyl, 2.8 L: 13-18; Man 4-spd, 4 cyl, 2.0 L: 15-24; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 20-26; Man 4-spd, 4 cyl, 2.2 L, Diesel: 28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 28-29.
 
 ### 1985 GMC S15 Pickup
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17-19; Man 4-spd, 6 cyl, 2.8 L: 17-19; Man 5-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 19-21; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21-22; Man 4-spd, 4 cyl, 1.9 L: 23; Man 4-spd, 4 cyl, 2.2 L, Diesel: 27-28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 27-28.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 13-19; Man 4-spd, 6 cyl, 2.8 L: 13-19; Man 4-spd, 4 cyl, 2.5 L: 17-21; Man 5-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 19-21; Man 5-spd, 4 cyl, 2.5 L: 21-22; Man 4-spd, 4 cyl, 1.9 L: 23; Man 4-spd, 4 cyl, 2.2 L, Diesel: 27-28; Man 5-spd, 4 cyl, 2.2 L, Diesel: 27-28.
 
 ### 1986 GMC S15 Pickup
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16-18; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 4-spd, 4 cyl, 2.5 L: 21-22; Man 5-spd, 4 cyl, 2.5 L: 21-24.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 13-18; Man 4-spd, 6 cyl, 2.8 L: 13-18; Man 4-spd, 4 cyl, 2.5 L: 17-22; Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21-24.
 
 ### 1987 GMC S15 Pickup
-- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 16; Auto 4-spd, 6 cyl, 2.8 L: 16-18; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18-21; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20-22; Man 4-spd, 4 cyl, 2.5 L: 21.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 13-18; Man 4-spd, 6 cyl, 2.8 L: 13-18; Auto 3-spd, 6 cyl, 2.8 L: 16; Man 4-spd, 4 cyl, 2.5 L: 17-21; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18-21; Auto 3-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20-22.
 
 ### 1988 GMC S15 Pickup
-- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 6 cyl, 2.8 L: 18; Man 4-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-23.
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 14-18; Man 4-spd, 6 cyl, 2.8 L: 14-19; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-23.
 
 ### 1989 GMC S15 Pickup
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 22.

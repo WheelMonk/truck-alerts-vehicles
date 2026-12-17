@@ -4,6 +4,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 2006 Mercedes-Benz B-Class
+- Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Mercedes-Benz B-Class
+- Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
+
 ### 2008 Mercedes-Benz B-Class
 - Curb weight: 2,987 lb (Transport Canada, across cab, bed and drive versions).
 
@@ -31,10 +37,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,230-3,318 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2016 Mercedes-Benz B-Class
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 84.
 - Curb weight: 3,230-3,318 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2017 Mercedes-Benz B-Class
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 84.
 - Curb weight: 3,230-3,318 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 11; Power train 10; Electrical system 8.
 
 ### 2018 Mercedes-Benz B-Class
 - Curb weight: 3,230-3,318 lb (Transport Canada, across cab, bed and drive versions).

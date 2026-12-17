@@ -36,16 +36,23 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2005 Toyota Camry Solara
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.3 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,230-3,583 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Vehicle speed control 18; Structure 16; Air bags 15.
 
 ### 2006 Toyota Camry Solara
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.3 L: 21; Auto (S5), 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,230-3,583 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 27; Vehicle speed control 18; Air bags 16.
 
 ### 2007 Toyota Camry Solara
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.3 L: 21; Auto (S5), 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
+- Curb weight: 3,230-3,583 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Exterior lighting 23; Air bags 13; Structure 13.
 
 ### 2008 Toyota Camry Solara
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.3 L: 21; Auto (S5), 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.4 L: 25.
+- Curb weight: 3,439-3,583 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Structure 15; Vehicle speed control 11; Body (structure) 8.
+
+### 2009 Toyota Camry Solara
+- Curb weight: 3,439-3,583 lb (Transport Canada, across cab, bed and drive versions).

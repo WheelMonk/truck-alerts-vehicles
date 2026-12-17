@@ -7,7 +7,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2006 Subaru B9 Tribeca
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18.
 - Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Body (structure) 18; Air bags 17; Electrical system 10.
+- Most-reported owner complaints (NHTSA): Air bags 22; Body (structure) 18; Electrical system 10.
 
 ### 2007 Subaru B9 Tribeca
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18.
@@ -15,4 +15,30 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Air bags 6; Electrical system 6; Body (structure) 5.
 
 ### 2008 Subaru B9 Tribeca
-- Most-reported owner complaints (NHTSA): Air bags 3; Body (structure) 3; Suspension 3.
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 4,156-4,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9; Body (structure) 3; Suspension 3.
+
+### 2009 Subaru B9 Tribeca
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 4,156-4,266 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Subaru B9 Tribeca
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 4,257 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Subaru B9 Tribeca
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 4,257 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Subaru B9 Tribeca
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 4,257 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Subaru B9 Tribeca
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 4,220 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Subaru B9 Tribeca
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.6 L: 18.
+- Curb weight: 4,220 lb (Transport Canada, across cab, bed and drive versions).

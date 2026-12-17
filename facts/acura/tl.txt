@@ -4,35 +4,46 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 1995 Acura TL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.5 L: 20.
+
 ### 1996 Acura TL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Auto 4-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,263-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 3.
 
 ### 1997 Acura TL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Auto 4-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,263-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 4; Vehicle speed control 3.
 
 ### 1998 Acura TL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Auto 4-spd, 5 cyl, 2.5 L: 20.
 - Curb weight: 3,263-3,505 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 7.
 
 ### 1999 Acura TL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 20.
 - Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Electrical system 34; Automatic transmission (power train) 25; Switch (electrical system) 17.
 
 ### 2000 Acura TL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 20.
 - Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 80; Air bags 48; Power train 31.
 
 ### 2001 Acura TL
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 20.
 - Curb weight: 3,461 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 87; Air bags 15; Power train 14.
 
 ### 2002 Acura TL
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 21.
 - Curb weight: 3,492-3,558 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 173; Power train 37; Air bags 32.
 
 ### 2003 Acura TL
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.2 L: 21.
 - Curb weight: 3,492-3,558 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Automatic transmission (power train) 175; Power train 69; Air bags 41.
 

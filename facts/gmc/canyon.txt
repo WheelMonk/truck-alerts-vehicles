@@ -2,6 +2,26 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 2004-2008 GMC Canyon: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Canyon tire pressure by year]
+
+## 2009-2012 GMC Canyon: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 32 to 33 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Canyon tire pressure by year]
+
+## 2015-2023 GMC Canyon: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Canyon tire pressure by year]
+
+## 2025 GMC Canyon: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, GMC Canyon tire pressure by year]
+
 ## By model year
 
 ### 2004 GMC Canyon

@@ -1,0 +1,23 @@
+# Volvo 780 Series fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Volvo 780 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16-17.
+
+### 1988 Volvo 780 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16.
+- Curb weight: 3,411 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Volvo 780 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17; Auto 4-spd, 4 cyl, 2.3 L: 18.
+- Curb weight: 3,415 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Volvo 780 Series
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17; Auto 4-spd, 4 cyl, 2.3 L: 18.
+- Curb weight: 3,415 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Volvo 780 Series
+- Most-reported owner complaints (NHTSA): Steering 3.

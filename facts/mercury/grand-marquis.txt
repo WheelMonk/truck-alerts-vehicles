@@ -14,12 +14,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 1985 Mercury Grand Marquis
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
-- Curb weight: 3,968 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,759-3,968 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 6; Ignition (electrical system) 4; Vehicle speed control 3.
 
 ### 1986 Mercury Grand Marquis
 - Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 19.
-- Curb weight: 3,993 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,781-3,993 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Switch (electrical system) 8; Gasoline (engine and engine cooling) 4.
 
 ### 1987 Mercury Grand Marquis

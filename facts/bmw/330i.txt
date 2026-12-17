@@ -36,7 +36,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2017 BMW 330i
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 26-27.
-- Curb weight: 4,023 lb (Transport Canada, across cab, bed and drive versions).
+- Curb weight: 3,876-4,023 lb (Transport Canada, across cab, bed and drive versions).
 - Most-reported owner complaints (NHTSA): Engine 20; Electrical system 4; Seat belts 4.
 
 ### 2018 BMW 330i

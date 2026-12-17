@@ -1,0 +1,61 @@
+# Toyota Corolla Matrix fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 25-27; Man 5-spd, 4 cyl, 1.8 L: 28.
+- Curb weight: 2,670-2,930 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 83; Manual transmission (power train) 33; Clutch assembly (power train) 20.
+
+### 2004 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 25-27; Man 5-spd, 4 cyl, 1.8 L: 28.
+- Curb weight: 2,670-2,930 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 53; Manual transmission (power train) 27; Vehicle speed control 15.
+
+### 2005 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25-27; Man 6-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 29.
+- Curb weight: 2,670-2,930 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 175; Electrical system 31; Vehicle speed control 16.
+
+### 2006 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25-27; Man 6-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 29.
+- Curb weight: 2,670-2,930 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 92; Electrical system 25; Tires 23.
+
+### 2007 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 29.
+- Curb weight: 2,670 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 69; Electrical system 13; Engine and engine cooling 13.
+
+### 2008 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 29.
+- Most-reported owner complaints (NHTSA): Air bags 27; Electrical system 11; Vehicle speed control 11.
+
+### 2009 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28.
+- Curb weight: 2,844-3,075 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 116; Vehicle speed control 41; Steering 27.
+
+### 2010 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28.
+- Curb weight: 2,844-3,274 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 36; Service brakes, hydraulic 3; Steering 3.
+
+### 2011 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 29.
+- Curb weight: 2,844-3,274 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 14.
+
+### 2012 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 29.
+- Curb weight: 2,844-3,274 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2013 Toyota Corolla Matrix
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 24; Man 5-spd, 4 cyl, 2.4 L: 24; Auto 4-spd, 4 cyl, 1.8 L: 27; Man 5-spd, 4 cyl, 1.8 L: 29.
+- Curb weight: 2,844-3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Toyota Corolla Matrix
+- Curb weight: 2,888 lb (Transport Canada, across cab, bed and drive versions).

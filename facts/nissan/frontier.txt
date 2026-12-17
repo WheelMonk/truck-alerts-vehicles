@@ -2,6 +2,41 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 1998 Nissan Frontier: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 psi front, 35 psi rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Nissan Frontier tire pressure by year]
+
+## 1999 Nissan Frontier: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 to 32 psi front, 26 to 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Nissan Frontier tire pressure by year]
+
+## 2000 Nissan Frontier: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 psi front, 26 to 29 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Nissan Frontier tire pressure by year]
+
+## 2001 Nissan Frontier: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 26 psi front, 29 psi rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Nissan Frontier tire pressure by year]
+
+## 2002-2003 Nissan Frontier: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Nissan Frontier tire pressure by year]
+
+## 2004 Nissan Frontier: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Nissan Frontier tire pressure by year]
+
+## 2005-2023 Nissan Frontier: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Nissan Frontier tire pressure by year]
+
 ## 2012 Nissan Frontier: specifications
 
 Q: What engine oil does it take and how much? (4.0 L V6)
@@ -15,6 +50,11 @@ A: Front: GL-5 80W-90, 1.8 pt. Rear: 3.4 pt (C200, 75W-90) or 4.2 pt (M226, 75W-
 
 Q: How much coolant does it hold? (4.0 L V6)
 A: About 10.8 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2012 Frontier 4.0L]
+
+## 2025-2026 Nissan Frontier: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Nissan Frontier tire pressure by year]
 
 ## By model year
 

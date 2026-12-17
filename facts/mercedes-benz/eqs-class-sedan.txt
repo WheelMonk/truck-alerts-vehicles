@@ -1,0 +1,30 @@
+# Mercedes-Benz EQS-Class Sedan fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Mercedes-Benz EQS-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 77-97.
+- Curb weight: 5,699 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 21; Service brakes 13; Electrical system 9.
+
+### 2023 Mercedes-Benz EQS-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 103.
+- Curb weight: 5,699 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 25; Service brakes 15; Electrical system 9.
+
+### 2024 Mercedes-Benz EQS-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 82-96.
+- Curb weight: 5,855-5,952 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Mercedes-Benz EQS-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 78-98.
+- Curb weight: 5,855-5,952 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Mercedes-Benz EQS-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 92-98.
+- Curb weight: 5,855-5,952 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Mercedes-Benz EQS-Class Sedan
+- Fuel economy, EPA combined mpg: Auto (A2), Electricity: 112-114.

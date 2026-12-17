@@ -1,0 +1,62 @@
+# GMC C/K Pickup fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 GMC C/K Pickup
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12-13; Man 4-spd, 8 cyl, 5.7 L: 12; Man 4-spd, 8 cyl, 5.0 L: 13-16; 6 cyl, 4.1 L: 14; Auto 3-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.1 L: 14-16; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 4-spd, 6 cyl, 4.1 L: 14-17; Auto 3-spd, 6 cyl, 4.1 L: 15; Man 3-spd, 6 cyl, 4.1 L: 15-17; Man 3-spd, 8 cyl, 5.0 L: 15; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19; Man 4-spd, 8 cyl, 6.2 L, Diesel: 17-20.
+
+### 1985 GMC C/K Pickup
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 4-spd, 8 cyl, 5.7 L: 12; Man 4-spd, 8 cyl, 5.0 L: 12-14; Auto 3-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 13-15; Man 4-spd, 6 cyl, 4.3 L: 13-17; Man 3-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 15-19; Man 3-spd, 6 cyl, 4.3 L: 16-17; Auto 3-spd, 6 cyl, 4.3 L: 17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19.
+- Curb weight: 3,444-4,054 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 4.
+
+### 1986 GMC C/K Pickup
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 11; Auto 3-spd, 8 cyl, 5.0 L: 12-15; Auto 4-spd, 8 cyl, 5.7 L: 12-13; Man 4-spd, 8 cyl, 5.0 L: 12-15; Man 4-spd, 6 cyl, 4.3 L: 13-17; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 3-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 3-spd, 6 cyl, 4.3 L: 16-17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-19; Auto 3-spd, 6 cyl, 4.3 L: 17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19.
+- Curb weight: 3,439-4,090 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 GMC C/K Pickup
+- Curb weight: 3,439-4,090 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 GMC C/K Pickup
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.0 L: 12-14; Man 4-spd, 8 cyl, 5.7 L: 12-14; Auto 4-spd, 8 cyl, 5.7 L: 13-15; Man 5-spd, 8 cyl, 5.0 L: 13-15; Man 5-spd, 8 cyl, 5.7 L: 13-14; Auto 3-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 8 cyl, 5.0 L: 14-15; Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 4-spd, 8 cyl, 6.2 L, Diesel: 16-19; Man 5-spd, 6 cyl, 4.3 L: 16-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17-19.
+- Curb weight: 3,668-5,071 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 GMC C/K Pickup
+- Curb weight: 3,699-5,342 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 GMC C/K Pickup
+- Curb weight: 3,699-5,033 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 GMC C/K Pickup
+- Curb weight: 3,699-5,368 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 GMC C/K Pickup
+- Curb weight: 3,704-5,661 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Motor (visibility) 3.
+
+### 1993 GMC C/K Pickup
+- Curb weight: 3,704-5,661 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seats 7; Motor (visibility) 5; Recliner (seats) 5.
+
+### 1994 GMC C/K Pickup
+- Most-reported owner complaints (NHTSA): Seats 11; Motor (visibility) 9; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 1995 GMC C/K Pickup
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 20; Seats 13; Frontal (air bags) 6.
+
+### 1996 GMC C/K Pickup
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Windshield wiper/washer (visibility) 4.
+
+### 1997 GMC C/K Pickup
+- Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 5; Motor (visibility) 4; Steering 4.
+
+### 1998 GMC C/K Pickup
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Motor (visibility) 3.
+
+### 1999 GMC C/K Pickup
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Service brakes, hydraulic 3.
+
+### 2008 GMC C/K Pickup
+- Most-reported owner complaints (NHTSA): Electrical system 3.

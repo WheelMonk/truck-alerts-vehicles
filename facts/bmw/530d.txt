@@ -1,0 +1,8 @@
+# BMW 530d fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 BMW 530d
+- Curb weight: 3,781-3,902 lb (Transport Canada, across cab, bed and drive versions).

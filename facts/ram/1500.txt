@@ -2,6 +2,31 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 2011 Ram 1500: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 40 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ram 1500 tire pressure by year]
+
+## 2012 Ram 1500: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 65 psi front, 35 to 80 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ram 1500 tire pressure by year]
+
+## 2013-2014 Ram 1500: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 43 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ram 1500 tire pressure by year]
+
+## 2015-2018 Ram 1500: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 55 psi front, 35 to 45 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ram 1500 tire pressure by year]
+
+## 2019-2021 Ram 1500: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 36 to 55 psi front, 36 to 45 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ram 1500 tire pressure by year]
+
 ## 2020 Ram 1500: specifications
 
 Q: What engine oil does it take and how much? (5.7 L HEMI)
@@ -15,6 +40,21 @@ A: Front: GL-5 75W-85, 2.3 pt. Rear: about 5.7 pt (75W-140 with 3.92 gears, 80W-
 
 Q: How much coolant does it hold? (5.7 L HEMI)
 A: About 18.3 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2020 Ram 1500 5.7L HEMI]
+
+## 2022 Ram 1500: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 32 to 55 psi front, 32 to 45 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ram 1500 tire pressure by year]
+
+## 2023-2024 Ram 1500: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 36 to 55 psi front, 36 to 45 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ram 1500 tire pressure by year]
+
+## 2025-2026 Ram 1500: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 32 to 55 psi front, 32 to 45 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ram 1500 tire pressure by year]
 
 ## By model year
 

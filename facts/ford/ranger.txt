@@ -2,6 +2,55 @@
 
 Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
 
+## 1990-1992 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 1993-1997 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 35 psi front, 35 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 1998-1999 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 psi front and rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 2000-2001 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 psi front, 35 psi rear. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 2002-2004 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 50 psi front, 35 to 50 psi rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 2005 Ford Ranger: specifications
+
+Q: What engine oil does it take and how much? (4.0 L V6)
+A: SAE 5W-30. 5 qt with filter. Oil drain plug 19 ft-lb. [Source: AMSOIL vehicle lookup, 2005 Ranger 4.0L]
+
+Q: What transmission fluid does it take? (4.0 L V6)
+A: Automatic (5R55E or 5R44E): about 10 qt total (10.4 qt on 4WD). 5-speed manual (R1HD): 5.5 pt. Use the Ford fluids named in the owner's manual. [Source: AMSOIL vehicle lookup, 2005 Ranger 4.0L]
+
+Q: What gear oil do the differentials and transfer case take? (4.0 L V6)
+A: Front: GL-5 80W-90, 3.2 pt. Rear: GL-5 80W-90, 5.3 pt (FX4: synthetic 75W-140, 5.5 pt). Transfer case: Mercon LV, 2.5 pt, plugs 18 ft-lb. [Source: AMSOIL vehicle lookup, 2005 Ranger 4.0L]
+
+Q: How much coolant does it hold? (4.0 L V6)
+A: About 13.2 qt with automatic, 13.7 qt with manual. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2005 Ranger 4.0L]
+
+## 2005-2011 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 2019-2020 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 38 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
 ## 2021 Ford Ranger: specifications
 
 Q: What engine oil does it take and how much? (2.3 L EcoBoost)
@@ -15,6 +64,36 @@ A: GL-5 80W-90. Front 2.1 pt; rear 3.8 pt (3.4 pt limited slip). Transfer case: 
 
 Q: How much coolant does it hold? (2.3 L EcoBoost)
 A: About 11.6 qt. Brake fluid is DOT 4 LV (Motorcraft PM-20 or equal). [Source: AMSOIL vehicle lookup, 2021 Ranger 2.3L EcoBoost]
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 39 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 2022-2023 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 35 to 39 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 2024 Ford Ranger: specifications
+
+Q: What engine oil does it take and how much? (2.3 L EcoBoost)
+A: SAE 5W-30 (0W-30 at -22 F and below). 6 qt with filter. Oil drain plug 20 ft-lb. [Source: AMSOIL vehicle lookup, 2024 Ranger 2.3L EcoBoost]
+
+Q: What automatic transmission fluid does it take? (2.3 L EcoBoost)
+A: Ford ULV fluid (WSS-M2C949-A) in the 10-speed 10R60, about 12.9 qt total. [Source: AMSOIL vehicle lookup, 2024 Ranger 2.3L EcoBoost]
+
+Q: What gear oil do the differentials and transfer case take? (2.3 L EcoBoost)
+A: Front: GL-5 80W-90, 1.5 pt. Rear: GL-5 75W-85, 4.2 pt (3.8 pt with the electronic locker). Transfer case: Motorcraft MLV fluid, 2.5 pt part-time (plugs 26 ft-lb, new plugs) or 3.4 pt full-time (plugs 18 ft-lb). [Source: AMSOIL vehicle lookup, 2024 Ranger 2.3L EcoBoost]
+
+Q: How much coolant does it hold? (2.3 L EcoBoost)
+A: About 10.5 qt. Brake fluid is DOT 4 LV (Motorcraft PM-20 or equal). [Source: AMSOIL vehicle lookup, 2024 Ranger 2.3L EcoBoost]
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 38 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
+
+## 2025-2026 Ford Ranger: specifications
+
+Q: What tire pressure should I run?
+A: Factory door-label pressure: 30 to 39 psi front and rear, depending on the original tire size and load range. Use the label on your driver's door jamb for your exact tire. [Source: tirepressure.com, Ford Ranger tire pressure by year]
 
 ## By model year
 

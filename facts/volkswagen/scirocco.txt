@@ -4,6 +4,12 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ## By model year
 
+### 1981 Volkswagen Scirocco
+- Curb weight: 1,949 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Volkswagen Scirocco
+- Curb weight: 2,163 lb (Transport Canada, across cab, bed and drive versions).
+
 ### 1983 Volkswagen Scirocco
 - Curb weight: 2,163 lb (Transport Canada, across cab, bed and drive versions).
 
