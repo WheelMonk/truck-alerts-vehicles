@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "sources": {
   "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08), public domain",
   "curb": "Transport Canada Canadian Vehicle Specifications via NHTSA vPIC (CW, kg to lb)",
@@ -12,91 +12,91 @@
   {
    "make": "Acura",
    "file": "acura.json",
-   "bytes": 38299,
+   "bytes": 63146,
    "years": 42
   },
   {
    "make": "Audi",
    "file": "audi.json",
-   "bytes": 82668,
+   "bytes": 165459,
    "years": 47
   },
   {
    "make": "BMW",
    "file": "bmw.json",
-   "bytes": 151758,
+   "bytes": 321190,
    "years": 47
   },
   {
    "make": "Buick",
    "file": "buick.json",
-   "bytes": 65357,
-   "years": 46
+   "bytes": 104835,
+   "years": 47
   },
   {
    "make": "Cadillac",
    "file": "cadillac.json",
-   "bytes": 62358,
-   "years": 46
+   "bytes": 110474,
+   "years": 47
   },
   {
    "make": "Chevrolet",
    "file": "chevrolet.json",
-   "bytes": 361048,
+   "bytes": 615153,
    "years": 47
   },
   {
    "make": "Chrysler",
    "file": "chrysler.json",
-   "bytes": 69880,
-   "years": 46
+   "bytes": 111591,
+   "years": 47
   },
   {
    "make": "Dodge",
    "file": "dodge.json",
-   "bytes": 162751,
+   "bytes": 303327,
    "years": 47
   },
   {
    "make": "Ford",
    "file": "ford.json",
-   "bytes": 370474,
-   "years": 46
+   "bytes": 593147,
+   "years": 47
   },
   {
    "make": "GMC",
    "file": "gmc.json",
-   "bytes": 206253,
-   "years": 42
+   "bytes": 369099,
+   "years": 44
   },
   {
    "make": "Genesis",
    "file": "genesis.json",
-   "bytes": 8029,
+   "bytes": 17807,
    "years": 11
   },
   {
    "make": "Honda",
    "file": "honda.json",
-   "bytes": 108449,
+   "bytes": 179463,
    "years": 47
   },
   {
    "make": "Hummer",
    "file": "hummer.json",
-   "bytes": 3450,
+   "bytes": 4508,
    "years": 9
   },
   {
    "make": "Hyundai",
    "file": "hyundai.json",
-   "bytes": 93509,
+   "bytes": 159085,
    "years": 44
   },
   {
    "make": "Infiniti",
    "file": "infiniti.json",
-   "bytes": 33304,
+   "bytes": 61402,
    "years": 38
   },
   {
@@ -108,103 +108,103 @@
   {
    "make": "Isuzu",
    "file": "isuzu.json",
-   "bytes": 14178,
-   "years": 22
+   "bytes": 37092,
+   "years": 27
   },
   {
    "make": "Jeep",
    "file": "jeep.json",
-   "bytes": 88899,
+   "bytes": 155924,
    "years": 47
   },
   {
    "make": "Kia",
    "file": "kia.json",
-   "bytes": 76329,
-   "years": 34
+   "bytes": 130308,
+   "years": 35
   },
   {
    "make": "Land Rover",
    "file": "land-rover.json",
-   "bytes": 33199,
-   "years": 37
+   "bytes": 60804,
+   "years": 41
   },
   {
    "make": "Lexus",
    "file": "lexus.json",
-   "bytes": 57286,
+   "bytes": 105640,
    "years": 38
   },
   {
    "make": "Lincoln",
    "file": "lincoln.json",
-   "bytes": 45047,
-   "years": 46
+   "bytes": 72074,
+   "years": 47
   },
   {
    "make": "Mazda",
    "file": "mazda.json",
-   "bytes": 80648,
+   "bytes": 141059,
    "years": 47
   },
   {
    "make": "Mercedes-Benz",
    "file": "mercedes-benz.json",
-   "bytes": 141464,
-   "years": 45
+   "bytes": 277173,
+   "years": 46
   },
   {
    "make": "Mercury",
    "file": "mercury.json",
-   "bytes": 43360,
+   "bytes": 76026,
    "years": 31
   },
   {
    "make": "Mitsubishi",
    "file": "mitsubishi.json",
-   "bytes": 47744,
-   "years": 41
+   "bytes": 107757,
+   "years": 44
   },
   {
    "make": "Nissan",
    "file": "nissan.json",
-   "bytes": 146617,
+   "bytes": 248515,
    "years": 44
   },
   {
    "make": "Oldsmobile",
    "file": "oldsmobile.json",
-   "bytes": 40352,
+   "bytes": 63485,
    "years": 24
   },
   {
    "make": "Pontiac",
    "file": "pontiac.json",
-   "bytes": 63618,
+   "bytes": 107861,
    "years": 29
   },
   {
    "make": "Porsche",
    "file": "porsche.json",
-   "bytes": 50328,
+   "bytes": 155019,
    "years": 47
   },
   {
    "make": "Ram",
    "file": "ram.json",
-   "bytes": 51595,
-   "years": 18
+   "bytes": 62090,
+   "years": 19
   },
   {
    "make": "Rivian",
    "file": "rivian.json",
-   "bytes": 1951,
+   "bytes": 16853,
    "years": 6
   },
   {
    "make": "Saturn",
    "file": "saturn.json",
-   "bytes": 20623,
+   "bytes": 35176,
    "years": 20
   },
   {
@@ -216,37 +216,37 @@
   {
    "make": "Subaru",
    "file": "subaru.json",
-   "bytes": 67709,
+   "bytes": 125588,
    "years": 47
   },
   {
    "make": "Suzuki",
    "file": "suzuki.json",
-   "bytes": 26584,
+   "bytes": 56127,
    "years": 35
   },
   {
    "make": "Tesla",
    "file": "tesla.json",
-   "bytes": 15197,
+   "bytes": 29752,
    "years": 16
   },
   {
    "make": "Toyota",
    "file": "toyota.json",
-   "bytes": 195168,
+   "bytes": 346658,
    "years": 47
   },
   {
    "make": "Volkswagen",
    "file": "volkswagen.json",
-   "bytes": 87647,
+   "bytes": 161638,
    "years": 47
   },
   {
    "make": "Volvo",
    "file": "volvo.json",
-   "bytes": 55696,
+   "bytes": 109738,
    "years": 46
   }
  ]
