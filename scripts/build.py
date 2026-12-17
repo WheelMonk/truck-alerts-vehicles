@@ -2,9 +2,10 @@
 """Builds data/<make>.json for the Truck Alerts app from public US and Canadian government data.
 
 Sources (all public domain or government open data):
-  * EPA / DOE fueleconomy.gov bulk file vehicles.csv: combined mpg (comb08) per version.
+  * EPA / DOE fueleconomy.gov bulk file vehicles.csv: combined mpg (comb08) and fuel type
+    (fuelType1: Gas, Diesel or Electric) per version.
   * Transport Canada's Canadian Vehicle Specifications, served by NHTSA vPIC: curb weight (CW, kg).
-  * manual/specs.csv in this repo: fuel tank size and GVWR typed in by hand.
+  * manual/specs.csv in this repo: fuel tank size, GVWR and fuel type typed in by hand.
   * manual/failures.csv in this repo: known common part failures, typed in by hand from web searches.
   * NHTSA's owner complaints flat file (FLAT_CMPL.zip): complaint counts per component, the
     fallback for vehicles without hand-entered failures.
@@ -43,6 +44,7 @@ NHTSA_CMPL_ZIP = "https://static.nhtsa.gov/odi/ffdd/cmpl/FLAT_CMPL.zip"
 UA = "TruckAlertsVehicleData/1.0 (+https://github.com/WheelMonk/truck-alerts-vehicles)"
 LB_PER_KG = 2.2046226
 SCHEMA = 1
+FUELS = {"gas": "Gas", "diesel": "Diesel", "electric": "Electric"}  # allowed values of manual/specs.csv's fuel column
 
 
 def slug(make):
@@ -106,8 +108,21 @@ def epa_label(row):
     return ", ".join(p for p in parts if p) or "Standard"
 
 
+def fuel_kind(row):
+    """'Gas', 'Diesel' or 'Electric' from vehicles.csv's primary fuel (fuelType1), or None for
+    natural gas and hydrogen vehicles. Flex-fuel and plug-in hybrids burn gasoline, so they're Gas."""
+    f = ((row.get("fuelType1") or row.get("fuelType") or "").strip()).lower()
+    if "diesel" in f:
+        return "Diesel"
+    if "gasoline" in f or f in ("regular", "premium", "midgrade"):
+        return "Gas"
+    if f == "electricity":
+        return "Electric"
+    return None
+
+
 def load_epa(path=None):
-    """{(make_lower, year): {model: [{label, mpg}]}} from vehicles.csv (zip or plain).
+    """{(make_lower, year): {model: [{label, mpg, fuel?}]}} from vehicles.csv (zip or plain).
 
     Without [path], downloads from fueleconomy.gov, then falls back to the Internet Archive's copies.
     """
@@ -157,6 +172,9 @@ def parse_epa(raw):
         model = row["model"].strip()
         bucket = out.setdefault((row["make"].strip().lower(), year), {}).setdefault(model, [])
         v = {"label": epa_label(row), "mpg": round(mpg, 1)}
+        fuel = fuel_kind(row)
+        if fuel:
+            v["fuel"] = fuel
         if v not in bucket:
             bucket.append(v)
     for models in out.values():
@@ -272,7 +290,7 @@ def load_complaints(makes, y0, y1, path=None):
 # ---------- hand-entered ----------
 
 def load_manual():
-    """{(make_lower, year): [{model, variant?, tankGal?, gvwrLb?, source}]}"""
+    """{(make_lower, year): [{model, variant?, tankGal?, gvwrLb?, fuel?, source}]}"""
     out = {}
     path = os.path.join(ROOT, "manual", "specs.csv")
     with open(path, newline="", encoding="utf-8") as f:
@@ -292,9 +310,14 @@ def load_manual():
                         spec[key] = float(val) if key == "tankGal" else int(float(val))
                     except ValueError:
                         sys.exit(f"manual/specs.csv line {n}: {col} must be a number")
+            fuel = (row.get("fuel") or "").strip()
+            if fuel:
+                if fuel.lower() not in FUELS:
+                    sys.exit(f"manual/specs.csv line {n}: fuel must be Gas, Diesel or Electric (or blank)")
+                spec["fuel"] = FUELS[fuel.lower()]
             if (row.get("source") or "").strip():
                 spec["source"] = row["source"].strip()
-            if "tankGal" not in spec and "gvwrLb" not in spec:
+            if not {"tankGal", "gvwrLb", "fuel"} & spec.keys():
                 continue
             for y in range(y0, y1 + 1):
                 out.setdefault((row["make"].strip().lower(), y), []).append(spec)
@@ -437,7 +460,7 @@ def main():
             "schema": SCHEMA,
             "updated": dt.date.today().isoformat(),
             "sources": {
-                "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08), public domain",
+                "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08; fuel from fuelType1), public domain",
                 "curb": "Transport Canada Canadian Vehicle Specifications via NHTSA vPIC (CW, kg to lb)",
                 "specs": "Hand-entered in manual/specs.csv",
                 "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
