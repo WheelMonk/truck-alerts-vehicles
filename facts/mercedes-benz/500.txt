@@ -1,0 +1,47 @@
+# Mercedes-Benz 500 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1983 Mercedes-Benz 500
+- Curb weight: 3,748-3,869 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13.
+- Curb weight: 3,748-3,869 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13-14.
+- Curb weight: 3,715-3,902 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 14.
+
+### 1991 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13-14.
+
+### 1992 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.6 L: 11; Auto 4-spd, 8 cyl, 5.0 L: 13-14.
+- Curb weight: 4,938 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 13-16.
+- Curb weight: 4,784 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Mercedes-Benz 500
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 6; Electrical system 6; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2024 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-96.
+- Curb weight: 5,490-5,681 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 81-85.
+- Curb weight: 5,490-5,681 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Mercedes-Benz 500
+- Curb weight: 5,490-5,681 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Mercedes-Benz 500
+- Fuel economy, EPA combined mpg: Auto (A2), Electricity: 114.

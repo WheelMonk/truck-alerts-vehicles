@@ -1,0 +1,26 @@
+# Suzuki Kizashi fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Suzuki Kizashi
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 24-25; Auto (variable gear ratios), 4 cyl, 2.4 L: 25-26.
+- Most-reported owner complaints (NHTSA): Power train 6; Electrical system 5; Air bags 4.
+
+### 2011 Suzuki Kizashi
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 24; Auto (variable gear ratios), 4 cyl, 2.4 L: 25-26.
+- Curb weight: 3,241 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 9; Electrical system 5; Air bags 3.
+
+### 2012 Suzuki Kizashi
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 24; Auto (variable gear ratios), 4 cyl, 2.4 L: 25-26.
+- Curb weight: 3,333-3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Power train 7; Fuel/propulsion system 4.
+
+### 2013 Suzuki Kizashi
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 24; Auto (variable gear ratios), 4 cyl, 2.4 L: 25.
+- Curb weight: 3,497-3,571 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Suzuki Kizashi
+- Curb weight: 3,497-3,571 lb (Transport Canada, across cab, bed and drive versions).

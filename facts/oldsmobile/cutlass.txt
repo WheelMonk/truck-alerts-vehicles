@@ -1,0 +1,68 @@
+# Oldsmobile Cutlass fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Oldsmobile Cutlass
+- Curb weight: 3,287-3,682 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Oldsmobile Cutlass
+- Curb weight: 3,305-3,320 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Oldsmobile Cutlass
+- Curb weight: 3,203-3,256 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Oldsmobile Cutlass
+- Curb weight: 3,203-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
+
+### 1985 Oldsmobile Cutlass
+- Curb weight: 2,709 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 4; Automatic transmission (power train) 3.
+
+### 1986 Oldsmobile Cutlass
+- Curb weight: 2,734 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Rack and pinion (steering) 3.
+
+### 1987 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 4.
+
+### 1988 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 8; Disc (service brakes, hydraulic) 8; Foundation components (service brakes, hydraulic) 8.
+
+### 1989 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Disc (service brakes, hydraulic) 15; Gasoline (engine and engine cooling) 9; Rotor (service brakes, hydraulic) 7.
+
+### 1990 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Disc (service brakes, hydraulic) 19; Caliper (service brakes, hydraulic) 16; Drum (service brakes, hydraulic) 7.
+
+### 1991 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 16; Foundation components (service brakes, hydraulic) 16; Engine (engine and engine cooling) 15.
+
+### 1992 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Caliper (service brakes, hydraulic) 9.
+
+### 1993 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 11; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Air conditioner (equipment) 8.
+
+### 1994 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Frontal (air bags) 11; Cables (vehicle speed control) 8.
+
+### 1995 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 24; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Automatic transmission (power train) 12.
+
+### 1996 Oldsmobile Cutlass
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Frontal (air bags) 13; Air bags 9.
+
+### 1997 Oldsmobile Cutlass
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Electrical system 8.
+
+### 1998 Oldsmobile Cutlass
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 24.
+- Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 16; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Engine (engine and engine cooling) 10.
+
+### 1999 Oldsmobile Cutlass
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23.
+- Most-reported owner complaints (NHTSA): Tread/belt (tires) 10; Rotor (service brakes, hydraulic) 9; Coil springs (suspension) 5.

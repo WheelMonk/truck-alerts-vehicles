@@ -1,0 +1,50 @@
+# Ford Fiesta fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2011 Ford Fiesta
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 31; Auto (AM6), 4 cyl, 1.6 L: 32-33.
+- Curb weight: 2,557 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 336; Engine 108; Body (structure) 89.
+
+### 2012 Ford Fiesta
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 32; Man 5-spd, 4 cyl, 1.6 L: 32.
+- Curb weight: 2,557-2,579 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 269; Body (structure) 80; Engine 68.
+
+### 2013 Ford Fiesta
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 32; Man 5-spd, 4 cyl, 1.6 L: 32.
+- Curb weight: 2,557-2,579 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 378; Engine 110; Electrical system 61.
+
+### 2014 Ford Fiesta
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 29; Auto (AM6), 4 cyl, 1.6 L: 30-31; Man 5-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 3 cyl, 1.0 L: 35.
+- Curb weight: 2,579-2,743 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 199; Engine 85; Body (structure) 53.
+
+### 2015 Ford Fiesta
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 29; Auto (AM6), 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 3 cyl, 1.0 L: 35.
+- Curb weight: 2,538-2,743 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 93; Engine 69; Fuel/propulsion system 41.
+
+### 2016 Ford Fiesta
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 29; Auto (AM-S6), 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 3 cyl, 1.0 L: 35.
+- Curb weight: 2,538-2,743 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 90; Engine 35; Electrical system 22.
+
+### 2017 Ford Fiesta
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (AM-S6), 4 cyl, 1.6 L: 31; Man 5-spd, 3 cyl, 1.0 L: 35.
+- Curb weight: 2,538-2,743 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 20; Power train 20; Fuel/propulsion system 12.
+
+### 2018 Ford Fiesta
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (AM-S6), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,538-2,743 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 10; Electrical system 6; Engine 6.
+
+### 2019 Ford Fiesta
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (AM-S6), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,538-2,743 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 31; Power train 21; Electrical system 10.

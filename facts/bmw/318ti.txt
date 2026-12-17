@@ -1,0 +1,27 @@
+# BMW 318ti fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1995 BMW 318ti
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 23.
+- Curb weight: 2,690 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 BMW 318ti
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 23; Man 5-spd, 4 cyl, 1.9 L: 23.
+- Curb weight: 2,745 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 3.
+
+### 1997 BMW 318ti
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 23; Man 5-spd, 4 cyl, 1.9 L: 23-24.
+- Curb weight: 2,745 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 BMW 318ti
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 23; Man 5-spd, 4 cyl, 1.9 L: 24.
+- Curb weight: 2,778 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 4.
+
+### 1999 BMW 318ti
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 23; Man 5-spd, 4 cyl, 1.9 L: 24.
+- Curb weight: 2,778 lb (Transport Canada, across cab, bed and drive versions).

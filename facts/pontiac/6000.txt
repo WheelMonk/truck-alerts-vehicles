@@ -1,0 +1,45 @@
+# Pontiac 6000 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1983 Pontiac 6000
+- Curb weight: 2,687-2,751 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Pontiac 6000
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 4 cyl, 2.5 L: 23; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 24-25; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 24.
+- Curb weight: 2,687-2,751 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Pontiac 6000
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18-20; Auto 4-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 22-24; Auto 3-spd, 6 cyl, 4.3 L, Diesel: 26.
+- Curb weight: 2,738-2,903 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Pontiac 6000
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 18-19; Auto 4-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 21-23.
+- Curb weight: 2,747-3,102 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 6.
+
+### 1987 Pontiac 6000
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19-20; Auto 4-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21-23.
+- Curb weight: 2,760-3,106 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 3; Vehicle speed control 3.
+
+### 1988 Pontiac 6000
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20-21; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 22-24.
+- Curb weight: 2,765-2,985 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 3.
+
+### 1989 Pontiac 6000
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 3-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 6 cyl, 2.8 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 23-24.
+- Curb weight: 2,765-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 3.
+
+### 1990 Pontiac 6000
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18-20; Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21-23.
+- Curb weight: 2,848-3,168 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 1991 Pontiac 6000
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21-22.
+- Curb weight: 2,848-3,168 lb (Transport Canada, across cab, bed and drive versions).

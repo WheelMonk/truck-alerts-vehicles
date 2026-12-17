@@ -1,0 +1,25 @@
+# Audi e-tron GT fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Audi e-tron GT
+- Fuel economy, EPA combined mpg: Auto (A2), Electricity: 82.
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 4; Electrical system 3; Power train 3.
+
+### 2023 Audi e-tron GT
+- Fuel economy, EPA combined mpg: Auto (A2), Electricity: 82.
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Engine 4; Fuel/propulsion system 4.
+
+### 2024 Audi e-tron GT
+- Fuel economy, EPA combined mpg: Auto (A2), Electricity: 85.
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi e-tron GT
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Audi e-tron GT
+- Curb weight: 5,181 lb (Transport Canada, across cab, bed and drive versions).

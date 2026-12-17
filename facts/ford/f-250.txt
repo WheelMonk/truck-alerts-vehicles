@@ -1,0 +1,188 @@
+# Ford F-250 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 10-11; Auto 3-spd, 8 cyl, 5.0 L: 11-12; Man 4-spd, 8 cyl, 5.8 L: 11; Auto 4-spd, 8 cyl, 5.0 L: 12-13; Man 4-spd, 8 cyl, 5.0 L: 12-15; Auto 3-spd, 6 cyl, 4.9 L: 13; Man 3-spd, 6 cyl, 4.9 L: 14; Man 4-spd, 6 cyl, 4.9 L: 14.
+- Most-reported owner complaints (NHTSA): Tread/belt (tires) 3.
+
+### 1985 Ford F-250
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.8 L: 10-11; Auto 3-spd, 8 cyl, 5.8 L: 11; Man 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 6 cyl, 4.9 L: 12-14; Auto 4-spd, 8 cyl, 5.0 L: 12-14; Man 4-spd, 6 cyl, 4.9 L: 13-16; Man 4-spd, 8 cyl, 5.0 L: 13; Man 3-spd, 6 cyl, 4.9 L: 16.
+
+### 1986 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11-12; Man 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14; Auto 3-spd, 6 cyl, 4.9 L: 15; Man 4-spd, 6 cyl, 4.9 L: 15-16.
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 6; Gasoline (engine and engine cooling) 5; Tires 5.
+
+### 1987 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11-12; Man 4-spd, 8 cyl, 5.0 L: 13; Auto 3-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 4-spd, 6 cyl, 4.9 L: 14-15.
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 9; Foundation components (service brakes, hydraulic) 5; Gasoline (engine and engine cooling) 4.
+
+### 1988 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11-12; Auto 4-spd, 8 cyl, 5.0 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-14; Auto 3-spd, 6 cyl, 4.9 L: 14; Man 4-spd, 8 cyl, 5.0 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14-15; Man 4-spd, 6 cyl, 4.9 L: 15.
+- Curb weight: 3,964-4,610 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Switch (electrical system) 5; Body (structure) 4.
+
+### 1989 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Man 4-spd, 8 cyl, 5.0 L: 13; Man 5-spd, 8 cyl, 5.0 L: 13-14; Auto 3-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14-15; Man 4-spd, 6 cyl, 4.9 L: 15.
+- Curb weight: 3,964-5,150 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Selector devices (fuel system, gasoline) 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Foundation components (service brakes, hydraulic) 6.
+
+### 1990 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Man 4-spd, 8 cyl, 5.0 L: 12-13; Auto 3-spd, 6 cyl, 4.9 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-14; Man 5-spd, 6 cyl, 4.9 L: 14-15; Auto 4-spd, 6 cyl, 4.9 L: 15; Man 4-spd, 6 cyl, 4.9 L: 15.
+- Curb weight: 3,964-5,150 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 13; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Fuel system, gasoline 8.
+
+### 1991 Ford F-250
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.0 L: 11-13; Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13-14; Man 5-spd, 8 cyl, 5.0 L: 13-14; Man 5-spd, 6 cyl, 4.9 L: 14-16; Auto 4-spd, 6 cyl, 4.9 L: 16; Man 4-spd, 6 cyl, 4.9 L: 16.
+- Curb weight: 4,118-5,146 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 10; Tank assembly (fuel system, gasoline) 8; Foundation components (service brakes, hydraulic) 7.
+
+### 1992 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 8 cyl, 5.0 L: 14; Man 5-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.9 L: 15; Man 4-spd, 6 cyl, 4.9 L: 15; Man 5-spd, 6 cyl, 4.9 L: 15.
+- Curb weight: 4,222-5,232 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Automatic transmission (power train) 11; Belts and associated pulleys (engine and engine cooling) 10.
+
+### 1993 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 4.9 L: 15; Man 4-spd, 6 cyl, 4.9 L: 15; Man 5-spd, 6 cyl, 4.9 L: 15; Man 5-spd, 8 cyl, 5.0 L: 15.
+- Curb weight: 4,539-5,232 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 17; Belts and associated pulleys (engine and engine cooling) 16; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13.
+
+### 1994 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 8 cyl, 5.0 L: 14.
+- Curb weight: 4,539-5,232 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Automatic transmission (power train) 8; Cruise control (vehicle speed control) 8.
+
+### 1995 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 8 cyl, 5.0 L: 14.
+- Curb weight: 4,319-5,238 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Front (suspension) 13; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Automatic transmission (power train) 11.
+
+### 1996 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.9 L: 13; Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 5-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 8 cyl, 5.0 L: 14.
+- Curb weight: 4,334-5,730 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 16; Tread/belt (tires) 16; Cruise control (vehicle speed control) 9.
+
+### 1997 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-14; Auto 4-spd, 8 cyl, 4.6 L: 14-15; Man 5-spd, 8 cyl, 4.6 L: 14.
+- Curb weight: 4,334-5,730 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 23; Tires 21; Tread/belt (tires) 17.
+
+### 1998 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L, CNG: 11; Auto 4-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 8 cyl, 4.6 L: 14-15; Man 5-spd, 8 cyl, 4.6 L: 14-15.
+- Curb weight: 4,425-5,730 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Torsion bar (suspension) 6; Frame and members (structure) 4.
+
+### 1999 Ford F-250
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 12-14; Auto 4-spd, 8 cyl, 5.4 L, CNG: 12; Auto 4-spd, 8 cyl, 4.6 L: 13-14; Man 5-spd, 8 cyl, 4.6 L: 13-14.
+- Curb weight: 4,334-5,939 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 57; Tires 52; Tread/belt (tires) 48.
+
+### 2000 Ford F-250
+- Curb weight: 4,958-5,939 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 62; Tread/belt (tires) 54; Diesel (engine and engine cooling) 28.
+
+### 2001 Ford F-250
+- Curb weight: 5,057-6,151 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tread/belt (tires) 44; Automatic transmission (power train) 40; Engine (engine and engine cooling) 29.
+
+### 2002 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 47; Electrical system 28; Engine (engine and engine cooling) 23.
+
+### 2003 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 31; Diesel (engine and engine cooling) 27; Tires 26.
+
+### 2004 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 56; Engine and engine cooling 50; Diesel (engine and engine cooling) 37.
+
+### 2005 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 103; Suspension 75; Front (suspension) 68.
+
+### 2006 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 174; Suspension 117; Front (suspension) 111.
+
+### 2007 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 46; Suspension 29; Front (suspension) 23.
+
+### 2008 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 116; Suspension 31; Engine 28.
+
+### 2009 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 39; Suspension 34; Wheels 9.
+
+### 2010 Ford F-250
+- Curb weight: 5,223-6,409 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 43; Suspension 37; Engine 9.
+
+### 2011 Ford F-250
+- Curb weight: 5,855-6,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 153; Steering 149; Engine 51.
+
+### 2012 Ford F-250
+- Curb weight: 5,855-6,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 134; Steering 130; Engine 42.
+
+### 2013 Ford F-250
+- Curb weight: 5,855-6,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 53; Steering 40; Engine 16.
+
+### 2014 Ford F-250
+- Curb weight: 5,937-6,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 89; Steering 82; Engine 13.
+
+### 2015 Ford F-250
+- Curb weight: 5,941-6,942 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 126; Suspension 120; Engine 45.
+
+### 2016 Ford F-250
+- Curb weight: 5,941-6,942 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 118; Suspension 110; Air bags 35.
+
+### 2017 Ford F-250
+- Curb weight: 5,684-6,695 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 715; Suspension 579; Wheels 68.
+
+### 2018 Ford F-250
+- Curb weight: 5,684-6,695 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 253; Suspension 199; Wheels 29.
+
+### 2019 Ford F-250
+- Curb weight: 5,684-6,695 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 774; Suspension 672; Wheels 86.
+
+### 2020 Ford F-250
+- Curb weight: 5,684-6,695 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 76; Steering 48; Fuel system, diesel 36.
+
+### 2021 Ford F-250
+- Curb weight: 5,684-6,695 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 25; Power train 25; Suspension 17.
+
+### 2022 Ford F-250
+- Curb weight: 5,684-6,695 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 22; Engine 21; Electrical system 17.
+
+### 2023 Ford F-250
+- Curb weight: 5,697-6,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Engine 10; Power train 7.
+
+### 2024 Ford F-250
+- Curb weight: 5,697-6,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Power train 6; Service brakes 6.
+
+### 2025 Ford F-250
+- Curb weight: 5,697-6,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 5; Steering 4; Suspension 3.
+
+### 2026 Ford F-250
+- Curb weight: 5,697-6,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Service brakes 3.

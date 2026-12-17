@@ -1,0 +1,71 @@
+# Mercedes-Benz Sprinter fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Mercedes-Benz Sprinter
+- Curb weight: 4,927-6,393 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2011 Mercedes-Benz Sprinter
+- Curb weight: 4,927-6,437 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8.
+
+### 2012 Mercedes-Benz Sprinter
+- Curb weight: 4,927-6,437 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 8; Electronic stability control (esc) 5; Air bags 4.
+
+### 2013 Mercedes-Benz Sprinter
+- Curb weight: 4,711-6,182 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 21; Electronic stability control (esc) 5; Service brakes 4.
+
+### 2014 Mercedes-Benz Sprinter
+- Curb weight: 5,124-6,182 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Service brakes 14; Engine 11.
+
+### 2015 Mercedes-Benz Sprinter
+- Curb weight: 5,124-6,367 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 8; Vehicle speed control 7; Service brakes 6.
+
+### 2016 Mercedes-Benz Sprinter
+- Curb weight: 5,124-6,367 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 21; Vehicle speed control 15; Power train 12.
+
+### 2017 Mercedes-Benz Sprinter
+- Curb weight: 5,124-6,367 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 7; Service brakes 5; Wheels 5.
+
+### 2018 Mercedes-Benz Sprinter
+- Curb weight: 5,124-6,367 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 4; Power train 3; Service brakes 3.
+
+### 2019 Mercedes-Benz Sprinter
+- Curb weight: 4,696-6,173 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 19; Steering 18; Electrical system 16.
+
+### 2020 Mercedes-Benz Sprinter
+- Curb weight: 4,696-6,173 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 25; Power train 17; Engine 15.
+
+### 2021 Mercedes-Benz Sprinter
+- Curb weight: 4,696-6,173 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 10; Electrical system 9; Automatic emergency braking (forward collision avoidance) 8.
+
+### 2022 Mercedes-Benz Sprinter
+- Curb weight: 4,696-6,173 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 8; Adaptive cruise control (forward collision avoidance) 5.
+
+### 2023 Mercedes-Benz Sprinter
+- Curb weight: 4,696-6,173 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 7; Electrical system 6; Power train 6.
+
+### 2024 Mercedes-Benz Sprinter
+- Curb weight: 4,696-6,173 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 4.
+
+### 2025 Mercedes-Benz Sprinter
+- Curb weight: 4,696-6,173 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Mercedes-Benz Sprinter
+- Curb weight: 4,696-6,173 lb (Transport Canada, across cab, bed and drive versions).

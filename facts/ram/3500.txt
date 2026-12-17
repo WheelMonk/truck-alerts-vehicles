@@ -1,0 +1,70 @@
+# Ram 3500 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Ram 3500
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2011 Ram 3500
+- Curb weight: 5,064-7,445 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Ram 3500
+- Curb weight: 5,064-7,445 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Ram 3500
+- Curb weight: 5,064-7,445 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 38; Engine 27; Suspension 17.
+
+### 2014 Ram 3500
+- Curb weight: 5,064-7,445 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 41; Power train 39; Suspension 31.
+
+### 2015 Ram 3500
+- Curb weight: 6,023-7,414 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 31; Engine 28; Service brakes 24.
+
+### 2016 Ram 3500
+- Curb weight: 6,023-7,414 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 28; Engine 21; Wheels 21.
+
+### 2017 Ram 3500
+- Curb weight: 6,023-7,414 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 145; Service brakes, hydraulic 43; Electrical system 30.
+
+### 2018 Ram 3500
+- Curb weight: 6,023-7,414 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 504; Electrical system 133; Service brakes, hydraulic 132.
+
+### 2019 Ram 3500
+- Curb weight: 6,023-7,414 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, diesel 25; Engine 22; Fuel/propulsion system 22.
+
+### 2020 Ram 3500
+- Curb weight: 6,069-7,077 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 33; Engine 27; Fuel system, diesel 21.
+
+### 2021 Ram 3500
+- Curb weight: 6,069-7,077 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 17; Power train 11; Engine 10.
+
+### 2022 Ram 3500
+- Curb weight: 6,069-7,077 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 114; Electrical system 23; Engine 23.
+
+### 2023 Ram 3500
+- Curb weight: 6,069-7,077 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Engine 3; Exterior lighting 3.
+
+### 2024 Ram 3500
+- Curb weight: 6,069-7,077 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 12; Electrical system 11; Engine 6.
+
+### 2025 Ram 3500
+- Curb weight: 6,069-7,077 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 28; Service brakes 19; Power train 8.
+
+### 2026 Ram 3500
+- Curb weight: 6,069-7,077 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Service brakes 11; Vehicle speed control 6.

@@ -1,0 +1,43 @@
+# Kia Forte Koup fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Kia Forte Koup
+- Curb weight: 2,716-2,859 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6.
+
+### 2011 Kia Forte Koup
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27; Auto 6-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,716-2,859 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2012 Kia Forte Koup
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27; Auto 6-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,800-2,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 13.
+
+### 2013 Kia Forte Koup
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.4 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27; Auto 6-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,800-2,956 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 12.
+
+### 2014 Kia Forte Koup
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 24; Auto 6-spd, 4 cyl, 1.6 L: 25; Man 6-spd, 4 cyl, 2.0 L: 27; Auto 6-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,903-2,994 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Kia Forte Koup
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 24; Auto (S6), 4 cyl, 1.6 L: 25; Man 6-spd, 4 cyl, 2.0 L: 27; Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,820-2,983 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Kia Forte Koup
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 24; Auto (S6), 4 cyl, 1.6 L: 25; Man 6-spd, 4 cyl, 2.0 L: 27; Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,870-2,983 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Kia Forte Koup
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 26; Auto (AM7), 4 cyl, 1.6 L: 27; Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,870-2,983 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Kia Forte Koup
+- Curb weight: 2,870-2,983 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,65 @@
+# Nissan 300ZX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 18-20.
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 19; Injectors (fuel system, gasoline) 11; Vehicle speed control 5.
+
+### 1985 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 16-17; Man 5-spd, 6 cyl, 3.0 L: 17-19.
+- Curb weight: 2,978-3,069 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 19; Injectors (fuel system, gasoline) 17; Gasoline (engine and engine cooling) 9.
+
+### 1986 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,128-3,267 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 16; Injectors (fuel system, gasoline) 8; Vehicle speed control 5.
+
+### 1987 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,164-3,265 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 5; Fuel system, gasoline 5; Injectors (fuel system, gasoline) 5.
+
+### 1988 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,164-3,265 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 10; Injectors (fuel system, gasoline) 5; Gasoline (engine and engine cooling) 3.
+
+### 1989 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,164-3,265 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 4.
+
+### 1990 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,153-3,274 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Injectors (fuel system, gasoline) 3.
+
+### 1991 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,153-3,274 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
+
+### 1992 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,153-3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,153-3,274 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Automatic transmission (power train) 3.
+
+### 1994 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,349-3,516 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18-19.
+- Curb weight: 3,349-3,516 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 Nissan 300ZX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 18-19.
+- Curb weight: 3,349-3,516 lb (Transport Canada, across cab, bed and drive versions).

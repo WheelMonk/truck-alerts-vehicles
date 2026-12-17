@@ -1,0 +1,17 @@
+# Dodge Ram Wagon fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 Dodge Ram Wagon
+- Curb weight: 3,816 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Dodge Ram Wagon
+- Curb weight: 3,968-3,988 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 Dodge Ram Wagon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.2 L: 12-14; Auto 4-spd, 8 cyl, 5.2 L, CNG: 12; Auto 4-spd, 8 cyl, 5.9 L: 13; Auto 3-spd, 6 cyl, 3.9 L: 14.
+
+### 2002 Dodge Ram Wagon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.9 L: 12; Auto 4-spd, 8 cyl, 5.2 L, CNG: 13; Auto 3-spd, 6 cyl, 3.9 L: 14.

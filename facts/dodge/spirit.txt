@@ -1,0 +1,39 @@
+# Dodge Spirit fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Dodge Spirit
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21-24; Auto 3-spd, 4 cyl, 2.2 L: 23.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4; Rear (suspension) 3.
+
+### 1990 Dodge Spirit
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 18-21; Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.5 L: 21-24.
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 11; Automatic transmission (power train) 9; Engine (engine and engine cooling) 8.
+
+### 1991 Dodge Spirit
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.5 L: 20-25.
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 21; Automatic transmission (power train) 9; Air bags 6.
+
+### 1992 Dodge Spirit
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 19-22; Man 5-spd, 4 cyl, 2.2 L: 19; Auto 3-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21-23.
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 9; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Recliner (seats) 4.
+
+### 1993 Dodge Spirit
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 21-23; Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.5 L: 25.
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 7; Gasoline (engine and engine cooling) 7; Rear (suspension) 7.
+
+### 1994 Dodge Spirit
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 21-22; Auto 3-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,758 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 11; Rear (suspension) 7; Frontal (air bags) 6.
+
+### 1995 Dodge Spirit
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 2,758 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Suspension 3.

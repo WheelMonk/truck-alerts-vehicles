@@ -1,0 +1,62 @@
+# Buick Envision fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2016 Buick Envision
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 4,054 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Engine 4; Service brakes 3.
+
+### 2017 Buick Envision
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 22; Auto 6-spd, 4 cyl, 2.5 L: 24-25.
+- Curb weight: 4,054 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 24; Service brakes 19; Engine 11.
+
+### 2018 Buick Envision
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 22; Auto 6-spd, 4 cyl, 2.5 L: 24-25.
+- Curb weight: 4,054 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Engine 4; Steering 4.
+
+### 2019 Buick Envision
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 22; Auto 6-spd, 4 cyl, 2.5 L: 24-25.
+- Curb weight: 4,054 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 7; Suspension 4; Electrical system 3.
+
+### 2020 Buick Envision
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 22; Auto 6-spd, 4 cyl, 2.5 L: 24-25.
+- Curb weight: 3,929-4,083 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2021 Buick Envision
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,693-3,865 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Fuel/propulsion system 7; Power train 5.
+
+### 2022 Buick Envision
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,693-3,865 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 7; Air bags 4.
+
+### 2023 Buick Envision
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,693-3,865 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Power train 5; Engine 4.
+
+### 2024 Buick Envision
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24.
+- Curb weight: 3,693-3,865 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Automatic emergency braking (forward collision avoidance) 4; Engine 4.
+
+### 2025 Buick Envision
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24.
+- Curb weight: 3,693-4,085 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 3.
+
+### 2026 Buick Envision
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,693-4,085 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Buick Envision
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 25.

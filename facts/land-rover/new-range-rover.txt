@@ -1,0 +1,17 @@
+# Land Rover New Range Rover fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Land Rover New Range Rover
+- Most-reported owner complaints (NHTSA): Differential unit (power train) 20; Driveshaft (power train) 5; Power train 3.
+
+### 2004 Land Rover New Range Rover
+- Most-reported owner complaints (NHTSA): Differential unit (power train) 19; Driveshaft (power train) 8; Driveline (power train) 3.
+
+### 2022 Land Rover New Range Rover
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18; Auto (S8), 6 cyl, 3.0 L: 21.
+
+### 2023 Land Rover New Range Rover
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18; Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 21.

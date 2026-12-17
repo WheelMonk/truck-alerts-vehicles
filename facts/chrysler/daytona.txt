@@ -1,0 +1,32 @@
+# Chrysler Daytona fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1983 Chrysler Daytona
+- Curb weight: 2,650 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Chrysler Daytona
+- Curb weight: 2,650 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Chrysler Daytona
+- Curb weight: 2,676-2,864 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Chrysler Daytona
+- Curb weight: 2,698-2,910 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Chrysler Daytona
+- Curb weight: 2,751 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Chrysler Daytona
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Chrysler Daytona
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Chrysler Daytona
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Chrysler Daytona
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).

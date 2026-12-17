@@ -1,0 +1,41 @@
+# Hyundai Venue fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2020 Hyundai Venue
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 32.
+- Curb weight: 2,648 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 8; Seat belts 7; Electrical system 4.
+
+### 2021 Hyundai Venue
+- Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,648 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Seat belts 4; Engine 3.
+
+### 2022 Hyundai Venue
+- Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,648 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 10; Steering 6; Electrical system 4.
+
+### 2023 Hyundai Venue
+- Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,648 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Exterior lighting 3.
+
+### 2024 Hyundai Venue
+- Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,648 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Service brakes 3.
+
+### 2025 Hyundai Venue
+- Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,648 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Hyundai Venue
+- Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,648 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Hyundai Venue
+- Fuel economy, EPA combined mpg: Auto (AV-S1), 4 cyl, 1.6 L: 31.

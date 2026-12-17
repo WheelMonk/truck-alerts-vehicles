@@ -1,0 +1,24 @@
+# Volvo EX90 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2023 Volvo EX90
+- Curb weight: 6,210 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Volvo EX90
+- Curb weight: 5,928-6,032 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Volvo EX90
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 81-84.
+- Curb weight: 5,928-6,032 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 42; Fuel/propulsion system 16; Power train 12.
+
+### 2026 Volvo EX90
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-98.
+- Curb weight: 5,928-6,032 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2027 Volvo EX90
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 87-98.

@@ -1,0 +1,12 @@
+# Volvo EX60 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2026 Volvo EX60
+- Curb weight: 4,828-5,181 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Volvo EX60
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 104-118.
+- Curb weight: 4,828-5,181 lb (Transport Canada, across cab, bed and drive versions).

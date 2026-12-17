@@ -1,0 +1,63 @@
+# Jeep Liberty fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Jeep Liberty
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2002 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 16; Man 5-spd, 6 cyl, 3.7 L: 17.
+- Curb weight: 4,116 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 489; Lower ball joint (suspension) 298; Suspension 95.
+
+### 2003 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17; Man 5-spd, 6 cyl, 3.7 L: 17; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 3,825-4,043 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 367; Lower ball joint (suspension) 271; Suspension 107.
+
+### 2004 Jeep Liberty
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.7 L: 16-17; Auto 4-spd, 6 cyl, 3.7 L: 17; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 3,825-4,043 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Lower ball joint (suspension) 260; Suspension 157; Fuel/propulsion system 93.
+
+### 2005 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17; Man 6-spd, 6 cyl, 3.7 L: 17; Man 6-spd, 4 cyl, 2.4 L: 20; Auto 5-spd, 4 cyl, 2.8 L, Diesel: 21.
+- Curb weight: 3,825-4,043 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 193; Fuel system, gasoline 175; Suspension 148.
+
+### 2006 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17; Man 6-spd, 6 cyl, 3.7 L: 17; Auto 5-spd, 4 cyl, 2.8 L, Diesel: 21.
+- Curb weight: 4,010 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 256; Fuel system, gasoline 176; Fuel/propulsion system 164.
+
+### 2007 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17; Man 6-spd, 6 cyl, 3.7 L: 17.
+- Curb weight: 4,010 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 151; Fuel system, gasoline 106; Fuel/propulsion system 101.
+
+### 2008 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18; Man 6-spd, 6 cyl, 3.7 L: 18-19.
+- Curb weight: 4,127 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 121; Fuel system, gasoline 93; Fuel/propulsion system 61.
+
+### 2009 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18.
+- Curb weight: 4,127 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Fuel/propulsion system 15; Body (structure) 13.
+
+### 2010 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18.
+- Curb weight: 4,127 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 40; Fuel/propulsion system 25; Engine 20.
+
+### 2011 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18.
+- Curb weight: 4,127 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 41; Air bags 34; Fuel/propulsion system 31.
+
+### 2012 Jeep Liberty
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.7 L: 17-18.
+- Curb weight: 4,127 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 168; Electrical system 117; Engine 44.

@@ -1,0 +1,12 @@
+# Hyundai Ioniq 5 N fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2025 Hyundai Ioniq 5 N
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 78.
+- Most-reported owner complaints (NHTSA): Electrical system 10; Vehicle speed control 6; Engine 4.
+
+### 2026 Hyundai Ioniq 5 N
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 78.

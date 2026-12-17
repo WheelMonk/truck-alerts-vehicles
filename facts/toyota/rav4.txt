@@ -1,0 +1,162 @@
+# Toyota RAV4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1996 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-23; Man 5-spd, 4 cyl, 2.0 L: 21-24.
+- Most-reported owner complaints (NHTSA): Disc (service brakes, hydraulic) 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Automatic transmission (power train) 3.
+
+### 1997 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-23; Man 5-spd, 4 cyl, 2.0 L: 21-23.
+- Curb weight: 2,469-2,789 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 6; Manual transmission (power train) 4; Vehicle speed control 4.
+
+### 1998 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-23; Man 5-spd, 4 cyl, 2.0 L: 21-23.
+- Curb weight: 2,524-2,844 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 7; Accelerator pedal (vehicle speed control) 5; Air bags 5.
+
+### 1999 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-23; Man 5-spd, 4 cyl, 2.0 L: 21-23.
+- Curb weight: 2,546-2,844 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 11; Air bags 9; Frontal (air bags) 5.
+
+### 2000 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21-23; Man 5-spd, 4 cyl, 2.0 L: 21-23; Electricity: 72.
+- Curb weight: 2,701-2,844 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 7; Manual transmission (power train) 3; Tires 3.
+
+### 2001 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22-23; Man 5-spd, 4 cyl, 2.0 L: 22-24; Electricity: 72.
+- Curb weight: 2,877 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 121; Power train 63; Electrical system 57.
+
+### 2002 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22-23; Man 5-spd, 4 cyl, 2.0 L: 22-24; Electricity: 78.
+- Curb weight: 2,877 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 255; Power train 118; Electrical system 88.
+
+### 2003 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22-23; Man 5-spd, 4 cyl, 2.0 L: 22-24; Electricity: 78.
+- Curb weight: 2,877 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 106; Power train 100; Electrical system 39.
+
+### 2004 Toyota RAV4
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 21-23; Auto 4-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,000 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 44; Vehicle speed control 18; Power train 14.
+
+### 2005 Toyota RAV4
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 21-23; Auto 4-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,000 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 59; Vehicle speed control 12; Engine 9.
+
+### 2006 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21-22; Auto 4-spd, 4 cyl, 2.4 L: 22-24.
+- Curb weight: 3,444-3,677 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 223; Engine 109; Suspension 69.
+
+### 2007 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21-22; Auto 4-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,444-3,677 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 268; Engine 195; Suspension 123.
+
+### 2008 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21-22; Auto 4-spd, 4 cyl, 2.4 L: 22-24.
+- Curb weight: 3,444-3,655 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 137; Vehicle speed control 92; Suspension 79.
+
+### 2009 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21-22; Auto 4-spd, 4 cyl, 2.5 L: 24.
+- Curb weight: 3,444-3,655 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 91; Suspension 54; Engine 27.
+
+### 2010 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21-22; Auto 4-spd, 4 cyl, 2.5 L: 24.
+- Curb weight: 3,481-3,655 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 96; Vehicle speed control 75; Air bags 26.
+
+### 2011 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 21-22; Auto 4-spd, 4 cyl, 2.5 L: 23-24.
+- Curb weight: 3,360-3,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 68; Visibility/wiper 48; Service brakes 43.
+
+### 2012 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 4 cyl, 2.5 L: 23-24; Auto (variable gear ratios), Electricity: 76.
+- Curb weight: 3,360-3,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 53; Vehicle speed control 49; Service brakes 34.
+
+### 2013 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 25-26; Auto (variable gear ratios), Electricity: 76.
+- Curb weight: 3,406-3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 66; Engine 29; Power train 28.
+
+### 2014 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-26; Auto (variable gear ratios), Electricity: 76.
+- Curb weight: 3,406-3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 66; Engine 31; Power train 26.
+
+### 2015 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-26.
+- Curb weight: 3,406-3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 84; Steering 49; Engine 37.
+
+### 2016 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-26; Auto (AV-S6), 4 cyl, 2.5 L: 32.
+- Curb weight: 3,428-3,891 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 58; Service brakes 49; Exterior lighting 28.
+
+### 2017 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-26; Auto (AV-S6), 4 cyl, 2.5 L: 32.
+- Curb weight: 3,428-3,891 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 108; Service brakes 38; Exterior lighting 33.
+
+### 2018 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-26; Auto (AV-S6), 4 cyl, 2.5 L: 32.
+- Curb weight: 3,428-3,891 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 129; Engine 33; Service brakes 28.
+
+### 2019 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 28-30; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,369-3,754 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 267; Engine 210; Electrical system 105.
+
+### 2020 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 27-30; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,369-3,754 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 182; Electrical system 119; Fuel/propulsion system 91.
+
+### 2021 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 28-30; Auto (AV-S6), 4 cyl, 2.5 L, Regular Gas and Electricity: 38; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,369-3,754 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 147; Electrical system 85; Engine 41.
+
+### 2022 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 28-30; Auto (AV-S6), 4 cyl, 2.5 L, Regular Gas and Electricity: 38; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,369-3,754 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 47; Engine 28; Steering 20.
+
+### 2023 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 28-30; Auto (AV-S6), 4 cyl, 2.5 L: 37-40; Auto (AV-S6), 4 cyl, 2.5 L, Regular Gas and Electricity: 38.
+- Curb weight: 3,369-3,754 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 88; Steering 30; Engine 27.
+
+### 2024 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 28-30; Auto (AV-S6), 4 cyl, 2.5 L: 37-39; Auto (AV-S6), 4 cyl, 2.5 L, Regular Gas and Electricity: 38.
+- Curb weight: 3,369-3,726 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 43; Engine 41; Steering 28.
+
+### 2025 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 28-30; Auto (AV-S6), 4 cyl, 2.5 L: 37-39; Auto (AV-S6), 4 cyl, 2.5 L, Regular Gas and Electricity: 38.
+- Curb weight: 3,369-3,726 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 17; Engine 14; Service brakes 9.
+
+### 2026 Toyota RAV4
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 38-43; Auto (variable gear ratios), 4 cyl, 2.5 L: 41.
+- Curb weight: 3,746-3,885 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Automatic emergency braking (forward collision avoidance) 14; Air bags 10.
+
+### 2027 Toyota RAV4
+- Curb weight: 3,746-3,885 lb (Transport Canada, across cab, bed and drive versions).

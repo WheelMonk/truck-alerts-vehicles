@@ -1,0 +1,38 @@
+# Isuzu IMPULSE fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
+
+### 1985 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20-21; Man 5-spd, 4 cyl, 2.0 L: 20-22.
+
+### 1986 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 20-21; Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 1.9 L: 21-22.
+
+### 1987 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 20-21.
+
+### 1988 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21.
+
+### 1989 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21.
+
+### 1990 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 22-26; Auto 4-spd, 4 cyl, 1.6 L: 24.
+- Curb weight: 2,416 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 22-26; Auto 4-spd, 4 cyl, 1.6 L: 24.
+- Curb weight: 2,416 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Module (electrical system) 7; Gasoline (engine and engine cooling) 4; Vehicle speed control 4.
+
+### 1992 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.6 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
+
+### 1993 Isuzu IMPULSE
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.

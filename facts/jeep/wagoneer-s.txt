@@ -1,0 +1,18 @@
+# Jeep Wagoneer S fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 Jeep Wagoneer S
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 87-97.
+- Most-reported owner complaints (NHTSA): Electrical system 24; Power train 13; Vehicle speed control 9.
+
+### 2025 Jeep Wagoneer S
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-93.
+- Curb weight: 5,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 44; Service brakes 18; Engine 11.
+
+### 2026 Jeep Wagoneer S
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-93.
+- Curb weight: 5,668 lb (Transport Canada, across cab, bed and drive versions).

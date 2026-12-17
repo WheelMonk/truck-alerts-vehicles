@@ -1,0 +1,21 @@
+# BMW 735iL fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 BMW 735iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 15-16.
+- Curb weight: 4,012 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 BMW 735iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 16.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 BMW 735iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 13-16.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 BMW 735iL
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.4 L: 13; Auto 4-spd, 6 cyl, 3.4 L: 16.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).

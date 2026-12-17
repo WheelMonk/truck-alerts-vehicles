@@ -1,0 +1,14 @@
+# Pontiac G3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2009 Pontiac G3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Curb weight: 2,436-2,531 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Engine 4; Service brakes 3.
+
+### 2010 Pontiac G3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Curb weight: 2,436-2,531 lb (Transport Canada, across cab, bed and drive versions).

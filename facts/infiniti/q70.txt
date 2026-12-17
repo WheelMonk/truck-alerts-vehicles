@@ -1,0 +1,33 @@
+# Infiniti Q70 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2014 Infiniti Q70
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19; Auto (S7), 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.5 L: 31.
+- Curb weight: 4,028-4,147 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Infiniti Q70
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19; Auto (S7), 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.5 L: 31.
+- Curb weight: 3,862-4,198 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 4.
+
+### 2016 Infiniti Q70
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19; Auto (S7), 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.5 L: 31.
+- Curb weight: 3,862-4,059 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Infiniti Q70
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19; Auto (S7), 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.5 L: 30.
+- Curb weight: 3,862-4,059 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Infiniti Q70
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19; Auto (S7), 6 cyl, 3.7 L: 20-21; Auto (S7), 6 cyl, 3.5 L: 30.
+- Curb weight: 3,862-4,059 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Infiniti Q70
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 18-19; Auto (S7), 6 cyl, 3.7 L: 20-21.
+- Curb weight: 4,059 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Infiniti Q70
+- Curb weight: 4,059 lb (Transport Canada, across cab, bed and drive versions).

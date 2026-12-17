@@ -1,0 +1,75 @@
+# Chrysler New Yorker fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Chrysler New Yorker
+- Curb weight: 3,629 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Chrysler New Yorker
+- Curb weight: 3,602 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Chrysler New Yorker
+- Curb weight: 2,588 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Chrysler New Yorker
+- Curb weight: 2,588 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19; Auto 3-spd, 4 cyl, 2.6 L: 19.
+- Curb weight: 2,795 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 21.
+- Curb weight: 2,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Interior/under dash (electrical system) 3; Seats 3.
+
+### 1987 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 21.
+- Curb weight: 2,758 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 3; Ignition (electrical system) 3; Module (electrical system) 3.
+
+### 1988 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19; Auto 3-spd, 4 cyl, 2.2 L: 20.
+- Curb weight: 2,760-3,214 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 19; Engine (engine and engine cooling) 3.
+
+### 1989 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,228 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 24; Automatic transmission (power train) 16; Buckle assembly (seat belts) 4.
+
+### 1990 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 18-19; Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,283-3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 37; Fuel injection system (fuel system, gasoline) 9; Automatic transmission (power train) 8.
+
+### 1991 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L: 19.
+- Curb weight: 3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 20; Fuel injection system (fuel system, gasoline) 12; Automatic transmission (power train) 7.
+
+### 1992 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 19.
+- Curb weight: 3,344-3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7; Pump (steering) 7; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6.
+
+### 1993 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 20.
+- Curb weight: 3,344-3,452 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Automatic transmission (power train) 8; Pump (steering) 8.
+
+### 1994 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 26; Fuel injection system (fuel system, gasoline) 19; Headlights (exterior lighting) 17.
+
+### 1995 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Fuel injection system (fuel system, gasoline) 5.
+
+### 1996 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18.
+
+### 1997 Chrysler New Yorker
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.

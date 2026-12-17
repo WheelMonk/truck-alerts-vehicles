@@ -1,0 +1,15 @@
+# Pontiac Phoenix fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Pontiac Phoenix
+- Curb weight: 2,520-2,621 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Pontiac Phoenix
+- Curb weight: 2,535-2,575 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Pontiac Phoenix
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19; Man 4-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,575 lb (Transport Canada, across cab, bed and drive versions).

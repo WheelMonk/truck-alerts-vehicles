@@ -1,0 +1,107 @@
+# Audi A3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2006 Audi A3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 21; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,263-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 54; Power train 21; Automatic transmission (power train) 14.
+
+### 2007 Audi A3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 21; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,263-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 32; Automatic transmission (power train) 9; Power train 7.
+
+### 2008 Audi A3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 21; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,263-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Automatic transmission (power train) 10; Power train 3.
+
+### 2009 Audi A3
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 21; Auto (S6), 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 3,263-3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 22; Power train 13; Service brakes 8.
+
+### 2010 Audi A3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L, Diesel: 32.
+- Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 13; Fuel system, diesel 13; Power train 10.
+
+### 2011 Audi A3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L, Diesel: 32.
+- Curb weight: 3,064-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 20; Engine 6; Fuel/propulsion system 6.
+
+### 2012 Audi A3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L, Diesel: 32.
+- Curb weight: 3,219-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 31; Electrical system 6; Exterior lighting 5.
+
+### 2013 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 24; Man 6-spd, 4 cyl, 2.0 L: 24; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 32.
+- Curb weight: 3,219-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 10; Engine 3; Fuel/propulsion system 3.
+
+### 2014 Audi A3
+- Curb weight: 3,219-3,461 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26-27; Auto (AM-S6), 4 cyl, 1.8 L: 27-28; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 35.
+- Curb weight: 3,175-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 83; Electrical system 24; Fuel/propulsion system 23.
+
+### 2016 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 26-27; Auto (AM-S6), 4 cyl, 1.8 L: 27-28; Auto (AM-S6), 4 cyl, 1.4 L, Premium and Electricity: 35-39.
+- Curb weight: 3,175-3,616 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 52; Fuel/propulsion system 23; Electrical system 15.
+
+### 2017 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25-27; Auto (AM-S7), 4 cyl, 2.0 L: 28-29; Auto (AM-S6), 4 cyl, 1.4 L, Premium and Electricity: 34.
+- Curb weight: 3,362-3,616 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 28; Fuel/propulsion system 15; Engine 14.
+
+### 2018 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25-27; Auto (AM-S7), 4 cyl, 2.0 L: 28-29; Auto (AM-S6), 4 cyl, 1.4 L, Premium and Electricity: 36.
+- Curb weight: 3,175-3,616 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Fuel/propulsion system 5; Electrical system 4.
+
+### 2019 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25-29.
+- Curb weight: 3,175-3,616 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7.
+
+### 2020 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25-30.
+- Curb weight: 3,362-3,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9; Power train 3.
+
+### 2021 Audi A3
+- Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 31-32.
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Air bags 3.
+
+### 2023 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 30-32.
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2024 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 30-32.
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 3; Service brakes 3.
+
+### 2026 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,866 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Audi A3
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 28.

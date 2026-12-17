@@ -1,0 +1,124 @@
+# Nissan Murano fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 20.
+- Curb weight: 3,975 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 157; Alternator/generator/regulator (electrical system) 120; Seats 102.
+
+### 2004 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 20.
+- Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility 122; Seats 92; Power train 88.
+
+### 2005 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 20.
+- Curb weight: 3,845 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seats 451; Visibility 121; Latches/locks/linkages 117.
+
+### 2006 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 19-20.
+- Curb weight: 3,880-4,017 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seats 402; Visibility 149; Steering 37.
+
+### 2007 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 19-20.
+- Curb weight: 3,880-4,017 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seats 221; Suspension 89; Engine 63.
+
+### 2008 Nissan Murano
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2009 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 20.
+- Curb weight: 4,041-4,158 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 253; Air bags 90; Electrical system 81.
+
+### 2010 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 20.
+- Curb weight: 4,041-4,158 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 56; Power train 37; Electrical system 20.
+
+### 2011 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 19-20.
+- Curb weight: 4,037-4,169 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 38; Power train 37; Air bags 13.
+
+### 2012 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 19-20.
+- Curb weight: 4,037-4,169 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 30; Air bags 26; Engine 13.
+
+### 2013 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 19-20.
+- Curb weight: 4,037-4,169 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 13; Electrical system 11; Steering 11.
+
+### 2014 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 19-20.
+- Curb weight: 4,026-4,169 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 30; Steering 21; Visibility/wiper 20.
+
+### 2015 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 51; Air bags 38; Service brakes 25.
+
+### 2016 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24; Auto (AV-S7), 4 cyl, 2.5 L: 27-29.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 15; Power train 13; Air bags 11.
+
+### 2017 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 16; Power train 14; Vehicle speed control 14.
+
+### 2018 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 26; Vehicle speed control 23; Electrical system 21.
+
+### 2019 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 23.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 7; Air bags 5; Vehicle speed control 5.
+
+### 2020 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 23.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 10; Suspension 8; Steering 5.
+
+### 2021 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 4.
+
+### 2022 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2024 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 3,794-3,940 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 23.
+- Curb weight: 5,642-5,756 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Power train 9; Engine 8.
+
+### 2026 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 23.
+- Curb weight: 5,642-5,756 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2027 Nissan Murano
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 23.

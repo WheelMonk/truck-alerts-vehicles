@@ -1,0 +1,23 @@
+# BMW 740 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1993 BMW 740
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 3.
+
+### 2015 BMW 740
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L, Diesel: 26.
+
+### 2017 BMW 740
+- Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 BMW 740
+- Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 BMW 740
+- Curb weight: 4,740 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 BMW 740
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.

@@ -1,0 +1,31 @@
+# Volkswagen Corrado fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Volkswagen Corrado
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 21.
+- Curb weight: 2,458 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Cooling system (engine and engine cooling) 7; Heater core (visibility) 7; Seat belts 6.
+
+### 1991 Volkswagen Corrado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 20; Man 5-spd, 4 cyl, 1.8 L: 21.
+- Curb weight: 2,458 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Volkswagen Corrado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 1.8 L: 20; Man 5-spd, 4 cyl, 1.8 L: 21.
+- Curb weight: 2,458 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Heater core (visibility) 28; Cooling system (engine and engine cooling) 8; Defroster/defogger/hvac system (visibility) 3.
+
+### 1993 Volkswagen Corrado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17-19; Man 5-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 2,458 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Heater core (visibility) 18; Cooling system (engine and engine cooling) 9; Fan (engine and engine cooling) 8.
+
+### 1994 Volkswagen Corrado
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 2,809 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Volkswagen Corrado
+- Curb weight: 2,809 lb (Transport Canada, across cab, bed and drive versions).

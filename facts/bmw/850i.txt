@@ -1,0 +1,20 @@
+# BMW 850i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 BMW 850i
+- Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 BMW 850i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13; Man 6-spd, 12 cyl, 5.0 L: 13.
+- Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 4.
+
+### 1992 BMW 850i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13; Man 6-spd, 12 cyl, 5.0 L: 13.
+- Curb weight: 4,123 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 BMW 850i
+- Most-reported owner complaints (NHTSA): Air bags 3; Power train 3.

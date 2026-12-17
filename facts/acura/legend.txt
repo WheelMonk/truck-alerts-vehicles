@@ -1,0 +1,52 @@
+# Acura Legend fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1986 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.5 L: 20.
+- Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 4.
+
+### 1987 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 18; Auto 4-spd, 6 cyl, 2.5 L: 19; Man 5-spd, 6 cyl, 2.7 L: 19; Man 5-spd, 6 cyl, 2.5 L: 20.
+- Curb weight: 3,078 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 18; Man 5-spd, 6 cyl, 2.7 L: 19.
+- Curb weight: 3,078 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 12; Automatic transmission (power train) 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 1989 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 18; Man 5-spd, 6 cyl, 2.7 L: 19.
+- Curb weight: 3,078 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Frontal (air bags) 7; Buckle assembly (seat belts) 3.
+
+### 1990 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 18; Man 5-spd, 6 cyl, 2.7 L: 19.
+- Curb weight: 3,142-3,164 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Automatic transmission (power train) 4; Master cylinder (service brakes, hydraulic) 4.
+
+### 1991 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 18; Man 5-spd, 6 cyl, 3.2 L: 19.
+- Curb weight: 3,455-3,468 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Radio/tape deck/cd etc. (equipment) 51; Frontal (air bags) 11; Vehicle speed control 8.
+
+### 1992 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Man 5-spd, 6 cyl, 3.2 L: 19.
+- Curb weight: 3,455-3,468 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Radio/tape deck/cd etc. (equipment) 29; Frontal (air bags) 10; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7.
+
+### 1993 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 18-19; Man 5-spd, 6 cyl, 3.2 L: 18; Man 6-spd, 6 cyl, 3.2 L: 18.
+- Curb weight: 3,455-3,468 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 3.
+
+### 1994 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 18-19; Man 5-spd, 6 cyl, 3.2 L: 19; Man 6-spd, 6 cyl, 3.2 L: 19.
+- Curb weight: 3,455-3,468 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 5.
+
+### 1995 Acura Legend
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 18-19; Man 5-spd, 6 cyl, 3.2 L: 19; Man 6-spd, 6 cyl, 3.2 L: 19.
+- Curb weight: 3,455-3,468 lb (Transport Canada, across cab, bed and drive versions).

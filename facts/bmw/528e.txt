@@ -1,0 +1,23 @@
+# BMW 528e fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1982 BMW 528e
+- Curb weight: 2,961 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 BMW 528e
+- Curb weight: 2,992 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 BMW 528e
+- Curb weight: 3,056 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 BMW 528e
+- Curb weight: 3,056 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 BMW 528e
+- Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 BMW 528e
+- Curb weight: 3,100 lb (Transport Canada, across cab, bed and drive versions).

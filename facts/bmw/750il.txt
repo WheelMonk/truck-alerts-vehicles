@@ -1,0 +1,60 @@
+# BMW 750iL fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1988 BMW 750iL
+- Curb weight: 4,233 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13.
+- Curb weight: 4,233 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13.
+- Curb weight: 4,235 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 12-13.
+- Curb weight: 4,235 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13.
+- Curb weight: 4,235 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13.
+- Curb weight: 4,235 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 12 cyl, 5.0 L: 13.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 15.
+- Curb weight: 4,497 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 15.
+- Curb weight: 4,553 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 15.
+- Curb weight: 4,553 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 15.
+- Curb weight: 4,553 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 14.
+- Curb weight: 4,597 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2000 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 14.
+- Curb weight: 4,597 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 BMW 750iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 12 cyl, 5.4 L: 14.
+- Curb weight: 4,597 lb (Transport Canada, across cab, bed and drive versions).

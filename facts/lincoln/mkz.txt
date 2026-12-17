@@ -1,0 +1,74 @@
+# Lincoln MKZ fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 19-20.
+- Curb weight: 3,534 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 182; Service brakes 29; Wheels 15.
+
+### 2008 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 19-22.
+- Curb weight: 3,534 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 164; Service brakes 52; Wheels 30.
+
+### 2009 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 19-21.
+- Curb weight: 3,534 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 66; Service brakes 18; Service brakes, hydraulic 7.
+
+### 2010 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21.
+- Curb weight: 3,600 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 95; Service brakes 26; Exterior lighting 11.
+
+### 2011 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21; Auto (variable gear ratios), 4 cyl, 2.5 L: 38.
+- Curb weight: 3,600 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 84; Steering 31; Service brakes 20.
+
+### 2012 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21; Auto (variable gear ratios), 4 cyl, 2.5 L: 38.
+- Curb weight: 3,600-3,750 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 85; Steering 39; Service brakes 21.
+
+### 2013 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 21-22; Auto (S6), 4 cyl, 2.0 L: 25-26; Auto (variable gear ratios), 4 cyl, 2.0 L: 38.
+- Curb weight: 3,827-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 19; Electrical system 17; Power train 15.
+
+### 2014 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 21-22; Auto (S6), 4 cyl, 2.0 L: 25-26; Auto (variable gear ratios), 4 cyl, 2.0 L: 38.
+- Curb weight: 3,827-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 26; Electrical system 16; Engine 10.
+
+### 2015 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 21; Auto (S6), 4 cyl, 2.0 L: 25-26; Auto (variable gear ratios), 4 cyl, 2.0 L: 40.
+- Curb weight: 3,827-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Back over prevention 11; Service brakes 9.
+
+### 2016 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 20-21; Auto (S6), 4 cyl, 2.0 L: 25-26; Auto (variable gear ratios), 4 cyl, 2.0 L: 40.
+- Curb weight: 3,827-4,001 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 12; Electrical system 11; Service brakes 10.
+
+### 2017 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (variable gear ratios), 4 cyl, 2.0 L: 40.
+- Curb weight: 3,878-4,200 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 81; Power train 24; Electrical system 11.
+
+### 2018 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (variable gear ratios), 4 cyl, 2.0 L: 40.
+- Curb weight: 3,878-4,200 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 13; Power train 9; Engine and engine cooling 3.
+
+### 2019 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (variable gear ratios), 4 cyl, 2.0 L: 41.
+- Curb weight: 3,878-4,200 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 8; Electrical system 3; Steering 3.
+
+### 2020 Lincoln MKZ
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (variable gear ratios), 4 cyl, 2.0 L: 41.
+- Curb weight: 3,878-3,909 lb (Transport Canada, across cab, bed and drive versions).

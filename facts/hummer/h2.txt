@@ -1,0 +1,37 @@
+# Hummer H2 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2002 Hummer H2
+- Curb weight: 6,413 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Hummer H2
+- Curb weight: 6,413 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility 22; Electrical system 18; Motor (visibility) 12.
+
+### 2004 Hummer H2
+- Curb weight: 6,398 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Service brakes 8; Service brakes, hydraulic 6.
+
+### 2005 Hummer H2
+- Curb weight: 6,398-6,413 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 26; Air bags 11; Service brakes 6.
+
+### 2006 Hummer H2
+- Curb weight: 6,398-6,413 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Engine 3; Steering 3.
+
+### 2007 Hummer H2
+- Curb weight: 6,398-6,413 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2008 Hummer H2
+- Curb weight: 6,398-6,651 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Hummer H2
+- Curb weight: 6,627-6,651 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Hummer H2
+- Curb weight: 6,627-6,651 lb (Transport Canada, across cab, bed and drive versions).

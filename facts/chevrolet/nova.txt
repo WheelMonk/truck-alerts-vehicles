@@ -1,0 +1,22 @@
+# Chevrolet Nova fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 Chevrolet Nova
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 29.
+
+### 1986 Chevrolet Nova
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 29.
+- Curb weight: 2,163 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Chevrolet Nova
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,209 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
+
+### 1988 Chevrolet Nova
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 23; Man 5-spd, 4 cyl, 1.6 L: 24-29; Auto 3-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,207-2,253 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Buckle assembly (seat belts) 3.

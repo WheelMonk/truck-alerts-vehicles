@@ -1,0 +1,57 @@
+# Jeep Wagoneer fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Jeep Wagoneer
+- Curb weight: 5,988 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Jeep Wagoneer
+- Curb weight: 5,988 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Jeep Wagoneer
+- Curb weight: 3,053 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Jeep Wagoneer
+- Curb weight: 3,062 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Jeep Wagoneer
+- Curb weight: 2,923 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Jeep Wagoneer
+- Curb weight: 3,089 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Jeep Wagoneer
+- Curb weight: 3,086 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Jeep Wagoneer
+- Curb weight: 3,505 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4.
+
+### 1990 Jeep Wagoneer
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.0 L: 16.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6.
+
+### 2022 Jeep Wagoneer
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17-18.
+- Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 127; Engine 57; Service brakes 39.
+
+### 2023 Jeep Wagoneer
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17-18; Auto 8-spd, 6 cyl, 3.0 L: 19-20.
+- Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 55; Electrical system 54; Power train 23.
+
+### 2024 Jeep Wagoneer
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20.
+- Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 36; Electrical system 29; Power train 12.
+
+### 2025 Jeep Wagoneer
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20.
+- Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 5; Service brakes 4.
+
+### 2026 Jeep Wagoneer
+- Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).

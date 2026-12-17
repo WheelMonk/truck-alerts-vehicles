@@ -1,0 +1,32 @@
+# Cadillac Cimarron fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Cadillac Cimarron
+- Curb weight: 2,586 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Cadillac Cimarron
+- Curb weight: 2,588 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Cadillac Cimarron
+- Curb weight: 2,582 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Cadillac Cimarron
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 2,582 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Cadillac Cimarron
+- Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 18; Auto 3-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.0 L: 22-24; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 2,582 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Cadillac Cimarron
+- Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 17; Auto 3-spd, 6 cyl, 2.8 L: 19; Auto 3-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 2,575 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Cadillac Cimarron
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25.
+
+### 1988 Cadillac Cimarron
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 21.

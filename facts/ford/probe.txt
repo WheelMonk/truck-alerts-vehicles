@@ -1,0 +1,50 @@
+# Ford Probe fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Ford Probe
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.2 L: 21-24; Auto 4-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 2,716 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 13; Automatic transmission (power train) 6; Seat belts 6.
+
+### 1990 Ford Probe
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 19-21; Man 5-spd, 6 cyl, 3.0 L: 19; Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.2 L: 21-24.
+- Curb weight: 2,738 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 145; Webbing (seat belts) 55; Retractor (seat belts) 38.
+
+### 1991 Ford Probe
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 19-21; Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.2 L: 21-24.
+- Curb weight: 2,738 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 72; Webbing (seat belts) 32; Retractor (seat belts) 23.
+
+### 1992 Ford Probe
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 4 cyl, 2.2 L: 19-21; Man 5-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 4 cyl, 2.2 L: 21-24.
+- Curb weight: 2,738 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 31; Webbing (seat belts) 12; Retractor (seat belts) 6.
+
+### 1993 Ford Probe
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 2,619 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 27; Caliper (service brakes, hydraulic) 25; Frontal (air bags) 16.
+
+### 1994 Ford Probe
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,619 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Caliper (service brakes, hydraulic) 23; Automatic transmission (power train) 22; Ignition (electrical system) 14.
+
+### 1995 Ford Probe
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 2,619-2,813 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 14; Gasoline (engine and engine cooling) 8; Hydraulic power assist system (steering) 8.
+
+### 1996 Ford Probe
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 2,690-2,919 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 15; Gasoline (engine and engine cooling) 4; Engine (engine and engine cooling) 3.
+
+### 1997 Ford Probe
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 21; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 2,690-2,919 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 6; Engine (engine and engine cooling) 5; Automatic transmission (power train) 3.

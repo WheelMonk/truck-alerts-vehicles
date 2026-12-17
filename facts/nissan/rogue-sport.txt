@@ -1,0 +1,29 @@
+# Nissan Rogue Sport fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Nissan Rogue Sport
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 27-28.
+- Most-reported owner complaints (NHTSA): Power train 23; Engine 20; Electrical system 13.
+
+### 2018 Nissan Rogue Sport
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 27-28.
+- Most-reported owner complaints (NHTSA): Electrical system 19; Engine 17; Service brakes 17.
+
+### 2019 Nissan Rogue Sport
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.0 L: 27-28.
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 24; Electrical system 22; Engine 20.
+
+### 2020 Nissan Rogue Sport
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 27-28.
+- Most-reported owner complaints (NHTSA): Engine 22; Electrical system 13; Automatic emergency braking (forward collision avoidance) 10.
+
+### 2021 Nissan Rogue Sport
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 27-28.
+- Most-reported owner complaints (NHTSA): Electrical system 8; Automatic emergency braking (forward collision avoidance) 7; Engine 6.
+
+### 2022 Nissan Rogue Sport
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 27-28.
+- Most-reported owner complaints (NHTSA): Service brakes 3.

@@ -1,0 +1,35 @@
+# BMW 325iC fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 BMW 325iC
+- Curb weight: 2,815 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 BMW 325iC
+- Curb weight: 3,056 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 BMW 325iC
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
+- Curb weight: 3,056 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 BMW 325iC
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
+- Curb weight: 3,056 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 BMW 325iC
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 15-18; Man 5-spd, 6 cyl, 2.5 L: 18.
+- Curb weight: 3,056 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 BMW 325iC
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 18; Man 5-spd, 6 cyl, 2.5 L: 18.
+
+### 1993 BMW 325iC
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.5 L: 18.
+
+### 1994 BMW 325iC
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20.
+
+### 1995 BMW 325iC
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20.

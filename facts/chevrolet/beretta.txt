@@ -1,0 +1,53 @@
+# Chevrolet Beretta fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
+
+### 1988 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 2,612 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hinge and attachments (structure) 9; Interior/under dash (electrical system) 5; Latch (latches/locks/linkages) 5.
+
+### 1989 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 3-spd, 4 cyl, 2.0 L: 24; Man 5-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 2,612 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Seats 4.
+
+### 1990 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 4 cyl, 2.3 L: 23; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,626 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Interior/under dash (electrical system) 6; Buckle assembly (seat belts) 5; Vehicle speed control 4.
+
+### 1991 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.3 L: 24.
+- Curb weight: 2,626 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Interior/under dash (electrical system) 12; Switch (exterior lighting) 6; Ignition (electrical system) 4.
+
+### 1992 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 6 cyl, 3.1 L: 21; Man 5-spd, 4 cyl, 2.3 L: 22; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,626 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 21; Switch (exterior lighting) 4; Control unit/module (service brakes, hydraulic) 3.
+
+### 1993 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 6 cyl, 3.1 L: 21; Man 5-spd, 4 cyl, 2.3 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,626 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Frontal (air bags) 5; Body (structure) 3.
+
+### 1994 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 20; Man 5-spd, 6 cyl, 3.1 L: 20; Auto 4-spd, 6 cyl, 3.1 L: 21; Man 5-spd, 4 cyl, 2.3 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,650 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Door (structure) 8; Engine (engine and engine cooling) 6.
+
+### 1995 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 2,650 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 20; Door (structure) 7; Automatic transmission (power train) 6.
+
+### 1996 Chevrolet Beretta
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 3-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 26.
+- Curb weight: 2,989 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Gasoline (engine and engine cooling) 10; Alternator/generator/regulator (electrical system) 5.

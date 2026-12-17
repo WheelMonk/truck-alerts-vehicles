@@ -1,0 +1,14 @@
+# BMW 740e fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 BMW 740e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
+
+### 2018 BMW 740e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.
+
+### 2019 BMW 740e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 27.

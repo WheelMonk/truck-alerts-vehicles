@@ -1,0 +1,53 @@
+# Dodge Intrepid fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1993 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.3 L: 21.
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 60; Automatic transmission (power train) 37; Gasoline (engine and engine cooling) 24.
+
+### 1994 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 19-21; Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 120; Fuel injection system (fuel system, gasoline) 64; Headlights (exterior lighting) 40.
+
+### 1995 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 19-21; Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 103; Fuel injection system (fuel system, gasoline) 57; Air conditioner (equipment) 32.
+
+### 1996 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18-19; Auto 4-spd, 6 cyl, 3.3 L: 20.
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 69; Fuel injection system (fuel system, gasoline) 38; Tie rod assembly (steering) 37.
+
+### 1997 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 18-19; Auto 4-spd, 6 cyl, 3.3 L: 20.
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 45; Automatic transmission (power train) 30; Rack and pinion (steering) 20.
+
+### 1998 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 22.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 111; Engine and engine cooling 52; Automatic transmission (power train) 22.
+
+### 1999 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.2 L: 19; Auto 4-spd, 6 cyl, 2.7 L: 22.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 379; Engine and engine cooling 185; Gasoline (engine and engine cooling) 84.
+
+### 2000 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.2 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 438; Engine and engine cooling 248; Gasoline (engine and engine cooling) 45.
+
+### 2001 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.2 L: 19; Auto (S4), 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 2.7 L: 20; Auto (S4), 6 cyl, 2.7 L: 21.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 301; Engine and engine cooling 161; Automatic transmission (power train) 24.
+
+### 2002 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.5 L: 19; Auto (S4), 6 cyl, 2.7 L: 21; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 90; Engine and engine cooling 82; Automatic transmission (power train) 42.
+
+### 2003 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 22.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 33; Engine and engine cooling 23; Automatic transmission (power train) 14.
+
+### 2004 Dodge Intrepid
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19-20; Auto 4-spd, 6 cyl, 2.7 L: 22.
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 38; Engine (engine and engine cooling) 32; Engine 12.

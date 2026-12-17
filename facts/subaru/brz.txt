@@ -1,0 +1,66 @@
+# Subaru BRZ fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,778 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 47; Fuel/propulsion system 4; Electrical system 3.
+
+### 2014 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5.
+
+### 2015 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 27.
+- Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23-24; Auto (S6), 4 cyl, 2.0 L: 27.
+- Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.0 L: 27.
+- Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23-24; Auto (S6), 4 cyl, 2.0 L: 27.
+- Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Subaru BRZ
+- Curb weight: 2,765 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 25.
+- Curb weight: 2,815 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6; Exterior lighting 3.
+
+### 2023 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 25.
+- Curb weight: 2,815 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 25.
+- Curb weight: 2,815 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 25.
+- Curb weight: 2,815 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 25.
+- Curb weight: 2,815 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Subaru BRZ
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 25.

@@ -1,0 +1,17 @@
+# Mitsubishi Wagon fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Mitsubishi Wagon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.
+
+### 1988 Mitsubishi Wagon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.
+
+### 1989 Mitsubishi Wagon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.
+
+### 1990 Mitsubishi Wagon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17.

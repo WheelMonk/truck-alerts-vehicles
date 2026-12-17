@@ -1,0 +1,55 @@
+# Infiniti QX56 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 5,631 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 33; Service brakes, hydraulic 17; Electrical system 14.
+
+### 2005 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 5,631 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 22; Fuel/propulsion system 12; Fuel system, gasoline 11.
+
+### 2006 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 5,661 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 46; Service brakes, hydraulic 11; Electrical system 9.
+
+### 2007 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 5,661 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 9; Suspension 6; Electrical system 3.
+
+### 2008 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 5,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 18; Electrical system 8; Suspension 8.
+
+### 2009 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 5,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 3.
+
+### 2010 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.6 L: 14.
+- Curb weight: 5,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Steering 6; Electrical system 4.
+
+### 2011 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 16.
+- Curb weight: 5,851 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 37; Fuel/propulsion system 18; Suspension 9.
+
+### 2012 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 16.
+- Curb weight: 5,851 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 24; Electrical system 9; Fuel/propulsion system 7.
+
+### 2013 Infiniti QX56
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.6 L: 16.
+- Curb weight: 5,889 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 19; Service brakes 4; Electrical system 3.

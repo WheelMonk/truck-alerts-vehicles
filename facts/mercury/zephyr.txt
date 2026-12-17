@@ -1,0 +1,11 @@
+# Mercury Zephyr fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Mercury Zephyr
+- Curb weight: 2,732-2,945 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Mercury Zephyr
+- Curb weight: 2,756 lb (Transport Canada, across cab, bed and drive versions).

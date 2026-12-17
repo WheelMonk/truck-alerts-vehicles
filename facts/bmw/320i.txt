@@ -1,0 +1,66 @@
+# BMW 320i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 BMW 320i
+- Curb weight: 2,502 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 BMW 320i
+- Curb weight: 2,502 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 BMW 320i
+- Curb weight: 2,449 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 BMW 320i
+- Curb weight: 3,031 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 BMW 320i
+- Curb weight: 3,031 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 BMW 320i
+- Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 BMW 320i
+- Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 BMW 320i
+- Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 BMW 320i
+- Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 BMW 320i
+- Curb weight: 3,175 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 BMW 320i
+- Curb weight: 3,252 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 BMW 320i
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 26-27; Auto (S8), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,252 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 BMW 320i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 3,296-3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Electrical system 10; Fuel/propulsion system 9.
+
+### 2015 BMW 320i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 3,250-3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 12; Fuel/propulsion system 8; Electrical system 5.
+
+### 2016 BMW 320i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 3,250-3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 7; Service brakes 7; Air bags 5.
+
+### 2017 BMW 320i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2018 BMW 320i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28; Man 6-spd, 4 cyl, 2.0 L: 27.
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 5; Air bags 4.

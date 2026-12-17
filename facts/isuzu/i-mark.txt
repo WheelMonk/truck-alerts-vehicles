@@ -1,0 +1,24 @@
+# Isuzu I-Mark fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Isuzu I-Mark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-22; Man 5-spd, 4 cyl, 1.8 L: 23; Auto 3-spd, 4 cyl, 1.8 L, Diesel: 27; Man 5-spd, 4 cyl, 1.8 L, Diesel: 32; Man 4-spd, 4 cyl, 1.8 L, Diesel: 35.
+
+### 1985 Isuzu I-Mark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.8 L: 20-22; Man 5-spd, 4 cyl, 1.8 L: 23.
+
+### 1986 Isuzu I-Mark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 32-34.
+
+### 1987 Isuzu I-Mark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 27-33; Auto 3-spd, 4 cyl, 1.5 L: 28.
+
+### 1988 Isuzu I-Mark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.5 L: 27-33; Auto 3-spd, 4 cyl, 1.5 L: 28.
+
+### 1989 Isuzu I-Mark
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 24; Man 5-spd, 4 cyl, 1.5 L: 26-33; Auto 3-spd, 4 cyl, 1.5 L: 28.
+- Most-reported owner complaints (NHTSA): Module (electrical system) 3.

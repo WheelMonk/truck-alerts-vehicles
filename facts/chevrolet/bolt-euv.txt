@@ -1,0 +1,18 @@
+# Chevrolet Bolt EUV fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Chevrolet Bolt EUV
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Electricity: 115.
+- Curb weight: 3,680 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 9; Electrical system 4; Adaptive cruise control (forward collision avoidance) 3.
+
+### 2023 Chevrolet Bolt EUV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 115.
+- Curb weight: 3,680 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 26; Electrical system 24; Automatic emergency braking (forward collision avoidance) 23.
+
+### 2024 Chevrolet Bolt EUV
+- Curb weight: 3,680 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,35 @@
+# Hyundai Ioniq fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Hyundai Ioniq
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 55-58; Auto (A1), Electricity: 136.
+- Curb weight: 3,014 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 23; Engine 13; Hybrid propulsion system 7.
+
+### 2018 Hyundai Ioniq
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L, Regular Gas and Electricity: 52; Auto (AM6), 4 cyl, 1.6 L: 55-58; Auto (A1), Electricity: 136.
+- Curb weight: 3,014 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Engine 3; Power train 3.
+
+### 2019 Hyundai Ioniq
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L, Regular Gas and Electricity: 52; Auto (AM6), 4 cyl, 1.6 L: 55-58; Auto (A1), Electricity: 136.
+- Curb weight: 3,020-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Service brakes 6; Power train 4.
+
+### 2020 Hyundai Ioniq
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L, Regular Gas and Electricity: 52; Auto (AM6), 4 cyl, 1.6 L: 55-58; Auto (A1), Electricity: 133.
+- Curb weight: 3,020-3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Body (structure) 3; Service brakes 3.
+
+### 2021 Hyundai Ioniq
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 52; Auto (AM-S6), 4 cyl, 1.6 L: 55-59; Auto (A1), Electricity: 133.
+- Curb weight: 3,020-3,371 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Adaptive cruise control (forward collision avoidance) 3; Service brakes 3.
+
+### 2022 Hyundai Ioniq
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 52; Auto (AM-S6), 4 cyl, 1.6 L: 55-59.
+- Curb weight: 3,020-3,371 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 15; Electrical system 6; Warnings (forward collision avoidance) 4.

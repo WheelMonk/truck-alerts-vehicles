@@ -1,0 +1,23 @@
+# Mercedes-Benz R-Class fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2008 Mercedes-Benz R-Class
+- Curb weight: 5,038-5,280 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Mercedes-Benz R-Class
+- Curb weight: 5,038-5,280 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Mercedes-Benz R-Class
+- Curb weight: 5,038-5,269 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Mercedes-Benz R-Class
+- Curb weight: 5,148-5,798 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Mercedes-Benz R-Class
+- Curb weight: 4,916-5,154 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Mercedes-Benz R-Class
+- Curb weight: 5,004-5,247 lb (Transport Canada, across cab, bed and drive versions).

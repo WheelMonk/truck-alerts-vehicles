@@ -1,0 +1,37 @@
+# BMW 530e fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 BMW 530e
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 BMW 530e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 28-29.
+- Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Seat belts 9; Air bags 8.
+
+### 2019 BMW 530e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 28-29.
+- Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Power train 3.
+
+### 2020 BMW 530e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25-27.
+- Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW 530e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25-26.
+- Curb weight: 4,178 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 BMW 530e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25-26.
+- Curb weight: 4,178 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 BMW 530e
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25-26.
+- Curb weight: 4,178 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 BMW 530e
+- Curb weight: 4,178 lb (Transport Canada, across cab, bed and drive versions).

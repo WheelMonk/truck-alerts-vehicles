@@ -1,0 +1,202 @@
+# Nissan Maxima fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.4 L: 20-21; Man 5-spd, 6 cyl, 2.4 L: 21.
+- Most-reported owner complaints (NHTSA): Injectors (fuel system, gasoline) 14; Fuel injection system (fuel system, gasoline) 8.
+
+### 1985 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,060-3,139 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Injectors (fuel system, gasoline) 13; Fuel injection system (fuel system, gasoline) 11; Front underhood (electrical system) 6.
+
+### 1986 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,060-3,139 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Injectors (fuel system, gasoline) 12; Fuel injection system (fuel system, gasoline) 11; Fuel system, gasoline 6.
+
+### 1987 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,060 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 39; Injectors (fuel system, gasoline) 36; Fuel system, gasoline 14.
+
+### 1988 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,060 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 11; Injectors (fuel system, gasoline) 10; Gasoline (engine and engine cooling) 9.
+
+### 1989 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,142 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Filler pipe and cap (fuel system, gasoline) 6; Interior/under dash (electrical system) 6; Automatic transmission (power train) 5.
+
+### 1990 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,142 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Injectors (fuel system, gasoline) 13; Power window devices and controls (visibility) 13; Filler pipe and cap (fuel system, gasoline) 9.
+
+### 1991 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,142 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Recliner (seats) 7; Power window devices and controls (visibility) 5; Automatic transmission (power train) 4.
+
+### 1992 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,142 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 10; Engine (engine and engine cooling) 9; Gasoline (engine and engine cooling) 9.
+
+### 1993 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,142 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 11; Power window devices and controls (visibility) 8; Vehicle speed control 6.
+
+### 1994 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,146 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 13; Engine (engine and engine cooling) 9; Automatic transmission (power train) 8.
+
+### 1995 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,018 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 13; Seats 13; Air bags 11.
+
+### 1996 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,018 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 9; Air bags 7; Automatic transmission (power train) 7.
+
+### 1997 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,018 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Alternator/generator/regulator (electrical system) 27; Electrical system 5; Front underhood (electrical system) 5.
+
+### 1998 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,025 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 11; Alternator/generator/regulator (electrical system) 11; Frontal (air bags) 8.
+
+### 1999 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,018 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 39; Electrical system 16; Engine and engine cooling 16.
+
+### 2000 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,199 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 115; Electrical system 26; Module (electrical system) 25.
+
+### 2001 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 22.
+- Curb weight: 3,199 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Rotor (service brakes, hydraulic) 16; Electrical system 13.
+
+### 2002 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 20; Man 6-spd, 6 cyl, 3.5 L: 21.
+- Curb weight: 3,217 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 21; Headlights (exterior lighting) 20; Vehicle speed control 20.
+
+### 2003 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 20; Man 6-spd, 6 cyl, 3.5 L: 21.
+- Curb weight: 3,217-3,294 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 43; Engine and engine cooling 39; Air bags 27.
+
+### 2004 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 21; Auto 4-spd, 6 cyl, 3.5 L: 21; Man 6-spd, 6 cyl, 3.5 L: 21.
+- Curb weight: 3,463 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 601; Power train 315; Sidewall (tires) 74.
+
+### 2005 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 21; Man 6-spd, 6 cyl, 3.5 L: 21.
+- Curb weight: 3,463 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 469; Automatic transmission (power train) 306; Engine 61.
+
+### 2006 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 21; Man 6-spd, 6 cyl, 3.5 L: 21.
+- Curb weight: 3,474 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 266; Automatic transmission (power train) 127; Engine 47.
+
+### 2007 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 21.
+- Curb weight: 3,618 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 28; Air bags 18; Engine 18.
+
+### 2008 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 21.
+- Curb weight: 3,618 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 23; Body (structure) 16; Power train 6.
+
+### 2009 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 165; Electrical system 78; Air bags 40.
+
+### 2010 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 156; Electrical system 79; Suspension 27.
+
+### 2011 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 23; Power train 21; Electrical system 12.
+
+### 2012 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Electrical system 19; Power train 17.
+
+### 2013 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,574 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 24; Air bags 16; Exterior lighting 8.
+
+### 2014 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,574 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Power train 22; Exterior lighting 17.
+
+### 2016 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 25.
+- Curb weight: 3,565 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 34; Electrical system 28; Service brakes 20.
+
+### 2017 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 25.
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 18; Body (structure) 17; Electrical system 11.
+
+### 2018 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 25.
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 7; Electrical system 5; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2019 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24.
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Power train 3; Service brakes 3.
+
+### 2020 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24.
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 4; Automatic emergency braking (forward collision avoidance) 3; Power train 3.
+
+### 2021 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24.
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24.
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Nissan Maxima
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 24.
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Nissan Maxima
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Nissan Maxima
+- Curb weight: 3,587 lb (Transport Canada, across cab, bed and drive versions).

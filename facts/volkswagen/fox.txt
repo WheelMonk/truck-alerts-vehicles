@@ -1,0 +1,37 @@
+# Volkswagen FOX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Volkswagen FOX
+- Fuel economy, EPA combined mpg: Man 4-spd, 4 cyl, 1.8 L: 25.
+- Curb weight: 2,194 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Cooling system (engine and engine cooling) 4; Heater core (visibility) 3.
+
+### 1988 Volkswagen FOX
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 23; Man 4-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 2,127-2,205 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Cooling system (engine and engine cooling) 5; Heater core (visibility) 5.
+
+### 1989 Volkswagen FOX
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 23; Man 4-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 2,127-2,216 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Cooling system (engine and engine cooling) 3.
+
+### 1990 Volkswagen FOX
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 23; Man 4-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 2,127 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 3.
+
+### 1991 Volkswagen FOX
+- Fuel economy, EPA combined mpg: Man 4-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25.
+- Curb weight: 2,127 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Volkswagen FOX
+- Fuel economy, EPA combined mpg: Man 4-spd, 4 cyl, 1.8 L: 25; Man 5-spd, 4 cyl, 1.8 L: 25.
+- Curb weight: 2,127 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Volkswagen FOX
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 25.
+- Most-reported owner complaints (NHTSA): Cooling system (engine and engine cooling) 5.

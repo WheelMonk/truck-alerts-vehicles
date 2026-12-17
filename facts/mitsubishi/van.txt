@@ -1,0 +1,18 @@
+# Mitsubishi Van fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Mitsubishi Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 18.
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4.
+
+### 1988 Mitsubishi Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 18.
+
+### 1989 Mitsubishi Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 19.
+
+### 1990 Mitsubishi Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 19.

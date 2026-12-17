@@ -1,0 +1,71 @@
+# Infiniti QX60 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2014 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 21-22; Auto (AV-S7), 4 cyl, 2.5 L: 26.
+- Curb weight: 4,321-4,462 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 115; Engine 33; Air bags 25.
+
+### 2015 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22-23; Auto (AV-S7), 4 cyl, 2.5 L: 26.
+- Curb weight: 4,438-4,683 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 21; Engine 16; Electrical system 14.
+
+### 2016 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22-23; Auto (AV-S7), 4 cyl, 2.5 L: 26.
+- Curb weight: 4,438-4,683 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 3; Power train 3.
+
+### 2017 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22; Auto (AV-S7), 4 cyl, 2.5 L: 26.
+- Curb weight: 4,438-4,683 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 21; Electrical system 15; Power train 15.
+
+### 2018 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22.
+- Curb weight: 4,517-4,683 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 13; Engine 10; Service brakes 7.
+
+### 2019 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22.
+- Curb weight: 4,517 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 13; Engine 10; Electrical system 8.
+
+### 2020 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22.
+- Curb weight: 4,517 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6; Electrical system 5; Engine 4.
+
+### 2021 Infiniti QX60
+- Curb weight: 4,517 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Engine 3; Power train 3.
+
+### 2023 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 5; Fuel/propulsion system 4.
+
+### 2024 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 3; Visibility/wiper 3.
+
+### 2025 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24.
+- Curb weight: 4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5; Service brakes 4; Electrical system 3.
+
+### 2026 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24.
+- Curb weight: 4,555 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Engine 3; Seats 3.
+
+### 2027 Infiniti QX60
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24.

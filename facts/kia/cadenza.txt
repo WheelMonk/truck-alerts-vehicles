@@ -1,0 +1,38 @@
+# Kia Cadenza fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2014 Kia Cadenza
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.3 L: 22.
+- Curb weight: 3,785 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 28; Service brakes, hydraulic 16; Electrical system 13.
+
+### 2015 Kia Cadenza
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.3 L: 22.
+- Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Engine 13; Exterior lighting 4.
+
+### 2016 Kia Cadenza
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 22.
+- Curb weight: 3,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Visibility 3; Windshield (visibility) 3.
+
+### 2017 Kia Cadenza
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 23.
+- Curb weight: 3,633-3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 12; Electrical system 6; Fuel/propulsion system 5.
+
+### 2018 Kia Cadenza
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 23.
+- Curb weight: 3,633-3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5.
+
+### 2019 Kia Cadenza
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 23.
+- Curb weight: 3,633-3,770 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Kia Cadenza
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 23.
+- Curb weight: 3,633-3,770 lb (Transport Canada, across cab, bed and drive versions).

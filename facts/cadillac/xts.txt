@@ -1,0 +1,41 @@
+# Cadillac XTS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Cadillac XTS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 17-21.
+- Curb weight: 3,995-4,184 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 41; Suspension 24; Engine 12.
+
+### 2014 Cadillac XTS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 17-21.
+- Curb weight: 4,006-4,215 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Suspension 11; Service brakes 4.
+
+### 2015 Cadillac XTS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 17-21.
+- Curb weight: 4,006-4,215 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2016 Cadillac XTS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 17-21.
+- Curb weight: 4,006-4,215 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7.
+
+### 2017 Cadillac XTS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 17-22.
+- Curb weight: 4,006-4,215 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Suspension 3.
+
+### 2018 Cadillac XTS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 17-22.
+- Curb weight: 4,006-4,215 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Cadillac XTS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 17-22.
+- Curb weight: 4,006-4,200 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Cadillac XTS
+- Curb weight: 4,006-4,200 lb (Transport Canada, across cab, bed and drive versions).

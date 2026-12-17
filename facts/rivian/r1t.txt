@@ -1,0 +1,31 @@
+# Rivian R1T fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Rivian R1T
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 70.
+- Curb weight: 7,147 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 19; Electrical system 10; Adaptive cruise control (forward collision avoidance) 9.
+
+### 2023 Rivian R1T
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 64-78.
+- Curb weight: 7,147 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 14; Electrical system 8; Seats 5.
+
+### 2024 Rivian R1T
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 63-84.
+- Curb weight: 7,147 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Rivian R1T
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 68-87.
+- Curb weight: 7,147 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Suspension 3.
+
+### 2026 Rivian R1T
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 67-87.
+- Curb weight: 7,147 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Rivian R1T
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 67-87.

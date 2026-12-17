@@ -1,0 +1,40 @@
+# Ford Bronco II fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Ford Bronco II
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 14-16; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17.
+- Curb weight: 3,245 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 4; Gasoline (engine and engine cooling) 3.
+
+### 1985 Ford Bronco II
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16; Man 5-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 4 cyl, 2.3 L, Diesel: 25.
+- Curb weight: 3,256 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 3; Switch (electrical system) 3.
+
+### 1986 Ford Bronco II
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 17-18; Man 5-spd, 6 cyl, 2.9 L: 18-19; Man 5-spd, 4 cyl, 2.3 L: 22.
+- Curb weight: 3,049 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 6; Gasoline (engine and engine cooling) 6.
+
+### 1987 Ford Bronco II
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 17-18; Man 5-spd, 6 cyl, 2.9 L: 18-19.
+- Curb weight: 3,175-3,219 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 5; Buckle assembly (seat belts) 4; Front underhood (electrical system) 3.
+
+### 1988 Ford Bronco II
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 17; Man 5-spd, 6 cyl, 2.9 L: 18-19.
+- Curb weight: 3,166-3,267 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Front underhood (electrical system) 4; Ignition (electrical system) 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 1989 Ford Bronco II
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 16-17; Man 5-spd, 6 cyl, 2.9 L: 17-18.
+- Curb weight: 3,287-3,373 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior (visibility) 5; Tank assembly (fuel system, gasoline) 4; Engine (engine and engine cooling) 3.
+
+### 1990 Ford Bronco II
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.9 L: 16-17; Man 5-spd, 6 cyl, 2.9 L: 17-18.
+- Curb weight: 3,287-3,386 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.

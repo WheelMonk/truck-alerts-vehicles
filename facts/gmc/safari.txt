@@ -1,0 +1,104 @@
+# GMC Safari fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 GMC Safari
+- Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 4.3 L: 15-17; Auto 4-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-19; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 22.
+
+### 1986 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17; Man 4-spd, 6 cyl, 4.3 L: 17-18; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
+
+### 1987 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17; Man 5-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 19; Man 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 21.
+
+### 1988 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17; Man 5-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 3,095-3,461 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17; Man 5-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 3,109-3,587 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 3.
+
+### 1990 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Auto 4-spd, 4 cyl, 2.5 L: 19; Man 5-spd, 4 cyl, 2.5 L: 20.
+- Curb weight: 3,113-4,226 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 12; Door (structure) 6.
+
+### 1991 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17.
+- Curb weight: 3,479-4,246 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Automatic transmission (power train) 3; Interior/under dash (electrical system) 3.
+
+### 1992 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,563-4,297 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 19; Torsion bar (suspension) 7; Foundation components (service brakes, hydraulic) 3.
+
+### 1993 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,563-4,284 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 24; Ignition (electrical system) 4; Torsion bar (suspension) 4.
+
+### 1994 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,563-4,284 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 28; Windshield wiper/washer (visibility) 18; Torsion bar (suspension) 13.
+
+### 1995 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,721-4,449 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 39; Torsion bar (suspension) 28; Windshield wiper/washer (visibility) 23.
+
+### 1996 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,931-4,579 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Torsion bar (suspension) 19; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Windshield wiper/washer (visibility) 12.
+
+### 1997 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,931-4,583 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 17; Windshield wiper/washer (visibility) 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8.
+
+### 1998 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Curb weight: 3,964-4,634 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Automatic transmission (power train) 8; Accelerator pedal (vehicle speed control) 4.
+
+### 1999 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-16.
+- Curb weight: 3,964-4,634 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 10; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 9; Disc (service brakes, hydraulic) 3.
+
+### 2000 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,904-4,610 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 14; Latch (latches/locks/linkages) 5; Service brakes, hydraulic 5.
+
+### 2001 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,937-4,663 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Electrical system 4; Service brakes, hydraulic 4.
+
+### 2002 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,937-4,608 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7.
+
+### 2003 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-17.
+- Curb weight: 3,937-4,608 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 2004 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-16.
+- Curb weight: 3,937-4,608 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 GMC Safari
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 14-17.
+- Curb weight: 3,937-4,608 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 GMC Safari
+- Curb weight: 3,937-4,608 lb (Transport Canada, across cab, bed and drive versions).

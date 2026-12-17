@@ -1,0 +1,31 @@
+# Audi 100 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1989 Audi 100
+- Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.3 L: 18; Man 5-spd, 5 cyl, 2.3 L: 18-19.
+- Curb weight: 2,965-3,064 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Audi 100
+- Fuel economy, EPA combined mpg: Auto 3-spd, 5 cyl, 2.3 L: 18; Auto 4-spd, 5 cyl, 2.3 L: 18; Man 5-spd, 5 cyl, 2.3 L: 18.
+- Curb weight: 2,965 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Audi 100
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.3 L: 18; Man 5-spd, 5 cyl, 2.3 L: 18.
+- Curb weight: 2,965-3,263 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Audi 100
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 17-19; Man 5-spd, 6 cyl, 2.8 L: 18-19.
+- Curb weight: 2,965 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Audi 100
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 18-19.
+- Curb weight: 3,384-3,715 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hoses, lines/piping, and fittings (fuel system, gasoline) 5; Gasoline (engine and engine cooling) 3.
+
+### 1994 Audi 100
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18-19.
+- Curb weight: 3,384-3,832 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 6.

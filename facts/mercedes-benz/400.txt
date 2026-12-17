@@ -1,0 +1,25 @@
+# Mercedes-Benz 400 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1992 Mercedes-Benz 400
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 14-16.
+- Curb weight: 3,858 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Mercedes-Benz 400
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.2 L: 14-18.
+- Curb weight: 3,858-4,938 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Mercedes-Benz 400
+- Most-reported owner complaints (NHTSA): Electrical system 4; Engine 3; Seat belts 3.
+
+### 2024 Mercedes-Benz 400
+- Most-reported owner complaints (NHTSA): Service brakes 5.
+
+### 2026 Mercedes-Benz 400
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 79.
+
+### 2027 Mercedes-Benz 400
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 79.

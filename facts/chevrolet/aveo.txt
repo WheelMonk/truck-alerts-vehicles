@@ -1,0 +1,45 @@
+# Chevrolet Aveo fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Chevrolet Aveo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,348-2,370 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 31; Electrical system 27; Engine 21.
+
+### 2005 Chevrolet Aveo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,348-2,370 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 61; Exterior lighting 44; Engine and engine cooling 34.
+
+### 2006 Chevrolet Aveo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,348-2,370 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 60; Air bags 36; Exterior lighting 35.
+
+### 2007 Chevrolet Aveo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,348-2,531 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 63; Electrical system 47; Exterior lighting 29.
+
+### 2008 Chevrolet Aveo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 27.
+- Curb weight: 2,348-2,531 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 64; Electrical system 40; Exterior lighting 28.
+
+### 2009 Chevrolet Aveo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Curb weight: 2,531-2,546 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 49; Engine 36; Engine and engine cooling 25.
+
+### 2010 Chevrolet Aveo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 30.
+- Curb weight: 2,557-2,579 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 23; Electrical system 13; Air bags 9.
+
+### 2011 Chevrolet Aveo
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29.
+- Curb weight: 2,557-2,579 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 22; Electrical system 13; Vehicle speed control 11.

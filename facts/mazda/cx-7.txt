@@ -1,0 +1,35 @@
+# Mazda CX-7 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Mazda CX-7
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.3 L: 18-19.
+- Curb weight: 3,710 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 112; Engine and engine cooling 111; Air bags 101.
+
+### 2008 Mazda CX-7
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.3 L: 18-19.
+- Curb weight: 3,710 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 51; Engine 44; Suspension 38.
+
+### 2009 Mazda CX-7
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.3 L: 18-20.
+- Curb weight: 3,710 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 20; Air bags 17; Engine 12.
+
+### 2010 Mazda CX-7
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.3 L: 19-21; Auto (S5), 4 cyl, 2.5 L: 23.
+- Curb weight: 3,501-4,008 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 52; Air bags 45; Exterior lighting 21.
+
+### 2011 Mazda CX-7
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.3 L: 19-20; Auto (S5), 4 cyl, 2.5 L: 23.
+- Curb weight: 3,501-4,008 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 51; Air bags 42; Exterior lighting 38.
+
+### 2012 Mazda CX-7
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.3 L: 19-20; Auto (S5), 4 cyl, 2.5 L: 22.
+- Curb weight: 3,501-4,008 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 14; Air bags 12; Exterior lighting 7.

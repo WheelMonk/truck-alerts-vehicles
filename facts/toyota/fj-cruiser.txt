@@ -1,0 +1,44 @@
+# Toyota FJ Cruiser fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Toyota FJ Cruiser
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 199; Suspension 78; Windshield (visibility) 66.
+
+### 2008 Toyota FJ Cruiser
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 36; Service brakes, hydraulic 17; Seat belts 13.
+
+### 2009 Toyota FJ Cruiser
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Toyota FJ Cruiser
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 17; Auto 5-spd, 6 cyl, 4.0 L: 18-19.
+- Curb weight: 4,328 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 13; Wheels 11; Body (structure) 10.
+
+### 2011 Toyota FJ Cruiser
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 17; Auto 5-spd, 6 cyl, 4.0 L: 19.
+- Curb weight: 4,328 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 8; Suspension 6; Body (structure) 5.
+
+### 2012 Toyota FJ Cruiser
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 18-19.
+- Curb weight: 4,328 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 11; Steering 9; Seat belts 5.
+
+### 2013 Toyota FJ Cruiser
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 18.
+- Curb weight: 4,328 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 10; Suspension 7; Air bags 3.
+
+### 2014 Toyota FJ Cruiser
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 18.
+- Curb weight: 4,328 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 8; Service brakes 4; Steering 4.

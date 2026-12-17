@@ -1,0 +1,42 @@
+# Mazda 929 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1988 Mazda 929
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,314 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 7; Door (structure) 7; Latch (latches/locks/linkages) 4.
+
+### 1989 Mazda 929
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 18; Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,362 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 19; Automatic transmission (power train) 4; Latch (latches/locks/linkages) 3.
+
+### 1990 Mazda 929
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,492 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Rotor (service brakes, hydraulic) 3; Seat belts 3.
+
+### 1991 Mazda 929
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18.
+- Curb weight: 3,492 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Foundation components (service brakes, hydraulic) 3.
+
+### 1992 Mazda 929
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,622 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seats 7; Vehicle speed control 4; Automatic transmission (power train) 3.
+
+### 1993 Mazda 929
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,622 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 Mazda 929
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,622 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 3.
+
+### 1995 Mazda 929
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.

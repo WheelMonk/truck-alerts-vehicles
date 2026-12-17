@@ -1,0 +1,19 @@
+# Mercedes-Benz 380 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Mercedes-Benz 380
+- Curb weight: 3,589-3,719 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Mercedes-Benz 380
+- Curb weight: 3,638-3,682 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Mercedes-Benz 380
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 3.8 L: 15.
+- Curb weight: 3,638-3,682 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Mercedes-Benz 380
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 3.8 L: 15.
+- Curb weight: 3,726-3,737 lb (Transport Canada, across cab, bed and drive versions).

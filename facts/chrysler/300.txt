@@ -1,0 +1,131 @@
+# Chrysler 300 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1999 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Structure 44; Frontal (air bags) 26; Air bags 23.
+
+### 2000 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Structure 31; Steering 24; Frontal (air bags) 18.
+
+### 2001 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.5 L: 19.
+- Curb weight: 3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 12; Rack and pinion (steering) 11; Automatic transmission (power train) 8.
+
+### 2002 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.5 L: 19.
+- Curb weight: 3,627-3,651 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Frontal (air bags) 6; Power train 6.
+
+### 2003 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.5 L: 19.
+- Curb weight: 3,580-3,651 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 4; Catalytic convertor (engine and engine cooling) 3; Electrical system 3.
+
+### 2004 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19.
+- Curb weight: 3,580-3,651 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Air bags 8; Structure 8.
+
+### 2005 Chrysler 300
+- Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 241; Power train 125; Electrical system 78.
+
+### 2006 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 5-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,765-4,162 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 261; Power train 196; Engine 182.
+
+### 2007 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18-20; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,765-4,162 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 147; Air bags 131; Electrical system 54.
+
+### 2008 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18-20; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,761 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 494; Air bags 185; Engine 53.
+
+### 2009 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,761 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 38; Electrical system 21; Engine 8.
+
+### 2010 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 3,761 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 56; Electrical system 20; Engine 14.
+
+### 2011 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.6 L: 21; Auto 5-spd, 6 cyl, 3.6 L, Gasoline or E85: 21.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 112; Air bags 27; Engine 18.
+
+### 2012 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.4 L: 17; Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 5-spd, 6 cyl, 3.6 L: 21; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 188; Air bags 83; Power train 77.
+
+### 2013 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.4 L: 17; Auto 5-spd, 8 cyl, 5.7 L: 18-19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 127; Power train 58; Engine 36.
+
+### 2014 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.4 L: 17; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 71; Power train 69; Engine 25.
+
+### 2015 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 24; Electrical system 13; Air bags 11.
+
+### 2016 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 15; Electrical system 13; Power train 13.
+
+### 2017 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 29; Body (structure) 8; Air bags 6.
+
+### 2018 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 68; Power train 17; Air bags 14.
+
+### 2019 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 22; Electrical system 22; Exterior lighting 5.
+
+### 2020 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
+- Curb weight: 3,962-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2021 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
+- Curb weight: 4,012-4,381 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Engine 4; Seat belts 3.
+
+### 2022 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
+- Curb weight: 4,012-4,381 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Chrysler 300
+- Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 18; Auto 8-spd, 8 cyl, 5.7 L: 19; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
+- Curb weight: 4,012-4,381 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2024 Chrysler 300
+- Curb weight: 4,012-4,381 lb (Transport Canada, across cab, bed and drive versions).

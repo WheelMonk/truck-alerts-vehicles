@@ -1,0 +1,31 @@
+# Hyundai Santa Cruz fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Hyundai Santa Cruz
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 22; Auto (S8), 4 cyl, 2.5 L: 23.
+- Curb weight: 4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 91; Engine 53; Electrical system 21.
+
+### 2023 Hyundai Santa Cruz
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 22; Auto (S8), 4 cyl, 2.5 L: 23.
+- Curb weight: 4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 26; Engine 21; Electrical system 15.
+
+### 2024 Hyundai Santa Cruz
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 22; Auto (S8), 4 cyl, 2.5 L: 23.
+- Curb weight: 4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 11; Engine 7; Fuel/propulsion system 4.
+
+### 2025 Hyundai Santa Cruz
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 21-22; Auto (S8), 4 cyl, 2.5 L: 24-25.
+- Curb weight: 4,101 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Warnings (forward collision avoidance) 6; Adaptive cruise control (forward collision avoidance) 4; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2026 Hyundai Santa Cruz
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 20-25.
+
+### 2027 Hyundai Santa Cruz
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 20-25.

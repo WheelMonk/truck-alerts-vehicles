@@ -1,0 +1,43 @@
+# Land Rover LR4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Land Rover LR4
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.0 L: 14.
+- Curb weight: 5,853 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 7; Fuel system, gasoline 4; Engine 3.
+
+### 2011 Land Rover LR4
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.0 L: 14.
+- Curb weight: 5,853 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 7; Fuel system, gasoline 4.
+
+### 2012 Land Rover LR4
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.0 L: 14.
+- Curb weight: 5,853 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 7; Fuel system, gasoline 6; Engine 4.
+
+### 2013 Land Rover LR4
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.0 L: 14.
+- Curb weight: 5,617 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 4; Fuel/propulsion system 4; Vehicle speed control 3.
+
+### 2014 Land Rover LR4
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 16.
+- Curb weight: 5,617 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6; Power train 3.
+
+### 2015 Land Rover LR4
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 16.
+- Curb weight: 5,617 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Electrical system 3.
+
+### 2016 Land Rover LR4
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 16.
+- Curb weight: 5,617 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 13; Electrical system 8; Fuel/propulsion system 5.
+
+### 2017 Land Rover LR4
+- Curb weight: 5,617 lb (Transport Canada, across cab, bed and drive versions).

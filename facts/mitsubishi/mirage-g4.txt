@@ -1,0 +1,36 @@
+# Mitsubishi Mirage G4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Mitsubishi Mirage G4
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 35; Auto (variable gear ratios), 3 cyl, 1.2 L: 37.
+- Curb weight: 2,150 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8.
+
+### 2018 Mitsubishi Mirage G4
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 35; Auto (variable gear ratios), 3 cyl, 1.2 L: 37.
+- Curb weight: 2,150 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Body (structure) 3; Electrical system 3.
+
+### 2019 Mitsubishi Mirage G4
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 35; Auto (variable gear ratios), 3 cyl, 1.2 L: 37.
+- Curb weight: 2,150 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Mitsubishi Mirage G4
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 35; Auto (variable gear ratios), 3 cyl, 1.2 L: 37.
+- Curb weight: 2,150 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Mitsubishi Mirage G4
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 35; Auto (variable gear ratios), 3 cyl, 1.2 L: 37.
+
+### 2022 Mitsubishi Mirage G4
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 35; Auto (variable gear ratios), 3 cyl, 1.2 L: 37.
+
+### 2023 Mitsubishi Mirage G4
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 35; Auto (variable gear ratios), 3 cyl, 1.2 L: 37.
+
+### 2024 Mitsubishi Mirage G4
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.2 L: 37.
+- Most-reported owner complaints (NHTSA): Service brakes 3.

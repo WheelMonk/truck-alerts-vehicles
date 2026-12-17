@@ -1,0 +1,49 @@
+# Chrysler 300C fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Chrysler 300C
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18; Auto 5-spd, 8 cyl, 5.7 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20; Auto 4-spd, 6 cyl, 2.7 L: 21.
+- Curb weight: 4,048 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 82; Engine 70; Fuel system, gasoline 57.
+
+### 2006 Chrysler 300C
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.1 L: 15; Auto 5-spd, 6 cyl, 3.5 L: 18; Auto 5-spd, 8 cyl, 5.7 L: 18.
+- Curb weight: 4,065 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 243; Fuel/propulsion system 175; Fuel system, gasoline 164.
+
+### 2007 Chrysler 300C
+- Curb weight: 3,710 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 32; Engine 24; Electrical system 13.
+
+### 2008 Chrysler 300C
+- Curb weight: 4,094-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 15; Air bags 7; Engine 5.
+
+### 2009 Chrysler 300C
+- Curb weight: 4,094-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 6.
+
+### 2010 Chrysler 300C
+- Curb weight: 4,094-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Engine 3.
+
+### 2011 Chrysler 300C
+- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 6; Fuel/propulsion system 4.
+
+### 2012 Chrysler 300C
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 4.
+
+### 2013 Chrysler 300C
+- Most-reported owner complaints (NHTSA): Electrical system 23; Engine 4; Air bags 3.
+
+### 2014 Chrysler 300C
+- Most-reported owner complaints (NHTSA): Electrical system 3; Power train 3.
+
+### 2015 Chrysler 300C
+- Most-reported owner complaints (NHTSA): Electrical system 3; Electronic stability control (esc) 3.
+
+### 2016 Chrysler 300C
+- Most-reported owner complaints (NHTSA): Electrical system 4.

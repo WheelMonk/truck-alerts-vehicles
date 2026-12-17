@@ -1,0 +1,138 @@
+# Toyota Prius fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 41.
+- Curb weight: 2,767 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 26; Tires 22; Electrical system 19.
+
+### 2002 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 41.
+- Curb weight: 2,767 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 57; Electrical system 13; Service brakes, hydraulic 13.
+
+### 2003 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 41.
+- Curb weight: 2,767 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 32; Electrical system 12; Tires 8.
+
+### 2004 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,767 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 164; Electrical system 153; Vehicle speed control 48.
+
+### 2005 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 316; Electrical system 161; Service brakes, hydraulic 98.
+
+### 2006 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 823; Electrical system 149; Headlights (exterior lighting) 121.
+
+### 2007 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 979; Electrical system 235; Service brakes, hydraulic 130.
+
+### 2008 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 553; Electrical system 228; Service brakes, hydraulic 157.
+
+### 2009 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 46.
+- Curb weight: 2,943 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 109; Service brakes, hydraulic 80; Vehicle speed control 67.
+
+### 2010 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 50.
+- Curb weight: 3,042 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes, hydraulic 751; Service brakes 596; Service brakes, electric 502.
+
+### 2011 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 48.
+- Curb weight: 3,042 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 265; Electrical system 61; Exterior lighting 48.
+
+### 2012 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 48; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 50.
+- Curb weight: 3,042 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 195; Electrical system 52; Exterior lighting 36.
+
+### 2013 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 48; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 50.
+- Curb weight: 3,042-3,164 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 241; Electrical system 53; Engine 37.
+
+### 2014 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 48; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 50.
+- Curb weight: 3,042-3,219 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 101; Electrical system 32; Engine 21.
+
+### 2015 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 48; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 50.
+- Curb weight: 3,042-3,164 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 91; Electrical system 26; Power train 13.
+
+### 2016 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 52-56.
+- Curb weight: 3,064 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 40; Engine 18; Service brakes 18.
+
+### 2017 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 52-56; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 54.
+- Curb weight: 3,064 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 26; Service brakes 18; Engine 16.
+
+### 2018 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 52-56; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 54.
+- Curb weight: 3,064 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 6; Exterior lighting 5; Vehicle speed control 4.
+
+### 2019 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 50-56; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 54.
+- Curb weight: 3,064-3,364 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 9; Engine 6; Air bags 4.
+
+### 2020 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 50-56; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 54.
+- Curb weight: 3,064-3,364 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 5; Service brakes 4; Electrical system 3.
+
+### 2021 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 49-56; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 54.
+- Curb weight: 3,064-3,364 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2022 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 49-56; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 54.
+- Curb weight: 3,064-3,364 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Service brakes 4; Air bags 3.
+
+### 2023 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L, Regular Gas and Electricity: 48-52; Auto (variable gear ratios), 4 cyl, 2.0 L: 49-57.
+- Curb weight: 3,097-3,364 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Latches/locks/linkages 3; Power train 3.
+
+### 2024 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L, Regular Gas and Electricity: 48-52; Auto (variable gear ratios), 4 cyl, 2.0 L: 49-57.
+- Curb weight: 3,097-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Exterior lighting 4; Suspension 4.
+
+### 2025 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L, Regular Gas and Electricity: 48-52; Auto (variable gear ratios), 4 cyl, 2.0 L: 49-57.
+- Curb weight: 3,097-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6.
+
+### 2026 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 49-57.
+- Curb weight: 3,097-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Exterior lighting 3.
+
+### 2027 Toyota Prius
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 48-55.

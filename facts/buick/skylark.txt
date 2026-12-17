@@ -1,0 +1,79 @@
+# Buick Skylark fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Buick Skylark
+- Curb weight: 2,491-2,544 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Buick Skylark
+- Curb weight: 2,531-2,579 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Buick Skylark
+- Curb weight: 2,531-2,562 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 2.8 L: 19; Man 4-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 4-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,531-2,562 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Buick Skylark
+- Fuel economy, EPA combined mpg: Man 4-spd, 6 cyl, 2.8 L: 18-19; Auto 3-spd, 6 cyl, 2.8 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 4-spd, 4 cyl, 2.5 L: 25.
+- Curb weight: 2,551-2,588 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Buick Skylark
+- Curb weight: 2,575 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 5-spd, 4 cyl, 2.5 L: 24; Auto 3-spd, 4 cyl, 2.3 L: 25.
+- Curb weight: 2,502-2,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 3.
+
+### 1989 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23; Auto 3-spd, 4 cyl, 2.3 L: 24.
+- Curb weight: 2,502-2,701 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 23; Auto 3-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,608-2,690 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Alternator/generator/regulator (electrical system) 3.
+
+### 1991 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 19; Auto 3-spd, 4 cyl, 2.5 L: 22; Auto 3-spd, 4 cyl, 2.3 L: 24.
+- Curb weight: 2,608-2,690 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 6; Gasoline (engine and engine cooling) 5; Engine (engine and engine cooling) 3.
+
+### 1992 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 2,701 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Gasoline (engine and engine cooling) 3; Ignition (electrical system) 3.
+
+### 1993 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 21; Auto 3-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 2,701 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Steering wheel/handle bar (steering) 4; Vehicle speed control 4.
+
+### 1994 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.3 L: 22; Auto 3-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 2,791-2,855 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 11; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5; Column (steering) 5.
+
+### 1995 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 22; Auto 4-spd, 4 cyl, 2.3 L: 22.
+- Curb weight: 2,791-2,941 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Horn (electrical system) 10; Gasoline (engine and engine cooling) 9.
+
+### 1996 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,917-2,948 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 10; Air bags 7; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6.
+
+### 1997 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,917-2,948 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Frontal (air bags) 7; Gasoline (engine and engine cooling) 7.
+
+### 1998 Buick Skylark
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,948 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Vehicle speed control 4.

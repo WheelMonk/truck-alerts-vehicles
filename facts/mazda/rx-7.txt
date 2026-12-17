@@ -1,0 +1,72 @@
+# Mazda RX-7 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Mazda RX-7
+- Curb weight: 2,346 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Mazda RX-7
+- Curb weight: 2,346 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Mazda RX-7
+- Curb weight: 2,291-2,511 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.1 L: 17; Man 5-spd, 2 cyl, 1.1 L: 17; Man 5-spd, 2 cyl, 1.3 L: 17.
+- Curb weight: 2,291-2,511 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.1 L: 17; Man 5-spd, 2 cyl, 1.1 L: 17; Man 5-spd, 2 cyl, 1.3 L: 17.
+- Curb weight: 2,291-2,511 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 18; Man 5-spd, 1.3 L: 18.
+- Curb weight: 2,511-2,626 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 17; Man 5-spd, 2 cyl, 1.3 L: 17-18.
+- Curb weight: 2,701-2,721 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 10; Fuel system, gasoline 9; Gasoline (engine and engine cooling) 5.
+
+### 1988 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 17; Man 5-spd, 2 cyl, 1.3 L: 17-18.
+- Curb weight: 2,701-3,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 5; Front underhood (electrical system) 3.
+
+### 1989 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 17; Man 5-spd, 2 cyl, 1.3 L: 17-18.
+- Curb weight: 2,701-3,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 14.
+
+### 1990 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 17; Man 5-spd, 2 cyl, 1.3 L: 17-18.
+- Curb weight: 2,769-3,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 8; Retractor (seat belts) 4; Webbing (seat belts) 4.
+
+### 1991 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 17; Man 5-spd, 2 cyl, 1.3 L: 17-18.
+- Curb weight: 2,769-3,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 8; Fuel system, gasoline 3; Retractor (seat belts) 3.
+
+### 1992 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 17; Man 5-spd, 2 cyl, 1.3 L: 18.
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 18; Man 5-spd, 2 cyl, 1.3 L: 18.
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 12; Cooling system (engine and engine cooling) 9; Hoses, lines/piping, and fittings (fuel system, gasoline) 7.
+
+### 1994 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 18; Man 5-spd, 2 cyl, 1.3 L: 18.
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel injection system (fuel system, gasoline) 3.
+
+### 1995 Mazda RX-7
+- Fuel economy, EPA combined mpg: Auto 4-spd, 2 cyl, 1.3 L: 18; Man 5-spd, 2 cyl, 1.3 L: 18.
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 Mazda RX-7
+- Curb weight: 2,798 lb (Transport Canada, across cab, bed and drive versions).

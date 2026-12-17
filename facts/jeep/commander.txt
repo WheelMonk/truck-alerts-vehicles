@@ -1,0 +1,30 @@
+# Jeep Commander fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2006 Jeep Commander
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.7 L: 14-15; Auto 5-spd, 8 cyl, 4.7 L: 15; Auto 5-spd, 6 cyl, 3.7 L: 16.
+- Curb weight: 4,784-5,046 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 717; Power train 231; Engine 214.
+
+### 2007 Jeep Commander
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.7 L: 14-15; Auto 5-spd, 6 cyl, 3.7 L: 15-16; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15.
+- Curb weight: 4,784-5,046 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 506; Engine 227; Power train 175.
+
+### 2008 Jeep Commander
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 14-15; Auto 5-spd, 8 cyl, 5.7 L: 14-15; Auto 5-spd, 6 cyl, 3.7 L: 16.
+- Curb weight: 4,828-5,128 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 259; Engine 82; Power train 38.
+
+### 2009 Jeep Commander
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15; Auto 5-spd, 8 cyl, 4.7 L, Gasoline or E85: 15; Auto 5-spd, 8 cyl, 5.7 L: 15-16; Auto 5-spd, 6 cyl, 3.7 L: 16.
+- Curb weight: 4,828-5,128 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 26; Engine 13; Power train 11.
+
+### 2010 Jeep Commander
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 5.7 L: 15-16; Auto 5-spd, 6 cyl, 3.7 L: 16.
+- Curb weight: 4,720-5,199 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 18; Engine 14; Power train 5.

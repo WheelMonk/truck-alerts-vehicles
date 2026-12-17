@@ -1,0 +1,158 @@
+# Ford Expedition fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1997 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-14; Auto 4-spd, 8 cyl, 4.6 L: 14-15.
+- Curb weight: 4,799-4,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 50; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 46; Vehicle speed control 43.
+
+### 1998 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 8 cyl, 4.6 L: 14-15.
+- Curb weight: 4,806-4,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 60; Engine (engine and engine cooling) 58; Vehicle speed control 42.
+
+### 1999 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 12-13; Auto 4-spd, 8 cyl, 4.6 L: 13-14.
+- Curb weight: 4,799-4,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 115; Tires 96; Tread/belt (tires) 73.
+
+### 2000 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 8 cyl, 4.6 L: 14-15.
+- Curb weight: 4,899 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 157; Tires 94; Cruise control (vehicle speed control) 62.
+
+### 2001 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-14; Auto 4-spd, 8 cyl, 4.6 L: 14-16.
+- Curb weight: 5,344 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 84; Vehicle speed control 72; Engine and engine cooling 63.
+
+### 2002 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 8 cyl, 4.6 L: 14-16.
+- Curb weight: 4,892-5,344 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 50; Vehicle speed control 45; Engine (engine and engine cooling) 37.
+
+### 2003 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 14; Auto 4-spd, 8 cyl, 5.4 L: 14.
+- Curb weight: 5,564-5,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 85; Engine and engine cooling 70; Engine 44.
+
+### 2004 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-14; Auto 4-spd, 8 cyl, 4.6 L: 14-15.
+- Curb weight: 5,564-5,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 32; Electrical system 30; Engine 29.
+
+### 2005 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 14.
+- Curb weight: 5,564 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 72; Vehicle speed control 61; Engine 57.
+
+### 2006 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 14.
+- Curb weight: 5,564 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 87; Engine and engine cooling 61; Electrical system 29.
+
+### 2007 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L: 15.
+- Curb weight: 5,805-6,155 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 23; Tires 23; Engine 21.
+
+### 2008 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L: 14.
+- Curb weight: 5,805 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 26; Service brakes 19; Vehicle speed control 13.
+
+### 2009 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 16.
+- Curb weight: 5,805 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 4; Electrical system 4; Power train 4.
+
+### 2010 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 14-16.
+- Curb weight: 5,805 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Power train 7; Body (structure) 6.
+
+### 2011 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 13-16.
+- Curb weight: 5,805 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 21; Engine 11; Body (structure) 9.
+
+### 2012 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 15-16.
+- Curb weight: 5,805 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 62; Electrical system 20; Vehicle speed control 18.
+
+### 2013 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 15-16.
+- Curb weight: 5,805 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 42; Electrical system 10; Engine 10.
+
+### 2014 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.4 L, Gasoline or E85: 15-16.
+- Curb weight: 5,805 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 32; Electrical system 14; Engine 10.
+
+### 2015 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-18.
+- Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 45; Engine 31; Power train 30.
+
+### 2016 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-18.
+- Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 37; Power train 35; Service brakes 35.
+
+### 2017 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17-18.
+- Curb weight: 5,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 94; Power train 54; Service brakes 43.
+
+### 2018 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 19-20.
+- Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 156; Engine 101; Electrical system 32.
+
+### 2019 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 19-20.
+- Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 223; Seat belts 118; Engine 108.
+
+### 2020 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 19.
+- Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 277; Engine 54; Seat belts 43.
+
+### 2021 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 19.
+- Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 119; Engine 59; Electrical system 27.
+
+### 2022 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17-19.
+- Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Power train 17; Adaptive cruise control (forward collision avoidance) 12.
+
+### 2023 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17-19.
+- Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 17; Power train 11; Engine 6.
+
+### 2024 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17-19.
+- Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Warnings (forward collision avoidance) 10; Service brakes 8.
+
+### 2025 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 5,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Seats 8; Power train 7.
+
+### 2026 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 5,668 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 4; Wheels 4; Electrical system 3.
+
+### 2027 Ford Expedition
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 18.

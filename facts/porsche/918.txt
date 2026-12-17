@@ -1,0 +1,15 @@
+# Porsche 918 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2014 Porsche 918
+- Curb weight: 3,693 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Porsche 918
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.6 L, Premium Gas or Electricity: 22.
+- Curb weight: 3,693 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Porsche 918
+- Curb weight: 3,693 lb (Transport Canada, across cab, bed and drive versions).

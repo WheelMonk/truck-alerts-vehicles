@@ -1,0 +1,46 @@
+# Saturn SC1 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1992 Saturn SC1
+- Most-reported owner complaints (NHTSA): Seat belts 5.
+
+### 1993 Saturn SC1
+- Curb weight: 2,372 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Recliner (seats) 6; Seats 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5.
+
+### 1994 Saturn SC1
+- Curb weight: 2,280 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Recliner (seats) 19; Seats 11; Engine (engine and engine cooling) 7.
+
+### 1995 Saturn SC1
+- Curb weight: 2,280 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Recliner (seats) 11; Seats 8; Gasoline (engine and engine cooling) 4.
+
+### 1996 Saturn SC1
+- Curb weight: 2,280 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Horn (electrical system) 4; Sun/moon roof assembly (visibility) 4; Electrical system 3.
+
+### 1997 Saturn SC1
+- Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 7; Retractor (seat belts) 7; Automatic transmission (power train) 5.
+
+### 1998 Saturn SC1
+- Curb weight: 2,315 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 6; Retractor (seat belts) 4; Sun/moon roof assembly (visibility) 3.
+
+### 1999 Saturn SC1
+- Curb weight: 2,372 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 3.
+
+### 2000 Saturn SC1
+- Curb weight: 2,366 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 Saturn SC1
+- Curb weight: 2,383 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 3.
+
+### 2002 Saturn SC1
+- Curb weight: 2,383 lb (Transport Canada, across cab, bed and drive versions).

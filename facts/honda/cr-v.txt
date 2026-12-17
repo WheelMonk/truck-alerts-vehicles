@@ -1,0 +1,159 @@
+# Honda CR-V fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1997 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 3,080 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 21; Electrical system 13; Switch (electrical system) 11.
+
+### 1998 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20-21; Man 5-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 3,080 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 18; Air bags 13; Switch (electrical system) 13.
+
+### 1999 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 3,201 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Electrical system 17; Engine (engine and engine cooling) 10.
+
+### 2000 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 3,201 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 40; Tires 10; Electrical system 6.
+
+### 2001 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 3,201 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 49; Engine (engine and engine cooling) 12; Engine 9.
+
+### 2002 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21-23; Man 5-spd, 4 cyl, 2.4 L: 21.
+- Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 122; Electrical system 62; Exterior lighting 46.
+
+### 2003 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21-22; Man 5-spd, 4 cyl, 2.4 L: 21.
+- Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 103; Electrical system 54; Cooling system (engine and engine cooling) 32.
+
+### 2004 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 21-22; Man 5-spd, 4 cyl, 2.4 L: 21.
+- Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 92; Electrical system 56; Engine and engine cooling 56.
+
+### 2005 Honda CR-V
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,263 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 120; Exterior lighting 116; Electrical system 71.
+
+### 2006 Honda CR-V
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.4 L: 21; Auto 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,373-3,494 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 106; Electrical system 74; Air bags 70.
+
+### 2007 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,404-3,536 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 264; Electrical system 262; Latches/locks/linkages 220.
+
+### 2008 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,404-3,536 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 319; Electrical system 217; Latches/locks/linkages 194.
+
+### 2009 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,404-3,536 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 174; Electrical system 42; Body (structure) 20.
+
+### 2010 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 23-24.
+- Curb weight: 3,521-3,536 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 215; Engine 53; Electrical system 40.
+
+### 2011 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 23-24.
+- Curb weight: 3,521-3,536 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 294; Electrical system 54; Engine 37.
+
+### 2012 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 25-26.
+- Curb weight: 3,305-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 89; Electrical system 64; Power train 47.
+
+### 2013 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 25-26.
+- Curb weight: 3,305-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 97; Power train 94; Electrical system 34.
+
+### 2014 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 2.4 L: 25-26.
+- Curb weight: 3,364-3,490 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 191; Electrical system 74; Power train 65.
+
+### 2015 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 28-29.
+- Curb weight: 3,375-3,497 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 243; Power train 150; Electrical system 80.
+
+### 2016 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 27-29.
+- Curb weight: 3,375-3,497 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 104; Fuel/propulsion system 66; Electrical system 64.
+
+### 2017 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 27-28; Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30.
+- Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 535; Electrical system 398; Fuel/propulsion system 351.
+
+### 2018 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 27-28; Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30.
+- Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 533; Fuel/propulsion system 382; Steering 333.
+
+### 2019 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 27-28; Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30.
+- Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 259; Steering 198; Electrical system 154.
+
+### 2020 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 38.
+- Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 78; Engine 69; Electrical system 58.
+
+### 2021 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 38.
+- Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 120; Automatic emergency braking (forward collision avoidance) 91; Engine 73.
+
+### 2022 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 38.
+- Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 147; Automatic emergency braking (forward collision avoidance) 49; Electrical system 42.
+
+### 2023 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 37-40.
+- Curb weight: 3,525-3,635 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 398; Electrical system 36; Service brakes 31.
+
+### 2024 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 37-40.
+- Curb weight: 3,525-3,635 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 152; Visibility/wiper 50; Engine 45.
+
+### 2025 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 37-40; Auto (A1), Electricity and Hydrogen: 39.
+- Curb weight: 3,525-3,635 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 75; Visibility/wiper 42; Service brakes 34.
+
+### 2026 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 35-40; Auto (A1), Electricity and Hydrogen: 39.
+- Curb weight: 3,525-3,635 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 40; Visibility/wiper 35; Steering 27.
+
+### 2027 Honda CR-V
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 35-40.
+- Most-reported owner complaints (NHTSA): Service brakes 3.

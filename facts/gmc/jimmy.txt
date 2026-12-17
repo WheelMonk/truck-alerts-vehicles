@@ -1,0 +1,104 @@
+# GMC Jimmy fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-18; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 6 cyl, 2.8 L: 18-19; Man 4-spd, 4 cyl, 2.0 L: 20-22; Man 5-spd, 4 cyl, 2.0 L: 20-23; Auto 3-spd, 4 cyl, 2.0 L: 21.
+
+### 1985 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16-17; Man 4-spd, 6 cyl, 2.8 L: 16-19; Man 5-spd, 6 cyl, 2.8 L: 16-19; Auto 4-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 19-20; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 21-22.
+- Curb weight: 2,899-3,146 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Man 4-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 6 cyl, 2.8 L: 16-17; Man 4-spd, 6 cyl, 2.8 L: 16-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17; Man 5-spd, 6 cyl, 2.8 L: 17; Auto 4-spd, 4 cyl, 2.5 L: 19-20; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-22.
+- Curb weight: 2,903-3,159 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 8 cyl, 5.7 L: 13; Man 4-spd, 8 cyl, 5.0 L: 13; Auto 3-spd, 6 cyl, 2.8 L: 16; Auto 4-spd, 6 cyl, 2.8 L: 16-17; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 16; Man 4-spd, 6 cyl, 2.8 L: 16-17; Man 5-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 4 cyl, 2.5 L: 18-19; Auto 3-spd, 4 cyl, 2.5 L: 19; Man 4-spd, 4 cyl, 2.5 L: 20-21; Man 5-spd, 4 cyl, 2.5 L: 20-21.
+- Curb weight: 2,888-3,155 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 6 cyl, 2.8 L: 17-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17; Man 4-spd, 6 cyl, 2.8 L: 17-18; Man 5-spd, 6 cyl, 2.8 L: 17-19; Auto 4-spd, 4 cyl, 2.5 L: 20; Man 5-spd, 4 cyl, 2.5 L: 22.
+- Curb weight: 2,877-3,164 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seats 3.
+
+### 1989 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 13; Auto 4-spd, 8 cyl, 5.7 L: 14; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17; Man 5-spd, 6 cyl, 2.8 L: 18-19.
+- Curb weight: 3,047-3,327 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.7 L: 13; Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17.
+- Curb weight: 3,591-3,982 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5.
+
+### 1991 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 4-spd, 8 cyl, 5.7 L: 12; Auto 4-spd, 8 cyl, 5.7 L: 13; Man 5-spd, 6 cyl, 4.3 L: 16-18; Auto 4-spd, 6 cyl, 4.3 L: 17-18; Auto 4-spd, 8 cyl, 6.2 L, Diesel: 17.
+- Curb weight: 3,197-3,728 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 72; Buckle assembly (seat belts) 5; Rear/other (seat belts) 5.
+
+### 1992 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 16-17.
+- Curb weight: 3,230-3,704 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 75; Pads (service brakes, hydraulic) 4; Anchorage (seat belts) 3.
+
+### 1993 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-18; Man 5-spd, 6 cyl, 4.3 L: 16-18.
+- Curb weight: 3,206-3,757 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 150; Vehicle speed control 8; Foundation components (service brakes, hydraulic) 6.
+
+### 1994 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 16-17; Auto 4-spd, 6 cyl, 4.3 L: 17-18.
+- Curb weight: 3,206-3,757 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 235; Gas recirculation valve (egr valve) (engine and engine cooling) 13; Foundation components (service brakes, hydraulic) 11.
+
+### 1995 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 5.2 L: 17; Man 5-spd, 6 cyl, 4.3 L: 18.
+- Curb weight: 3,285-3,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 185; Windshield wiper/washer (visibility) 36; Gas recirculation valve (egr valve) (engine and engine cooling) 33.
+
+### 1996 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-18.
+- Curb weight: 3,605-3,982 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 127; Motor (visibility) 35; Windshield wiper/washer (visibility) 27.
+
+### 1997 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16-17; Man 5-spd, 6 cyl, 4.3 L: 17-19.
+- Curb weight: 3,605-3,982 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 38; Upper ball joint (suspension) 29; Automatic transmission (power train) 22.
+
+### 1998 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16; Man 5-spd, 6 cyl, 4.3 L: 16-18.
+- Curb weight: 3,629-4,065 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 30; Motor (visibility) 25; Automatic transmission (power train) 17.
+
+### 1999 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-17; Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Curb weight: 3,629-4,308 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Wheel bearing (suspension) 10; Lower ball joint (suspension) 9; Automatic transmission (power train) 8.
+
+### 2000 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 15-18; Auto 4-spd, 6 cyl, 4.3 L: 16-17.
+- Curb weight: 3,629-4,065 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Wheel bearing (suspension) 15; Automatic transmission (power train) 13.
+
+### 2001 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,997-4,165 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7; Wheel bearing (suspension) 6; Brake lights (exterior lighting) 5.
+
+### 2002 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 14-16; Auto 4-spd, 6 cyl, 4.3 L: 15-17.
+- Curb weight: 3,997-4,165 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 GMC Jimmy
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15-17; Man 5-spd, 6 cyl, 4.3 L: 15-16.
+- Curb weight: 3,847-4,045 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 GMC Jimmy
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 4.3 L: 15-16.
+- Curb weight: 3,847-4,045 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2005 GMC Jimmy
+- Curb weight: 3,847 lb (Transport Canada, across cab, bed and drive versions).

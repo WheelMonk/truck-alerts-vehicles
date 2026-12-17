@@ -1,0 +1,57 @@
+# Porsche 928 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Porsche 928
+- Curb weight: 3,384 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Porsche 928
+- Curb weight: 3,351 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Porsche 928
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 15; Man 5-spd, 8 cyl, 4.7 L: 15.
+- Curb weight: 3,351 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Porsche 928
+- Curb weight: 3,351 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Porsche 928
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17; Man 5-spd, 8 cyl, 5.0 L: 17.
+- Curb weight: 3,351 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Porsche 928
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16; Man 5-spd, 8 cyl, 5.0 L: 16.
+- Curb weight: 3,483 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Porsche 928
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16; Man 5-spd, 8 cyl, 5.0 L: 16.
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Porsche 928
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 14-15; Auto 4-spd, 8 cyl, 5.0 L: 15.
+- Curb weight: 3,483 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Porsche 928
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 15.
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Porsche 928
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.0 L: 14; Auto 4-spd, 8 cyl, 4.9 L: 15; Auto 4-spd, 8 cyl, 5.0 L: 15.
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Porsche 928
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Porsche 928
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 8 cyl, 5.4 L: 15.
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 Porsche 928
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 8 cyl, 5.4 L: 15.
+- Curb weight: 3,591 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Porsche 928
+- Fuel economy, EPA combined mpg: Man 5-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 8 cyl, 5.4 L: 15.
+- Curb weight: 3,591 lb (Transport Canada, across cab, bed and drive versions).

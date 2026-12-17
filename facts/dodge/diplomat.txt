@@ -1,0 +1,38 @@
+# Dodge DIPLOMAT fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Dodge DIPLOMAT
+- Curb weight: 3,252-3,686 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Dodge DIPLOMAT
+- Curb weight: 3,373 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Dodge DIPLOMAT
+- Curb weight: 3,563 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Dodge DIPLOMAT
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 13-15.
+- Curb weight: 3,563 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Dodge DIPLOMAT
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12-17.
+- Curb weight: 3,558 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Dodge DIPLOMAT
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12-16.
+- Curb weight: 3,565 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Dodge DIPLOMAT
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12-17.
+- Curb weight: 3,558 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Dodge DIPLOMAT
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12-18.
+- Curb weight: 3,567 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Dodge DIPLOMAT
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.2 L: 12-17.
+- Curb weight: 3,580 lb (Transport Canada, across cab, bed and drive versions).

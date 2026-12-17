@@ -1,0 +1,91 @@
+# Audi S8 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Audi S8
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.2 L: 15.
+- Curb weight: 4,068 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 15.
+- Curb weight: 4,068 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 16.
+- Curb weight: 4,068 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 5.2 L: 15.
+- Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 5.2 L: 15.
+- Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Sun/moon roof assembly (visibility) 3.
+
+### 2009 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S6), 10 cyl, 5.2 L: 15.
+- Curb weight: 4,586 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 4,641 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 11.
+
+### 2014 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 4,641 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2015 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 20.
+- Curb weight: 4,685 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5.
+
+### 2016 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 4,685 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 4,685 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 4,685 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Audi S8
+- Curb weight: 4,685 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 16.
+- Curb weight: 5,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 16.
+- Curb weight: 5,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17.
+- Curb weight: 5,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 5,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 5,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 5,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.
+- Curb weight: 5,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Audi S8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 18.

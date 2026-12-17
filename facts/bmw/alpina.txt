@@ -1,0 +1,59 @@
+# BMW Alpina fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2008 BMW Alpina
+- Curb weight: 4,486 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16-17.
+
+### 2012 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 16-17.
+
+### 2013 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+
+### 2014 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+
+### 2015 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+
+### 2016 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18.
+
+### 2017 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 18.
+
+### 2018 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+
+### 2019 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
+
+### 2020 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 20.
+- Curb weight: 4,877 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17-19.
+- Curb weight: 4,877 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17-19.
+- Curb weight: 4,877 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
+
+### 2024 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
+
+### 2025 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.
+
+### 2026 BMW Alpina
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17.

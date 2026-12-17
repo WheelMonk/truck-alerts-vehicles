@@ -1,0 +1,78 @@
+# Volvo XC70 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Volvo XC70
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 19; Vehicle speed control 14; Electrical system 5.
+
+### 2002 Volvo XC70
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 11; Vehicle speed control 7; Fuel/propulsion system 5.
+
+### 2003 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 19.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Air bags 4; Electrical system 3.
+
+### 2004 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 19.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 24; Electrical system 14; Front (suspension) 7.
+
+### 2005 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 19.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Electrical system 3.
+
+### 2006 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 19.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 4.
+
+### 2007 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S5), 5 cyl, 2.5 L: 19.
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Air bags 4; Seat belts 4.
+
+### 2008 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 17.
+- Curb weight: 4,169 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 8; Air bags 4; Electrical system 4.
+
+### 2009 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 18; Auto (S6), 6 cyl, 3.2 L: 18.
+- Curb weight: 4,169 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Wheels 4.
+
+### 2010 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 18; Auto (S6), 6 cyl, 3.2 L: 18.
+- Curb weight: 4,169 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Wheels 4.
+
+### 2011 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.2 L: 20-21.
+- Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.2 L: 20-21.
+- Curb weight: 3,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 5; Body (structure) 3.
+
+### 2013 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.2 L: 20-21.
+- Curb weight: 4,147 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 3; Visibility/wiper 3.
+
+### 2014 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.2 L: 21.
+- Curb weight: 4,147 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (S6), 6 cyl, 3.2 L: 21; Auto (S8), 4 cyl, 2.0 L: 27.
+- Curb weight: 4,147 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Power train 3.
+
+### 2016 Volvo XC70
+- Fuel economy, EPA combined mpg: Auto (S6), 5 cyl, 2.5 L: 21; Auto (S8), 4 cyl, 2.0 L: 26.
+- Curb weight: 4,012-4,145 lb (Transport Canada, across cab, bed and drive versions).

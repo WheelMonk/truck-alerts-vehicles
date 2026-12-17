@@ -1,0 +1,96 @@
+# BMW 540i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1994 BMW 540i
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 17.
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
+
+### 1995 BMW 540i
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.0 L: 16; Auto 5-spd, 8 cyl, 4.0 L: 18.
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 BMW 540i
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 BMW 540i
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.4 L: 16; Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Radiator assembly (engine and engine cooling) 9.
+
+### 1998 BMW 540i
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.4 L: 16; Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Radiator assembly (engine and engine cooling) 7; Cooling system (engine and engine cooling) 3; Gasoline (engine and engine cooling) 3.
+
+### 1999 BMW 540i
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 16-18; Man 6-spd, 8 cyl, 4.4 L: 16.
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Radiator assembly (engine and engine cooling) 3; Steering 3.
+
+### 2000 BMW 540i
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 16-18; Man 6-spd, 8 cyl, 4.4 L: 16.
+- Curb weight: 3,748-4,057 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5; Radiator assembly (engine and engine cooling) 5; Electrical system 4.
+
+### 2001 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 16; Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 3,748-4,057 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Electrical system 3.
+
+### 2002 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.4 L: 16; Man 6-spd, 8 cyl, 4.4 L: 16; Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 3,748-4,057 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Steering 5.
+
+### 2003 BMW 540i
+- Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 4.4 L: 16; Auto (S5), 8 cyl, 4.4 L: 17; Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 3,748-4,057 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-24.
+- Curb weight: 3,682-3,825 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5; Electrical system 4; Seats 4.
+
+### 2018 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23-24.
+- Curb weight: 4,019 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 14; Seat belts 11; Seats 10.
+
+### 2019 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
+- Curb weight: 4,019 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25.
+- Curb weight: 4,019 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26-27.
+- Curb weight: 3,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 3; Service brakes 3.
+
+### 2022 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25-27.
+- Curb weight: 3,847 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6.
+
+### 2023 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25-27.
+- Curb weight: 3,847 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 28.
+- Curb weight: 3,847 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 28.
+
+### 2026 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 28.
+
+### 2027 BMW 540i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 28.

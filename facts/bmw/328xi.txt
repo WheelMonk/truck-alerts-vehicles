@@ -1,0 +1,32 @@
+# BMW 328xi fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 BMW 328xi
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,583-3,737 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 61; Air bags 40; Engine 36.
+
+### 2008 BMW 328xi
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 45; Engine 32; Air bags 16.
+
+### 2009 BMW 328xi
+- Most-reported owner complaints (NHTSA): Electrical system 5; Fuel/propulsion system 4; Engine 3.
+
+### 2010 BMW 328xi
+- Most-reported owner complaints (NHTSA): Electrical system 7; Air bags 5; Engine 4.
+
+### 2011 BMW 328xi
+- Most-reported owner complaints (NHTSA): Engine 24; Electrical system 17; Air bags 12.
+
+### 2013 BMW 328xi
+- Most-reported owner complaints (NHTSA): Engine 7; Power train 7; Air bags 3.
+
+### 2014 BMW 328xi
+- Most-reported owner complaints (NHTSA): Body (structure) 3; Electrical system 3; Engine and engine cooling 3.
+
+### 2015 BMW 328xi
+- Most-reported owner complaints (NHTSA): Service brakes 5; Electrical system 4.

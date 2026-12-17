@@ -1,0 +1,45 @@
+# BMW 740iL fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1993 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 16.
+
+### 1994 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 17.
+- Curb weight: 4,057 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.0 L: 17.
+- Curb weight: 4,200 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 3.
+
+### 1996 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 4,288 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 4,288 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 4; Suspension 4.
+
+### 1998 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 4,288 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Radiator assembly (engine and engine cooling) 4; Fuel system, gasoline 3.
+
+### 1999 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 4,288 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2000 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 4,288 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 3.
+
+### 2001 BMW 740iL
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 18.
+- Curb weight: 4,288 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3; Electrical system 3; Fuel system, gasoline 3.

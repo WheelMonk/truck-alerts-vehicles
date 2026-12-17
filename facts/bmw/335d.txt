@@ -1,0 +1,19 @@
+# BMW 335d fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2009 BMW 335d
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L, Diesel: 27.
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2010 BMW 335d
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L, Diesel: 27.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 3.
+
+### 2011 BMW 335d
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L, Diesel: 27.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Engine 8; Air bags 7.

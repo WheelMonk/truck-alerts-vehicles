@@ -1,0 +1,34 @@
+# Chevrolet Lumina APV fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Chevrolet Lumina APV
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18.
+- Curb weight: 3,468 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 12; Recliner (seats) 12; Door (structure) 11.
+
+### 1991 Chevrolet Lumina APV
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18.
+- Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 6; Latch (latches/locks/linkages) 6; Retractor (seat belts) 5.
+
+### 1992 Chevrolet Lumina APV
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17; Auto 3-spd, 6 cyl, 3.1 L: 18.
+- Curb weight: 3,468 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hoses, lines/piping, and fittings (service brakes, hydraulic) 15; Retractor (seat belts) 13; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8.
+
+### 1993 Chevrolet Lumina APV
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
+- Curb weight: 3,468 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 6; Windshield wiper/washer (visibility) 5; Engine (engine and engine cooling) 3.
+
+### 1994 Chevrolet Lumina APV
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 11; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 6; Cooling unit and lines (power train) 4.
+
+### 1995 Chevrolet Lumina APV
+- Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 23; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8; Motor (visibility) 8.
+
+### 1996 Chevrolet Lumina APV
+- Most-reported owner complaints (NHTSA): Motor (visibility) 4; Windshield wiper/washer (visibility) 4; Door (structure) 3.

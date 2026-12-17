@@ -1,0 +1,13 @@
+# Volvo EX40 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2025 Volvo EX40
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 94-106.
+- Curb weight: 4,407-4,623 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Volvo EX40
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 94-106.
+- Curb weight: 4,407-4,623 lb (Transport Canada, across cab, bed and drive versions).

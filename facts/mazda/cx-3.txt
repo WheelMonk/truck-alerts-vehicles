@@ -1,0 +1,36 @@
+# Mazda CX-3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2016 Mazda CX-3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29-31.
+- Curb weight: 2,811-2,952 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Exterior lighting 6; Back over prevention 5.
+
+### 2017 Mazda CX-3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29-31.
+- Curb weight: 2,811-2,952 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 8; Engine 3.
+
+### 2018 Mazda CX-3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29-31.
+- Curb weight: 2,811-2,952 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Mazda CX-3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29-31.
+- Curb weight: 2,795-2,987 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Steering 5.
+
+### 2020 Mazda CX-3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29-31.
+- Curb weight: 2,795-2,987 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Mazda CX-3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29-31.
+- Curb weight: 2,795-2,987 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 3.
+
+### 2022 Mazda CX-3
+- Curb weight: 2,795-2,987 lb (Transport Canada, across cab, bed and drive versions).

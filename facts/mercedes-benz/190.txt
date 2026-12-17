@@ -1,0 +1,45 @@
+# Mercedes-Benz 190 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21; Auto 4-spd, 4 cyl, 2.2 L, Diesel: 28-29; Man 5-spd, 4 cyl, 2.2 L, Diesel: 30.
+- Curb weight: 2,646-2,657 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 18; Man 5-spd, 4 cyl, 2.3 L: 20; Auto 4-spd, 4 cyl, 2.2 L, Diesel: 27; Man 5-spd, 4 cyl, 2.2 L, Diesel: 30.
+- Curb weight: 2,668-2,701 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 19-20; Man 5-spd, 4 cyl, 2.3 L: 19-20; Auto 4-spd, 5 cyl, 2.5 L, Diesel: 28; Man 5-spd, 5 cyl, 2.5 L, Diesel: 28.
+- Curb weight: 2,745-3,031 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.6 L: 18; Auto 4-spd, 4 cyl, 2.3 L: 19-20; Man 5-spd, 4 cyl, 2.3 L: 19-21; Auto 4-spd, 5 cyl, 2.5 L, Diesel: 26-28; Man 5-spd, 5 cyl, 2.5 L, Diesel: 28.
+- Curb weight: 2,778-3,009 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.6 L: 19; Man 5-spd, 6 cyl, 2.6 L: 19; Auto 4-spd, 4 cyl, 2.3 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21; Auto 4-spd, 5 cyl, 2.5 L, Diesel: 28.
+- Curb weight: 2,789-2,877 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.6 L: 19; Man 5-spd, 6 cyl, 2.6 L: 20; Auto 4-spd, 5 cyl, 2.5 L, Diesel: 27.
+- Curb weight: 2,954 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.6 L: 18; Man 5-spd, 6 cyl, 2.6 L: 20.
+- Curb weight: 2,954 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 17; Auto 4-spd, 6 cyl, 2.6 L: 19; Man 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 6 cyl, 2.6 L: 20; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 21.
+- Curb weight: 2,899-2,954 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 20; Auto 4-spd, 6 cyl, 2.6 L: 20; Man 5-spd, 6 cyl, 2.6 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21.
+- Curb weight: 2,899-2,954 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Mercedes-Benz 190
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 20; Auto 4-spd, 6 cyl, 2.6 L: 20; Man 5-spd, 6 cyl, 2.6 L: 20; Man 5-spd, 4 cyl, 2.3 L: 21.
+- Curb weight: 2,899-3,042 lb (Transport Canada, across cab, bed and drive versions).

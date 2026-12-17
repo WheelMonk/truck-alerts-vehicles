@@ -1,0 +1,21 @@
+# Pontiac Montana SV6 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Pontiac Montana SV6
+- Curb weight: 4,206-4,575 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Pontiac Montana SV6
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-19; Auto 4-spd, 6 cyl, 3.9 L: 19.
+- Curb weight: 4,206-4,575 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2007 Pontiac Montana SV6
+- Curb weight: 4,206-4,308 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2008 Pontiac Montana SV6
+- Curb weight: 4,206-4,308 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Pontiac Montana SV6
+- Curb weight: 4,206-4,308 lb (Transport Canada, across cab, bed and drive versions).

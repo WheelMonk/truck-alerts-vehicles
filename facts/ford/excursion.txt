@@ -1,0 +1,29 @@
+# Ford Excursion fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 Ford Excursion
+- Curb weight: 7,189-7,688 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 97; Tread/belt (tires) 52; Electrical system 41.
+
+### 2001 Ford Excursion
+- Curb weight: 6,649-7,688 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 31; Engine (engine and engine cooling) 17; Tread/belt (tires) 15.
+
+### 2002 Ford Excursion
+- Curb weight: 6,649-7,688 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tires 16; Engine and engine cooling 15; Vehicle speed control 14.
+
+### 2003 Ford Excursion
+- Curb weight: 7,189 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Diesel (engine and engine cooling) 9; Engine (engine and engine cooling) 8.
+
+### 2004 Ford Excursion
+- Curb weight: 6,649-7,189 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Wiring (electrical system) 8; Diesel (engine and engine cooling) 7.
+
+### 2005 Ford Excursion
+- Curb weight: 6,649-7,189 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Engine 9; Fuel system, diesel 6.

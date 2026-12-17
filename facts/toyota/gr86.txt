@@ -1,0 +1,30 @@
+# Toyota GR86 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Toyota GR86
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 25.
+- Curb weight: 2,818 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 13; Exterior lighting 5.
+
+### 2023 Toyota GR86
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 25.
+- Curb weight: 2,818 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 11; Fuel/propulsion system 3.
+
+### 2024 Toyota GR86
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 24.
+- Curb weight: 2,818 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2025 Toyota GR86
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 24.
+- Curb weight: 2,818 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Toyota GR86
+- Curb weight: 2,818 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Toyota GR86
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S6), 4 cyl, 2.4 L: 24.

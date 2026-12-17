@@ -1,0 +1,57 @@
+# Lincoln Aviator fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.6 L: 14.
+- Curb weight: 5,002 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 24; Automatic transmission (power train) 16; Engine and engine cooling 12.
+
+### 2004 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.6 L: 13-14.
+- Curb weight: 5,002 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 12; Body (structure) 10; Engine and engine cooling 10.
+
+### 2005 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.6 L: 13.
+- Curb weight: 5,002 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 25; Power train 5; Automatic transmission (power train) 4.
+
+### 2020 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 20-21; Auto (S10), 6 cyl, 3.0 L, Regular Gas and Electricity: 23.
+- Curb weight: 4,863-5,679 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 46; Power train 28; Service brakes 9.
+
+### 2021 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 20-21; Auto (S10), 6 cyl, 3.0 L, Regular Gas and Electricity: 23.
+- Curb weight: 4,863-5,679 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Engine 6; Visibility/wiper 5.
+
+### 2022 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 20-21; Auto (S10), 6 cyl, 3.0 L, Regular Gas and Electricity: 23.
+- Curb weight: 4,863-5,679 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 15; Engine 13; Fuel/propulsion system 8.
+
+### 2023 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 19-21; Auto (S10), 6 cyl, 3.0 L, Regular Gas and Electricity: 23.
+- Curb weight: 4,863-5,679 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 7; Back over prevention 3.
+
+### 2024 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 20-21.
+- Curb weight: 4,863-5,679 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 20-21.
+- Curb weight: 4,852-4,969 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Seats 4; Service brakes 4.
+
+### 2026 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 20-21.
+- Curb weight: 4,852-4,969 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seats 3.
+
+### 2027 Lincoln Aviator
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 20.

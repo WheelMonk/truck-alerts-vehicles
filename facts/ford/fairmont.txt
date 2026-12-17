@@ -1,0 +1,11 @@
+# Ford Fairmont fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Ford Fairmont
+- Curb weight: 2,727-2,937 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Ford Fairmont
+- Curb weight: 2,729-2,937 lb (Transport Canada, across cab, bed and drive versions).

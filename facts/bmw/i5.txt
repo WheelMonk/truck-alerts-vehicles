@@ -1,0 +1,22 @@
+# BMW i5 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 BMW i5
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 85-105.
+- Curb weight: 5,027-5,247 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Electronic stability control (esc) 5; Service brakes 4.
+
+### 2025 BMW i5
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 84-105.
+- Curb weight: 5,027-5,247 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Automatic emergency braking (forward collision avoidance) 3; Service brakes 3.
+
+### 2026 BMW i5
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 91-110.
+- Curb weight: 5,027-5,247 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 BMW i5
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 91-116.

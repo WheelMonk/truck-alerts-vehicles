@@ -1,0 +1,27 @@
+# Nissan Versa Note fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2014 Nissan Versa Note
+- Curb weight: 2,485 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 55; Engine 23; Air bags 19.
+
+### 2015 Nissan Versa Note
+- Curb weight: 2,416 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 21; Air bags 11; Electrical system 11.
+
+### 2016 Nissan Versa Note
+- Curb weight: 2,456 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 9; Air bags 5; Service brakes 5.
+
+### 2017 Nissan Versa Note
+- Curb weight: 2,456 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 4.
+
+### 2018 Nissan Versa Note
+- Curb weight: 2,456 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Nissan Versa Note
+- Curb weight: 2,456 lb (Transport Canada, across cab, bed and drive versions).

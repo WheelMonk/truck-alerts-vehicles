@@ -1,0 +1,57 @@
+# Kia Niro fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 43-50.
+- Curb weight: 3,166 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 34; Power train 23; Electrical system 20.
+
+### 2018 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 43-50; Auto (AM6), 4 cyl, 1.6 L, Regular Gas and Electricity: 46.
+- Curb weight: 3,166 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 25; Engine 23; Electrical system 18.
+
+### 2019 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 43-50; Auto (AM6), 4 cyl, 1.6 L, Regular Gas and Electricity: 46; Auto (A1), Electricity: 112.
+- Curb weight: 3,166-3,450 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 39; Electrical system 23; Engine 17.
+
+### 2020 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 43-50; Auto (AM6), 4 cyl, 1.6 L, Regular Gas and Electricity: 46; Auto (A1), Electricity: 112.
+- Curb weight: 3,166-3,889 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 16; Electrical system 15; Engine 9.
+
+### 2021 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L: 43-50; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 46; Auto (A1), Electricity: 112.
+- Curb weight: 3,166-3,889 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2022 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L: 43-50; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 46; Auto (A1), Electricity: 112.
+- Curb weight: 3,166-3,889 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 23; Power train 22; Engine 13.
+
+### 2023 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 48; Auto (AM-S6), 4 cyl, 1.6 L: 49-53; Auto (A1), Electricity: 113.
+- Curb weight: 3,217-3,717 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 22; Fuel/propulsion system 8; Air bags 6.
+
+### 2024 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L: 49-53; Auto (A1), Electricity: 113.
+- Curb weight: 3,217-3,717 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6.
+
+### 2025 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 48; Auto (AM-S6), 4 cyl, 1.6 L: 49-53; Auto (A1), Electricity: 113.
+- Curb weight: 3,217-3,717 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Suspension 3.
+
+### 2026 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 48; Auto (AM-S6), 4 cyl, 1.6 L: 49-53; Auto (A1), Electricity: 113.
+- Curb weight: 3,217-3,717 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Kia Niro
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 1.6 L: 50.

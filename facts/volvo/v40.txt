@@ -1,0 +1,25 @@
+# Volvo V40 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 Volvo V40
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 21.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Engine and engine cooling 5; Pads (service brakes, hydraulic) 4.
+
+### 2001 Volvo V40
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 1.9 L: 23.
+- Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Volvo V40
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 1.9 L: 22.
+- Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Volvo V40
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 1.9 L: 22.
+- Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Volvo V40
+- Fuel economy, EPA combined mpg: Auto 5-spd, 4 cyl, 1.9 L: 22.
+- Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).

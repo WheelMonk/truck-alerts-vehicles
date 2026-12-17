@@ -1,0 +1,19 @@
+# Isuzu Stylus fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Isuzu Stylus
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 25-30; Auto 3-spd, 4 cyl, 1.6 L: 26.
+
+### 1991 Isuzu Stylus
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 25-29; Auto 3-spd, 4 cyl, 1.6 L: 26.
+- Curb weight: 2,141 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 4; Ignition (electrical system) 3.
+
+### 1992 Isuzu Stylus
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 24; Auto 3-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 29.
+
+### 1993 Isuzu Stylus
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.8 L: 24; Auto 3-spd, 4 cyl, 1.6 L: 25; Man 5-spd, 4 cyl, 1.6 L: 28.

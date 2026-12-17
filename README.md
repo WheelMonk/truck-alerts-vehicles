@@ -5,6 +5,8 @@ fuel tank sizes and GVWR, and known part failures (the Service tab's "Known pote
 
     https://raw.githubusercontent.com/WheelMonk/truck-alerts-vehicles/main/data/toyota.json
 
+Plain-text fact sheets for the app's chatbot are in `facts/` (see below).
+
 The app downloads only from here, so setup still works when the government sites are down.
 
 ## How it's built
@@ -38,6 +40,39 @@ fills any gap with the NHTSA complaint counts). Keep `part` short; it goes in a 
 
     make,model,year_from,year_to,part,note,source
     Toyota,Tacoma,2005,2010,Frame rust,"Frame rusts through, worst in salt states",web search: carcomplaints.com
+
+## Chatbot fact sheets (`facts/`)
+
+One small plain-text sheet per make and model for the app's chatbot, plus general guidance:
+
+    https://raw.githubusercontent.com/WheelMonk/truck-alerts-vehicles/main/facts/index.json
+    https://raw.githubusercontent.com/WheelMonk/truck-alerts-vehicles/main/facts/toyota/tacoma.txt
+    https://raw.githubusercontent.com/WheelMonk/truck-alerts-vehicles/main/facts/general.txt
+
+Sheets are named by NHTSA vPIC model names, the same names as the app's model dropdown, and
+`facts/index.json` lists each one with its file, size and model years. Each sheet has:
+
+* **Specifications** from [`manual/facts.csv`](manual/facts.csv): short Q&A entries (fluids and
+  capacities, torque, tire pressures, service intervals), each with its source and the model years
+  it was checked for.
+* **By model year**: EPA mpg, curb weight, fuel tank, GVWR, known problems and the most-reported
+  NHTSA complaints, from `data/`.
+
+`facts/general.txt` is [`manual/general.md`](manual/general.md): warning lights, checking fluids,
+changing a tire, jump-starting and similar, written for this app (not taken from any manual).
+
+Only facts go in the sheets. Manual text and pictures are copyrighted, so nothing is copied or
+reworded from them; facts such as capacities, specs and intervals are fine. Owner's manuals and
+free public lookups are the sources, never paid service manuals.
+
+### Adding a fact
+
+Add a line to `manual/facts.csv` (edit it right on GitHub). Use the model years you actually checked;
+`variant` is optional text such as `4.0 L V6`. Saving the file republishes the sheets in a couple of
+minutes.
+
+    make,model,year_from,year_to,variant,topic,question,answer,source
+    Toyota,Tacoma,2006,2006,,lug_nuts,What is the lug nut torque?,85 ft-lb (113 N-m).,2006 Tacoma owner's manual
 
 ## File format (`schema` 1)
 

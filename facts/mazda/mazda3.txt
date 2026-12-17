@@ -1,0 +1,121 @@
+# Mazda Mazda3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 25; Auto (S4), 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,712-2,802 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 17; Air bags 16; Automatic transmission (power train) 11.
+
+### 2005 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.3 L: 25; Auto (S4), 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,712-2,802 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 22; Electrical system 16; Steering 14.
+
+### 2006 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.3 L: 25; Auto (S4), 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,712-2,802 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 27; Air bags 25; Engine 17.
+
+### 2007 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 21; Auto (S5), 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.3 L: 25; Auto (S4), 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,754-2,802 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 88; Air bags 28; Engine 22.
+
+### 2008 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.3 L: 25; Auto (S4), 4 cyl, 2.0 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,754-2,802 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 109; Wheels 33; Tires 27.
+
+### 2009 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S5), 4 cyl, 2.3 L: 24; Auto (S4), 4 cyl, 2.0 L: 25; Man 5-spd, 4 cyl, 2.3 L: 25; Man 5-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 2,754-2,802 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 34; Wheels 19; Tires 13.
+
+### 2010 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 24; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,855-3,221 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Structure 115; Seats 106; Visibility/wiper 100.
+
+### 2011 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28.
+- Curb weight: 2,855-3,221 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 28; Seats 21; Electrical system 15.
+
+### 2012 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L: 31-32.
+- Curb weight: 2,875-3,221 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 38; Engine 32; Exterior lighting 31.
+
+### 2013 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 23; Auto (S5), 4 cyl, 2.5 L: 25; Auto (S5), 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 2.0 L: 30; Auto (S6), 4 cyl, 2.0 L: 31-32.
+- Curb weight: 2,875-3,221 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 34; Electrical system 32; Power train 18.
+
+### 2014 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 30-32; Man 6-spd, 4 cyl, 2.0 L: 32-33; Auto (S6), 4 cyl, 2.0 L: 33.
+- Curb weight: 2,879-3,031 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 26; Service brakes 22; Fuel/propulsion system 21.
+
+### 2015 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 29; Auto (S6), 4 cyl, 2.5 L: 30-32; Man 6-spd, 4 cyl, 2.0 L: 32-33; Auto (S6), 4 cyl, 2.0 L: 33.
+- Curb weight: 2,831-3,000 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 26; Electrical system 23; Fuel/propulsion system 12.
+
+### 2016 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 29; Auto (S6), 4 cyl, 2.5 L: 30-32; Man 6-spd, 4 cyl, 2.0 L: 32-33; Auto (S6), 4 cyl, 2.0 L: 33.
+- Curb weight: 2,926-3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 22; Service brakes 14; Power train 10.
+
+### 2017 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 28-29; Auto (S6), 4 cyl, 2.5 L: 30-31; Auto (S6), 4 cyl, 2.0 L: 31-32; Man 6-spd, 4 cyl, 2.0 L: 31.
+- Curb weight: 2,926-3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 19; Back over prevention 9; Service brakes 7.
+
+### 2018 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.5 L: 28-29; Auto (S6), 4 cyl, 2.5 L: 30; Auto (S6), 4 cyl, 2.0 L: 31-32; Man 6-spd, 4 cyl, 2.0 L: 31.
+- Curb weight: 2,926-3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 30; Visibility/wiper 17; Back over prevention 13.
+
+### 2019 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 27-30; Man 6-spd, 4 cyl, 2.5 L: 29.
+- Curb weight: 2,912-3,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 15; Engine 11; Electrical system 10.
+
+### 2020 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 27-30; Man 6-spd, 4 cyl, 2.5 L: 29.
+- Curb weight: 2,912-3,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 13; Warnings (forward collision avoidance) 9; Electrical system 3.
+
+### 2021 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-30; Man 6-spd, 4 cyl, 2.5 L: 27; Auto (S6), 4 cyl, 2.0 L: 31.
+- Curb weight: 2,912-3,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 20; Electrical system 7; Power train 6.
+
+### 2022 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-30; Man 6-spd, 4 cyl, 2.5 L: 27; Auto (S6), 4 cyl, 2.0 L: 31.
+- Curb weight: 2,912-3,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 5.
+
+### 2023 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-31; Man 6-spd, 4 cyl, 2.5 L: 30; Auto (S6), 4 cyl, 2.0 L: 31.
+- Curb weight: 2,912-3,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Power train 3.
+
+### 2024 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-31; Man 6-spd, 4 cyl, 2.5 L: 30.
+- Curb weight: 2,912-3,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2025 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-31; Man 6-spd, 4 cyl, 2.5 L: 30.
+- Curb weight: 2,912-3,269 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-30; Man 6-spd, 4 cyl, 2.5 L: 28.
+- Curb weight: 2,912-3,269 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Mazda Mazda3
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-30; Man 6-spd, 4 cyl, 2.5 L: 28.

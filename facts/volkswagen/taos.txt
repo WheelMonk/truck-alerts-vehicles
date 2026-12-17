@@ -1,0 +1,32 @@
+# Volkswagen Taos fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Volkswagen Taos
+- Fuel economy, EPA combined mpg: Auto 7-spd, 4 cyl, 1.5 L: 28; Auto 8-spd, 4 cyl, 1.5 L: 31.
+- Curb weight: 3,175-3,430 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 147; Electrical system 64; Service brakes 62.
+
+### 2023 Volkswagen Taos
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.5 L: 28; Auto (S8), 4 cyl, 1.5 L: 31.
+- Curb weight: 3,175-3,430 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 43; Service brakes 33; Electrical system 30.
+
+### 2024 Volkswagen Taos
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.5 L: 27; Auto (S8), 4 cyl, 1.5 L: 31.
+- Curb weight: 3,175-3,430 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 17; Electrical system 11; Engine 9.
+
+### 2025 Volkswagen Taos
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.5 L: 28-31.
+- Curb weight: 3,175-3,430 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Engine 3.
+
+### 2026 Volkswagen Taos
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.5 L: 28-31.
+- Curb weight: 3,175-3,430 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Volkswagen Taos
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.5 L: 28-30.

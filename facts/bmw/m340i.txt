@@ -1,0 +1,38 @@
+# BMW M340i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2019 BMW M340i
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 BMW M340i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 42; Electrical system 6; Engine and engine cooling 3.
+
+### 2021 BMW M340i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25-26.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 8.
+
+### 2022 BMW M340i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 BMW M340i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 BMW M340i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 BMW M340i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 3.0 L: 29.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 BMW M340i
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 29.
+- Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,48 @@
+# Audi RS 5 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.2 L: 18.
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2014 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.2 L: 18.
+- Curb weight: 4,012-4,497 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 8 cyl, 4.2 L: 18.
+- Curb weight: 4,012-4,497 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 6 cyl, 2.9 L: 21.
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 20-21.
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Audi RS 5
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 20-21.
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 21.
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 21.
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 20-21.
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi RS 5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.9 L: 20.
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).

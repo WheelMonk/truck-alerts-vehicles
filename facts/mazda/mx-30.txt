@@ -1,0 +1,22 @@
+# Mazda MX-30 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Mazda MX-30
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 92.
+- Curb weight: 3,655 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Mazda MX-30
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 92.
+- Curb weight: 3,655 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Mazda MX-30
+- Curb weight: 3,655 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Mazda MX-30
+- Curb weight: 3,655 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Mazda MX-30
+- Curb weight: 3,655 lb (Transport Canada, across cab, bed and drive versions).

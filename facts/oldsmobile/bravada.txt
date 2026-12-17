@@ -1,0 +1,59 @@
+# Oldsmobile Bravada fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1991 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 17.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 22.
+
+### 1992 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 43; Foundation components (service brakes, hydraulic) 3.
+
+### 1993 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Foundation components (service brakes, hydraulic) 6; Fuel injection system (fuel system, gasoline) 3.
+
+### 1994 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 54; Vehicle speed control 7; Windshield wiper/washer (visibility) 4.
+
+### 1996 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 20; Windshield wiper/washer (visibility) 10; 12v/24v/48v battery (electrical system) 5.
+
+### 1997 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Most-reported owner complaints (NHTSA): Electrical system 9; Upper ball joint (suspension) 9; Windshield wiper/washer (visibility) 6.
+
+### 1998 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Most-reported owner complaints (NHTSA): Motor (visibility) 14; Suspension 9; Windshield wiper/washer (visibility) 9.
+
+### 1999 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 7; Accelerator pedal (vehicle speed control) 5; Gasoline (engine and engine cooling) 5.
+
+### 2000 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 16.
+- Most-reported owner complaints (NHTSA): Electrical system 11; Automatic transmission (power train) 4; Brake lights (exterior lighting) 3.
+
+### 2001 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.3 L: 15.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Fuel system, gasoline 4.
+
+### 2002 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16.
+- Curb weight: 4,628 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 24; Engine (engine and engine cooling) 19; Automatic transmission (power train) 16.
+
+### 2003 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 15-16.
+- Curb weight: 4,628 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Air bags 4; Instrument cluster/panel (electrical system) 3.
+
+### 2004 Oldsmobile Bravada
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 4.2 L: 16.
+- Curb weight: 4,628 lb (Transport Canada, across cab, bed and drive versions).

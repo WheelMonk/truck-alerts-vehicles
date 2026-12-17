@@ -1,0 +1,29 @@
+# Genesis GV60 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 Genesis GV60
+- Curb weight: 4,374-4,619 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Genesis GV60
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 90-95.
+- Curb weight: 4,374-4,619 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 33; Power train 12; Fuel/propulsion system 6.
+
+### 2024 Genesis GV60
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 90-112.
+- Curb weight: 4,374-4,619 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 9; Service brakes 4.
+
+### 2025 Genesis GV60
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 90-112.
+- Curb weight: 4,374-4,619 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Genesis GV60
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 90-110.
+- Curb weight: 4,374-4,619 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Genesis GV60
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 96-110.

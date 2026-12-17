@@ -1,0 +1,124 @@
+# Honda Ridgeline fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## 2020 Honda Ridgeline: specifications
+
+Q: What engine oil does it take and how much? (3.5 L V6)
+A: SAE 0W-20. 5.7 qt with filter. Oil drain plug 30 ft-lb with a new washer. [Source: AMSOIL vehicle lookup, 2020 Ridgeline 3.5L]
+
+Q: What automatic transmission fluid does it take? (3.5 L V6)
+A: 9-speed automatic, about 8.1 qt total on AWD, 7.1 qt on FWD. Use the Honda ATF named in the owner's manual. [Source: AMSOIL vehicle lookup, 2020 Ridgeline 3.5L]
+
+Q: What does the AWD rear differential take? (3.5 L V6)
+A: Rear differential 3.8 pt and transfer unit 0.8 pt, with the Honda fluids named in the owner's manual. [Source: AMSOIL vehicle lookup, 2020 Ridgeline 3.5L]
+
+Q: How much coolant does it hold? (3.5 L V6)
+A: About 7.8 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2020 Ridgeline 3.5L]
+
+## By model year
+
+### 2006 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 53; Electrical system 36; Structure 16.
+
+### 2007 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 71; Electrical system 16; Body (structure) 15.
+
+### 2008 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 60; Electrical system 29; Structure 9.
+
+### 2009 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 21.
+
+### 2010 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 18; Service brakes 4; Vehicle speed control 4.
+
+### 2011 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 27.
+
+### 2012 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,504 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 14; Body (structure) 3.
+
+### 2013 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,522 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 35; Body (structure) 6.
+
+### 2014 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,522 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 13; Body (structure) 4; Electrical system 4.
+
+### 2017 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Electrical system 94; Engine 90; Fuel/propulsion system 43.
+
+### 2018 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Electrical system 49; Engine 23; Fuel/propulsion system 18.
+
+### 2019 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Engine 41; Power train 41; Fuel system, gasoline 38.
+
+### 2020 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-22.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Electrical system 51; Engine 40; Exterior lighting 12.
+
+### 2021 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Engine 31; Electrical system 16; Exterior lighting 14.
+
+### 2022 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Exterior lighting 30; Engine 26; Electrical system 21.
+
+### 2023 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Exterior lighting 39; Engine 22; Electrical system 19.
+
+### 2024 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 20-21.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Electrical system 35; Engine 30; Exterior lighting 13.
+
+### 2025 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 20-21.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Electrical system 40; Engine 40; Exterior lighting 27.
+
+### 2026 Honda Ridgeline
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 20-21.
+- Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 19.5 gal.
+- Most-reported owner complaints (NHTSA): Exterior lighting 7; Warnings (forward collision avoidance) 3.

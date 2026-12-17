@@ -1,0 +1,46 @@
+# Toyota Mirai fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2016 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 67.
+
+### 2017 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 67.
+
+### 2018 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 67.
+
+### 2019 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 67.
+
+### 2020 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 67.
+
+### 2021 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 65-74.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 65-74.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 5; Electrical system 3.
+
+### 2023 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 65-74.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2024 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 65-74.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 74.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Toyota Mirai
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), Hydrogen: 72.
+- Curb weight: 4,255 lb (Transport Canada, across cab, bed and drive versions).

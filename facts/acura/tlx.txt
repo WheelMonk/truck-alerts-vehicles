@@ -1,0 +1,62 @@
+# Acura TLX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2015 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 25; Auto (AM8), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,481-3,748 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 162; Engine 83; Electrical system 64.
+
+### 2016 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 25; Auto (AM-S8), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,481-3,748 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 28; Electrical system 25; Power train 15.
+
+### 2017 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 25; Auto (AM-S8), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,481-3,748 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 24; Power train 17; Engine and engine cooling 10.
+
+### 2018 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 23-24; Auto (AM-S8), 4 cyl, 2.4 L: 27.
+- Curb weight: 3,519-3,748 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 33; Electrical system 18; Engine and engine cooling 14.
+
+### 2019 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 23-24; Auto (AM-S8), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,519-3,748 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 32; Fuel/propulsion system 14; Engine and engine cooling 13.
+
+### 2020 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 23-24; Auto (AM-S8), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,565-3,818 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 21; Fuel system, gasoline 12; Electrical system 9.
+
+### 2021 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 21; Auto (S10), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,708-3,926 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 59; Service brakes 10; Electrical system 9.
+
+### 2022 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 21; Auto (S10), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,708-3,926 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 19; Electrical system 5; Steering 4.
+
+### 2023 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 21; Auto (S10), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,708-3,926 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 11.
+
+### 2024 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 21; Auto (S10), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,999-4,215 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Acura TLX
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 21; Auto (S10), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,999-4,215 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2026 Acura TLX
+- Curb weight: 3,999-4,215 lb (Transport Canada, across cab, bed and drive versions).

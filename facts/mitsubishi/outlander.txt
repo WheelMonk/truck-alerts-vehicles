@@ -1,0 +1,127 @@
+# Mitsubishi Outlander fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 20-21.
+- Curb weight: 3,241-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 20; Exterior lighting 12; Steering 10.
+
+### 2004 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 20-21.
+- Curb weight: 3,241-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 16; Body (structure) 7; Air bags 4.
+
+### 2005 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 20-21; Man 5-spd, 4 cyl, 2.4 L: 21-22.
+- Curb weight: 3,241-3,461 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 7; Power train 3.
+
+### 2006 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 20-21; Man 5-spd, 4 cyl, 2.4 L: 21-22.
+- Curb weight: 3,241-3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 7; Suspension 6; Electrical system 4.
+
+### 2007 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19-20.
+- Curb weight: 3,527-3,792 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 54; Visibility/wiper 14; Body (structure) 11.
+
+### 2008 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Auto (variable gear ratios), 4 cyl, 2.4 L: 22.
+- Curb weight: 3,395-3,505 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 9; Exterior lighting 8; Electrical system 7.
+
+### 2009 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19-20; Auto (variable gear ratios), 4 cyl, 2.4 L: 22.
+- Curb weight: 3,395-3,505 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 5; Power train 5; Suspension 5.
+
+### 2010 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-21; Auto (AV-S6), 4 cyl, 2.4 L: 22-24.
+- Curb weight: 3,384-3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 12; Electrical system 6; Engine and engine cooling 6.
+
+### 2011 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21-22; Auto (AV-S6), 4 cyl, 2.4 L: 24-25.
+- Curb weight: 3,384-3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 19; Electrical system 9; Visibility/wiper 8.
+
+### 2012 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21-22; Auto (AV-S6), 4 cyl, 2.4 L: 24-25.
+- Curb weight: 3,384-3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6; Engine 3; Service brakes 3.
+
+### 2013 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21-22; Auto (AV-S6), 4 cyl, 2.4 L: 24-25.
+- Curb weight: 3,384-3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 6; Engine 5; Electrical system 4.
+
+### 2014 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 23; Auto (AV-S6), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,219-3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Power train 7; Seat belts 7.
+
+### 2015 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 23; Auto (AV-S6), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,219-3,505 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 24; Engine 12; Vehicle speed control 6.
+
+### 2016 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 22; Auto (AV-S6), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,252-3,516 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 63; Engine 20; Service brakes 14.
+
+### 2017 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 23; Auto (AV-S6), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,252-3,516 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 12; Air bags 8; Electrical system 8.
+
+### 2018 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 22; Auto (A1), 4 cyl, 2.0 L, Regular Gas and Electricity: 25; Auto (AV-S6), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,406-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 12; Air bags 10.
+
+### 2019 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 22; Auto (A1), 4 cyl, 2.0 L, Regular Gas and Electricity: 25; Auto (AV-S6), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,406-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 9; Air bags 7; Electrical system 7.
+
+### 2020 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 22; Auto (A1), 4 cyl, 2.0 L, Regular Gas and Electricity: 25; Auto (AV-S6), 4 cyl, 2.4 L: 26-27.
+- Curb weight: 3,406-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Warnings (forward collision avoidance) 5; Air bags 4.
+
+### 2021 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (A1), 4 cyl, 2.4 L, Regular Gas and Electricity: 26.
+- Curb weight: 3,406-4,178 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (A1), 4 cyl, 2.4 L, Regular Gas and Electricity: 26; Auto (AV-S8), 4 cyl, 2.5 L: 26-27.
+- Curb weight: 3,594-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 68; Electrical system 25; Fuel/propulsion system 21.
+
+### 2023 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (A1), 4 cyl, 2.4 L, Regular Gas and Electricity: 26; Auto (AV-S8), 4 cyl, 2.5 L: 26-27.
+- Curb weight: 3,594-4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Engine 8; Fuel/propulsion system 8.
+
+### 2024 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (A1), 4 cyl, 2.4 L, Regular Gas and Electricity: 26; Auto (AV-S8), 4 cyl, 2.5 L: 26-27.
+- Curb weight: 3,726-4,608 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Power train 4; Service brakes 4.
+
+### 2025 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (A1), 4 cyl, 2.4 L, Regular Gas and Electricity: 26; Auto (AV-S8), 4 cyl, 2.5 L: 26-27.
+- Curb weight: 3,726-4,608 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Fuel/propulsion system 3.
+
+### 2026 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (A1), 4 cyl, 2.4 L, Regular Gas and Electricity: 27; Auto (AV-S8), 4 cyl, 1.5 L: 27-28.
+- Curb weight: 3,726-4,608 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2027 Mitsubishi Outlander
+- Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 1.5 L: 27-28.

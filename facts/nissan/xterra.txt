@@ -1,0 +1,87 @@
+# Nissan Xterra fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15-16; Man 5-spd, 6 cyl, 3.3 L: 15-16; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 4,094 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 30; Manifold/header/muffler/tail pipe (engine and engine cooling) 15; Automatic transmission (power train) 14.
+
+### 2001 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15-16; Man 5-spd, 6 cyl, 3.3 L: 16; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 3,933-4,131 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 34; Wheels 10; Fuel pump (fuel system, gasoline) 9.
+
+### 2002 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15-16; Man 5-spd, 6 cyl, 3.3 L: 15-16; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 4,059-4,202 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 18; Air bags 12; Vehicle speed control 10.
+
+### 2003 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15-16; Man 5-spd, 6 cyl, 3.3 L: 15-17; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 4,059-4,228 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 12; Service brakes, hydraulic 8; Air bags 7.
+
+### 2004 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.3 L: 15-17; Man 5-spd, 6 cyl, 3.3 L: 16-17; Man 5-spd, 4 cyl, 2.4 L: 19.
+- Curb weight: 4,090-4,231 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 17; Engine 8; Electrical system 7.
+
+### 2005 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,350 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 354; Fuel system, gasoline 237; Engine and engine cooling 123.
+
+### 2006 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,350 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 240; Fuel system, gasoline 204; Engine 104.
+
+### 2007 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,350 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 216; Fuel system, gasoline 133; Engine 85.
+
+### 2008 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 16-17; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,350 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 43; Engine 23; Air bags 20.
+
+### 2009 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 17; Man 6-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,350 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5; Power train 5; Engine 3.
+
+### 2010 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 17; Man 6-spd, 6 cyl, 4.0 L: 17-18.
+- Curb weight: 4,350 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 11; Power train 10; Electrical system 8.
+
+### 2011 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 17-18; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,350 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9; Engine 5.
+
+### 2012 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 17-18; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6; Air bags 4; Engine 4.
+
+### 2013 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 17-18; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,370 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 17-18; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,431 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3; Suspension 3.
+
+### 2015 Nissan Xterra
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 4.0 L: 17-18; Man 6-spd, 6 cyl, 4.0 L: 17.
+- Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 6.
+
+### 2016 Nissan Xterra
+- Curb weight: 4,387 lb (Transport Canada, across cab, bed and drive versions).

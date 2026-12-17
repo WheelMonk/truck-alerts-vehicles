@@ -1,0 +1,49 @@
+# Saturn Vue fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2002 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19; Auto (variable gear ratios), 4 cyl, 2.2 L: 21-22; Man 5-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 3,181-3,479 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 31; Engine and engine cooling 20; Engine 16.
+
+### 2003 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 19-20; Auto (variable gear ratios), 4 cyl, 2.2 L: 21-22; Man 5-spd, 4 cyl, 2.2 L: 22.
+- Curb weight: 3,179-3,479 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 200; Power train 90; Electrical system 82.
+
+### 2004 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19-20; Auto (variable gear ratios), 4 cyl, 2.2 L: 21-22; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 3,208-3,477 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 53; Power train 44; Automatic transmission (power train) 38.
+
+### 2005 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19-20; Auto (variable gear ratios), 4 cyl, 2.2 L: 21-22; Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 3,208-3,477 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 55; Power train 17; Steering 17.
+
+### 2006 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19-20; Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 23.
+- Curb weight: 3,208-3,477 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 85; Air bags 76; Steering 29.
+
+### 2007 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 19-20; Auto 4-spd, 4 cyl, 2.2 L: 21; Man 5-spd, 4 cyl, 2.2 L: 22; Auto 4-spd, 4 cyl, 2.4 L: 26.
+- Curb weight: 3,208-3,477 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 115; Air bags 95; Steering 32.
+
+### 2008 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 17; Auto (S6), 6 cyl, 3.6 L: 18-19; Auto 6-spd, 6 cyl, 3.6 L: 18-19; Auto 4-spd, 4 cyl, 2.4 L: 22-28.
+- Curb weight: 3,790-4,076 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 111; Electrical system 87; Steering 84.
+
+### 2009 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 18-19; Auto 6-spd, 6 cyl, 3.5 L: 18; Auto 6-spd, 6 cyl, 3.6 L: 18-19; Auto 4-spd, 4 cyl, 2.4 L: 22-28; Auto (variable gear ratios), 6 cyl, 3.6 L: 28.
+- Curb weight: 3,803-4,266 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 37; Electrical system 36; Power train 14.
+
+### 2010 Saturn Vue
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 19; Auto 6-spd, 6 cyl, 3.5 L: 19; Auto 6-spd, 6 cyl, 3.6 L: 19; Auto 4-spd, 4 cyl, 2.4 L: 22-28.
+- Most-reported owner complaints (NHTSA): Electrical system 3.

@@ -1,0 +1,63 @@
+# Jeep Gladiator fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## 2021 Jeep Gladiator: specifications
+
+Q: What engine oil does it take and how much? (3.6 L V6)
+A: SAE 0W-20. 5 qt with filter. Oil drain plug 20 ft-lb. [Source: AMSOIL vehicle lookup, 2021 Gladiator 3.6L]
+
+Q: What automatic transmission fluid does it take? (3.6 L V6)
+A: 8-speed automatic (8HP50), about 9.5 qt total. Use the ATF named in the owner's manual. [Source: AMSOIL vehicle lookup, 2021 Gladiator 3.6L]
+
+Q: What gear oil do the differentials and transfer case take? (3.6 L V6)
+A: Front: GL-5 75W-85, 2.1 pt. Rear: GL-5 75W-85, 3.2 pt (locker) or 3 pt (limited slip). Transfer case: 3.4 pt (MP1622C) or 3.8 pt (MP3022C). [Source: AMSOIL vehicle lookup, 2021 Gladiator 3.6L]
+
+Q: How much coolant does it hold? (3.6 L V6)
+A: About 11.2 qt. Brake fluid is DOT 3 (DOT 4 acceptable). [Source: AMSOIL vehicle lookup, 2021 Gladiator 3.6L]
+
+## By model year
+
+### 2020 Jeep Gladiator
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 19; Man 6-spd, 6 cyl, 3.6 L: 19.
+- Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 22 gal.
+- Most-reported owner complaints (NHTSA): Steering 184; Electrical system 171; Power train 54.
+
+### 2021 Jeep Gladiator
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 19; Man 6-spd, 6 cyl, 3.6 L: 19; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24.
+- Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 22 gal.
+- Most-reported owner complaints (NHTSA): Steering 92; Power train 69; Engine 53.
+
+### 2022 Jeep Gladiator
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 19; Man 6-spd, 6 cyl, 3.6 L: 19; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24.
+- Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 22 gal.
+- Most-reported owner complaints (NHTSA): Steering 39; Electrical system 32; Power train 22.
+
+### 2023 Jeep Gladiator
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 19; Man 6-spd, 6 cyl, 3.6 L: 19; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24.
+- Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 22 gal.
+- Most-reported owner complaints (NHTSA): Electrical system 15; Suspension 12; Steering 10.
+
+### 2024 Jeep Gladiator
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 18; Auto 8-spd, 6 cyl, 3.6 L: 19.
+- Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 22 gal.
+- Most-reported owner complaints (NHTSA): Electrical system 8; Steering 7; Engine 3.
+
+### 2025 Jeep Gladiator
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 19.
+- Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 22 gal.
+- Most-reported owner complaints (NHTSA): Electrical system 5; Fuel/propulsion system 3; Steering 3.
+
+### 2026 Jeep Gladiator
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 19.
+- Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
+- Size: fuel tank 22 gal.
+
+### 2027 Jeep Gladiator
+- Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 18-19.

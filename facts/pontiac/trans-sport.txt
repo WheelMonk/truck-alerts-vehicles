@@ -1,0 +1,54 @@
+# Pontiac Trans Sport fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18.
+- Curb weight: 3,508 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 8; Gasoline (engine and engine cooling) 5; Retractor (seat belts) 5.
+
+### 1991 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18.
+- Curb weight: 3,598 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 6; Frame and members (structure) 4; Structure 3.
+
+### 1992 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 17; Auto 3-spd, 6 cyl, 3.1 L: 18.
+- Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 18; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10; Hoses, lines/piping, and fittings (service brakes, hydraulic) 8.
+
+### 1993 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
+- Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 17; Automatic transmission (power train) 5; Buckle assembly (seat belts) 3.
+
+### 1994 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
+- Curb weight: 3,576 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 8; Windshield wiper/washer (visibility) 8; Automatic transmission (power train) 6.
+
+### 1995 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
+- Curb weight: 3,501 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 13; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Automatic transmission (power train) 7.
+
+### 1996 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
+- Curb weight: 3,391 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 9; Door (structure) 5; Engine and engine cooling 4.
+
+### 1997 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
+- Curb weight: 3,426 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 33; Headlights (exterior lighting) 27; Rack and pinion (steering) 16.
+
+### 1998 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
+- Curb weight: 3,730-3,880 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 23; Door (structure) 17; Engine and engine cooling 16.
+
+### 1999 Pontiac Trans Sport
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18.
+- Curb weight: 3,730-3,942 lb (Transport Canada, across cab, bed and drive versions).

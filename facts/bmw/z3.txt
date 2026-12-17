@@ -1,0 +1,39 @@
+# BMW Z3 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1996 BMW Z3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.9 L: 23; Man 5-spd, 4 cyl, 1.9 L: 23.
+- Curb weight: 2,690 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Retractor (seat belts) 3; Seats 3.
+
+### 1997 BMW Z3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 4 cyl, 1.9 L: 23; Man 5-spd, 4 cyl, 1.9 L: 23-24.
+- Curb weight: 2,690-2,844 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seats 11; Air bags 10; Seat belts 4.
+
+### 1998 BMW Z3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 1.9 L: 23; Man 5-spd, 4 cyl, 1.9 L: 24.
+- Curb weight: 2,723-2,877 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 6; Seats 6; Air bags 3.
+
+### 1999 BMW Z3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.5 L: 20.
+- Curb weight: 2,723-2,844 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Frame and members (structure) 5; Differential unit (power train) 4.
+
+### 2000 BMW Z3
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.5 L: 19; Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.5 L: 20.
+- Curb weight: 2,899-2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 12; Suspension 7; Frontal (air bags) 5.
+
+### 2001 BMW Z3
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19-20; Auto 5-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 2,899-2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Tires 3.
+
+### 2002 BMW Z3
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 19-20; Auto (S5), 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 2.5 L: 20; Man 5-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 2,899-2,910 lb (Transport Canada, across cab, bed and drive versions).

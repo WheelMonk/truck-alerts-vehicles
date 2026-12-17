@@ -1,0 +1,150 @@
+# Ford E-150 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 9-11; Auto 3-spd, 6 cyl, 4.9 L: 12-14; Auto 4-spd, 8 cyl, 5.0 L: 12-13; Auto 4-spd, 6 cyl, 4.9 L: 13-15; Man 4-spd, 6 cyl, 4.9 L: 13-18; Man 4-spd, 8 cyl, 5.0 L: 13; Man 3-spd, 6 cyl, 4.9 L: 15-16.
+- Curb weight: 3,726-3,728 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 10-11; Auto 4-spd, 8 cyl, 5.0 L: 12; Auto 3-spd, 6 cyl, 4.9 L: 13-14; Auto 4-spd, 6 cyl, 4.9 L: 13-16; Man 4-spd, 6 cyl, 4.9 L: 14-18; Man 3-spd, 6 cyl, 4.9 L: 16.
+- Curb weight: 4,182 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 6 cyl, 4.9 L: 13-15; Auto 4-spd, 6 cyl, 4.9 L: 14-16; Auto 4-spd, 8 cyl, 5.0 L: 14; Man 4-spd, 6 cyl, 4.9 L: 14-20; Man 3-spd, 6 cyl, 4.9 L: 16.
+- Curb weight: 4,394 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 6 cyl, 4.9 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 13-14; Auto 4-spd, 6 cyl, 4.9 L: 15; Man 4-spd, 6 cyl, 4.9 L: 15-16.
+- Curb weight: 4,394 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Selector devices (fuel system, gasoline) 3; Wiring (electrical system) 3.
+
+### 1988 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 6 cyl, 4.9 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 14-15; Man 5-spd, 6 cyl, 4.9 L: 15.
+- Curb weight: 4,019-4,519 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 3-spd, 8 cyl, 5.8 L: 11; Auto 3-spd, 6 cyl, 4.9 L: 13-14; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 14; Man 5-spd, 6 cyl, 4.9 L: 15.
+- Curb weight: 3,880-4,427 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 3; Selector devices (fuel system, gasoline) 3.
+
+### 1990 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 3-spd, 6 cyl, 4.9 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 14-15.
+- Curb weight: 3,880-4,427 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 11-12; Auto 4-spd, 8 cyl, 5.0 L: 13; Auto 3-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 6 cyl, 4.9 L: 14-16.
+- Curb weight: 4,142-4,469 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13-14; Auto 3-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 6 cyl, 4.9 L: 14-15.
+- Curb weight: 4,469-4,927 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 7; Automatic transmission (power train) 3; Door (structure) 3.
+
+### 1993 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12; Auto 4-spd, 8 cyl, 5.0 L: 13-14; Auto 3-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 6 cyl, 4.9 L: 14-15.
+- Curb weight: 4,469-4,927 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Gasoline (engine and engine cooling) 4.
+
+### 1994 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12-13; Auto 4-spd, 6 cyl, 4.9 L: 13-14; Auto 3-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 14.
+- Curb weight: 4,927-5,060 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 15; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Gear box (other than rack and pinion) (steering) 9.
+
+### 1995 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.8 L: 12-13; Auto 4-spd, 6 cyl, 4.9 L: 13-14; Auto 3-spd, 6 cyl, 4.9 L: 14; Auto 4-spd, 8 cyl, 5.0 L: 14.
+- Curb weight: 4,678-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 13; Front (suspension) 8; Tread/belt (tires) 5.
+
+### 1996 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 4.9 L: 13; Auto 4-spd, 6 cyl, 4.9 L: 13; Auto 4-spd, 8 cyl, 5.8 L: 13; Auto 4-spd, 8 cyl, 5.0 L: 14.
+- Curb weight: 4,709-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 7; Gasoline (engine and engine cooling) 5; Electrical system 4.
+
+### 1997 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 6 cyl, 4.2 L: 14-15; Auto 4-spd, 8 cyl, 4.6 L: 14-15.
+- Curb weight: 4,709-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tank assembly (fuel system, gasoline) 12; Engine (engine and engine cooling) 8; Gasoline (engine and engine cooling) 8.
+
+### 1998 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13; Auto 4-spd, 6 cyl, 4.2 L: 14-15; Auto 4-spd, 8 cyl, 4.6 L: 14-15.
+- Curb weight: 4,709-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 5; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Tank assembly (fuel system, gasoline) 4.
+
+### 1999 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-14; Auto 4-spd, 6 cyl, 4.2 L: 14; Auto 4-spd, 8 cyl, 4.6 L: 14.
+- Curb weight: 4,689-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 8; Fuel/propulsion system 6; Steering 6.
+
+### 2000 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-15; Auto 4-spd, 6 cyl, 4.2 L: 14; Auto 4-spd, 8 cyl, 4.6 L: 15.
+- Curb weight: 4,689-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Air bags 3.
+
+### 2001 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-15; Auto 4-spd, 6 cyl, 4.2 L: 14; Auto 4-spd, 8 cyl, 4.6 L: 15-16.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 4; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Rotor (service brakes, hydraulic) 3.
+
+### 2002 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-15; Auto 4-spd, 6 cyl, 4.2 L: 14; Auto 4-spd, 8 cyl, 4.6 L: 14-16.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 3; Steering 3.
+
+### 2003 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-14; Auto 4-spd, 6 cyl, 4.2 L: 14-15; Auto 4-spd, 8 cyl, 4.6 L: 14-16.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2004 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 14; Auto 4-spd, 8 cyl, 4.6 L: 15.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 4; Service brakes, hydraulic 4.
+
+### 2005 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-14; Auto 4-spd, 8 cyl, 4.6 L: 15.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4.
+
+### 2006 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L: 13-14; Auto 4-spd, 8 cyl, 4.6 L: 15.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Vehicle speed control 3.
+
+### 2007 Ford E-150
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4.
+
+### 2008 Ford E-150
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2009 Ford E-150
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Ford E-150
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L, Gasoline or E85: 13-14; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 5; Engine 4; Power train 4.
+
+### 2012 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L, Gasoline or E85: 13-14; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2013 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L, Gasoline or E85: 13-14; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 7; Engine 6.
+
+### 2014 Ford E-150
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.4 L, Gasoline or E85: 13-14; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 14-15.
+- Curb weight: 4,645-5,119 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2016 Ford E-150
+- Most-reported owner complaints (NHTSA): Service brakes 3.

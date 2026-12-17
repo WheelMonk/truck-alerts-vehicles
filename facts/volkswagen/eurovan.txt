@@ -1,0 +1,54 @@
+# Volkswagen EuroVan fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1992 Volkswagen EuroVan
+- Curb weight: 3,792-4,718 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.5 L: 15-16; Man 5-spd, 5 cyl, 2.5 L: 17.
+- Curb weight: 3,792-4,718 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Delivery (fuel system, gasoline) 30; Hoses, lines/piping, and fittings (fuel system, gasoline) 9; Engine (engine and engine cooling) 3.
+
+### 1994 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.5 L: 15; Man 5-spd, 5 cyl, 2.5 L: 17.
+- Curb weight: 3,792-4,718 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 5 cyl, 2.5 L: 15; Man 5-spd, 5 cyl, 2.5 L: 15.
+- Curb weight: 3,792-4,718 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1996 Volkswagen EuroVan
+- Curb weight: 3,792-4,718 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 14.
+- Curb weight: 3,792-4,718 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 Volkswagen EuroVan
+- Curb weight: 3,792-4,718 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1999 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 14-15.
+- Curb weight: 4,220-5,236 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 3; Fan (engine and engine cooling) 3.
+
+### 2000 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 14-15.
+- Curb weight: 4,220-5,236 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fan (engine and engine cooling) 10.
+
+### 2001 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16.
+- Curb weight: 4,288-4,478 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16.
+- Curb weight: 4,288-4,478 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fan (engine and engine cooling) 7; Electrical system 6; Seats 4.
+
+### 2003 Volkswagen EuroVan
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 16.
+- Curb weight: 4,288-4,478 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,25 @@
+# BMW 335xi fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 BMW 335xi
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 8; Air bags 3; Fuel system, gasoline 3.
+
+### 2008 BMW 335xi
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.0 L: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 15; Fuel system, gasoline 15; Engine 13.
+
+### 2009 BMW 335xi
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 7; Engine 3.
+
+### 2010 BMW 335xi
+- Most-reported owner complaints (NHTSA): Fuel system, gasoline 6.
+
+### 2011 BMW 335xi
+- Most-reported owner complaints (NHTSA): Air bags 5; Fuel/propulsion system 4; Service brakes 3.
+
+### 2014 BMW 335xi
+- Most-reported owner complaints (NHTSA): Engine 4.

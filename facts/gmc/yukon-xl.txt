@@ -1,0 +1,135 @@
+# GMC Yukon XL fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 13; Auto 4-spd, 8 cyl, 5.7 L: 14.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 11; Fuel pump (fuel system, gasoline) 7; Service brakes 7.
+
+### 2001 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 12; Auto 4-spd, 8 cyl, 5.3 L: 13-14.
+- Curb weight: 5,077-5,922 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 28; Parking brake 23; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15.
+
+### 2002 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 13-14; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14.
+- Curb weight: 4,912-5,922 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 31; Service brakes, hydraulic 12; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 10.
+
+### 2003 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 13-14; Auto 4-spd, 8 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14.
+- Curb weight: 4,912-5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 41; Electrical system 31; Service brakes 29.
+
+### 2004 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.3 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14.
+- Curb weight: 4,912-5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 24; Electrical system 21; Service brakes 14.
+
+### 2005 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14-15.
+- Curb weight: 4,912-5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Instrument cluster/panel (electrical system) 10; Engine 7.
+
+### 2006 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 13; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 14.
+- Curb weight: 5,121-5,758 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 7; Service brakes 5; Vehicle speed control 3.
+
+### 2007 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14-15; Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16.
+- Curb weight: 5,606-5,838 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 72; Engine 18; Electrical system 10.
+
+### 2008 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 14; Auto 6-spd, 8 cyl, 6.2 L: 14; Auto 4-spd, 8 cyl, 5.3 L: 16; Auto 4-spd, 8 cyl, 5.3 L, Gasoline or E85: 16.
+- Curb weight: 5,606-5,838 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 46; Electrical system 16; Latches/locks/linkages 12.
+
+### 2009 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 15; Auto 6-spd, 8 cyl, 5.3 L: 16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 6-spd, 8 cyl, 6.0 L: 16.
+- Curb weight: 5,606-5,838 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 17; Engine 4.
+
+### 2010 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
+- Curb weight: 5,620-5,836 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 18; Engine 3.
+
+### 2011 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L: 12; Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
+- Curb weight: 5,620-5,836 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Body (structure) 4; Power train 4.
+
+### 2012 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L: 12; Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
+- Curb weight: 5,620-5,836 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5.
+
+### 2013 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L: 12; Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
+- Curb weight: 5,677-5,897 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 9; Air bags 5.
+
+### 2014 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.2 L, Gasoline or E85: 14-16; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
+- Curb weight: 5,677-5,897 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 GMC Yukon XL
+- Curb weight: 5,536-5,981 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 136; Service brakes 62; Electrical system 58.
+
+### 2016 GMC Yukon XL
+- Curb weight: 5,536-5,981 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 80; Service brakes 40; Power train 33.
+
+### 2017 GMC Yukon XL
+- Curb weight: 5,536-5,981 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 37; Power train 36; Electrical system 31.
+
+### 2018 GMC Yukon XL
+- Curb weight: 5,536-5,981 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 17; Service brakes 11; Power train 9.
+
+### 2019 GMC Yukon XL
+- Curb weight: 5,536-5,981 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 35; Power train 15; Electrical system 7.
+
+### 2020 GMC Yukon XL
+- Curb weight: 5,536-5,981 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 25; Power train 12; Electrical system 3.
+
+### 2021 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-18; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,494-5,851 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 153; Power train 53; Fuel/propulsion system 35.
+
+### 2022 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,494-5,851 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 117; Power train 36; Electrical system 23.
+
+### 2023 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,494-5,851 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 158; Power train 41; Electrical system 36.
+
+### 2024 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,494-5,851 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 59; Power train 13; Electrical system 12.
+
+### 2025 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,494-5,851 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 18; Electrical system 6; Service brakes 5.
+
+### 2026 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
+- Curb weight: 5,494-5,851 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 28; Electrical system 7.
+
+### 2027 GMC Yukon XL
+- Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.

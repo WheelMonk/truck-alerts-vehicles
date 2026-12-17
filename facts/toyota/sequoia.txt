@@ -1,0 +1,129 @@
+# Toyota Sequoia fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 124; Vehicle speed control 100; Service brakes 76.
+
+### 2002 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 196; Vehicle speed control 134; Service brakes 94.
+
+### 2003 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 192; Vehicle speed control 115; Service brakes 69.
+
+### 2004 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.7 L: 14.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 98; Body (structure) 57; Vehicle speed control 52.
+
+### 2005 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
+- Curb weight: 5,269 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 93; Vehicle speed control 85; Service brakes 60.
+
+### 2006 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 14-15.
+- Curb weight: 5,280 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 46; Electronic stability control (esc) 36; Body (structure) 35.
+
+### 2007 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.7 L: 15.
+- Curb weight: 5,280 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 34; Engine 16; Vehicle speed control 13.
+
+### 2008 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L: 15.
+- Curb weight: 5,690 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 14; Vehicle speed control 8; Power train 6.
+
+### 2009 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 14; Auto (S6), 8 cyl, 5.7 L: 15.
+- Curb weight: 5,690 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 14; Auto (S6), 8 cyl, 4.6 L: 15-16; Auto (S6), 8 cyl, 5.7 L: 15.
+- Curb weight: 5,983 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 4; Engine 4; Engine and engine cooling 4.
+
+### 2011 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 14; Auto (S6), 8 cyl, 4.6 L: 15-16; Auto (S6), 8 cyl, 5.7 L: 15-16.
+- Curb weight: 5,983 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 4.6 L: 15-16; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15.
+- Curb weight: 5,983 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 6; Electrical system 5; Electronic stability control (esc) 4.
+
+### 2013 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15.
+- Curb weight: 5,983 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2014 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15.
+- Curb weight: 5,983 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 3.
+
+### 2015 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15.
+- Curb weight: 5,968 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 15.
+- Curb weight: 5,968 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 4.
+
+### 2017 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 14.
+- Curb weight: 5,968 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15; Auto (S6), 8 cyl, 5.7 L, Gasoline or E85: 14.
+- Curb weight: 5,968 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Electronic stability control (esc) 4; Vehicle speed control 4.
+
+### 2019 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15.
+- Curb weight: 5,968 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15.
+- Curb weight: 5,968 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15.
+- Curb weight: 5,968 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.7 L: 14-15.
+- Curb weight: 5,968 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 20-22.
+- Curb weight: 5,730 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6; Power train 6; Body (structure) 5.
+
+### 2024 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 20-22.
+- Curb weight: 5,730 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 6; Bumpers (structure) 6; Service brakes 5.
+
+### 2025 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 20-22.
+- Curb weight: 6,151 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 20-22.
+- Curb weight: 6,151 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3; Steering 3.
+
+### 2027 Toyota Sequoia
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 20.

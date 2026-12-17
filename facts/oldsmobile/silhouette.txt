@@ -1,0 +1,71 @@
+# Oldsmobile Silhouette fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18.
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 12; Anchorage (seat belts) 4; Door (structure) 4.
+
+### 1991 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18.
+- Most-reported owner complaints (NHTSA): Door (structure) 6; Retractor (seat belts) 5; Frame and members (structure) 3.
+
+### 1992 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 5; Automatic transmission (power train) 3; Engine (engine and engine cooling) 3.
+
+### 1993 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
+- Most-reported owner complaints (NHTSA): Retractor (seat belts) 3.
+
+### 1994 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
+- Most-reported owner complaints (NHTSA): Windshield wiper/washer (visibility) 4; Door (structure) 3; Gasoline (engine and engine cooling) 3.
+
+### 1995 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.1 L: 18; Auto 4-spd, 6 cyl, 3.8 L: 18.
+- Most-reported owner complaints (NHTSA): Door (structure) 8; Air bags 4; Engine (engine and engine cooling) 3.
+
+### 1996 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 4; Gasoline (engine and engine cooling) 3.
+
+### 1997 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
+- Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 15; Latch (latches/locks/linkages) 12; Door (structure) 10.
+
+### 1998 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
+- Curb weight: 3,488-3,527 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 27; Latch (latches/locks/linkages) 14; Engine and engine cooling 13.
+
+### 1999 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18.
+- Curb weight: 3,746-3,948 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 14; Door (structure) 13; Engine (engine and engine cooling) 13.
+
+### 2000 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 19.
+- Curb weight: 3,948 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 13; Engine (engine and engine cooling) 9; Cooling system (engine and engine cooling) 7.
+
+### 2001 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 20.
+- Curb weight: 3,948 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 8; Latch (latches/locks/linkages) 6; Headlights (exterior lighting) 5.
+
+### 2002 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
+- Curb weight: 3,948 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 6; Latch (latches/locks/linkages) 6; Automatic transmission (power train) 5.
+
+### 2003 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
+- Curb weight: 3,948 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 3; Latch (latches/locks/linkages) 3; Wheels 3.
+
+### 2004 Oldsmobile Silhouette
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 18-20.
+- Curb weight: 3,948 lb (Transport Canada, across cab, bed and drive versions).

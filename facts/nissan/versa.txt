@@ -1,0 +1,97 @@
+# Nissan Versa fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2007 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Auto (variable gear ratios), 4 cyl, 1.8 L: 28; Man 6-spd, 4 cyl, 1.8 L: 28.
+- Curb weight: 2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 147; Suspension 45; Electrical system 27.
+
+### 2008 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Man 6-spd, 4 cyl, 1.8 L: 28; Auto (variable gear ratios), 4 cyl, 1.8 L: 29.
+- Curb weight: 2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 167; Suspension 65; Steering 22.
+
+### 2009 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Auto 4-spd, 4 cyl, 1.6 L: 28; Man 6-spd, 4 cyl, 1.8 L: 28; Auto (variable gear ratios), 4 cyl, 1.8 L: 29-30; Man 5-spd, 4 cyl, 1.6 L: 29.
+- Curb weight: 2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 179; Suspension 175; Steering 27.
+
+### 2010 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Auto 4-spd, 4 cyl, 1.6 L: 28; Man 6-spd, 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.6 L: 29; Auto (variable gear ratios), 4 cyl, 1.8 L: 30.
+- Curb weight: 2,535-2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 129; Suspension 65; Engine 17.
+
+### 2011 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Auto 4-spd, 4 cyl, 1.6 L: 28; Man 5-spd, 4 cyl, 1.6 L: 28; Man 6-spd, 4 cyl, 1.8 L: 28; Auto (variable gear ratios), 4 cyl, 1.8 L: 30.
+- Curb weight: 2,535-2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 152; Suspension 44; Steering 20.
+
+### 2012 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 27; Man 6-spd, 4 cyl, 1.8 L: 28; Auto (variable gear ratios), 4 cyl, 1.8 L: 30; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 33.
+- Curb weight: 2,297-2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 165; Power train 161; Engine 50.
+
+### 2013 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 35.
+- Curb weight: 2,379-2,723 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 72; Service brakes 32; Vehicle speed control 27.
+
+### 2014 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 30; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 35.
+- Curb weight: 2,496 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 79; Engine 37; Service brakes 29.
+
+### 2015 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 34.
+- Most-reported owner complaints (NHTSA): Power train 47; Engine 26; Air bags 25.
+
+### 2016 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 34.
+- Most-reported owner complaints (NHTSA): Air bags 21; Power train 19; Engine 10.
+
+### 2017 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 34.
+- Most-reported owner complaints (NHTSA): Air bags 15; Electrical system 11; Power train 9.
+
+### 2018 Nissan Versa
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 34.
+- Most-reported owner complaints (NHTSA): Electrical system 16; Air bags 15; Engine 14.
+
+### 2019 Nissan Versa
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 34.
+- Most-reported owner complaints (NHTSA): Power train 11; Electrical system 5; Engine 3.
+
+### 2020 Nissan Versa
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 35.
+- Most-reported owner complaints (NHTSA): Power train 17; Engine 16; Electrical system 12.
+
+### 2021 Nissan Versa
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 35.
+- Curb weight: 2,632 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 9; Electrical system 7; Engine 5.
+
+### 2022 Nissan Versa
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 35.
+- Curb weight: 2,632 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 8; Engine 6; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2023 Nissan Versa
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 35.
+- Curb weight: 2,632 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 24; Power train 15; Vehicle speed control 13.
+
+### 2024 Nissan Versa
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 35.
+- Curb weight: 2,659 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 53; Power train 34; Vehicle speed control 20.
+
+### 2025 Nissan Versa
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 35.
+- Curb weight: 2,659 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 4; Engine 3.
+
+### 2026 Nissan Versa
+- Curb weight: 2,659 lb (Transport Canada, across cab, bed and drive versions).

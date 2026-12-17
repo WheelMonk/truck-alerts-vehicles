@@ -1,0 +1,108 @@
+# Mitsubishi Eclipse fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.0 L: 20-22; Auto 4-spd, 4 cyl, 2.0 L: 21; Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Most-reported owner complaints (NHTSA): Column shift (power train) 13; Engine (engine and engine cooling) 5; Transfer case (4-wheel drive) (power train) 5.
+
+### 1991 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18-21; Man 5-spd, 4 cyl, 2.0 L: 20-22; Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 7; Column shift (power train) 6; Automatic transmission (power train) 5.
+
+### 1992 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18-21; Man 5-spd, 4 cyl, 2.0 L: 20-22; Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Most-reported owner complaints (NHTSA): Column shift (power train) 7; Automatic transmission (power train) 5; Transfer case (4-wheel drive) (power train) 4.
+
+### 1993 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18-21; Man 5-spd, 4 cyl, 2.0 L: 20-22; Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 8; Gasoline (engine and engine cooling) 5; Column shift (power train) 4.
+
+### 1994 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 18-21; Man 5-spd, 4 cyl, 2.0 L: 20-22; Auto 4-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6; Foundation components (service brakes, hydraulic) 4; Air conditioner (equipment) 3.
+
+### 1995 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19-22; Man 5-spd, 4 cyl, 2.0 L: 21-24.
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 28; Frontal (air bags) 24; Engine (engine and engine cooling) 22.
+
+### 1996 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19-21; Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21-24; Man 5-spd, 4 cyl, 2.4 L: 22.
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 16; Engine (engine and engine cooling) 14; Lower ball joint (suspension) 14.
+
+### 1997 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19-22; Auto 4-spd, 4 cyl, 2.4 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21-24; Man 5-spd, 4 cyl, 2.4 L: 22.
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 15; Gasoline (engine and engine cooling) 14; Frontal (air bags) 11.
+
+### 1998 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19-22; Auto 4-spd, 4 cyl, 2.3 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21-23; Man 5-spd, 4 cyl, 2.3 L: 22.
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 14; Engine (engine and engine cooling) 12; Automatic transmission (power train) 10.
+
+### 1999 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 19-22; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21-23; Man 5-spd, 4 cyl, 2.4 L: 22.
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 18; Door (structure) 14; Steering 9.
+
+### 2000 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Most-reported owner complaints (NHTSA): Rim (wheels) 93; Wheels 35; Structure 17.
+
+### 2001 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.0 L: 19-20; Auto (S4), 4 cyl, 2.4 L: 20-21; Man 5-spd, 6 cyl, 3.0 L: 20-21; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Most-reported owner complaints (NHTSA): Rim (wheels) 92; Wheels 18; Headlights (exterior lighting) 14.
+
+### 2002 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 20; Auto (S4), 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 2,862-3,049 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rim (wheels) 26; Structure 12; Wheels 10.
+
+### 2003 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 20-21; Auto (S4), 6 cyl, 3.0 L: 20-21; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23-24.
+- Curb weight: 2,910-3,296 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 17; Structure 17; Clutch assembly (power train) 8.
+
+### 2004 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 20-21; Auto (S4), 6 cyl, 3.0 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,910-3,329 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3; Body (structure) 3.
+
+### 2005 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S4), 4 cyl, 2.4 L: 20-21; Auto (S4), 6 cyl, 3.0 L: 20-21; Auto 4-spd, 4 cyl, 2.4 L: 21; Man 5-spd, 6 cyl, 3.0 L: 21; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,910-3,329 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2006 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.8 L: 19; Auto (S5), 6 cyl, 3.8 L: 20; Auto (S4), 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,274-3,472 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 57; Air bags 11; Service brakes, hydraulic 10.
+
+### 2007 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.8 L: 18-19; Auto (S5), 6 cyl, 3.8 L: 19-20; Auto (S4), 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,472-3,759 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 90; Service brakes, hydraulic 11; Air bags 9.
+
+### 2008 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 19-20; Man 6-spd, 6 cyl, 3.8 L: 19; Auto (S4), 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,274-3,671 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 58; Service brakes, hydraulic 7; Air bags 6.
+
+### 2009 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 19; Man 6-spd, 6 cyl, 3.8 L: 19; Auto (S4), 4 cyl, 2.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 22-23.
+- Curb weight: 3,274-3,671 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 32; Air bags 8; Body (structure) 4.
+
+### 2010 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 19; Man 6-spd, 6 cyl, 3.8 L: 19; Auto (S4), 4 cyl, 2.4 L: 22-23; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,274-3,671 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 19-20; Auto (S4), 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,274-3,671 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.8 L: 19-20; Auto (S4), 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,274-3,671 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2027 Mitsubishi Eclipse
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.

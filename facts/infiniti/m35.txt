@@ -1,0 +1,29 @@
+# Infiniti M35 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2006 Infiniti M35
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 18.
+- Curb weight: 3,832-4,004 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 52; Air bags 49; Seats 48.
+
+### 2007 Infiniti M35
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 3,832-4,004 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 45; Seats 40; Steering 26.
+
+### 2008 Infiniti M35
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 3,889-4,043 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 21; Air bags 19; Tires 4.
+
+### 2009 Infiniti M35
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 18; Auto (S7), 6 cyl, 3.5 L: 19.
+- Curb weight: 3,889-4,043 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2010 Infiniti M35
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 18; Auto (S7), 6 cyl, 3.5 L: 19.
+- Curb weight: 4,012 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 6; Air bags 3.

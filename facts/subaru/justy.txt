@@ -1,0 +1,41 @@
+# Subaru Justy fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1987 Subaru Justy
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 34.
+
+### 1988 Subaru Justy
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 28-33.
+- Curb weight: 1,786 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Subaru Justy
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 27-31; Auto (variable gear ratios), 3 cyl, 1.2 L: 30.
+- Curb weight: 1,746 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4; Buckle assembly (seat belts) 3.
+
+### 1990 Subaru Justy
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 27-30; Auto (variable gear ratios), 3 cyl, 1.2 L: 28-30.
+- Curb weight: 1,806-2,050 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Retractor (seat belts) 5; Buckle assembly (seat belts) 4.
+
+### 1991 Subaru Justy
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 3 cyl, 1.2 L: 27-30; Man 5-spd, 3 cyl, 1.2 L: 27-30.
+- Curb weight: 1,806-2,050 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Subaru Justy
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 26-30; Auto (variable gear ratios), 3 cyl, 1.2 L: 27-30.
+- Curb weight: 1,806-2,050 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Subaru Justy
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 26-30; Auto (variable gear ratios), 3 cyl, 1.2 L: 27-30.
+- Curb weight: 1,806-2,050 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1994 Subaru Justy
+- Fuel economy, EPA combined mpg: Man 5-spd, 3 cyl, 1.2 L: 26-30.
+- Curb weight: 2,044 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1995 Subaru Justy
+- Curb weight: 2,044 lb (Transport Canada, across cab, bed and drive versions).

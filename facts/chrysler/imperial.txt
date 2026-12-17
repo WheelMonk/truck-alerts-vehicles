@@ -1,0 +1,25 @@
+# Chrysler Imperial fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Chrysler Imperial
+- Curb weight: 3,964 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Chrysler Imperial
+- Curb weight: 3,569 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 63; Service brakes, hydraulic 9; Control unit/module (service brakes, hydraulic) 5.
+
+### 1991 Chrysler Imperial
+- Curb weight: 3,569 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 40; Foundation components (service brakes, hydraulic) 7; Air suspension system (suspension) 4.
+
+### 1992 Chrysler Imperial
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 18; Auto 4-spd, 6 cyl, 3.3 L: 19.
+- Curb weight: 3,569 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 28; Service brakes 5; Automatic transmission (power train) 4.
+
+### 1993 Chrysler Imperial
+- Curb weight: 3,569 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Service brakes 4.

@@ -1,0 +1,175 @@
+# Volkswagen Passat fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 2,612 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 7; Automatic transmission (power train) 5; Heater core (visibility) 5.
+
+### 1991 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 2,612 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical heating element (visibility) 3; Engine (engine and engine cooling) 3; Fuel injection system (fuel system, gasoline) 3.
+
+### 1992 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 2,612-3,285 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 11; Automatic transmission (power train) 4; Gasoline (engine and engine cooling) 4.
+
+### 1993 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 2,612-3,285 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Heater core (visibility) 13; Ignition (electrical system) 6; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 5.
+
+### 1994 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 18.
+- Curb weight: 2,985-3,285 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3; Automatic transmission (power train) 3; Fan (engine and engine cooling) 3.
+
+### 1995 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21.
+- Curb weight: 2,976-3,311 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power window devices and controls (visibility) 8; Gasoline (engine and engine cooling) 7; Heater core (visibility) 7.
+
+### 1996 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19; Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 1.9 L, Diesel: 35.
+- Curb weight: 2,976-3,311 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 10; Heater core (visibility) 6; Latch (latches/locks/linkages) 4.
+
+### 1997 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 4 cyl, 1.9 L, Diesel: 36.
+- Curb weight: 2,976-3,311 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Heater core (visibility) 9; Switch (electrical system) 7; Engine and engine cooling 4.
+
+### 1998 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 21; Auto 5-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24; Auto 4-spd, 4 cyl, 1.9 L, Diesel: 31; Man 5-spd, 4 cyl, 1.9 L, Diesel: 37.
+- Curb weight: 3,120-3,243 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Control arm (suspension) 29; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 28; Front (suspension) 27.
+
+### 1999 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 18-19; Man 5-spd, 6 cyl, 2.8 L: 21; Auto 5-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 3,122-3,653 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Control unit/module (service brakes, hydraulic) 66; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 51; Control arm (suspension) 37.
+
+### 2000 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 18-19; Auto 5-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 6 cyl, 2.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 3,042-3,157 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 59; Control unit/module (service brakes, hydraulic) 56; Electrical system 30.
+
+### 2001 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 18-19; Auto 5-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 6 cyl, 2.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 23.
+- Curb weight: 3,042-3,157 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 32; Engine and engine cooling 31; Electrical system 30.
+
+### 2002 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.0 L: 18; Auto (S5), 6 cyl, 2.8 L: 19-20; Man 5-spd, 6 cyl, 2.8 L: 21; Auto (S5), 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
+- Curb weight: 3,322-3,717 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 134; Engine and engine cooling 56; Electrical system 52.
+
+### 2003 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.0 L: 18; Man 6-spd, 8 cyl, 4.0 L: 18; Auto (S5), 6 cyl, 2.8 L: 19-20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto (S5), 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 23.
+- Curb weight: 3,225-4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel pump (fuel system, gasoline) 85; Seat heater/cooler (seats) 81; Engine and engine cooling 63.
+
+### 2004 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.0 L: 18; Man 6-spd, 8 cyl, 4.0 L: 18; Auto (S5), 6 cyl, 2.8 L: 19-20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto (S5), 4 cyl, 1.8 L: 21-22; Man 5-spd, 4 cyl, 1.8 L: 22-23; Auto (S5), 4 cyl, 2.0 L, Diesel: 27.
+- Curb weight: 3,225-3,982 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 33; Fuel/propulsion system 25; Automatic transmission (power train) 22.
+
+### 2005 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.8 L: 19-20; Man 5-spd, 6 cyl, 2.8 L: 20; Auto (S5), 4 cyl, 1.8 L: 21-22; Man 5-spd, 4 cyl, 1.8 L: 22-23; Auto (S5), 4 cyl, 2.0 L, Diesel: 27.
+- Curb weight: 3,212-3,578 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 24; Engine (engine and engine cooling) 19; Engine 12.
+
+### 2006 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 19-20; Auto (S6), 4 cyl, 2.0 L: 22; Man 6-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 3,305-3,829 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 145; Steering 111; Electrical system 68.
+
+### 2007 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 19-20; Auto (S6), 4 cyl, 2.0 L: 22-23; Man 6-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 3,305-3,829 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 109; Fuel/propulsion system 36; Electrical system 32.
+
+### 2008 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 19-20; Auto (S6), 4 cyl, 2.0 L: 22-23; Man 6-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 3,305-3,818 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 47; Engine 43; Air bags 32.
+
+### 2009 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 22-23.
+- Curb weight: 3,305-3,818 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 60; Fuel/propulsion system 49; Steering 20.
+
+### 2010 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,206-3,953 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 48; Engine 44; Power train 29.
+
+### 2011 Volkswagen Passat
+- Curb weight: 3,373 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6; Air bags 5; Electrical system 4.
+
+### 2012 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 23; Auto (S6), 5 cyl, 2.5 L: 25; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 2.0 L, Diesel: 34.
+- Curb weight: 3,166-3,854 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 292; Electrical system 93; Steering 45.
+
+### 2013 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.6 L: 23; Auto (S6), 5 cyl, 2.5 L: 25; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 34.
+- Curb weight: 3,166-3,446 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 372; Engine 105; Electrical system 92.
+
+### 2014 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.6 L: 23; Auto (S6), 5 cyl, 2.5 L: 25; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 34.
+- Curb weight: 3,214-3,446 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 346; Engine 77; Electrical system 73.
+
+### 2015 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.6 L: 23; Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 33; Man 6-spd, 4 cyl, 2.0 L, Diesel: 34.
+- Curb weight: 3,172-3,446 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 86; Engine 53; Electrical system 44.
+
+### 2016 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.6 L: 23; Auto (S6), 4 cyl, 1.8 L: 29.
+- Curb weight: 3,172-3,446 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 22; Electrical system 22; Steering 19.
+
+### 2017 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.6 L: 23; Auto (S6), 4 cyl, 1.8 L: 27.
+- Curb weight: 3,172-3,446 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 27; Electrical system 18; Steering 16.
+
+### 2018 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.6 L: 22; Auto (S6), 4 cyl, 2.0 L: 29.
+- Curb weight: 3,263-3,446 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 12; Engine 11; Electrical system 9.
+
+### 2019 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 29.
+- Curb weight: 3,263-3,446 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Service brakes 3.
+
+### 2020 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 27.
+- Curb weight: 3,325 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Engine 4; Electrical system 3.
+
+### 2021 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 3,325 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 5; Assist (lane departure) 4.
+
+### 2022 Volkswagen Passat
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 28.
+- Curb weight: 3,325 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Engine 3; Service brakes 3.
+
+### 2023 Volkswagen Passat
+- Curb weight: 3,325 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Volkswagen Passat
+- Curb weight: 3,325 lb (Transport Canada, across cab, bed and drive versions).

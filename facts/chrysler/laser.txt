@@ -1,0 +1,20 @@
+# Chrysler Laser fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Chrysler Laser
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Man 5-spd, 4 cyl, 2.2 L: 20-23.
+- Curb weight: 2,650 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Chrysler Laser
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-21; Man 5-spd, 4 cyl, 2.2 L: 20-24.
+- Curb weight: 2,612-2,665 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Chrysler Laser
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19-22; Man 5-spd, 4 cyl, 2.2 L: 20-26; Auto 3-spd, 4 cyl, 2.5 L: 21; Man 5-spd, 4 cyl, 2.5 L: 24.
+- Curb weight: 2,588-2,690 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Chrysler Laser
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.2 L: 19; Man 5-spd, 4 cyl, 2.2 L: 21.

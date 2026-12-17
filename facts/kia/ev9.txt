@@ -1,0 +1,23 @@
+# Kia EV9 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 Kia EV9
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-89.
+- Curb weight: 5,093-5,650 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 102; Suspension 21; Vehicle speed control 17.
+
+### 2025 Kia EV9
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 80-89.
+- Curb weight: 5,093-5,650 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Power train 5; Service brakes 4.
+
+### 2026 Kia EV9
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 78-89.
+- Curb weight: 5,093-5,650 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 15; Body (structure) 4; Vehicle speed control 4.
+
+### 2027 Kia EV9
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 82-89.

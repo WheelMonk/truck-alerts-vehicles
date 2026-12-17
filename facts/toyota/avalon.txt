@@ -1,0 +1,147 @@
+# Toyota Avalon fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1995 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 6; Frontal (air bags) 5; Door (structure) 4.
+
+### 1996 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 10; Engine and engine cooling 6; Defroster/defogger/hvac system (visibility) 5.
+
+### 1997 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 22.
+- Curb weight: 3,285 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rack and pinion (steering) 23; Macpherson strut (suspension) 11; Front (suspension) 10.
+
+### 1998 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 22.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air conditioner (equipment) 14; Frontal (air bags) 13; Vehicle speed control 12.
+
+### 1999 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 22.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 15; Air bags 12; Frontal (air bags) 5.
+
+### 2000 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 22.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 27; Vehicle speed control 19; Air bags 14.
+
+### 2001 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 21; Air bags 15; Electrical system 9.
+
+### 2002 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 22.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 28; Vehicle speed control 20; Steering 18.
+
+### 2003 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 22.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 181; Vehicle speed control 45; Electrical system 18.
+
+### 2004 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 22.
+- Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 122; Steering 24; Vehicle speed control 23.
+
+### 2005 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,424 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 59; Steering 32; Power train 14.
+
+### 2006 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 23.
+- Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 93; Automatic transmission (power train) 35; Engine and engine cooling 30.
+
+### 2007 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 23.
+- Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 65; Air bags 20; Engine 19.
+
+### 2008 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 199; Electrical system 42; Vehicle speed control 37.
+
+### 2009 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23.
+- Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 24; Steering 17; Vehicle speed control 16.
+
+### 2010 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23.
+- Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 10; Vehicle speed control 10; Accelerator pedal (vehicle speed control) 3.
+
+### 2011 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 23.
+- Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 31; Electrical system 24; Vehicle speed control 10.
+
+### 2012 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 22.
+- Curb weight: 3,560 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Body (structure) 5; Electrical system 4.
+
+### 2013 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 25; Visibility/wiper 21; Air bags 17.
+
+### 2014 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24-25; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Forward collision avoidance 17; Electrical system 10; Visibility/wiper 9.
+
+### 2015 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 15; Air bags 7; Forward collision avoidance 7.
+
+### 2016 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Engine 4; Body (structure) 3.
+
+### 2017 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 6; Vehicle speed control 3.
+
+### 2018 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 24; Auto (AV-S6), 4 cyl, 2.5 L: 40.
+- Curb weight: 3,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6; Steering 4; Fuel/propulsion system 3.
+
+### 2019 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (AV-S6), 4 cyl, 2.5 L: 43-44.
+- Curb weight: 3,646 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 17; Electrical system 16; Power train 13.
+
+### 2020 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (AV-S6), 4 cyl, 2.5 L: 43-44.
+- Curb weight: 3,646 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 5.
+
+### 2021 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28; Auto (AV-S6), 4 cyl, 2.5 L: 43-44.
+- Curb weight: 3,646 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 18; Engine 4; Vehicle speed control 3.
+
+### 2022 Toyota Avalon
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (AV-S6), 4 cyl, 2.5 L: 43-44.
+- Curb weight: 3,646 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Toyota Avalon
+- Curb weight: 3,646 lb (Transport Canada, across cab, bed and drive versions).

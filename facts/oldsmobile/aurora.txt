@@ -1,0 +1,47 @@
+# Oldsmobile Aurora fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1995 Oldsmobile Aurora
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.0 L: 17.
+- Curb weight: 3,966 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel rail (fuel system, gasoline) 75; Hoses, lines/piping, and fittings (fuel system, gasoline) 49; Automatic transmission (power train) 23.
+
+### 1996 Oldsmobile Aurora
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.0 L: 18.
+- Curb weight: 3,966 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hoses, lines/piping, and fittings (fuel system, gasoline) 21; Fuel rail (fuel system, gasoline) 10; Gasoline (engine and engine cooling) 7.
+
+### 1997 Oldsmobile Aurora
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.0 L: 18.
+- Curb weight: 3,966 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Hoses, lines/piping, and fittings (fuel system, gasoline) 19; Fuel rail (fuel system, gasoline) 15; Electrical system 10.
+
+### 1998 Oldsmobile Aurora
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.0 L: 18.
+- Curb weight: 3,966 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 5; Gasoline (engine and engine cooling) 4; Rotor (service brakes, hydraulic) 4.
+
+### 1999 Oldsmobile Aurora
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.0 L: 18.
+- Curb weight: 3,966 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Interior/under dash (electrical system) 3.
+
+### 2000 Oldsmobile Aurora
+- Curb weight: 3,966 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 Oldsmobile Aurora
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.0 L: 18; Auto 4-spd, 6 cyl, 3.5 L: 20.
+- Curb weight: 3,686-3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 17; Electrical system 16; Engine 10.
+
+### 2002 Oldsmobile Aurora
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 19; Auto 4-spd, 8 cyl, 4.0 L: 19.
+- Curb weight: 3,686-3,803 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Suspension 4; Electrical system 3; Headlights (exterior lighting) 3.
+
+### 2003 Oldsmobile Aurora
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.0 L: 18.
+- Curb weight: 3,803 lb (Transport Canada, across cab, bed and drive versions).

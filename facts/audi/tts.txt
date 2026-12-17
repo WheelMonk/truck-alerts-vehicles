@@ -1,0 +1,58 @@
+# Audi TTS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Audi TTS
+- Curb weight: 3,219-3,296 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2011 Audi TTS
+- Curb weight: 3,219-3,296 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Audi TTS
+- Curb weight: 3,219-3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Audi TTS
+- Curb weight: 3,219-3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Audi TTS
+- Curb weight: 3,219-3,439 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Audi TTS
+- Curb weight: 3,263-3,439 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Audi TTS
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Audi TTS
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Audi TTS
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Audi TTS
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Audi TTS
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Audi TTS
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Audi TTS
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Audi TTS
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 26.
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Audi TTS
+- Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).

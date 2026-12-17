@@ -1,0 +1,53 @@
+# Hyundai Veloster fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2012 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 30; Man 6-spd, 4 cyl, 1.6 L: 31.
+- Curb weight: 2,663-2,725 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 61; Sun/moon roof assembly (visibility) 47; Steering 42.
+
+### 2013 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 27; Man 6-spd, 4 cyl, 1.6 L: 28-31; Auto (AM6), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,663-2,901 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 173; Electrical system 96; Steering 58.
+
+### 2014 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 1.6 L: 26; Man 6-spd, 4 cyl, 1.6 L: 27-29; Auto (AM6), 4 cyl, 1.6 L: 30.
+- Curb weight: 2,740-2,917 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 33; Electrical system 21; Steering 14.
+
+### 2015 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 26; Man 6-spd, 4 cyl, 1.6 L: 27-29; Auto (AM6), 4 cyl, 1.6 L: 30.
+- Curb weight: 2,584-2,740 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 77; Electrical system 26; Power train 18.
+
+### 2016 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 28-30; Auto (AM6), 4 cyl, 1.6 L: 29-31.
+- Curb weight: 2,584-2,740 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 135; Power train 42; Fuel/propulsion system 20.
+
+### 2017 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 28-30; Auto (AM7), 4 cyl, 1.6 L: 29; Auto (AM6), 4 cyl, 1.6 L: 31.
+- Curb weight: 2,584-2,740 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 27; Power train 7; Air bags 6.
+
+### 2019 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 1.6 L: 29; Auto (AM7), 4 cyl, 1.6 L: 30; Auto (S6), 4 cyl, 2.0 L: 30.
+- Curb weight: 2,734-2,833 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 18; Body (structure) 8; Electrical system 6.
+
+### 2020 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 1.6 L: 29; Auto (AM7), 4 cyl, 1.6 L: 30; Auto (S6), 4 cyl, 2.0 L: 30.
+- Curb weight: 2,734-2,833 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 10; Power train 3.
+
+### 2021 Hyundai Veloster
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 28; Man 6-spd, 4 cyl, 1.6 L: 29; Auto (AM-S7), 4 cyl, 1.6 L: 30; Auto (S6), 4 cyl, 2.0 L: 30.
+- Curb weight: 2,734-2,833 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Blind spot detection (lane departure) 6; Engine 3.
+
+### 2022 Hyundai Veloster
+- Curb weight: 2,734-2,833 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,73 @@
+# Nissan GT-R fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2008 Nissan GT-R
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2009 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.8 L: 18.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Exterior lighting 4; Fuel system, gasoline 4.
+
+### 2010 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 17.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 4; Electrical system 3; Exterior lighting 3.
+
+### 2011 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 17.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 19.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 19.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 19.
+- Curb weight: 3,836 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 19.
+- Curb weight: 3,832 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 19.
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 18.
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 18.
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM6), 6 cyl, 3.8 L: 18.
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.8 L: 18.
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.8 L: 18.
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 Nissan GT-R
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.8 L: 18.
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Nissan GT-R
+- Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.8 L: 18.
+- Curb weight: 3,922 lb (Transport Canada, across cab, bed and drive versions).

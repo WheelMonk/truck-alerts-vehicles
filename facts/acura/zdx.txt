@@ -1,0 +1,33 @@
+# Acura ZDX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Acura ZDX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
+- Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6.
+
+### 2011 Acura ZDX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
+- Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2012 Acura ZDX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
+- Curb weight: 4,550 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Acura ZDX
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 19.
+- Curb weight: 4,438 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Acura ZDX
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 78-90.
+- Curb weight: 5,421-6,052 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 25; Service brakes 18; Electrical system 13.
+
+### 2025 Acura ZDX
+- Curb weight: 5,421-6,052 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Acura ZDX
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-91.

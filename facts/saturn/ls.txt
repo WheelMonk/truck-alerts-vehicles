@@ -1,0 +1,17 @@
+# Saturn LS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 Saturn LS
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 20; Auto 4-spd, 4 cyl, 2.2 L: 23; Man 5-spd, 4 cyl, 2.2 L: 24.
+- Curb weight: 2,910 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 67; Engine (engine and engine cooling) 36; Brake lights (exterior lighting) 30.
+
+### 2001 Saturn LS
+- Curb weight: 3,183 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 150; Engine (engine and engine cooling) 91; Belts and associated pulleys (engine and engine cooling) 45.
+
+### 2002 Saturn LS
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 93; Engine (engine and engine cooling) 73; Electrical system 62.

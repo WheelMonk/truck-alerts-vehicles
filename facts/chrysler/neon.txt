@@ -1,0 +1,14 @@
+# Chrysler Neon fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 Chrysler Neon
+- Curb weight: 2,564 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2001 Chrysler Neon
+- Curb weight: 2,566 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 Chrysler Neon
+- Curb weight: 2,590-2,709 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,30 @@
+# Chrysler Crossfire fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Chrysler Crossfire
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 21.
+- Curb weight: 3,060 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 44; Engine 14; Power train 6.
+
+### 2005 Chrysler Crossfire
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 18-21; Man 6-spd, 6 cyl, 3.2 L: 18.
+- Curb weight: 3,060-3,327 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 83; Body (structure) 78; Structure 73.
+
+### 2006 Chrysler Crossfire
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.2 L: 18-21; Man 6-spd, 6 cyl, 3.2 L: 18.
+- Curb weight: 3,060-3,327 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 22; Body (structure) 20; Structure 13.
+
+### 2007 Chrysler Crossfire
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 21.
+- Curb weight: 3,060-3,139 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Visibility/wiper 13; Body (structure) 4.
+
+### 2008 Chrysler Crossfire
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.2 L: 18; Auto 5-spd, 6 cyl, 3.2 L: 21.
+- Curb weight: 3,060-3,139 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 15; Visibility/wiper 12; Body (structure) 3.

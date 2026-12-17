@@ -1,0 +1,37 @@
+# Kia K5 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2021 Kia K5
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 1.6 L: 29-32.
+- Curb weight: 3,320-3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 47; Electrical system 46; Engine 31.
+
+### 2022 Kia K5
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 1.6 L: 28-32.
+- Curb weight: 3,320-3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 35; Engine 28; Electrical system 24.
+
+### 2023 Kia K5
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 1.6 L: 28-31.
+- Curb weight: 3,320-3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 42; Fuel system, gasoline 15; Engine 13.
+
+### 2024 Kia K5
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 1.6 L: 28-31.
+- Curb weight: 3,320-3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 9; Body (structure) 7; Electrical system 7.
+
+### 2025 Kia K5
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 2.5 L: 27-30.
+- Curb weight: 3,320-3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Tires 12; Exterior lighting 7.
+
+### 2026 Kia K5
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 2.5 L: 27-30.
+- Most-reported owner complaints (NHTSA): Engine 4; Electrical system 3.
+
+### 2027 Kia K5
+- Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 2.5 L: 27-30.

@@ -1,0 +1,50 @@
+# Chevrolet Cruze fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2011 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 26-30; Auto 6-spd, 4 cyl, 1.8 L: 28; Man 6-spd, 4 cyl, 1.8 L: 29; Man 6-spd, 4 cyl, 1.4 L: 32.
+- Curb weight: 3,102 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 257; Power train 173; Electrical system 90.
+
+### 2012 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.4 L: 30; Auto 6-spd, 4 cyl, 1.4 L: 30; Man 6-spd, 4 cyl, 1.4 L: 30-32.
+- Curb weight: 3,102 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 268; Electrical system 196; Service brakes 142.
+
+### 2013 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.4 L: 30; Auto 6-spd, 4 cyl, 1.4 L: 30; Man 6-spd, 4 cyl, 1.4 L: 30-32.
+- Curb weight: 3,102 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 212; Electrical system 118; Power train 112.
+
+### 2014 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.4 L: 30; Auto 6-spd, 4 cyl, 1.4 L: 30; Man 6-spd, 4 cyl, 1.4 L: 30-32; Auto (S6), 4 cyl, 2.0 L, Diesel: 32.
+- Curb weight: 3,102-3,474 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 219; Electrical system 184; Power train 98.
+
+### 2015 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.8 L: 26; Man 6-spd, 4 cyl, 1.8 L: 29; Auto (S6), 4 cyl, 1.4 L: 30; Auto 6-spd, 4 cyl, 1.4 L: 30; Man 6-spd, 4 cyl, 1.4 L: 30-32; Auto (S6), 4 cyl, 2.0 L, Diesel: 32.
+- Curb weight: 3,084-3,470 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 99; Electrical system 49; Power train 38.
+
+### 2016 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.4 L: 32; Auto (S6), 4 cyl, 1.4 L: 34.
+- Curb weight: 2,756 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 102; Electrical system 59; Fuel/propulsion system 35.
+
+### 2017 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 31-34; Man 6-spd, 4 cyl, 1.4 L: 31-32; Auto 9-spd, 4 cyl, 1.6 L, Diesel: 37; Man 6-spd, 4 cyl, 1.6 L, Diesel: 37.
+- Curb weight: 2,756-2,892 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 74; Power train 38; Electrical system 32.
+
+### 2018 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 31-33; Man 6-spd, 4 cyl, 1.4 L: 31-32; Auto 9-spd, 4 cyl, 1.6 L, Diesel: 35-37; Man 6-spd, 4 cyl, 1.6 L, Diesel: 35-37.
+- Curb weight: 2,756-2,892 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 27; Power train 23; Electrical system 14.
+
+### 2019 Chevrolet Cruze
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 31-32; Auto (variable gear ratios), 4 cyl, 1.4 L: 33; Auto 9-spd, 4 cyl, 1.6 L, Diesel: 35-37.
+- Curb weight: 2,756-2,892 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 8; Engine 5; Electrical system 4.

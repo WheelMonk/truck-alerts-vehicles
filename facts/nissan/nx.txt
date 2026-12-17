@@ -1,0 +1,18 @@
+# Nissan NX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1991 Nissan NX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,350-2,515 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Buckle assembly (seat belts) 4.
+
+### 1992 Nissan NX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,350-2,515 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1993 Nissan NX
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23; Auto 4-spd, 4 cyl, 1.6 L: 27; Man 5-spd, 4 cyl, 1.6 L: 28.
+- Curb weight: 2,350-2,515 lb (Transport Canada, across cab, bed and drive versions).

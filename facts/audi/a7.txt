@@ -1,0 +1,67 @@
+# Audi A7 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2012 Audi A7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7; Electrical system 6; Steering 6.
+
+### 2013 Audi A7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21.
+- Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 5; Steering 4.
+
+### 2014 Audi A7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 6 cyl, 3.0 L, Diesel: 29.
+- Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 4.
+
+### 2015 Audi A7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 6 cyl, 3.0 L, Diesel: 29.
+- Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2016 Audi A7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24; Auto (S8), 6 cyl, 3.0 L, Diesel: 30.
+- Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 7.
+
+### 2017 Audi A7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 24.
+- Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Audi A7
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23.
+- Curb weight: 4,211 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Audi A7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 25.
+- Curb weight: 4,332 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 23; Engine 9; Power train 8.
+
+### 2020 Audi A7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24.
+- Curb weight: 4,332 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 Audi A7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 29.
+- Curb weight: 4,332 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2022 Audi A7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 27.
+- Curb weight: 4,332 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Audi A7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 24.
+- Curb weight: 4,332 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 Audi A7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 25.
+- Curb weight: 4,332 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Audi A7
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 3.0 L: 25.
+- Curb weight: 4,332 lb (Transport Canada, across cab, bed and drive versions).

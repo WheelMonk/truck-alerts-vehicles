@@ -1,0 +1,35 @@
+# Kia Stinger fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2018 Kia Stinger
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 4,129 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 25; Fuel/propulsion system 12; Electrical system 10.
+
+### 2019 Kia Stinger
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,812-4,129 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 13; Electrical system 8; Fuel/propulsion system 6.
+
+### 2020 Kia Stinger
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 4,129 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Fuel/propulsion system 6; Engine 5.
+
+### 2021 Kia Stinger
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 4,129 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Service brakes 4; Fuel/propulsion system 3.
+
+### 2022 Kia Stinger
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 4 cyl, 2.5 L: 24-25.
+- Curb weight: 4,129 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 4.
+
+### 2023 Kia Stinger
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 4 cyl, 2.5 L: 24-25.
+- Curb weight: 4,129 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 3.

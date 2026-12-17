@@ -1,0 +1,143 @@
+# BMW X5 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2000 BMW X5
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 14.
+- Curb weight: 4,795 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Glass, side/rear (visibility) 3; Power window devices and controls (visibility) 3.
+
+### 2001 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.4 L: 14; Auto (S5), 6 cyl, 3.0 L: 16; Man 5-spd, 6 cyl, 3.0 L: 16.
+- Curb weight: 4,519-4,795 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Latch (latches/locks/linkages) 16; Air bags 15; Electrical system 15.
+
+### 2002 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.6 L: 13; Auto 5-spd, 8 cyl, 4.4 L: 14; Auto (S5), 6 cyl, 3.0 L: 16; Man 5-spd, 6 cyl, 3.0 L: 16.
+- Curb weight: 4,553-4,824 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 19; Electrical system 14; Engine and engine cooling 13.
+
+### 2003 BMW X5
+- Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 4.4 L: 14; Auto 5-spd, 8 cyl, 4.6 L: 14; Auto 5-spd, 6 cyl, 3.0 L: 16; Man 5-spd, 6 cyl, 3.0 L: 16.
+- Curb weight: 4,553-4,824 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 15; Air bags 14; Engine and engine cooling 12.
+
+### 2004 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 16; Auto (S6), 8 cyl, 4.4 L: 16; Auto (S6), 8 cyl, 4.8 L: 16; Man 6-spd, 6 cyl, 3.0 L: 16.
+- Curb weight: 4,696-4,927 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 10; Engine 9; Latches/locks/linkages 7.
+
+### 2005 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 16; Auto (S6), 8 cyl, 4.4 L: 16; Auto (S6), 8 cyl, 4.8 L: 16; Man 6-spd, 6 cyl, 3.0 L: 16.
+- Curb weight: 4,696-4,927 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 15; Electrical system 15; Engine 12.
+
+### 2006 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 16; Auto (S6), 8 cyl, 4.4 L: 16; Auto (S6), 8 cyl, 4.8 L: 16; Man 6-spd, 6 cyl, 3.0 L: 16.
+- Curb weight: 4,696-4,927 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 91; Seats 29; Service brakes 27.
+
+### 2007 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 16; Auto (S6), 6 cyl, 3.0 L: 18.
+- Curb weight: 4,982-5,335 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 46; Fuel/propulsion system 25; Electrical system 21.
+
+### 2008 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 16; Auto (S6), 6 cyl, 3.0 L: 18.
+- Curb weight: 4,982-5,335 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 74; Engine 70; Electrical system 37.
+
+### 2009 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.8 L: 16; Auto (S6), 6 cyl, 3.0 L: 18; Auto (S6), 6 cyl, 3.0 L, Diesel: 22.
+- Curb weight: 4,982-5,335 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 48; Fuel/propulsion system 47; Engine 33.
+
+### 2010 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14; Auto (S6), 8 cyl, 4.8 L: 16; Auto (S6), 6 cyl, 3.0 L: 18; Auto (S6), 6 cyl, 3.0 L, Diesel: 22.
+- Curb weight: 4,916-5,247 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 48; Air bags 39; Electrical system 25.
+
+### 2011 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14; Auto (S8), 8 cyl, 4.4 L: 16; Auto (S8), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.0 L, Diesel: 22.
+- Curb weight: 4,960-5,379 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 139; Air bags 80; Power train 67.
+
+### 2012 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14; Auto (S8), 8 cyl, 4.4 L: 16; Auto (S8), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.0 L, Diesel: 21.
+- Curb weight: 4,960-5,379 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 98; Air bags 86; Power train 60.
+
+### 2013 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 4.4 L: 14; Auto (S8), 8 cyl, 4.4 L: 16; Auto (S8), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.0 L, Diesel: 22.
+- Curb weight: 4,960-5,379 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 52; Engine 49; Power train 33.
+
+### 2014 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 6 cyl, 3.0 L, Diesel: 26.
+- Curb weight: 4,791-5,150 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 21; Engine 16; Body (structure) 15.
+
+### 2015 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-17; Auto (S8), 6 cyl, 3.0 L: 21-22; Auto (S8), 6 cyl, 3.0 L, Diesel: 27.
+- Curb weight: 4,791-5,150 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 42; Fuel/propulsion system 30; Fuel system, diesel 20.
+
+### 2016 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-17; Auto (S8), 6 cyl, 3.0 L: 20-21; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 24; Auto (S8), 6 cyl, 3.0 L, Diesel: 25.
+- Curb weight: 4,791-5,150 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 25; Engine 15; Power train 13.
+
+### 2017 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-17; Auto (S8), 6 cyl, 3.0 L: 20-21; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 24; Auto (S8), 6 cyl, 3.0 L, Diesel: 25.
+- Curb weight: 4,791-5,320 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 16; Fuel/propulsion system 15; Engine 12.
+
+### 2018 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 16-17; Auto (S8), 6 cyl, 3.0 L: 20-21; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 24; Auto (S8), 6 cyl, 3.0 L, Diesel: 25.
+- Curb weight: 4,791-5,320 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 16; Engine 11; Fuel/propulsion system 11.
+
+### 2019 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19; Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 4,707-5,170 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 70; Engine 53; Power train 20.
+
+### 2020 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-18; Auto (S8), 6 cyl, 3.0 L: 22-23.
+- Curb weight: 4,978-5,335 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 40; Engine 34; Power train 17.
+
+### 2021 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-18; Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 20; Auto (S8), 6 cyl, 3.0 L: 23.
+- Curb weight: 4,978-5,368 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 38; Power train 34; Engine 26.
+
+### 2022 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-18; Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 20; Auto (S8), 6 cyl, 3.0 L: 23.
+- Curb weight: 4,978-5,368 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 24; Electrical system 14; Engine 14.
+
+### 2023 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-18; Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 20; Auto (S8), 6 cyl, 3.0 L: 23.
+- Curb weight: 4,978-5,368 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 10; Electrical system 9; Body (structure) 6.
+
+### 2024 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-19; Auto (S8), 6 cyl, 3.0 L: 25.
+- Curb weight: 4,978-5,368 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 56; Service brakes, hydraulic 48; Service brakes 43.
+
+### 2025 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-19; Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 22; Auto (S8), 6 cyl, 3.0 L: 25.
+- Curb weight: 4,978-5,368 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electronic stability control (esc) 18; Service brakes, hydraulic 17; Service brakes 14.
+
+### 2026 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 15-19; Auto (S8), 6 cyl, 3.0 L, Premium and Electricity: 22; Auto (S8), 6 cyl, 3.0 L: 25.
+- Curb weight: 5,302-5,732 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Power train 7; Engine 4.
+
+### 2027 BMW X5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 26-27.

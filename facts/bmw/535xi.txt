@@ -1,0 +1,18 @@
+# BMW 535xi fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2008 BMW 535xi
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 18-19; Auto (S6), 6 cyl, 3.0 L: 19-20.
+- Most-reported owner complaints (NHTSA): Electrical system 26; Engine 16; Air bags 13.
+
+### 2010 BMW 535xi
+- Most-reported owner complaints (NHTSA): Engine 4; Fuel/propulsion system 4; Electrical system 3.
+
+### 2011 BMW 535xi
+- Most-reported owner complaints (NHTSA): Tires 9; Power train 7; Wheels 7.
+
+### 2012 BMW 535xi
+- Most-reported owner complaints (NHTSA): Tires 8; Wheels 4.

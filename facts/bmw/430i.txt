@@ -1,0 +1,53 @@
+# BMW 430i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2017 BMW 430i
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Most-reported owner complaints (NHTSA): Engine 10; Electrical system 5; Engine and engine cooling 5.
+
+### 2018 BMW 430i
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,706-4,211 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Engine and engine cooling 7; Electrical system 5.
+
+### 2019 BMW 430i
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 26-27.
+- Curb weight: 3,706-4,211 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 9; Air bags 7; Electrical system 3.
+
+### 2020 BMW 430i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 24-27; Man 6-spd, 4 cyl, 2.0 L: 25.
+- Curb weight: 3,706-4,211 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2021 BMW 430i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-29.
+- Curb weight: 3,708-3,920 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 3; Seat belts 3.
+
+### 2022 BMW 430i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,708-3,920 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2023 BMW 430i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,708-3,920 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2024 BMW 430i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 27-28.
+- Curb weight: 3,708-3,920 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 BMW 430i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-31.
+- Curb weight: 3,708-3,920 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Power train 3.
+
+### 2026 BMW 430i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-31.
+- Curb weight: 3,708-3,920 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 BMW 430i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 28-31.

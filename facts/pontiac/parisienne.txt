@@ -1,0 +1,24 @@
+# Pontiac Parisienne fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Pontiac Parisienne
+- Curb weight: 2,970-4,041 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Pontiac Parisienne
+- Curb weight: 3,492-3,999 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Pontiac Parisienne
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 15-17; Auto 3-spd, 6 cyl, 3.8 L: 17; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
+- Curb weight: 3,492-3,999 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Pontiac Parisienne
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16-18; Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 18-19; Auto 3-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21.
+- Curb weight: 3,492-3,999 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Pontiac Parisienne
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 16-19; Auto 3-spd, 6 cyl, 4.3 L: 18; Auto 4-spd, 6 cyl, 4.3 L: 19.
+- Curb weight: 3,492-3,999 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Foundation components (service brakes, hydraulic) 3.

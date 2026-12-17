@@ -1,0 +1,46 @@
+# Audi allroad fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.7 L: 16; Man 6-spd, 6 cyl, 2.7 L: 16.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2002 Audi allroad
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.7 L: 16; Man 6-spd, 6 cyl, 2.7 L: 16.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3; Frame and members (structure) 3.
+
+### 2003 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 2.7 L: 17; Man 6-spd, 6 cyl, 2.7 L: 17.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Instrument cluster/panel (electrical system) 3; Power train 3.
+
+### 2004 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 16; Auto (S5), 6 cyl, 2.7 L: 17; Man 6-spd, 6 cyl, 2.7 L: 17.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 5.
+
+### 2005 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 16; Auto (S5), 6 cyl, 2.7 L: 17; Man 6-spd, 6 cyl, 2.7 L: 17.
+- Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2013 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22; Auto (S8), 4 cyl, 2.0 L, Premium or E85: 22.
+- Most-reported owner complaints (NHTSA): Steering 7; Engine 3.
+
+### 2014 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium or E85: 22.
+
+### 2015 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium or E85: 24.
+- Most-reported owner complaints (NHTSA): Steering 3.
+
+### 2016 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L, Premium or E85: 24.
+
+### 2018 Audi allroad
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.

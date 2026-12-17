@@ -1,0 +1,17 @@
+# Toyota Cargo Van fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Toyota Cargo Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21.
+
+### 1985 Toyota Cargo Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21.
+
+### 1986 Toyota Cargo Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 20; Man 5-spd, 4 cyl, 2.2 L: 20.
+
+### 1987 Toyota Cargo Van
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.2 L: 18-19; Man 5-spd, 4 cyl, 2.2 L: 19-20.

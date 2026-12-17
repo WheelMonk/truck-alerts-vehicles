@@ -1,0 +1,23 @@
+# Porsche 718 Spyder fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2020 Porsche 718 Spyder
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19.
+
+### 2021 Porsche 718 Spyder
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19; Auto (AM-S7), 6 cyl, 4.0 L: 20.
+
+### 2022 Porsche 718 Spyder
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19; Auto (AM-S7), 6 cyl, 4.0 L: 20.
+
+### 2023 Porsche 718 Spyder
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 19; Auto (AM-S7), 6 cyl, 4.0 L: 20.
+
+### 2024 Porsche 718 Spyder
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 4.0 L: 16.
+
+### 2025 Porsche 718 Spyder
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 6 cyl, 4.0 L: 16.

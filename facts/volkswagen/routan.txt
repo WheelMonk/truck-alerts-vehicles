@@ -1,0 +1,32 @@
+# Volkswagen Routan fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2009 Volkswagen Routan
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18; Auto 6-spd, 6 cyl, 4.0 L: 20.
+- Curb weight: 5,152 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 147; Engine 78; Service brakes 38.
+
+### 2010 Volkswagen Routan
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.8 L: 18; Auto 6-spd, 6 cyl, 4.0 L: 20.
+- Curb weight: 4,621 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 145; Engine 45; Service brakes 23.
+
+### 2011 Volkswagen Routan
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 111; Engine 48; Fuel/propulsion system 39.
+
+### 2012 Volkswagen Routan
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Curb weight: 4,495 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 39; Engine 21; Fuel/propulsion system 8.
+
+### 2013 Volkswagen Routan
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2014 Volkswagen Routan
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.6 L, Gasoline or E85: 20.

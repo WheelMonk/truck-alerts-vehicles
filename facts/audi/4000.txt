@@ -1,0 +1,30 @@
+# Audi 4000 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Audi 4000
+- Curb weight: 2,147-2,542 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Audi 4000
+- Curb weight: 2,147-2,538 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Audi 4000
+- Curb weight: 2,302 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Audi 4000
+- Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 4 cyl, 1.8 L: 21; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 2,302 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Audi 4000
+- Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 4 cyl, 1.8 L: 23; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 2,302 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Audi 4000
+- Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 18; Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 2,302 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Audi 4000
+- Fuel economy, EPA combined mpg: Man 5-spd, 5 cyl, 2.2 L: 17; Auto 3-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 1.8 L: 24.
+- Curb weight: 2,546-2,837 lb (Transport Canada, across cab, bed and drive versions).

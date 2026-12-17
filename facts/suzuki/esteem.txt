@@ -1,0 +1,40 @@
+# Suzuki Esteem fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1995 Suzuki Esteem
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 4; Rotor (service brakes, hydraulic) 3.
+
+### 1996 Suzuki Esteem
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 29.
+- Curb weight: 2,143 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 Suzuki Esteem
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 29.
+- Curb weight: 2,143 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1998 Suzuki Esteem
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.6 L: 28-29.
+- Curb weight: 2,227-2,359 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 4; Frontal (air bags) 4; Suspension 4.
+
+### 1999 Suzuki Esteem
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 25-26; Auto 4-spd, 4 cyl, 1.6 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 2.0 L: 27; Man 5-spd, 4 cyl, 1.6 L: 28-29.
+- Curb weight: 2,227-2,359 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 3; Front (suspension) 3.
+
+### 2000 Suzuki Esteem
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26-27; Man 5-spd, 4 cyl, 1.6 L: 28-29.
+- Curb weight: 2,227-2,403 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 5; Suspension 5.
+
+### 2001 Suzuki Esteem
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 26; Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26-27; Man 5-spd, 4 cyl, 1.6 L: 29.
+- Curb weight: 2,227-2,403 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frame and members (structure) 6; Suspension 3.
+
+### 2002 Suzuki Esteem
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 25-26; Auto 4-spd, 4 cyl, 1.8 L: 26; Man 5-spd, 4 cyl, 1.8 L: 26-27.
+- Curb weight: 2,403 lb (Transport Canada, across cab, bed and drive versions).

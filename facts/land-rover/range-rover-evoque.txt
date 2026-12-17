@@ -1,0 +1,76 @@
+# Land Rover Range Rover Evoque fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2012 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 22.
+- Curb weight: 3,682-3,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 10; Service brakes 6; Power train 5.
+
+### 2013 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 22.
+- Curb weight: 3,616-3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 9; Air bags 7; Fuel/propulsion system 7.
+
+### 2014 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24.
+- Curb weight: 3,616-3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 14; Engine 12; Electrical system 5.
+
+### 2015 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24.
+- Curb weight: 3,616-3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 22; Power train 17; Electrical system 10.
+
+### 2016 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 23-24.
+- Curb weight: 3,616-3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Visibility/wiper 13; Electrical system 10; Fuel/propulsion system 6.
+
+### 2017 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 23-24.
+- Curb weight: 3,616-3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Electrical system 11; Visibility/wiper 9.
+
+### 2018 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,616-3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Engine 4; Fuel/propulsion system 3.
+
+### 2019 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2020 Land Rover Range Rover Evoque
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 21; Engine 13; Power train 8.
+
+### 2021 Land Rover Range Rover Evoque
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2022 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22-23.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 3.
+
+### 2023 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22-23.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 5.
+
+### 2024 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4.
+
+### 2025 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Land Rover Range Rover Evoque
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 22.
+- Curb weight: 3,902 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,98 @@
+# Audi Q5 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2009 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 20.
+- Curb weight: 3,759 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 16; Fuel/propulsion system 5.
+
+### 2010 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 20.
+- Curb weight: 4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 50; Fuel/propulsion system 30; Electrical system 7.
+
+### 2011 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 20; Auto (S8), 4 cyl, 2.0 L: 22.
+- Curb weight: 4,178 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 67; Engine 42; Fuel/propulsion system 25.
+
+### 2012 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.2 L: 20; Auto (S8), 4 cyl, 2.0 L: 22.
+- Curb weight: 4,090-4,299 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 85; Engine 47; Fuel/propulsion system 20.
+
+### 2013 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L, Premium or E85: 22; Auto (S8), 4 cyl, 2.0 L: 23-26.
+- Curb weight: 4,079-4,431 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 33; Steering 18; Electrical system 9.
+
+### 2014 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L, Premium or E85: 22; Auto (S8), 4 cyl, 2.0 L: 26; Auto (S8), 6 cyl, 3.0 L, Diesel: 26.
+- Curb weight: 4,079-4,431 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 37; Steering 17; Fuel/propulsion system 12.
+
+### 2015 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L, Premium or E85: 22; Auto (S8), 4 cyl, 2.0 L: 26; Auto (S8), 6 cyl, 3.0 L, Diesel: 26.
+- Curb weight: 4,079-4,431 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 38; Steering 14; Fuel/propulsion system 12.
+
+### 2016 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L, Premium or E85: 22; Auto (S8), 4 cyl, 2.0 L: 26; Auto (S8), 6 cyl, 3.0 L, Diesel: 26.
+- Curb weight: 4,079-4,431 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 26; Electrical system 10; Steering 10.
+
+### 2017 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L, Premium or E85: 22.
+- Curb weight: 4,079-4,354 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 19; Fuel/propulsion system 7; Electrical system 4.
+
+### 2018 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S7), 4 cyl, 2.0 L: 25.
+- Curb weight: 4,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 75; Engine 32; Suspension 25.
+
+### 2019 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S7), 4 cyl, 2.0 L: 24.
+- Curb weight: 4,045 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 10; Service brakes 8.
+
+### 2020 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (S7), 4 cyl, 2.0 L: 24; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 27.
+- Curb weight: 4,045-4,694 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 4; Seat belts 3.
+
+### 2021 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 27.
+- Curb weight: 3,913-4,694 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 28; Engine 18; Power train 14.
+
+### 2022 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25; Auto (AM7), 4 cyl, 2.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 26.
+- Curb weight: 3,913-4,694 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 14; Service brakes 5.
+
+### 2023 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 26.
+- Curb weight: 3,913-4,694 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 14; Electrical system 11; Engine 8.
+
+### 2024 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 24-26.
+- Curb weight: 3,913-4,694 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 9; Service brakes 5; Warnings (forward collision avoidance) 5.
+
+### 2025 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25-26; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 26.
+- Curb weight: 3,913-4,694 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 25; Automatic emergency braking (forward collision avoidance) 14; Adaptive cruise control (forward collision avoidance) 13.
+
+### 2026 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 24.
+- Curb weight: 4,343-4,376 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
+
+### 2027 Audi Q5
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25.

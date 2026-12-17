@@ -1,0 +1,17 @@
+# BMW Alpina B8 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2022 BMW Alpina B8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+
+### 2023 BMW Alpina B8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+
+### 2024 BMW Alpina B8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.
+
+### 2025 BMW Alpina B8
+- Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 19.

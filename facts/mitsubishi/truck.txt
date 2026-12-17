@@ -1,0 +1,44 @@
+# Mitsubishi Truck fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1984 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.6 L: 17-20; Man 5-spd, 4 cyl, 2.6 L: 18-20; Auto 3-spd, 4 cyl, 2.0 L: 19-20; Man 4-spd, 4 cyl, 2.0 L: 19-22; Man 5-spd, 4 cyl, 2.0 L: 23-24; Man 5-spd, 4 cyl, 2.3 L, Diesel: 23-28.
+
+### 1985 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 18-20; Auto 3-spd, 4 cyl, 2.6 L: 19; Man 4-spd, 4 cyl, 2.0 L: 21-22; Man 5-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.3 L, Diesel: 23-28.
+
+### 1986 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Man 5-spd, 4 cyl, 2.6 L: 19-20; Auto 3-spd, 4 cyl, 2.0 L: 21; Man 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 22.
+
+### 1987 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 18-20; Man 5-spd, 4 cyl, 2.6 L: 18-20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+
+### 1988 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 17-19; Man 5-spd, 4 cyl, 2.6 L: 18-20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+
+### 1989 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.6 L: 16-19; Man 5-spd, 4 cyl, 2.6 L: 17-20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+
+### 1990 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17-18; Man 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18-19.
+
+### 1991 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18-19.
+
+### 1992 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18-19.
+
+### 1993 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 17-19; Man 5-spd, 6 cyl, 3.0 L: 17; Man 5-spd, 4 cyl, 2.4 L: 18-19.
+
+### 1994 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 4 cyl, 2.3 L: 18; Man 5-spd, 4 cyl, 2.3 L: 20.
+
+### 1995 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 3.0 L: 17; Auto 4-spd, 4 cyl, 2.4 L: 18; Man 5-spd, 4 cyl, 2.4 L: 20.
+
+### 1996 Mitsubishi Truck
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 18; Man 5-spd, 4 cyl, 2.4 L: 20.

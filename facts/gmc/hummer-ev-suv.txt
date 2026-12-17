@@ -1,0 +1,17 @@
+# GMC Hummer EV SUV fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 GMC Hummer EV SUV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 47-53.
+- Curb weight: 8,660 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 4; Steering 3.
+
+### 2025 GMC Hummer EV SUV
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 47-53.
+- Curb weight: 8,660 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 GMC Hummer EV SUV
+- Curb weight: 8,660 lb (Transport Canada, across cab, bed and drive versions).

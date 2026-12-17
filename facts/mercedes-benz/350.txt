@@ -1,0 +1,53 @@
+# Mercedes-Benz 350 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1990 Mercedes-Benz 350
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L, Diesel: 21.
+
+### 1991 Mercedes-Benz 350
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L, Diesel: 21.
+
+### 2016 Mercedes-Benz 350
+- Curb weight: 4,960 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Mercedes-Benz 350
+- Most-reported owner complaints (NHTSA): Electrical system 6; Power train 6; Service brakes 5.
+
+### 2019 Mercedes-Benz 350
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2020 Mercedes-Benz 350
+- Curb weight: 4,696 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 39; Electrical system 23; Fuel/propulsion system 6.
+
+### 2021 Mercedes-Benz 350
+- Curb weight: 5,038 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 32; Electrical system 17; Power train 7.
+
+### 2022 Mercedes-Benz 350
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 96.
+- Curb weight: 5,038 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 16; Engine 7; Fuel/propulsion system 7.
+
+### 2023 Mercedes-Benz 350
+- Curb weight: 5,038-5,688 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 13; Automatic emergency braking (forward collision avoidance) 7; Fuel/propulsion system 6.
+
+### 2024 Mercedes-Benz 350
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 85-96.
+- Curb weight: 5,038-5,644 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 8; Engine 4; Vehicle speed control 4.
+
+### 2025 Mercedes-Benz 350
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 81-94.
+- Curb weight: 5,038-5,644 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Seat belts 4; Engine 3.
+
+### 2026 Mercedes-Benz 350
+- Curb weight: 5,038-5,644 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Mercedes-Benz 350
+- Fuel economy, EPA combined mpg: Auto (A2), Electricity: 95.

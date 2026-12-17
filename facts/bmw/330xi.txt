@@ -1,0 +1,34 @@
+# BMW 330xi fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 BMW 330xi
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,373 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2002 BMW 330xi
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 18; Man 5-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Electrical system 3.
+
+### 2003 BMW 330xi
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19; Man 5-spd, 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 11; Electrical system 7; Tires 4.
+
+### 2004 BMW 330xi
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Exterior lighting 3.
+
+### 2005 BMW 330xi
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19; Man 6-spd, 6 cyl, 3.0 L: 21.
+- Curb weight: 3,483 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 6.
+
+### 2006 BMW 330xi
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20.
+- Curb weight: 3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 64; Electrical system 18; Seat belts 14.

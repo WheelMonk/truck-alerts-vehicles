@@ -1,0 +1,17 @@
+# Volvo EX30 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2024 Volvo EX30
+- Curb weight: 4,034-4,328 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Volvo EX30
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 109-116.
+- Curb weight: 4,034-4,328 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Automatic emergency braking (forward collision avoidance) 3.
+
+### 2026 Volvo EX30
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 89-116.
+- Curb weight: 4,034-4,328 lb (Transport Canada, across cab, bed and drive versions).

@@ -1,0 +1,125 @@
+# Honda Pilot fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,425 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 117; Automatic transmission (power train) 105; Air bags 100.
+
+### 2004 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,425 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 94; Seats 79; Air bags 77.
+
+### 2005 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
+- Curb weight: 4,425 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 133; Air bags 115; Service brakes 98.
+
+### 2006 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17-18.
+- Curb weight: 4,425 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 58; Service brakes 24; Electronic stability control (esc) 22.
+
+### 2007 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17-18.
+- Curb weight: 4,425 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 53; Electrical system 21; Seats 16.
+
+### 2008 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17-18.
+- Curb weight: 4,257-4,456 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 31; Body (structure) 11; Engine 10.
+
+### 2009 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,336 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 35; Air bags 28; Suspension 18.
+
+### 2010 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,328-4,537 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 32; Engine 28; Suspension 16.
+
+### 2011 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,328-4,537 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 68; Service brakes 39; Steering 34.
+
+### 2012 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 20.
+- Curb weight: 4,328-4,537 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 35; Service brakes 25; Air bags 22.
+
+### 2013 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 20.
+- Curb weight: 4,328-4,537 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 80; Power train 54; Body (structure) 42.
+
+### 2014 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 20.
+- Curb weight: 4,312-4,559 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 31; Body (structure) 19; Wheels 16.
+
+### 2015 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 20.
+- Curb weight: 4,312-4,513 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 23; Service brakes 12; Air bags 11.
+
+### 2016 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22; Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,103-4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 799; Electrical system 576; Power train 205.
+
+### 2017 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22; Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,103-4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 485; Electrical system 256; Fuel/propulsion system 123.
+
+### 2018 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22; Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,103-4,255 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 160; Electrical system 82; Power train 75.
+
+### 2019 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22; Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,259 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 268; Engine 250; Fuel/propulsion system 124.
+
+### 2020 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22; Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,259 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 216; Engine 103; Automatic emergency braking (forward collision avoidance) 50.
+
+### 2021 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 22-23.
+- Curb weight: 4,259 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 144; Engine 121; Automatic emergency braking (forward collision avoidance) 63.
+
+### 2022 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21-23.
+- Curb weight: 4,259 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 52; Engine 44; Automatic emergency braking (forward collision avoidance) 26.
+
+### 2023 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 20-22.
+- Curb weight: 4,522-4,696 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 42; Electrical system 33; Steering 19.
+
+### 2024 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 20-22.
+- Curb weight: 4,522-4,696 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Seat belts 29; Steering 21; Electrical system 13.
+
+### 2025 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 20-22.
+- Curb weight: 4,522-4,696 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 54; Electrical system 46; Automatic emergency braking (forward collision avoidance) 38.
+
+### 2026 Honda Pilot
+- Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 20-22.
+- Curb weight: 4,522-4,696 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 27; Seat belts 5; Engine 4.

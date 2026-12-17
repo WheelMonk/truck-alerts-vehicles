@@ -1,0 +1,40 @@
+# Hyundai Nexo fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2019 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 57-61.
+- Curb weight: 4,059 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2020 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 57-61.
+- Curb weight: 4,059 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 5.
+
+### 2021 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 57-61.
+- Curb weight: 4,059 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2022 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 57-61.
+- Curb weight: 4,059 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 57-61.
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2024 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 57-61.
+- Curb weight: 3,990 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 57-61.
+
+### 2026 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 60-68.
+
+### 2027 Hyundai Nexo
+- Fuel economy, EPA combined mpg: Auto (A1), Hydrogen: 68.

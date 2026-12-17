@@ -1,0 +1,42 @@
+# Cadillac XT4 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2019 Cadillac XT4
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-26.
+- Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 12; Power train 6; Electrical system 5.
+
+### 2020 Cadillac XT4
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-26.
+- Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 4; Service brakes 3.
+
+### 2021 Cadillac XT4
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-26.
+- Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Fuel/propulsion system 4.
+
+### 2022 Cadillac XT4
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-26.
+- Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2023 Cadillac XT4
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-26.
+- Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 4; Power train 4.
+
+### 2024 Cadillac XT4
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 10; Service brakes 9; Electrical system 8.
+
+### 2025 Cadillac XT4
+- Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 25-26.
+- Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5.
+
+### 2026 Cadillac XT4
+- Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).

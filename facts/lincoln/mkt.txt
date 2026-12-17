@@ -1,0 +1,52 @@
+# Lincoln MKT fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2010 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18-19.
+- Curb weight: 4,857 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 26; Engine 12; Power train 8.
+
+### 2011 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.7 L: 16-19; Auto (S6), 6 cyl, 3.5 L: 18.
+- Curb weight: 4,857 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 12; Engine 4.
+
+### 2012 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18-20.
+- Curb weight: 4,857-5,009 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 19; Electrical system 3.
+
+### 2013 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18; Auto 6-spd, 6 cyl, 3.7 L: 19; Auto (S6), 6 cyl, 3.7 L: 20; Auto (S6), 4 cyl, 2.0 L: 23.
+- Curb weight: 4,938 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 32; Fuel/propulsion system 9; Body (structure) 6.
+
+### 2014 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18; Auto 6-spd, 6 cyl, 3.7 L: 19; Auto (S6), 6 cyl, 3.7 L: 20; Auto (S6), 4 cyl, 2.0 L: 23.
+- Curb weight: 4,938 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Body (structure) 13; Electrical system 10; Sun/moon roof assembly (visibility) 9.
+
+### 2015 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18; Auto 6-spd, 6 cyl, 3.7 L: 19; Auto (S6), 6 cyl, 3.7 L: 20; Auto (S6), 4 cyl, 2.0 L: 23.
+- Curb weight: 4,938 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 7; Body (structure) 5.
+
+### 2016 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 17; Auto 6-spd, 6 cyl, 3.7 L: 18; Auto (S6), 6 cyl, 3.7 L: 19; Auto (S6), 4 cyl, 2.0 L: 21.
+- Curb weight: 4,943 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 15-16; Auto (S6), 6 cyl, 3.5 L: 17; Auto 6-spd, 6 cyl, 3.7 L: 18; Auto (S6), 6 cyl, 3.7 L: 19.
+- Curb weight: 4,943 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2018 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 16-17; Auto (S6), 6 cyl, 3.5 L: 17; Auto 6-spd, 6 cyl, 3.7 L: 18; Auto (S6), 6 cyl, 3.7 L: 19.
+- Curb weight: 4,943 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2019 Lincoln MKT
+- Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 15-16; Auto (S6), 6 cyl, 3.5 L: 17; Auto 6-spd, 6 cyl, 3.7 L: 18; Auto (S6), 6 cyl, 3.7 L: 19.
+- Curb weight: 4,943 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 13; Structure 9.

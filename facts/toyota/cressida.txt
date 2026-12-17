@@ -1,0 +1,50 @@
+# Toyota Cressida fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Toyota Cressida
+- Curb weight: 2,923-2,934 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Toyota Cressida
+- Curb weight: 2,862-2,906 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Toyota Cressida
+- Curb weight: 3,007-3,020 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Toyota Cressida
+- Fuel economy, EPA combined mpg: Man 5-spd, 6 cyl, 2.8 L: 18; Auto 4-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 3,007-3,020 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Toyota Cressida
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 3,075-3,131 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Toyota Cressida
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 3,075-3,131 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Toyota Cressida
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18; Man 5-spd, 6 cyl, 2.8 L: 19.
+- Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Toyota Cressida
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 18.
+- Curb weight: 3,307 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Toyota Cressida
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Toyota Cressida
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1991 Toyota Cressida
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1992 Toyota Cressida
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 19.
+- Curb weight: 3,395 lb (Transport Canada, across cab, bed and drive versions).

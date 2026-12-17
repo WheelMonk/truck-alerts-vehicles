@@ -1,0 +1,17 @@
+# Pontiac GTO fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Pontiac GTO
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.7 L: 17; Man 6-spd, 8 cyl, 5.7 L: 19.
+- Most-reported owner complaints (NHTSA): Front (suspension) 71; Macpherson strut (suspension) 57; Tires 52.
+
+### 2005 Pontiac GTO
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 16; Man 6-spd, 8 cyl, 6.0 L: 18.
+- Most-reported owner complaints (NHTSA): Front (suspension) 46; Tires 32; Macpherson strut (suspension) 29.
+
+### 2006 Pontiac GTO
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 6.0 L: 16; Man 6-spd, 8 cyl, 6.0 L: 18.
+- Most-reported owner complaints (NHTSA): Front (suspension) 72; Macpherson strut (suspension) 70; Suspension 54.

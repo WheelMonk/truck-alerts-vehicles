@@ -1,0 +1,9 @@
+# Audi RS 6 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2003 Audi RS 6
+- Fuel economy, EPA combined mpg: Auto (S5), 8 cyl, 4.2 L: 16.
+- Most-reported owner complaints (NHTSA): Suspension 24; Shock absorber (suspension) 8; Fuel system, gasoline 5.

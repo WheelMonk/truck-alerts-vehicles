@@ -1,0 +1,23 @@
+# Ford Freestyle fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Ford Freestyle
+- Most-reported owner complaints (NHTSA): Power train 6; Engine 3.
+
+### 2005 Ford Freestyle
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19-20.
+- Curb weight: 3,960 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 587; Power train 323; Electrical system 123.
+
+### 2006 Ford Freestyle
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19-20.
+- Curb weight: 3,649-3,825 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 601; Power train 350; Automatic transmission (power train) 127.
+
+### 2007 Ford Freestyle
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 6 cyl, 3.0 L: 19-20.
+- Curb weight: 3,649-3,960 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 427; Power train 268; Engine 93.

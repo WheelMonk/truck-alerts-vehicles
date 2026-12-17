@@ -1,0 +1,143 @@
+# Lincoln Town Car fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1983 Lincoln Town Car
+- Curb weight: 4,061 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 15-16.
+- Curb weight: 4,061 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 7.
+
+### 1985 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 17.
+- Curb weight: 4,028 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Tread/belt (tires) 3.
+
+### 1986 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 19.
+- Curb weight: 4,039 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 12; Ignition (electrical system) 5; Interior/under dash (electrical system) 5.
+
+### 1987 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 19.
+- Curb weight: 4,052-4,107 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Ignition (electrical system) 6; Switch (electrical system) 5.
+
+### 1988 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
+- Curb weight: 4,052 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 20; Vehicle speed control 14; Automatic transmission (power train) 8.
+
+### 1989 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
+- Curb weight: 4,043 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Switch (electrical system) 20; Vehicle speed control 11; Ignition (electrical system) 10.
+
+### 1990 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 18.
+- Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 24; Latch (latches/locks/linkages) 19; Front underhood (electrical system) 18.
+
+### 1991 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Latch (latches/locks/linkages) 14; Vehicle speed control 13.
+
+### 1992 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18-20.
+- Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Gasoline (engine and engine cooling) 36; Vehicle speed control 29; Front underhood (electrical system) 20.
+
+### 1993 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
+- Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 30; Electrical system 16; Front underhood (electrical system) 13.
+
+### 1994 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 16; Automatic transmission (power train) 13; Seats 12.
+
+### 1995 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 31; Vehicle speed control 17; Horn (electrical system) 11.
+
+### 1996 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,041 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 42; Vehicle speed control 21; Gasoline (engine and engine cooling) 17.
+
+### 1997 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,041 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Manifold/header/muffler/tail pipe (engine and engine cooling) 39; Vehicle speed control 33; Lower ball joint (suspension) 22.
+
+### 1998 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,006 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine and engine cooling 9; Headlights (exterior lighting) 9; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 8.
+
+### 1999 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,015 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 14; Suspension 10; Steering 9.
+
+### 2000 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,015 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 8; Air bags 7; Engine and engine cooling 6.
+
+### 2001 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,015 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Vehicle speed control 20; Side/window (air bags) 17.
+
+### 2002 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 17.
+- Curb weight: 4,015-4,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 8; Frontal (air bags) 7; Vehicle speed control 7.
+
+### 2003 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,048-4,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rear (suspension) 43; Suspension 32; Vehicle speed control 16.
+
+### 2004 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18.
+- Curb weight: 4,370-4,473 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 16; Steering 14; Electrical system 7.
+
+### 2005 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 19.
+- Curb weight: 4,416 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 32; Air bags 20; Seat belts 10.
+
+### 2006 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 18.
+- Curb weight: 4,345-4,418 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 56; Seat belts 32; Vehicle speed control 25.
+
+### 2007 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 18.
+- Curb weight: 4,345-4,418 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 30; Steering 18; Air bags 9.
+
+### 2008 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L: 18; Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 18.
+- Most-reported owner complaints (NHTSA): Vehicle speed control 5; Electrical system 3; Service brakes 3.
+
+### 2009 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 19.
+
+### 2010 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 19.
+- Most-reported owner complaints (NHTSA): Steering 5; Electrical system 3.
+
+### 2011 Lincoln Town Car
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 4.6 L, Gasoline or E85: 19.
+- Most-reported owner complaints (NHTSA): Steering 4.

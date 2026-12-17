@@ -1,0 +1,108 @@
+# Pontiac Grand AM fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 19-20; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 5-spd, 4 cyl, 2.5 L: 25.
+- Curb weight: 2,493 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.0 L: 20; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 24.
+- Curb weight: 2,493-2,571 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 20; Auto 3-spd, 6 cyl, 3.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 22; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,493-2,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 4; Gasoline (engine and engine cooling) 4; Alternator/generator/regulator (electrical system) 3.
+
+### 1988 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 20; Man 5-spd, 4 cyl, 2.0 L: 21; Auto 3-spd, 4 cyl, 2.5 L: 24; Man 5-spd, 4 cyl, 2.5 L: 24; Auto 3-spd, 4 cyl, 2.3 L: 25; Man 5-spd, 4 cyl, 2.3 L: 26.
+- Curb weight: 2,493-2,568 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 11.
+
+### 1989 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 2.0 L: 22; Auto 3-spd, 4 cyl, 2.5 L: 23; Auto 3-spd, 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.5 L: 24; Man 5-spd, 4 cyl, 2.3 L: 25.
+- Curb weight: 2,575 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 19; Ignition (electrical system) 5; Emission control (engine and engine cooling) 4.
+
+### 1990 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.3 L: 23; Auto 3-spd, 4 cyl, 2.5 L: 23; Man 5-spd, 4 cyl, 2.3 L: 23; Man 5-spd, 4 cyl, 2.5 L: 23.
+- Curb weight: 2,513-2,597 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 11; Automatic transmission (power train) 3; Body (structure) 3.
+
+### 1991 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 2.5 L: 22; Man 5-spd, 4 cyl, 2.5 L: 23; Auto 3-spd, 4 cyl, 2.3 L: 24; Man 5-spd, 4 cyl, 2.3 L: 24.
+- Curb weight: 2,513-2,597 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 14; Gasoline (engine and engine cooling) 6; Power window devices and controls (visibility) 6.
+
+### 1992 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 20; Auto 3-spd, 4 cyl, 2.3 L: 22-23; Man 5-spd, 4 cyl, 2.3 L: 22-26.
+- Curb weight: 2,513-2,597 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 34; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 18; Gasoline (engine and engine cooling) 14.
+
+### 1993 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 3-spd, 6 cyl, 3.3 L: 21; Man 5-spd, 4 cyl, 2.3 L: 21-24; Auto 3-spd, 4 cyl, 2.3 L: 22-23.
+- Curb weight: 2,513-2,597 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 30; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 25; Gasoline (engine and engine cooling) 11.
+
+### 1994 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.3 L: 21-22; Auto 4-spd, 6 cyl, 3.1 L: 21; Man 5-spd, 4 cyl, 2.3 L: 21-24; Auto 3-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 2,736-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 46; Frontal (air bags) 32; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 31.
+
+### 1995 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 20-21; Auto 3-spd, 4 cyl, 2.3 L: 22; Auto 4-spd, 4 cyl, 2.3 L: 22; Man 5-spd, 4 cyl, 2.3 L: 23.
+- Curb weight: 2,736-2,822 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 48; Frontal (air bags) 35; Switch (electrical system) 31.
+
+### 1996 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,736-2,793 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Frontal (air bags) 63; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 37; Switch (electrical system) 36.
+
+### 1997 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 2,736-2,793 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 35; Switch (electrical system) 32; Frontal (air bags) 28.
+
+### 1998 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 2,835-2,987 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 15; Vehicle speed control 13; Switch (electrical system) 10.
+
+### 1999 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 20; Auto 4-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,049-3,115 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 72; Rotor (service brakes, hydraulic) 68; Electrical system 54.
+
+### 2000 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,049-3,115 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 82; Switch (exterior lighting) 46; Rotor (service brakes, hydraulic) 43.
+
+### 2001 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.4 L: 22; Auto 4-spd, 6 cyl, 3.4 L: 22; Man 5-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,049-3,115 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 120; Control module (electrical system) 53; Switch (exterior lighting) 33.
+
+### 2002 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 24; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 3,049-3,115 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 100; Exterior lighting 39; Engine and engine cooling 26.
+
+### 2003 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 3,049-3,115 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 98; Exterior lighting 30; Vehicle speed control 24.
+
+### 2004 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 25; Man 5-spd, 4 cyl, 2.2 L: 27.
+- Curb weight: 3,071-3,124 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 112; Exterior lighting 30; Engine 17.
+
+### 2005 Pontiac Grand AM
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.4 L: 21; Auto 4-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 3,124 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 30; Engine 10; Exterior lighting 10.

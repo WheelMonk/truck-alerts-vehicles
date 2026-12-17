@@ -1,0 +1,16 @@
+# Cadillac Optiq fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2025 Cadillac Optiq
+- Curb weight: 5,203 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4; Service brakes 3.
+
+### 2026 Cadillac Optiq
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-105.
+- Curb weight: 5,203 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Cadillac Optiq
+- Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-105.

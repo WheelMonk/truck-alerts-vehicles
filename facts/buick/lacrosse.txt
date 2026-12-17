@@ -1,0 +1,78 @@
+# Buick LaCrosse fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21.
+- Most-reported owner complaints (NHTSA): Exterior lighting 74; Electrical system 69; Steering 48.
+
+### 2006 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21.
+- Most-reported owner complaints (NHTSA): Exterior lighting 146; Electrical system 79; Air bags 28.
+
+### 2007 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21.
+- Most-reported owner complaints (NHTSA): Exterior lighting 119; Electrical system 71; Steering 21.
+
+### 2008 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21.
+- Most-reported owner complaints (NHTSA): Electrical system 77; Air bags 75; Exterior lighting 59.
+
+### 2009 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.3 L: 19; Auto 4-spd, 6 cyl, 3.8 L: 21.
+- Most-reported owner complaints (NHTSA): Exterior lighting 45; Electrical system 29; Air bags 27.
+
+### 2010 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19-20; Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 4 cyl, 2.4 L: 23.
+- Curb weight: 4,017-4,198 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 44; Engine 44; Electronic stability control (esc) 23.
+
+### 2011 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 20; Auto (S6), 4 cyl, 2.4 L: 23.
+- Curb weight: 3,818-4,198 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 30; Electrical system 26; Suspension 25.
+
+### 2012 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 20-21; Auto (AV-S6), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,774-4,226 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 62; Engine 48; Suspension 29.
+
+### 2013 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 20-21; Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 4 cyl, 2.4 L: 29.
+- Curb weight: 3,774-4,226 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 51; Engine 31; Suspension 27.
+
+### 2014 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 20-21; Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,774-4,226 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 12; Steering 11; Air bags 8.
+
+### 2015 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 20-21; Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,774-4,226 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 11; Electrical system 9; Air bags 7.
+
+### 2016 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 20-21; Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 4 cyl, 2.4 L: 28.
+- Curb weight: 3,757-4,162 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 11; Air bags 6; Power train 6.
+
+### 2017 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.6 L: 23-25.
+- Curb weight: 3,598-3,838 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 11; Power train 9; Engine 6.
+
+### 2018 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.6 L: 23-24; Auto 6-spd, 4 cyl, 2.5 L: 29.
+- Curb weight: 3,598-3,838 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 5; Engine 4; Power train 3.
+
+### 2019 Buick LaCrosse
+- Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.6 L: 23-24; Auto (S6), 4 cyl, 2.5 L: 29.
+- Curb weight: 3,598-3,838 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 3.
+
+### 2020 Buick LaCrosse
+- Curb weight: 3,598-3,838 lb (Transport Canada, across cab, bed and drive versions).

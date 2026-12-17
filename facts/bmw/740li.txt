@@ -1,0 +1,28 @@
+# BMW 740Li fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2011 BMW 740Li
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20.
+- Most-reported owner complaints (NHTSA): Electrical system 4; Engine 3; Fuel/propulsion system 3.
+
+### 2012 BMW 740Li
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20.
+- Most-reported owner complaints (NHTSA): Power train 3.
+
+### 2013 BMW 740Li
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 4,350 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2014 BMW 740Li
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 4,526 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 BMW 740Li
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 22.
+- Curb weight: 4,526 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2022 BMW 740Li
+- Most-reported owner complaints (NHTSA): Electrical system 3.

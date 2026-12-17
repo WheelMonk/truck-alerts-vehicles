@@ -1,0 +1,39 @@
+# Cadillac ATS fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2013 Cadillac ATS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 21-22; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 21-22; Auto (S6), 4 cyl, 2.0 L: 23-24; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S6), 4 cyl, 2.5 L: 26.
+- Curb weight: 3,314-3,629 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 48; Power train 42; Electrical system 36.
+
+### 2014 Cadillac ATS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 21-22; Auto (S6), 4 cyl, 2.0 L: 23-24; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S6), 4 cyl, 2.5 L: 26.
+- Curb weight: 3,314-3,629 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 29; Electrical system 17; Engine 14.
+
+### 2015 Cadillac ATS
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 21-22; Auto (S6), 4 cyl, 2.0 L: 23-24; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S6), 4 cyl, 2.5 L: 25.
+- Curb weight: 3,314-3,693 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 6; Steering 6; Power train 5.
+
+### 2016 Cadillac ATS
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.6 L: 19-24; Man 6-spd, 6 cyl, 3.6 L: 19; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.5 L: 26.
+- Curb weight: 3,314-3,812 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 10; Air bags 6; Electrical system 6.
+
+### 2017 Cadillac ATS
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 19; Auto (S8), 6 cyl, 3.6 L: 20-24; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.5 L: 26.
+- Curb weight: 3,373-3,812 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 13; Electrical system 6; Power train 5.
+
+### 2018 Cadillac ATS
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 19; Auto (S8), 6 cyl, 3.6 L: 20-24; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
+- Curb weight: 3,373-3,812 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 7; Electrical system 3.
+
+### 2019 Cadillac ATS
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.6 L: 19; Auto (S8), 6 cyl, 3.6 L: 20-23; Auto (S8), 4 cyl, 2.0 L: 24-25.
+- Curb weight: 3,373-3,812 lb (Transport Canada, across cab, bed and drive versions).

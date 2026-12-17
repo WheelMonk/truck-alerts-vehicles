@@ -1,0 +1,17 @@
+# Subaru DL fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Subaru DL
+- Curb weight: 2,057-2,313 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1982 Subaru DL
+- Curb weight: 2,114-2,381 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Subaru DL
+- Curb weight: 2,260 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Subaru DL
+- Curb weight: 2,370 lb (Transport Canada, across cab, bed and drive versions).

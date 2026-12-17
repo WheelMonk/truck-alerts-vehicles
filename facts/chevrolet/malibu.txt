@@ -1,0 +1,152 @@
+# Chevrolet Malibu fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Chevrolet Malibu
+- Curb weight: 3,124-3,391 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1997 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 46; Electrical system 31; Rack and pinion (steering) 29.
+
+### 1998 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 131; Rotor (service brakes, hydraulic) 127; Disc (service brakes, hydraulic) 81.
+
+### 1999 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Rotor (service brakes, hydraulic) 105; Antilock/traction control/electronic limited slip (service brakes, hydraulic) 102; Electrical system 74.
+
+### 2000 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21; Auto 4-spd, 4 cyl, 2.4 L: 23.
+- Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 128; Rotor (service brakes, hydraulic) 78; Switch (exterior lighting) 74.
+
+### 2001 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 174; Control module (electrical system) 74; Engine and engine cooling 47.
+
+### 2002 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 182; Control module (electrical system) 62; Exterior lighting 49.
+
+### 2003 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.1 L: 21.
+- Curb weight: 3,051 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 215; Vehicle speed control 59; Control module (electrical system) 55.
+
+### 2004 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 22-23; Auto 4-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 3,175-3,459 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 934; Electric power assist system (steering) 170; Seats 160.
+
+### 2005 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 23; Auto 4-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 3,175-3,459 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 623; Electrical system 192; Exterior lighting 171.
+
+### 2006 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.9 L: 19; Auto 4-spd, 6 cyl, 3.5 L: 22-23; Auto 4-spd, 4 cyl, 2.2 L: 24.
+- Curb weight: 3,175-3,620 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 985; Electrical system 156; Service brakes 63.
+
+### 2007 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S4), 6 cyl, 3.9 L: 18-19; Auto 4-spd, 6 cyl, 3.5 L: 21-23; Auto 4-spd, 4 cyl, 2.2 L: 25.
+- Curb weight: 3,122-3,649 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 667; Electrical system 111; Air bags 90.
+
+### 2008 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto (S6), 4 cyl, 2.4 L: 25; Auto 4-spd, 4 cyl, 2.4 L: 25-27.
+- Curb weight: 3,459 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 451; Electrical system 226; Exterior lighting 95.
+
+### 2009 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 23; Auto 4-spd, 4 cyl, 2.4 L: 25-29; Auto (S6), 4 cyl, 2.4 L: 26.
+- Curb weight: 3,455-3,459 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 771; Electrical system 364; Electronic stability control (esc) 261.
+
+### 2010 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 23; Auto 4-spd, 4 cyl, 2.4 L: 25-29; Auto 4-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Auto (S6), 4 cyl, 2.4 L: 26; Auto (S6), 4 cyl, 2.4 L, Gasoline or E85: 26.
+- Curb weight: 3,415-3,649 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 450; Electrical system 289; Electronic stability control (esc) 227.
+
+### 2011 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 20; Auto (S6), 4 cyl, 2.4 L: 26; Auto (S6), 4 cyl, 2.4 L, Gasoline or E85: 26.
+- Curb weight: 3,415-3,649 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 232; Steering 214; Electronic stability control (esc) 174.
+
+### 2012 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 20; Auto (S6), 4 cyl, 2.4 L: 26; Auto (S6), 4 cyl, 2.4 L, Gasoline or E85: 26.
+- Curb weight: 3,419 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 282; Exterior lighting 195; Steering 188.
+
+### 2013 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 2.4 L: 29.
+- Curb weight: 3,393-3,638 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 414; Engine 226; Steering 196.
+
+### 2014 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.4 L: 28; Auto (S6), 4 cyl, 2.5 L: 29.
+- Curb weight: 3,571 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 125; Electrical system 82; Power train 49.
+
+### 2015 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 24; Auto (S6), 4 cyl, 2.5 L: 29.
+- Curb weight: 3,583-3,653 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 70; Electrical system 67; Air bags 47.
+
+### 2016 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto 6-spd, 4 cyl, 1.5 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 46.
+- Curb weight: 3,086-3,386 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 313; Electrical system 234; Power train 172.
+
+### 2017 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 26; Auto 6-spd, 4 cyl, 1.5 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 46.
+- Curb weight: 3,086-3,386 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 256; Electrical system 171; Power train 134.
+
+### 2018 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 26; Auto 6-spd, 4 cyl, 1.5 L: 30; Auto (variable gear ratios), 4 cyl, 1.8 L: 46.
+- Curb weight: 3,086-3,386 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 286; Electrical system 195; Power train 164.
+
+### 2019 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 26; Auto (variable gear ratios), 4 cyl, 1.5 L: 32; Auto (variable gear ratios), 4 cyl, 1.8 L: 46.
+- Curb weight: 3,086-3,386 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 67; Power train 64; Electrical system 62.
+
+### 2020 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 26; Auto (variable gear ratios), 4 cyl, 1.5 L: 32.
+- Curb weight: 3,126-3,223 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 62; Electrical system 58; Power train 58.
+
+### 2021 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 26; Auto (variable gear ratios), 4 cyl, 1.5 L: 32.
+- Curb weight: 3,126-3,223 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 29; Power train 29; Engine 15.
+
+### 2022 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 26; Auto (variable gear ratios), 4 cyl, 1.5 L: 32.
+- Curb weight: 3,126-3,223 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 36; Engine 32; Power train 25.
+
+### 2023 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 30.
+- Curb weight: 3,126-3,223 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 14; Engine 13; Electrical system 12.
+
+### 2024 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 31.
+- Curb weight: 3,126-3,223 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 20; Back over prevention 9; Engine 6.
+
+### 2025 Chevrolet Malibu
+- Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 31.
+- Curb weight: 3,126-3,223 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Back over prevention 5; Electrical system 4.

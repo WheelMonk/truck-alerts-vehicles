@@ -1,0 +1,81 @@
+# BMW 328i fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1996 BMW 328i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 21.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine (engine and engine cooling) 3.
+
+### 1997 BMW 328i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 21.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 3; Radiator assembly (engine and engine cooling) 3.
+
+### 1998 BMW 328i
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.8 L: 19; Man 5-spd, 6 cyl, 2.8 L: 20.
+- Curb weight: 3,120 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 4.
+
+### 1999 BMW 328i
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 20; Man 5-spd, 6 cyl, 2.8 L: 21.
+- Curb weight: 3,197 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Frontal (air bags) 10; Frame and members (structure) 8.
+
+### 2000 BMW 328i
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 2.8 L: 19-20; Man 5-spd, 6 cyl, 2.8 L: 21.
+- Curb weight: 3,197 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Automatic transmission (power train) 18; Frame and members (structure) 17.
+
+### 2007 BMW 328i
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S6), 6 cyl, 3.0 L: 22.
+- Curb weight: 3,351 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 123; Air bags 103; Engine 65.
+
+### 2008 BMW 328i
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.0 L: 21; Auto (S6), 6 cyl, 3.0 L: 22.
+- Most-reported owner complaints (NHTSA): Air bags 83; Electrical system 80; Engine 54.
+
+### 2009 BMW 328i
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-22; Man 6-spd, 6 cyl, 3.0 L: 20-21.
+- Most-reported owner complaints (NHTSA): Air bags 63; Electrical system 62; Engine 48.
+
+### 2010 BMW 328i
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-22; Man 6-spd, 6 cyl, 3.0 L: 20-22.
+- Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 48; Air bags 42; Engine and engine cooling 38.
+
+### 2011 BMW 328i
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20-22; Man 6-spd, 6 cyl, 3.0 L: 20-22.
+- Curb weight: 3,605 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 196; Engine and engine cooling 161; Electrical system 125.
+
+### 2012 BMW 328i
+- Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 20; Man 6-spd, 6 cyl, 3.0 L: 20; Auto (S8), 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 27.
+- Curb weight: 3,406 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 56; Air bags 26; Electrical system 24.
+
+### 2013 BMW 328i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,406-3,594 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 92; Electrical system 62; Engine and engine cooling 42.
+
+### 2014 BMW 328i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,406-3,915 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 54; Engine 30; Engine and engine cooling 29.
+
+### 2015 BMW 328i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,360-3,915 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 55; Engine and engine cooling 41; Engine 23.
+
+### 2016 BMW 328i
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 2.0 L: 26.
+- Curb weight: 3,360-3,915 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 21; Engine 15; Engine and engine cooling 13.
+
+### 2017 BMW 328i
+- Curb weight: 3,594 lb (Transport Canada, across cab, bed and drive versions).

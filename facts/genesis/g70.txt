@@ -1,0 +1,46 @@
+# Genesis G70 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2019 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (S8), 4 cyl, 2.0 L: 23-25.
+- Curb weight: 3,673-3,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 14; Fuel/propulsion system 12; Electrical system 10.
+
+### 2020 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (S8), 4 cyl, 2.0 L: 23-25.
+- Curb weight: 3,688-3,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 3.
+
+### 2021 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20; Man 6-spd, 4 cyl, 2.0 L: 22; Auto (S8), 4 cyl, 2.0 L: 23-25.
+- Curb weight: 3,688-3,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 5; Fuel/propulsion system 3.
+
+### 2022 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20-21; Auto (S8), 4 cyl, 2.0 L: 23-24.
+- Curb weight: 3,688-3,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Exterior lighting 10; Engine 8; Electrical system 7.
+
+### 2023 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 20-21; Auto (S8), 4 cyl, 2.0 L: 23-25.
+- Curb weight: 3,688-3,913 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 7; Fuel/propulsion system 7; Exterior lighting 6.
+
+### 2024 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 23-24.
+- Curb weight: 3,688-3,913 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2025 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 19-20; Auto (S8), 4 cyl, 2.5 L: 23-24.
+- Curb weight: 3,688-3,913 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2026 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 19-20; Auto (S8), 4 cyl, 2.5 L: 23-24.
+- Curb weight: 3,926-4,065 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2027 Genesis G70
+- Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 23-24.
+- Curb weight: 3,926-4,065 lb (Transport Canada, across cab, bed and drive versions).

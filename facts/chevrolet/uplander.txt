@@ -1,0 +1,28 @@
+# Chevrolet Uplander fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2005 Chevrolet Uplander
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-18.
+- Curb weight: 3,774-4,180 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 44; Door (structure) 28; Latch (latches/locks/linkages) 27.
+
+### 2006 Chevrolet Uplander
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.5 L: 17-19; Auto 4-spd, 6 cyl, 3.9 L: 19.
+- Curb weight: 3,896-4,608 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 35; Steering 24; Door (structure) 21.
+
+### 2007 Chevrolet Uplander
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L: 19; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 19.
+- Curb weight: 3,896-4,275 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Door (structure) 20; Electrical system 12; Steering 11.
+
+### 2008 Chevrolet Uplander
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.9 L: 19; Auto 4-spd, 6 cyl, 3.9 L, Gasoline or E85: 19.
+- Curb weight: 4,085-4,275 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 25; Electronic stability control (esc) 20; Service brakes 13.
+
+### 2009 Chevrolet Uplander
+- Curb weight: 4,085-4,275 lb (Transport Canada, across cab, bed and drive versions).

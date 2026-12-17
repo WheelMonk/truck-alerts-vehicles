@@ -1,0 +1,34 @@
+# Kia Amanti fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Kia Amanti
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18.
+- Curb weight: 4,090 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Engine 11; Vehicle speed control 11; Electrical system 10.
+
+### 2005 Kia Amanti
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18.
+- Curb weight: 4,090 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Vehicle speed control 28; Air bags 13; Engine 10.
+
+### 2006 Kia Amanti
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 18.
+- Curb weight: 4,090 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 9; Vehicle speed control 9; Electrical system 5.
+
+### 2007 Kia Amanti
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 19.
+- Curb weight: 3,770-3,946 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Exterior lighting 3.
+
+### 2008 Kia Amanti
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 19.
+- Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 7; Power train 3.
+
+### 2009 Kia Amanti
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.8 L: 19.
+- Curb weight: 3,770 lb (Transport Canada, across cab, bed and drive versions).

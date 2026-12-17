@@ -1,0 +1,60 @@
+# Acura TSX fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2004 Acura TSX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 23.
+- Curb weight: 3,230 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 28; Air bags 21; Steering 12.
+
+### 2005 Acura TSX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 23.
+- Curb weight: 3,230 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 16; Steering 6; Power train 4.
+
+### 2006 Acura TSX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 23.
+- Curb weight: 3,280 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 23; Electrical system 7; Engine 4.
+
+### 2007 Acura TSX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 23.
+- Curb weight: 3,280 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 13; Electrical system 3.
+
+### 2008 Acura TSX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 22; Auto (S5), 4 cyl, 2.4 L: 23.
+- Curb weight: 3,280 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 16; Electrical system 4; Service brakes 3.
+
+### 2009 Acura TSX
+- Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.4 L: 23; Auto (S5), 4 cyl, 2.4 L: 25.
+- Curb weight: 3,406 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 24; Service brakes, hydraulic 16; Engine 11.
+
+### 2010 Acura TSX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 21; Man 6-spd, 4 cyl, 2.4 L: 23; Auto (S5), 4 cyl, 2.4 L: 25.
+- Curb weight: 3,406 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 20; Service brakes 10; Electrical system 7.
+
+### 2011 Acura TSX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 22; Auto (S5), 4 cyl, 2.4 L: 24-25; Man 6-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,406-3,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 18; Air bags 11; Service brakes 7.
+
+### 2012 Acura TSX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 22; Auto (S5), 4 cyl, 2.4 L: 24-25; Man 6-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,406-3,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 109; Electrical system 15; Service brakes 9.
+
+### 2013 Acura TSX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 22; Auto (S5), 4 cyl, 2.4 L: 24-25; Man 6-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,406-3,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Steering 19; Air bags 5; Electrical system 3.
+
+### 2014 Acura TSX
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.5 L: 22; Auto (S5), 4 cyl, 2.4 L: 24-25; Man 6-spd, 4 cyl, 2.4 L: 24.
+- Curb weight: 3,406-3,686 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.

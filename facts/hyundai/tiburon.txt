@@ -1,0 +1,67 @@
+# Hyundai Tiburon fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1997 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 21; Man 5-spd, 4 cyl, 1.8 L: 22; Man 5-spd, 4 cyl, 2.0 L: 22; Auto 4-spd, 4 cyl, 1.8 L: 23.
+- Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 4; Automatic transmission (power train) 4; Frontal (air bags) 4.
+
+### 1998 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 4.
+
+### 1999 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 5; Vehicle speed control 5; Electrical system 4.
+
+### 2000 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Headlights (exterior lighting) 9; Frontal (air bags) 7; Retractor (seat belts) 6.
+
+### 2001 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 24.
+- Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Automatic transmission (power train) 6; Frontal (air bags) 6; Equipment 4.
+
+### 2002 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 2.7 L: 19; Auto 4-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,549 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2003 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 2.7 L: 19; Auto 4-spd, 6 cyl, 2.7 L: 20; Man 5-spd, 6 cyl, 2.7 L: 20; Man 6-spd, 4 cyl, 2.0 L: 22; Auto 4-spd, 4 cyl, 2.0 L: 23; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,822-2,939 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Clutch assembly (power train) 123; Air bags 41; Manual transmission (power train) 33.
+
+### 2004 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 2.7 L: 19; Auto 4-spd, 6 cyl, 2.7 L: 20; Man 5-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,822-2,939 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Clutch assembly (power train) 22; Air bags 14; Manual transmission (power train) 14.
+
+### 2005 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19; Man 6-spd, 6 cyl, 2.7 L: 19; Man 5-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,822-2,939 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Clutch assembly (power train) 8; Manual transmission (power train) 6; Air bags 5.
+
+### 2006 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19; Man 6-spd, 6 cyl, 2.7 L: 19; Man 5-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,881-3,115 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Manual transmission (power train) 15; Power train 14; Clutch assembly (power train) 12.
+
+### 2007 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 2.7 L: 19; Man 6-spd, 6 cyl, 2.7 L: 19; Man 5-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,881-3,115 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Power train 12; Air bags 8; Manual transmission (power train) 5.
+
+### 2008 Hyundai Tiburon
+- Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 2.7 L: 19; Auto 4-spd, 6 cyl, 2.7 L: 20; Man 5-spd, 6 cyl, 2.7 L: 20; Auto 4-spd, 4 cyl, 2.0 L: 22; Man 5-spd, 4 cyl, 2.0 L: 23.
+- Curb weight: 2,899-2,985 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 10; Seat belts 4.
+
+### 2009 Hyundai Tiburon
+- Curb weight: 2,899-2,985 lb (Transport Canada, across cab, bed and drive versions).

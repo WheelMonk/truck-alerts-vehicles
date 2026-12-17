@@ -1,0 +1,23 @@
+# Infiniti QX70 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2014 Infiniti QX70
+- Fuel economy, EPA combined mpg: Auto (S7), 8 cyl, 5.0 L: 16; Auto (S7), 6 cyl, 3.7 L: 18-19.
+- Curb weight: 4,321-4,561 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2015 Infiniti QX70
+- Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 18-19.
+- Curb weight: 4,385-4,601 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Service brakes 3.
+
+### 2016 Infiniti QX70
+- Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 18-19.
+- Curb weight: 4,385-4,601 lb (Transport Canada, across cab, bed and drive versions).
+
+### 2017 Infiniti QX70
+- Fuel economy, EPA combined mpg: Auto (S7), 6 cyl, 3.7 L: 18-19.
+- Curb weight: 4,385-4,601 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.

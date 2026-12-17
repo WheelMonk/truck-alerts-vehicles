@@ -1,0 +1,22 @@
+# Pontiac Sunburst fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1985 Pontiac Sunburst
+- Curb weight: 1,775 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Pontiac Sunburst
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 29; Man 5-spd, 4 cyl, 1.5 L: 34.
+- Curb weight: 1,775 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1987 Pontiac Sunburst
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.5 L: 33.
+- Curb weight: 1,775 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Pontiac Sunburst
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.5 L: 33.
+
+### 1989 Pontiac Sunburst
+- Fuel economy, EPA combined mpg: Auto 3-spd, 4 cyl, 1.5 L: 28; Man 5-spd, 4 cyl, 1.5 L: 33.

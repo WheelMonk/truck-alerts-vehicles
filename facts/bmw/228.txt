@@ -1,0 +1,14 @@
+# BMW 228 fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2025 BMW 228
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 30.
+
+### 2026 BMW 228
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 30-31.
+
+### 2027 BMW 228
+- Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 30-31.

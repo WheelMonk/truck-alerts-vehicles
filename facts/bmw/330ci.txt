@@ -1,0 +1,35 @@
+# BMW 330Ci fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 2001 BMW 330Ci
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19-20; Man 5-spd, 6 cyl, 3.0 L: 20-21.
+- Curb weight: 3,351-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 13; Electrical system 9; Fuel system, gasoline 8.
+
+### 2002 BMW 330Ci
+- Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.0 L: 19-20; Man 5-spd, 6 cyl, 3.0 L: 20-22.
+- Curb weight: 3,285-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 26; Electrical system 4; Seats 3.
+
+### 2003 BMW 330Ci
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 20; Man 5-spd, 6 cyl, 3.0 L: 20-22.
+- Curb weight: 3,285-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 9; Electrical system 3.
+
+### 2004 BMW 330Ci
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19-20; Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 20-21.
+- Curb weight: 3,285-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 28; Engine (engine and engine cooling) 10; Automatic transmission (power train) 8.
+
+### 2005 BMW 330Ci
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19-20; Auto (S6), 6 cyl, 3.0 L: 20-21; Man 6-spd, 6 cyl, 3.0 L: 20-21.
+- Curb weight: 3,285-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 19; Exterior lighting 5.
+
+### 2006 BMW 330Ci
+- Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 3.0 L: 19-20; Man 6-spd, 6 cyl, 3.0 L: 20-21.
+- Curb weight: 3,285-3,627 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Air bags 25.

@@ -1,0 +1,40 @@
+# Buick Electra fact sheet
+
+Facts only, gathered from public data and owner's manual specification tables. When a figure differs from the label on your vehicle (door jamb, under the hood) or your owner's manual, trust the label and the manual.
+
+## By model year
+
+### 1981 Buick Electra
+- Curb weight: 3,792-4,295 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1983 Buick Electra
+- Curb weight: 3,684-4,308 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1984 Buick Electra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 8 cyl, 5.0 L: 15-16; Auto 4-spd, 6 cyl, 4.1 L: 16; Auto 4-spd, 8 cyl, 5.7 L, Diesel: 21; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 24.
+- Curb weight: 3,684-4,308 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1985 Buick Electra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.0 L: 18-19; Auto 4-spd, 6 cyl, 3.8 L: 19; Auto 4-spd, 6 cyl, 4.3 L, Diesel: 23.
+- Curb weight: 3,206-4,266 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1986 Buick Electra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
+- Curb weight: 3,232-4,239 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Antilock/traction control/electronic limited slip (service brakes, hydraulic) 3.
+
+### 1987 Buick Electra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
+- Curb weight: 3,254-3,274 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1988 Buick Electra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
+- Curb weight: 3,318-4,182 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1989 Buick Electra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 20.
+- Curb weight: 3,307-4,182 lb (Transport Canada, across cab, bed and drive versions).
+
+### 1990 Buick Electra
+- Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.8 L: 19.
+- Curb weight: 3,296 lb (Transport Canada, across cab, bed and drive versions).
