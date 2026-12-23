@@ -2,8 +2,8 @@
 """Builds data/<make>.json for the Truck Alerts app from public US and Canadian government data.
 
 Sources (all public domain or government open data):
-  * EPA / DOE fueleconomy.gov bulk file vehicles.csv: combined mpg (comb08) and fuel type
-    (fuelType1: Gas, Diesel or Electric) per version.
+  * EPA / DOE fueleconomy.gov bulk file vehicles.csv: combined mpg (comb08), fuel type
+    (fuelType1: Gas, Diesel or Electric) and size class (VClass) per version.
   * Transport Canada's Canadian Vehicle Specifications, served by NHTSA vPIC: curb weight (CW, kg).
   * manual/specs.csv in this repo: fuel tank size, GVWR and fuel type typed in by hand.
   * manual/failures.csv in this repo: known common part failures, typed in by hand from web searches.
@@ -122,7 +122,7 @@ def fuel_kind(row):
 
 
 def load_epa(path=None):
-    """{(make_lower, year): {model: [{label, mpg, fuel?}]}} from vehicles.csv (zip or plain).
+    """{(make_lower, year): {model: [{label, mpg, fuel?, class?}]}} from vehicles.csv (zip or plain).
 
     Without [path], downloads from fueleconomy.gov, then falls back to the Internet Archive's copies.
     """
@@ -175,6 +175,9 @@ def parse_epa(raw):
         fuel = fuel_kind(row)
         if fuel:
             v["fuel"] = fuel
+        size = (row.get("VClass") or "").strip()
+        if size:
+            v["class"] = size
         if v not in bucket:
             bucket.append(v)
     for models in out.values():
@@ -460,7 +463,7 @@ def main():
             "schema": SCHEMA,
             "updated": dt.date.today().isoformat(),
             "sources": {
-                "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08; fuel from fuelType1), public domain",
+                "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08; fuel from fuelType1; class from VClass), public domain",
                 "curb": "Transport Canada Canadian Vehicle Specifications via NHTSA vPIC (CW, kg to lb)",
                 "specs": "Hand-entered in manual/specs.csv",
                 "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
