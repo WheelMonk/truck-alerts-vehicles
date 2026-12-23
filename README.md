@@ -21,6 +21,7 @@ and commits any changes to `data/`:
 | `class` (in each `mpg` version) | Same EPA file, size class (`VClass`) as EPA writes it, such as `Small Pickup Trucks 4WD`. The app uses it to tell cars, trucks, SUVs and vans apart |
 | `curb` | Transport Canada's Canadian Vehicle Specifications, via [NHTSA vPIC](https://vpic.nhtsa.dot.gov/api/), curb weight (kg → lb) |
 | `specs` | Typed by hand in [`manual/specs.csv`](manual/specs.csv): fuel tank (gal), GVWR (lb) and fuel (`Gas`/`Diesel`/`Electric`) |
+| `oil` | Typed by hand in [`manual/oil.csv`](manual/oil.csv), mostly from the makers' own charts: engine oil grade and capacity per engine |
 | `failures` | Typed by hand in [`manual/failures.csv`](manual/failures.csv) from web searches: known common part failures, most common first |
 | `complaints` | NHTSA owner complaints ([`FLAT_CMPL.zip`](https://static.nhtsa.gov/odi/ffdd/cmpl/CMPL.txt)): the 5 parts with the most complaints per model and year (3 or more each) |
 
@@ -37,6 +38,21 @@ file republishes the data within a couple of minutes.
     make,model,year_from,year_to,variant,tank_gal,gvwr_lb,fuel,source
     Toyota,Tacoma,2006,2006,,21.1,,,2006 Tacoma owner's manual
     Ford,F-250,2017,2022,6.7 L Power Stroke,,,Diesel,<where you checked it>
+
+## Adding engine oil
+
+`manual/oil.csv` has the oil grade and capacity (US quarts, with a new filter), one line per engine:
+
+    make,model,year_from,year_to,engine,liters,fuel,turbo,drive,variant,grade,quarts,spec,source
+
+- `year_from` to `year_to` covers only years the source lists. Don't stretch it.
+- `turbo` (`yes`/`no`), `drive` (`2WD`/`4WD`) and `variant` tell apart versions that take a different oil or amount.
+- `grade` is what the maker lists, like `5W-30` or `5W-20 or 0W-20`. `spec` is the approval to look for, like `dexos1`.
+- Leave a line out if the source isn't clear. The app then asks the driver instead of guessing.
+
+Sources so far: GM TechLink's yearly oil capacity charts (2019-2026), Ford's Motorcraft oil chart version 18
+(2014-2023), Toyota and Lexus oil bulletins filed with NHTSA (2010-2015), and a few single-year lookups.
+The build stops on a line that looks wrong.
 
 ## Adding known failures
 
