@@ -1,4 +1,21 @@
 make,model,year_from,year_to,trims,drive,variant,size,optional,source
+Acura,MDX,2014,2014,Base,,,245/60R18,,Acura 2014 MDX spec sheet
+Acura,MDX,2014,2014,Technology; Advance,,,245/55R19,,Acura 2014 MDX spec sheet
+Acura,MDX,2017,2017,Base,,,245/60R18,,Acura 2017 MDX spec sheet
+Acura,MDX,2017,2017,Technology; Advance,,,245/50R20,,Acura 2017 MDX spec sheet
+Acura,MDX,2019,2019,Base,,,245/60R18,,Acura 2019 MDX spec sheet
+Acura,MDX,2019,2019,Technology; Advance,,,245/50R20,,Acura 2019 MDX spec sheet
+Acura,MDX,2019,2019,A-Spec; Advance,,,265/45R20,,Acura 2019 MDX spec sheet
+Acura,MDX,2025,2025,Base,,,255/55R19,,Acura 2025 MDX spec sheet
+Acura,MDX,2025,2025,Technology; A-Spec; Advance; A-Spec Advance,,,255/50R20,,Acura 2025 MDX spec sheet
+Acura,MDX,2025,2025,Type S; Type S Advance,,,275/40R21,,Acura 2025 MDX spec sheet
+Acura,RDX,2022,2022,Base; Technology; Advance,,,235/55R19,,Acura 2022 RDX spec sheet
+Acura,RDX,2022,2022,A-Spec; A-Spec Technology; A-Spec Advance; PMC Edition,,,255/45R20,,Acura 2022 RDX spec sheet
+Acura,TLX,2020,2020,,,,225/55R17,,Acura 2020 TLX spec sheet
+Acura,TLX,2020,2020,,,,225/50R18,,Acura 2020 TLX spec sheet
+Acura,TLX,2020,2020,,,,245/40R19,,Acura 2020 TLX spec sheet
+Acura,TLX,2025,2025,Technology; A-Spec,,,255/40R19,,Acura 2025 TLX spec sheet
+Acura,TLX,2025,2025,Type S,,,255/35R20,,Acura 2025 TLX spec sheet
 Audi,A3,2015,2015,,,,225/45R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
 Audi,A3,2015,2015,,,,225/40R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
 Audi,A3,2015,2015,,,,235/35R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
@@ -249,6 +266,9 @@ Ford,Bronco,2026,2026,Badlands,,,LT285/70R17,,Ford 2026 Bronco order guide
 Ford,Bronco,2026,2026,Raptor,,,37x12.5R17,,Ford 2026 Bronco order guide
 Ford,Bronco,2026,2026,Big Bend; Badlands; Outer Banks,,,LT265/70R17,yes,Ford 2026 Bronco order guide
 Ford,Bronco,2026,2026,Base; Big Bend; Badlands; Outer Banks,,,LT315/70R17,yes,Ford 2026 Bronco order guide
+Ford,Bronco Sport,2022,2022,Base; Big Bend; Badlands,,,225/65R17,,Ford 2022 Bronco Sport technical specifications
+Ford,Bronco Sport,2022,2022,Outer Banks,,,225/60R18,,Ford 2022 Bronco Sport technical specifications
+Ford,Bronco Sport,2022,2022,Badlands,,,235/65R17,yes,Ford 2022 Bronco Sport technical specifications
 Ford,Escape,2025,2025,Active,,,225/65R17,,Ford 2025 Escape technical specifications
 Ford,Escape,2025,2025,ST-Line; ST-Line Select; Plug-in Hybrid,,,225/60R18,,Ford 2025 Escape technical specifications
 Ford,Escape,2025,2025,ST-Line Select; ST-Line Elite; Platinum,,,225/55R19,,Ford 2025 Escape technical specifications
@@ -263,6 +283,23 @@ Ford,Expedition,2025,2025,Tremor,,,275/70R18,,Ford 2025 Expedition technical spe
 Ford,Expedition,2025,2025,Platinum,,,275/60R20,,Ford 2025 Expedition technical specifications
 Ford,Expedition,2025,2025,Platinum,,,275/50R22,yes,Ford 2025 Expedition technical specifications
 Ford,Expedition,2025,2025,Platinum,,,285/40R24,yes,Ford 2025 Expedition technical specifications
+Ford,Expedition,2026,2026,Active,,,275/60R20,yes,Ford 2026 Expedition order guide
+Ford,Expedition,2026,2026,Tremor,,,275/70R18,,Ford 2026 Expedition order guide
+Ford,Expedition,2026,2026,King Ranch,,,275/50R22,,Ford 2026 Expedition order guide
+Ford,Expedition,2026,2026,Platinum,,,275/60R20,,Ford 2026 Expedition order guide
+Ford,Expedition,2026,2026,Platinum,,,275/50R22,yes,Ford 2026 Expedition order guide
+Ford,Expedition,2026,2026,Platinum,,,285/40R24,yes,Ford 2026 Expedition order guide
+Ford,Explorer,2025,2025,Active,,,255/65R18,,Ford 2025 Explorer order guide
+Ford,Explorer,2025,2025,Active,,,255/55R20,yes,Ford 2025 Explorer order guide
+Ford,Explorer,2025,2025,ST-Line; Platinum,,,255/55R20,,Ford 2025 Explorer order guide
+Ford,Explorer,2025,2025,ST-Line; Platinum,,,275/45R21,yes,Ford 2025 Explorer order guide
+Ford,Explorer,2025,2025,ST,,,275/45R21,,Ford 2025 Explorer order guide
+Ford,Explorer,2026,2026,Active,,,255/65R18,,Ford 2026 Explorer order guide
+Ford,Explorer,2026,2026,Active,,,255/55R20,yes,Ford 2026 Explorer order guide
+Ford,Explorer,2026,2026,ST-Line; Platinum,,,255/55R20,,Ford 2026 Explorer order guide
+Ford,Explorer,2026,2026,ST-Line; Platinum,,,275/45R21,yes,Ford 2026 Explorer order guide
+Ford,Explorer,2026,2026,ST,,,275/45R21,,Ford 2026 Explorer order guide
+Ford,Explorer,2026,2026,Tremor,,,265/65R18,,Ford 2026 Explorer order guide
 Ford,F-150,2021,2021,,,,245/70R17,,Ford 2021 F-150 technical specifications
 Ford,F-150,2021,2021,,,,LT265/70R17,,Ford 2021 F-150 technical specifications
 Ford,F-150,2021,2021,,,,265/60R18,,Ford 2021 F-150 technical specifications
@@ -281,6 +318,20 @@ Ford,F-150,2024,2024,XLT,4WD,,LT265/70R18,yes,Ford 2024 F-150 order guide
 Ford,F-150,2024,2024,Tremor,,,275/70R18,,Ford 2024 F-150 order guide
 Ford,F-150,2024,2024,Raptor,,,LT315/70R17,,Ford 2024 F-150 order guide
 Ford,F-150,2024,2024,Raptor,,,37x12.5R17,yes,Ford 2024 F-150 order guide
+Ford,F-150,2025,2025,XL,2WD,,245/70R17,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,XL,4WD,,265/70R17,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,XL,,,LT265/70R17,yes,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,XLT,2WD,,245/70R17,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,XLT,2WD,,265/60R18,yes,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,XLT,4WD,,275/65R18,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,STX; XLT,4WD,,LT265/70R18,yes,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,STX,2WD,,265/60R18,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,STX,4WD,,275/65R18,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,STX,,,275/60R20,yes,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,Lariat; King Ranch; Platinum,,,275/60R20,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,Tremor,,,275/70R18,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,Raptor,,,LT315/70R17,,Ford 2025 F-150 order guide
+Ford,F-150,2025,2025,Raptor,,,37x12.5R17,yes,Ford 2025 F-150 order guide
 Ford,F-150,2026,2026,XL,2WD,,245/70R17,,Ford 2026 F-150 technical specifications
 Ford,F-150,2026,2026,XL,4WD,,265/70R17,,Ford 2026 F-150 technical specifications
 Ford,F-150,2026,2026,XL,2WD,,265/70R17,yes,Ford 2026 F-150 technical specifications
@@ -316,8 +367,14 @@ Ford,Ranger,2021,2021,,,,255/65R17,yes,Ford 2021 Ranger technical specifications
 Ford,Ranger,2021,2021,,,,LT265/65R17,yes,Ford 2021 Ranger technical specifications
 Ford,Ranger,2021,2021,,,,LT265/70R17,yes,Ford 2021 Ranger technical specifications
 Ford,Ranger,2021,2021,,,,265/60R18,yes,Ford 2021 Ranger technical specifications
+Ford,Ranger,2024,2024,XL; XLT,,,255/70R17,,Ford 2024 Ranger technical specifications
+Ford,Ranger,2024,2024,XLT,,,255/65R18,yes,Ford 2024 Ranger technical specifications
+Ford,Ranger,2024,2024,Lariat,,,255/65R18,,Ford 2024 Ranger technical specifications
 Ford,Ranger,2025,2025,,,,255/70R17,,Ford 2025 Ranger technical specifications
 Ford,Ranger,2025,2025,,,,255/65R18,yes,Ford 2025 Ranger technical specifications
+Honda,Accord,2011,2012,LX; LX-P; SE,,,215/60R16,,"Honda spec sheets (2011, 2012)"
+Honda,Accord,2011,2012,EX; EX-L; LX-S; EX V-6; EX-L V-6,,,225/50R17,,"Honda spec sheets (2011, 2012)"
+Honda,Accord,2011,2012,EX-L V-6,,,235/45R18,,"Honda spec sheets (2011, 2012)"
 Honda,Accord,2017,2017,LX,,Sedan,205/65R16,,Honda 2017 spec sheet
 Honda,Accord,2017,2017,Sport; Sport SE; Touring,,Sedan,235/40R19,,Honda 2017 spec sheet
 Honda,Accord,2017,2017,EX; EX-L; EX-L V-6,,Sedan,215/55R17,,Honda 2017 spec sheet
@@ -338,20 +395,40 @@ Honda,Civic,2015,2015,EX-L,,Sedan,215/45R17,,Honda 2015 spec sheet
 Honda,Civic,2019,2019,LX,,Sedan,215/55R16,,Honda 2019 spec sheet
 Honda,Civic,2019,2019,EX; EX-L,,Sedan,215/50R17,,Honda 2019 spec sheet
 Honda,Civic,2019,2019,Sport; Touring,,Sedan,235/40R18,,Honda 2019 spec sheet
+Honda,Civic,2021,2021,LX,,,215/55R16,,Honda 2021 spec sheets (sedan and hatchback)
+Honda,Civic,2021,2021,EX; EX-L,,,215/50R17,,Honda 2021 spec sheets (sedan and hatchback)
+Honda,Civic,2021,2021,Sport; Touring; Sport Touring,,,235/40R18,,Honda 2021 spec sheets (sedan and hatchback)
 Honda,Civic,2022,2022,LX,,Sedan,215/55R16,,Honda 2022 spec sheet
 Honda,Civic,2022,2022,EX,,Sedan,215/50R17,,Honda 2022 spec sheet
 Honda,Civic,2022,2022,Sport; Touring,,Sedan,235/40R18,,Honda 2022 spec sheet
+Honda,CR-V,2005,2005,,,,215/65R16,,Honda 2005 spec sheet
+Honda,CR-V,2008,2011,,,,225/65R17,,"Honda spec sheets (2008, 2009, 2010, 2011)"
+Honda,CR-V,2012,2014,LX,,,215/70R16,,"Honda spec sheets (2012, 2013, 2014)"
+Honda,CR-V,2012,2014,EX; EX-L,,,225/65R17,,"Honda spec sheets (2012, 2013, 2014)"
+Honda,CR-V,2015,2015,LX,,,215/70R16,,Honda 2015 spec sheet
+Honda,CR-V,2015,2015,EX; EX-L,,,225/65R17,,Honda 2015 spec sheet
+Honda,CR-V,2015,2015,Touring,,,225/60R18,,Honda 2015 spec sheet
 Honda,CR-V,2018,2018,LX,,,235/65R17,,Honda 2018 spec sheet
 Honda,CR-V,2018,2018,EX; EX-L; Touring,,,235/60R18,,Honda 2018 spec sheet
+Honda,CR-V,2019,2019,LX,,,235/65R17,,Honda 2019 spec sheet
+Honda,CR-V,2019,2019,EX; EX-L; Touring,,,235/60R18,,Honda 2019 spec sheet
 Honda,CR-V,2020,2020,LX; Hybrid LX,,,235/65R17,,Honda 2020 spec sheet
 Honda,CR-V,2020,2020,EX; EX-L; Hybrid EX; Hybrid EX-L,,,235/60R18,,Honda 2020 spec sheet
 Honda,CR-V,2020,2020,Touring; Hybrid Touring,,,235/55R19,,Honda 2020 spec sheet
+Honda,CR-V,2023,2023,EX; EX-L; Sport,,,235/60R18,,Honda 2023 CR-V press kit
+Honda,CR-V,2023,2023,Sport Touring,,,235/55R19,,Honda 2023 CR-V press kit
 Honda,CR-V,2024,2026,LX,,,235/65R17,,"Honda spec sheets (2024, 2025, 2026)"
 Honda,CR-V,2024,2026,EX; EX-L; Sport; Sport-L,,,235/60R18,,"Honda spec sheets (2024, 2025, 2026)"
 Honda,CR-V,2024,2026,Sport Touring,,,235/55R19,,"Honda spec sheets (2024, 2025, 2026)"
 Honda,CR-V,2026,2026,TrailSport,,,235/60R18,,Honda 2026 spec sheet
+Honda,Element,2008,2010,LX; EX,,,215/70R16,,"Honda spec sheets (2008, 2010)"
+Honda,Element,2008,2010,SC,,,225/55R18,,"Honda spec sheets (2008, 2010)"
+Honda,Element,2011,2011,LX; EX,,,215/70R16,,Honda 2011 spec sheet
 Honda,HR-V,2025,2025,LX; EX-L,,,215/60R17,,Honda 2025 spec sheet
 Honda,HR-V,2025,2025,Sport,,,225/55R18,,Honda 2025 spec sheet
+Honda,Insight,2010,2010,LX; EX,,,175/65R15,,Honda 2010 spec sheet
+Honda,Insight,2020,2020,LX; EX,,,215/55R16,,Honda 2020 spec sheet
+Honda,Insight,2020,2020,Touring,,,215/50R17,,Honda 2020 spec sheet
 Honda,Odyssey,2009,2009,LX; EX; EX-L,,,235/65R16,,Honda 2009 spec sheet
 Honda,Odyssey,2009,2009,Touring,,,235/60R17,,Honda 2009 spec sheet
 Honda,Odyssey,2014,2017,LX; EX; SE; EX-L,,,235/65R17,,"Honda spec sheets (2014, 2017)"
@@ -362,6 +439,11 @@ Honda,Odyssey,2023,2023,EX; EX-L,,,235/60R18,,Honda 2023 spec sheet
 Honda,Odyssey,2023,2023,Sport; Touring; Elite,,,235/55R19,,Honda 2023 spec sheet
 Honda,Passport,2024,2024,EX-L; Black Edition,,,265/45R20,,Honda 2024 spec sheet
 Honda,Passport,2024,2024,TrailSport,,,245/60R18,,Honda 2024 spec sheet
+Honda,Pilot,2009,2011,,,,245/65R17,,"Honda spec sheets (2009, 2011)"
+Honda,Pilot,2013,2014,LX,,,235/65R17,,"Honda spec sheets (2013, 2014)"
+Honda,Pilot,2013,2014,EX; EX-L; Touring,,,235/60R18,,"Honda spec sheets (2013, 2014)"
+Honda,Pilot,2015,2015,LX,,,235/65R17,,Honda 2015 spec sheet
+Honda,Pilot,2015,2015,EX; EX-L; SE,,,235/60R18,,Honda 2015 spec sheet
 Honda,Pilot,2017,2017,LX; EX; EX-L,,,245/60R18,,Honda 2017 spec sheet
 Honda,Pilot,2017,2017,Touring; Elite,,,245/50R20,,Honda 2017 spec sheet
 Honda,Pilot,2023,2026,LX; EX-L,,,255/60R18,,"Honda spec sheets (2023, 2024, 2026)"
@@ -370,6 +452,11 @@ Honda,Pilot,2023,2026,TrailSport,,,265/60R18,,"Honda spec sheets (2023, 2024, 20
 Honda,Pilot,2027,2027,EX-L; EX-L Blackout,,,255/60R18,,Honda 2027 spec sheet
 Honda,Pilot,2027,2027,Sport; Touring; Touring Blackout; Elite; Black Edition,,,255/50R20,,Honda 2027 spec sheet
 Honda,Pilot,2027,2027,TrailSport; TrailSport Elite,,,265/60R18,,Honda 2027 spec sheet
+Honda,Ridgeline,2006,2006,,,,245/65R17,,Honda 2006 Ridgeline press kit
+Honda,Ridgeline,2009,2011,RT; RTS,,,245/65R17,,"Honda spec sheets (2009, 2011)"
+Honda,Ridgeline,2009,2011,RTL,,,245/60R18,,"Honda spec sheets (2009, 2011)"
+Honda,Ridgeline,2014,2014,RT; RTS,,,245/65R17,,Honda 2014 spec sheet
+Honda,Ridgeline,2014,2014,Sport; RTL; SE,,,245/60R18,,Honda 2014 spec sheet
 Honda,Ridgeline,2018,2025,,,,245/60R18,,"Honda spec sheets (2018, 2023, 2024, 2025)"
 Hyundai,Santa Fe,2022,2022,SE; SEL; XRT,,,235/60R18,,Hyundai 2022 Santa Fe product guide
 Hyundai,Santa Fe,2022,2022,Limited,,,235/55R19,,Hyundai 2022 Santa Fe product guide
@@ -387,13 +474,31 @@ Kia,Sorento,2018,2018,EX,,,235/60R18,,Kia 2018 Sorento specifications
 Kia,Sorento,2018,2018,SX; SX-Limited; SX Limited; SXL,,,235/55R19,,Kia 2018 Sorento specifications
 Kia,Telluride,2023,2023,LX; SX X-Pro; SXP X-Pro; SX Prestige X-Pro,,,245/60R18,,Kia 2023 Telluride specifications
 Kia,Telluride,2023,2023,S; EX; EX X-Line; SX; SX X-Line; SXP; SX Prestige; SXP X-Line; SX Prestige X-Line,,,245/50R20,,Kia 2023 Telluride specifications
+Mazda,CX-30,2020,2021,Base,,,215/65R16,,"Mazda CX-30 spec sheets (2020, 2021)"
+Mazda,CX-30,2020,2021,Select; Preferred; Premium,,,215/55R18,,"Mazda CX-30 spec sheets (2020, 2021)"
 Mazda,CX-5,2014,2019,Sport; Touring,,,225/65R17,,"Mazda CX-5 spec sheets (2014, 2017, 2019)"
 Mazda,CX-5,2014,2019,Grand Touring,,,225/55R19,,"Mazda CX-5 spec sheets (2014, 2017, 2019)"
 Mazda,CX-5,2019,2019,Grand Touring Reserve; Signature,,,225/55R19,,"Mazda CX-5 spec sheets (2014, 2017, 2019)"
+Mazda,CX-9,2011,2015,Sport; Touring,,,245/60R18,,"Mazda CX-9 specifications (2011, 2015)"
+Mazda,CX-9,2011,2015,Grand Touring,,,245/50R20,,"Mazda CX-9 specifications (2011, 2015)"
+Mazda,CX-9,2018,2019,Sport; Touring,,,255/60R18,,"Mazda CX-9 spec sheets (2018, 2019)"
+Mazda,CX-9,2018,2019,Grand Touring; Signature,,,255/50R20,,"Mazda CX-9 spec sheets (2018, 2019)"
+Mazda,CX-9,2020,2020,Sport; Touring,,,255/60R18,,Mazda 2020 CX-9 spec sheet
+Mazda,CX-9,2020,2020,Grand Touring,,,255/50R20,,Mazda 2020 CX-9 spec sheet
 Mazda,Mazda3,2015,2015,i SV; i Sport; i Touring; i Grand Touring,,,205/60R16,,Mazda 2015 Mazda3 specifications
 Mazda,Mazda3,2015,2015,s Touring; s Grand Touring,,,215/45R18,,Mazda 2015 Mazda3 specifications
 Mazda,Mazda3,2018,2018,Sport,,,205/60R16,,Mazda 2018 Mazda3 specifications
 Mazda,Mazda3,2018,2018,Touring; Grand Touring,,,215/45R18,,Mazda 2018 Mazda3 specifications
+Nissan,Frontier,2016,2016,S,2WD,King Cab,235/75R15,,Nissan 2016 Frontier press kit
+Nissan,Frontier,2016,2016,S,,Crew Cab,265/70R16,,Nissan 2016 Frontier press kit
+Nissan,Frontier,2016,2016,SV,,,265/70R16,,Nissan 2016 Frontier press kit
+Nissan,Frontier,2016,2016,Desert Runner; PRO-4X,,,265/75R16,,Nissan 2016 Frontier press kit
+Nissan,Frontier,2016,2016,SL,,,265/60R18,,Nissan 2016 Frontier press kit
+Nissan,Frontier,2019,2019,S,2WD,King Cab,235/75R15,,Nissan 2019 Frontier press kit
+Nissan,Frontier,2019,2019,SV,,,265/70R16,,Nissan 2019 Frontier press kit
+Nissan,Frontier,2019,2019,SV,,Crew Cab,265/60R18,yes,Nissan 2019 Frontier press kit
+Nissan,Frontier,2019,2019,Desert Runner; PRO-4X,,,265/75R16,,Nissan 2019 Frontier press kit
+Nissan,Frontier,2019,2019,SL,,,265/60R18,,Nissan 2019 Frontier press kit
 Nissan,Frontier,2022,2022,S,,,265/70R16,,Nissan 2022 Frontier press kit
 Nissan,Frontier,2022,2022,SV,,Crew Cab,265/65R17,,Nissan 2022 Frontier press kit
 Nissan,Frontier,2022,2022,SV,,King Cab,265/70R17,,Nissan 2022 Frontier press kit
@@ -403,10 +508,40 @@ Nissan,Frontier,2024,2024,SV,,,265/65R17,yes,Nissan 2024 Frontier press kit
 Nissan,Frontier,2024,2024,SV,,,265/70R17,yes,Nissan 2024 Frontier press kit
 Nissan,Frontier,2024,2024,SL,,,265/65R17,,Nissan 2024 Frontier press kit
 Nissan,Frontier,2024,2024,PRO-X; PRO-4X,,,265/70R17,,Nissan 2024 Frontier press kit
+Nissan,Frontier,2025,2025,S,,,265/70R16,,Nissan 2025 Frontier press kit
+Nissan,Frontier,2025,2025,SV; SL,,,265/65R17,,Nissan 2025 Frontier press kit
+Nissan,Frontier,2025,2025,PRO-X; PRO-4X,,,265/70R17,,Nissan 2025 Frontier press kit
+Nissan,Frontier,2026,2026,S,,,265/70R16,,Nissan 2026 Frontier press kit
+Nissan,Frontier,2026,2026,SV,,Crew Cab,265/65R17,,Nissan 2026 Frontier press kit
+Nissan,Frontier,2026,2026,PRO-X; PRO-4X,,,265/70R17,,Nissan 2026 Frontier press kit
+Nissan,Pathfinder,2025,2025,S; SV; SL,,,255/60R18,,Nissan 2025 Pathfinder press kit
+Nissan,Pathfinder,2025,2025,SL,,,255/50R20,yes,Nissan 2025 Pathfinder press kit
+Nissan,Pathfinder,2025,2025,Platinum,,,255/50R20,,Nissan 2025 Pathfinder press kit
+Nissan,Pathfinder,2025,2025,Rock Creek,,,265/60R18,,Nissan 2025 Pathfinder press kit
+Nissan,Rogue,2017,2017,S; SV,,,225/65R17,,Nissan 2017 Rogue press kit
+Nissan,Rogue,2017,2017,SL,,,225/60R18,,Nissan 2017 Rogue press kit
+Nissan,Rogue,2017,2017,SL,,,225/55R19,yes,Nissan 2017 Rogue press kit
+Nissan,Rogue,2019,2019,S; SV,,,225/65R17,,Nissan 2019 Rogue specifications
+Nissan,Rogue,2019,2019,SV,,,225/60R18,yes,Nissan 2019 Rogue specifications
+Nissan,Rogue,2019,2019,SL,,,225/55R19,,Nissan 2019 Rogue specifications
+Nissan,Rogue,2021,2024,S,,,235/65R17,,"Nissan Rogue press kits (2021, 2022, 2024)"
+Nissan,Rogue,2021,2024,SV,,,235/60R18,,"Nissan Rogue press kits (2021, 2022, 2024)"
+Nissan,Rogue,2021,2024,SL; Platinum,,,235/55R19,,"Nissan Rogue press kits (2021, 2022, 2024)"
+Nissan,Rogue,2025,2025,S; Rock Creek,,,235/65R17,,Nissan 2025 Rogue press kit
+Nissan,Rogue,2025,2025,SV,,,235/60R18,,Nissan 2025 Rogue press kit
+Nissan,Rogue,2025,2025,SL; Platinum,,,235/55R19,,Nissan 2025 Rogue press kit
+Nissan,Titan,2013,2013,S; SV,,,265/70R18,,Nissan 2013 Titan press kit
+Nissan,Titan,2013,2013,PRO-4X,,,275/70R18,,Nissan 2013 Titan press kit
+Nissan,Titan,2013,2013,SL,,,275/60R20,,Nissan 2013 Titan press kit
 Nissan,Titan,2023,2023,S; SV,,,265/70R18,,Nissan 2023 Titan press kit
 Nissan,Titan,2023,2023,SV,,Crew Cab,275/60R20,yes,Nissan 2023 Titan press kit
 Nissan,Titan,2023,2023,PRO-4X,,,275/70R18,,Nissan 2023 Titan press kit
 Nissan,Titan,2023,2023,Platinum Reserve,,,275/60R20,,Nissan 2023 Titan press kit
+Nissan,Xterra,2010,2010,X; S,,,265/70R16,,Nissan 2010 Xterra press kit
+Nissan,Xterra,2010,2010,Off-Road,,,265/75R16,,Nissan 2010 Xterra press kit
+Nissan,Xterra,2010,2010,SE,,,265/65R17,,Nissan 2010 Xterra press kit
+Nissan,Xterra,2013,2015,X; S,,,265/70R16,,"Nissan Xterra press kits (2013, 2014, 2015)"
+Nissan,Xterra,2013,2015,PRO-4X,,,265/75R16,,"Nissan Xterra press kits (2013, 2014, 2015)"
 Ram,1500,2015,2015,Tradesman; HFE; SLT,,,265/70R17,,Ram 2015 1500 catalog
 Ram,1500,2015,2015,Tradesman,,,LT265/70R17,yes,Ram 2015 1500 catalog
 Ram,1500,2015,2015,Outdoorsman,,,LT265/70R17,,Ram 2015 1500 catalog
@@ -414,24 +549,53 @@ Ram,1500,2015,2015,Outdoorsman; SLT,,,275/60R20,yes,Ram 2015 1500 catalog
 Ram,1500,2015,2015,Express; Big Horn; Lone Star; Sport; Laramie; Longhorn; Laramie Longhorn; Limited; Laramie Limited,,,275/60R20,,Ram 2015 1500 catalog
 Ram,1500,2015,2015,Big Horn; Lone Star; Laramie,,,265/70R17,yes,Ram 2015 1500 catalog
 Ram,1500,2015,2015,Sport,2WD,R/T Regular Cab,285/45R22,,Ram 2015 1500 catalog
+Ram,2500,2015,2015,,,,LT245/70R17,,Ram 2015 HD buyer's guide
+Ram,2500,2015,2015,,,,LT285/70R17,,Ram 2015 HD buyer's guide
+Ram,2500,2015,2015,,,,LT275/70R18,,Ram 2015 HD buyer's guide
+Ram,2500,2015,2015,,,,LT285/60R20,,Ram 2015 HD buyer's guide
+Ram,3500,2015,2015,,,Single rear wheels,LT275/70R18,,Ram 2015 HD buyer's guide
+Ram,3500,2015,2015,,,Single rear wheels,LT285/60R20,,Ram 2015 HD buyer's guide
+Ram,3500,2015,2015,,,Dual rear wheels,LT235/80R17,,Ram 2015 HD buyer's guide
+Subaru,Ascent,2022,2023,Base; Premium,,,245/60R18,,"Subaru Ascent trim comparisons (2022, 2023)"
+Subaru,Ascent,2022,2023,Onyx Edition; Limited; Touring,,,245/50R20,,"Subaru Ascent trim comparisons (2022, 2023)"
+Subaru,Ascent,2023,2023,Onyx Edition Limited,,,245/50R20,,Subaru 2023 Ascent trim comparison
 Subaru,Ascent,2024,2024,Base; Premium,,,245/60R18,,Subaru 2024 Ascent trim comparison
 Subaru,Ascent,2024,2024,Onyx Edition; Onyx Edition Limited; Limited; Touring,,,245/50R20,,Subaru 2024 Ascent trim comparison
+Subaru,Ascent,2026,2026,Premium,,,245/60R18,,Subaru 2026 Ascent trim comparison
+Subaru,Ascent,2026,2026,Limited; Limited Bronze Edition; Touring; Onyx Edition Touring,,,245/50R20,,Subaru 2026 Ascent trim comparison
 Subaru,BRZ,2022,2024,Premium,,,215/45R17,,"Subaru BRZ trim comparisons (2022, 2024)"
 Subaru,BRZ,2022,2024,Limited,,,215/40R18,,"Subaru BRZ trim comparisons (2022, 2024)"
 Subaru,BRZ,2024,2024,tS,,,215/40R18,,Subaru 2024 BRZ trim comparison
+Subaru,Crosstrek,2023,2023,Base; Premium; Sport,,,225/60R17,,Subaru 2023 Crosstrek trim comparison
+Subaru,Crosstrek,2023,2023,Limited; Hybrid,,,225/55R18,,Subaru 2023 Crosstrek trim comparison
 Subaru,Crosstrek,2024,2025,Base; Premium; Wilderness,,,225/60R17,,"Subaru Crosstrek trim comparisons (2024, 2025)"
 Subaru,Crosstrek,2024,2025,Sport; Limited,,,225/55R18,,"Subaru Crosstrek trim comparisons (2024, 2025)"
+Subaru,Crosstrek,2026,2026,Base; Premium; Wilderness,,,225/60R17,,Subaru 2026 Crosstrek trim comparison
+Subaru,Crosstrek,2026,2026,Sport; Sport Hybrid; Limited; Limited Hybrid,,,225/55R18,,Subaru 2026 Crosstrek trim comparison
+Subaru,Forester,2023,2023,Base; Premium; Wilderness,,,225/60R17,,Subaru 2023 Forester trim comparison
+Subaru,Forester,2023,2023,Sport; Limited; Touring,,,225/55R18,,Subaru 2023 Forester trim comparison
 Subaru,Forester,2024,2024,Base; Premium; Wilderness,,,225/60R17,,Subaru 2024 Forester trim comparison
 Subaru,Forester,2024,2024,Sport; Limited; Touring,,,225/55R18,,Subaru 2024 Forester trim comparison
 Subaru,Forester,2025,2025,Base; Premium; Wilderness,,,225/60R17,,Subaru 2025 Forester trim comparison
 Subaru,Forester,2025,2025,Premium Hybrid; Limited; Limited Hybrid,,,225/55R18,,Subaru 2025 Forester trim comparison
 Subaru,Forester,2025,2025,Sport; Sport Hybrid; Touring; Touring Hybrid,,,235/50R19,,Subaru 2025 Forester trim comparison
+Subaru,Forester,2026,2026,Base; Premium,,,225/60R17,,Subaru 2026 Forester trim comparison
+Subaru,Forester,2026,2026,Wilderness,,,235/60R17,,Subaru 2026 Forester trim comparison
+Subaru,Forester,2026,2026,Premium Hybrid; Limited; Limited Hybrid,,,225/55R18,,Subaru 2026 Forester trim comparison
+Subaru,Forester,2026,2026,Sport; Sport Hybrid; Touring; Touring Hybrid,,,235/50R19,,Subaru 2026 Forester trim comparison
 Subaru,Impreza,2024,2025,Base,,,205/55R16,,"Subaru Impreza trim comparisons (2024, 2025)"
 Subaru,Impreza,2024,2025,Sport; RS,,,225/40R18,,"Subaru Impreza trim comparisons (2024, 2025)"
 Subaru,Legacy,2025,2025,Base; Premium,,,225/55R17,,Subaru 2025 Legacy trim comparison
 Subaru,Legacy,2025,2025,Limited; Sport; Touring XT,,,225/50R18,,Subaru 2025 Legacy trim comparison
+Subaru,Outback,2023,2023,Base; Premium; Wilderness,,,225/65R17,,Subaru 2023 Outback trim comparison
+Subaru,Outback,2023,2023,Onyx Edition; Onyx Edition XT; Limited; Limited XT; Touring; Touring XT,,,225/60R18,,Subaru 2023 Outback trim comparison
 Subaru,Outback,2024,2025,Base; Premium; Wilderness,,,225/65R17,,"Subaru Outback trim comparisons (2024, 2025)"
 Subaru,Outback,2024,2025,Onyx Edition; Onyx Edition XT; Limited; Limited XT; Touring; Touring XT,,,225/60R18,,"Subaru Outback trim comparisons (2024, 2025)"
+Subaru,Outback,2026,2026,Premium; Limited; Touring,,,225/60R18,,Subaru 2026 Outback trim comparison
+Subaru,Outback,2026,2026,Wilderness,,,225/65R17,,Subaru 2026 Outback trim comparison
+Subaru,Outback,2026,2026,Limited XT; Touring XT,,,225/55R19,,Subaru 2026 Outback trim comparison
+Toyota,4Runner,2012,2012,,,,265/70R17,,Toyota Canada 2012 4Runner specifications
+Toyota,4Runner,2012,2012,,,,245/60R20,,Toyota Canada 2012 4Runner specifications
 Toyota,4Runner,2021,2021,Trail; Trail Special Edition; Venture; Venture Special Edition,,,265/70R17,,Toyota 2021 4Runner brochure
 Toyota,4Runner,2021,2021,Nightshade; Nightshade Special Edition,,,245/60R20,,Toyota 2021 4Runner brochure
 Toyota,4Runner,2021,2024,SR5; SR5 Premium; TRD Off-Road; TRD Off-Road Premium; TRD Pro,,,265/70R17,,"Toyota 4Runner brochures (2021, 2023, 2024)"
@@ -443,6 +607,9 @@ Toyota,Highlander,2021,2023,XSE; Limited; Platinum; Hybrid Limited; Hybrid Plati
 Toyota,Highlander,2023,2023,Hybrid Bronze Edition; Bronze Edition,,,235/65R18,,Toyota 2023 Highlander brochure
 Toyota,Prius,2022,2022,,,,195/65R15,,Toyota 2022 Prius brochure
 Toyota,Prius,2022,2022,,,,215/45R17,,Toyota 2022 Prius brochure
+Toyota,RAV4,2020,2020,LE; XLE,,,225/65R17,,Toyota 2020 RAV4 brochure
+Toyota,RAV4,2020,2020,XSE; TRD Off-Road; Limited,,,225/60R18,,Toyota 2020 RAV4 brochure
+Toyota,RAV4,2020,2020,XLE Premium; Adventure; Limited,,,235/55R19,,Toyota 2020 RAV4 brochure
 Toyota,Sequoia,2020,2020,SR5; TRD Pro,,,275/65R18,,Toyota 2020 Sequoia brochure
 Toyota,Sequoia,2020,2020,TRD Sport; Limited; Platinum,,,275/55R20,,Toyota 2020 Sequoia brochure
 Toyota,Tacoma,2006,2006,,2WD,Base 4x2,215/70R15,,Toyota Canada 2006 Tacoma specifications; tirepressure.com 2006 door label sizes
