@@ -8,6 +8,7 @@ Sources (all public domain or government open data):
   * manual/specs.csv in this repo: fuel tank size, GVWR and fuel type typed in by hand.
   * manual/failures.csv in this repo: known common part failures, typed in by hand from web searches.
   * manual/oil.csv in this repo: engine oil grade and capacity per engine, from the makers' own charts.
+  * manual/redline.csv in this repo: redline (maximum engine speed) per engine, mostly from makers' spec sheets.
   * NHTSA's owner complaints flat file (FLAT_CMPL.zip): complaint counts per component, the
     fallback for vehicles without hand-entered failures.
 
@@ -407,6 +408,51 @@ def load_oil():
     return out
 
 
+def load_redline():
+    """{(make_lower, year): [{model, engine, liters, diesel?, turbo?, drive?, variant?, rpm, source}]}
+    from manual/redline.csv. An odd-looking line stops the build."""
+    out = {}
+    path = os.path.join(ROOT, "manual", "redline.csv")
+    if not os.path.exists(path):
+        return out
+    seen = set()
+    with open(path, newline="", encoding="utf-8") as f:
+        for n, row in enumerate(csv.DictReader(f), start=2):
+            row = {k: (v or "").strip() for k, v in row.items()}
+
+            def bad(why):
+                sys.exit(f"manual/redline.csv line {n}: {why}")
+            try:
+                y0, y1 = int(row["year_from"]), int(row["year_to"] or row["year_from"])
+                liters, rpm = float(row["liters"]), int(row["rpm"])
+            except ValueError:
+                bad("year_from, year_to, liters and rpm must be numbers")
+            if not (row["make"] and row["model"] and row["engine"] and row["source"]):
+                bad("make, model, engine and source are all needed")
+            if y1 < y0:
+                bad("year_to is before year_from")
+            if not 0.5 <= liters <= 10 or not 2500 <= rpm <= 10000:
+                bad("liters or rpm out of range")
+            if row["fuel"] not in ("", "Gas", "Diesel") or row["turbo"] not in ("", "yes", "no") or row["drive"] not in ("", "2WD", "4WD"):
+                bad("fuel is blank, Gas or Diesel; turbo is blank, yes or no; drive is blank, 2WD or 4WD")
+            item = {"model": row["model"], "engine": row["engine"], "liters": liters}
+            if row["fuel"] == "Diesel":
+                item["diesel"] = True
+            if row["turbo"]:
+                item["turbo"] = row["turbo"] == "yes"
+            for k in ("drive", "variant"):
+                if row[k]:
+                    item[k] = row[k]
+            item["rpm"], item["source"] = rpm, row["source"]
+            for y in range(y0, y1 + 1):
+                key = (row["make"].lower(), row["model"].lower(), y, row["engine"], row["drive"], row["variant"])
+                if key in seen:
+                    bad(f"{y} is already covered by another line for the same engine")
+                seen.add(key)
+                out.setdefault((row["make"].lower(), y), []).append(item)
+    return out
+
+
 # ---------- assemble ----------
 
 def previous(make):
@@ -447,6 +493,7 @@ def main():
     manual = load_manual()
     failures = load_failures()
     oil = load_oil()
+    redline = load_redline()
     complaints, complaints_ok = {}, False
     if not a.skip_complaints:
         try:
@@ -485,6 +532,9 @@ def main():
             oils = oil.get((make.lower(), year))
             if oils:
                 entry["oil"] = oils
+            redlines = redline.get((make.lower(), year))
+            if redlines:
+                entry["redline"] = redlines
             fails = failures.get((make.lower(), year))
             if fails:
                 entry["failures"] = fails
@@ -525,6 +575,7 @@ def main():
                 "curb": "Transport Canada Canadian Vehicle Specifications via NHTSA vPIC (CW, kg to lb)",
                 "specs": "Hand-entered in manual/specs.csv",
                 "oil": "Hand-entered in manual/oil.csv, mostly from the makers' own charts (source listed per line)",
+                "redline": "Hand-entered in manual/redline.csv, mostly from makers' spec sheets (source listed per line)",
                 "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
                 "complaints": "NHTSA Office of Defects Investigation owner complaints flat file, public domain",
             },

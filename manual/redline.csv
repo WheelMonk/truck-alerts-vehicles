@@ -1,0 +1,301 @@
+make,model,year_from,year_to,engine,liters,fuel,turbo,drive,variant,rpm,source
+Acura,Integra,2025,2025,1.5 L 4-cyl turbo,1.5,,yes,,,6500,"Acura spec sheet (2025), redline"
+Acura,Integra,2025,2025,2.0 L 4-cyl turbo,2.0,,yes,,,7000,"Acura spec sheet (2025), redline"
+BMW,128i,2008,2013,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,135i,2008,2013,3.0 L I6 turbo,3.0,,yes,,,7000,Wikipedia: BMW N54 and N55
+BMW,228i,2014,2016,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: BMW N20
+BMW,325Ci,2001,2005,2.5 L I6,2.5,,,,,6500,Wikipedia: BMW M54
+BMW,325i,2001,2005,2.5 L I6,2.5,,,,,6500,Wikipedia: BMW M54
+BMW,325i,2006,2006,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,325xi,2001,2005,2.5 L I6,2.5,,,,,6500,Wikipedia: BMW M54
+BMW,325xi,2006,2006,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,328i,2012,2016,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: BMW N20
+BMW,328i,2007,2011,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,328xi,2007,2008,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,330Ci,2001,2005,3.0 L I6,3.0,,,,,6500,Wikipedia: BMW M54
+BMW,330i,2001,2002,3.0 L I6,3.0,,,,,6500,Wikipedia: BMW M54
+BMW,330i,2003,2005,3.0 L I6,3.0,,,,performance package (ZHP),6800,Wikipedia: BMW M54
+BMW,330i,2003,2005,3.0 L I6,3.0,,,,without the performance package (ZHP),6500,Wikipedia: BMW M54
+BMW,330xi,2001,2005,3.0 L I6,3.0,,,,,6500,Wikipedia: BMW M54
+BMW,335i,2007,2015,3.0 L I6 turbo,3.0,,yes,,,7000,Wikipedia: BMW N54 and N55
+BMW,340i,2016,2019,3.0 L I6 turbo,3.0,,yes,,,7000,Wikipedia: BMW B58
+BMW,428i,2014,2016,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: BMW N20
+BMW,435i,2014,2016,3.0 L I6 turbo,3.0,,yes,,,7000,Wikipedia: BMW N54 and N55
+BMW,440i,2017,2020,3.0 L I6 turbo,3.0,,yes,,,7000,Wikipedia: BMW B58
+BMW,525i,2001,2005,2.5 L I6,2.5,,,,,6500,Wikipedia: BMW M54
+BMW,525i,2006,2007,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,525xi,2006,2007,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,528i,2012,2016,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: BMW N20
+BMW,528i,2008,2010,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,528xi,2008,2008,3.0 L I6,3.0,,no,,,7000,Wikipedia: BMW N52
+BMW,530i,2001,2005,3.0 L I6,3.0,,,,,6500,Wikipedia: BMW M54
+BMW,535i,2008,2016,3.0 L I6 turbo,3.0,,yes,,,7000,Wikipedia: BMW N54 and N55
+BMW,M2,2023,2026,3.0 L I6 turbo,3.0,,yes,,,7200,Wikipedia: BMW B58 (S58)
+BMW,M3,2021,2026,3.0 L I6 turbo,3.0,,yes,,,7200,Wikipedia: BMW B58 (S58)
+BMW,M3,2001,2006,3.2 L I6,3.2,,,,,8000,Wikipedia: BMW M54
+BMW,M340i,2020,2026,3.0 L I6 turbo,3.0,,yes,,,7000,Wikipedia: BMW B58
+BMW,M4,2021,2026,3.0 L I6 turbo,3.0,,yes,,,7200,Wikipedia: BMW B58 (S58)
+BMW,M440i,2021,2026,3.0 L I6 turbo,3.0,,yes,,,7000,Wikipedia: BMW B58
+Buick,Envision,2016,2020,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Buick,Envision,2017,2020,2.5 L 4-cyl,2.5,,no,,,7000,Wikipedia: GM Ecotec engine
+Buick,LaCrosse,2012,2016,2.4 L 4-cyl,2.4,,no,,,7000,Wikipedia: GM Ecotec engine
+Buick,Rainier,2004,2007,4.2 L I6,4.2,,,,,6300,Wikipedia: GM Atlas engine
+Buick,Regal,2014,2020,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Buick,Regal,2012,2017,2.4 L 4-cyl,2.4,,no,,,7000,Wikipedia: GM Ecotec engine
+Buick,Verano,2012,2017,2.4 L 4-cyl,2.4,,no,,,7000,Wikipedia: GM Ecotec engine
+Cadillac,ATS,2013,2019,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Cadillac,ATS,2013,2016,2.5 L 4-cyl,2.5,,no,,,7000,Wikipedia: GM Ecotec engine
+Cadillac,ATS,2016,2019,3.6 L V6,3.6,,no,,,7200,Wikipedia: GM High Feature engine
+Cadillac,CT4,2020,2026,2.7 L 4-cyl turbo,2.7,,yes,,,6100,Wikipedia: GM L3B engine
+Cadillac,CT6,2016,2018,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Cadillac,CT6,2016,2019,3.0 L V6 twin turbo,3.0,,yes,,,6500,Wikipedia: GM High Feature engine
+Cadillac,CT6,2016,2019,3.6 L V6,3.6,,no,,,7200,Wikipedia: GM High Feature engine
+Cadillac,CTS,2014,2019,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Cadillac,CTS,2016,2019,3.6 L V6,3.6,,no,,,7200,Wikipedia: GM High Feature engine
+Cadillac,Escalade,2015,2026,6.2 L V8,6.2,,no,,,6000,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+Cadillac,Escalade ESV,2015,2026,6.2 L V8,6.2,,no,,,6000,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+Cadillac,XT5,2017,2026,3.6 L V6,3.6,,no,,,7200,Wikipedia: GM High Feature engine
+Cadillac,XT6,2020,2025,3.6 L V6,3.6,,no,,,7200,Wikipedia: GM High Feature engine
+Chevrolet,Blazer,2019,2021,2.5 L 4-cyl,2.5,,no,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Blazer,2019,2026,3.6 L V6,3.6,,no,,,7200,Wikipedia: GM High Feature engine
+Chevrolet,Camaro,2016,2023,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Camaro,2016,2024,3.6 L V6,3.6,,no,,,7200,Wikipedia: GM High Feature engine
+Chevrolet,Camaro,2014,2015,7.0 L V8,7.0,,,,,7000,Wikipedia: General Motors LS-based small-block engine
+Chevrolet,Captiva Sport,2012,2015,2.4 L 4-cyl,2.4,,no,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Cobalt,2005,2007,2.0 L 4-cyl supercharged,2.0,,yes,,,6450,Wikipedia: GM Ecotec engine
+Chevrolet,Cobalt,2008,2010,2.0 L 4-cyl turbo,2.0,,yes,,,6300,Wikipedia: GM Ecotec engine
+Chevrolet,Colorado,2015,2022,2.5 L 4-cyl,2.5,,no,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Colorado,2023,2026,2.7 L 4-cyl turbo,2.7,,yes,,,6100,Wikipedia: GM L3B engine
+Chevrolet,Colorado,2004,2006,2.8 L 4-cyl,2.8,,,,,6300,Wikipedia: GM Atlas engine
+Chevrolet,Colorado,2007,2012,2.9 L 4-cyl,2.9,,,,,6300,Wikipedia: GM Atlas engine
+Chevrolet,Colorado,2004,2006,3.5 L 5-cyl,3.5,,,,,6300,Wikipedia: GM Atlas engine
+Chevrolet,Colorado,2007,2012,3.7 L 5-cyl,3.7,,,,,6300,Wikipedia: GM Atlas engine
+Chevrolet,Corvette,2008,2013,6.2 L V8,6.2,,no,,,6600,Wikipedia: General Motors LS-based small-block engine
+Chevrolet,Corvette,2006,2013,7.0 L V8,7.0,,,,,7000,Wikipedia: General Motors LS-based small-block engine
+Chevrolet,Equinox,2018,2020,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Equinox,2012,2017,2.4 L 4-cyl,2.4,,no,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,HHR,2008,2010,2.0 L 4-cyl turbo,2.0,,yes,,,6300,Wikipedia: GM Ecotec engine
+Chevrolet,Impala,2014,2019,2.5 L 4-cyl,2.5,,no,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Malibu,2013,2022,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Malibu,2013,2014,2.4 L 4-cyl,2.4,,no,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Malibu,2013,2015,2.5 L 4-cyl,2.5,,no,,,7000,Wikipedia: GM Ecotec engine
+Chevrolet,Silverado,2019,2026,2.7 L 4-cyl turbo,2.7,,yes,,,6100,Wikipedia: GM L3B engine
+Chevrolet,Silverado,2020,2026,3.0 L I6 Duramax,3.0,Diesel,yes,,,5000,"GM Powered Solutions, max engine speed"
+Chevrolet,Silverado,2014,2021,4.3 L V6,4.3,,,,,5800,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed"
+Chevrolet,Silverado,2014,2026,5.3 L V8,5.3,,,,,5800,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed"
+Chevrolet,Silverado,2014,2026,6.2 L V8,6.2,,,,,6000,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed"
+Chevrolet,Silverado HD,2020,2026,6.6 L V8,6.6,,,,,5600,"GM Powered Solutions, max engine speed"
+Chevrolet,Suburban,2021,2026,3.0 L I6 Duramax,3.0,Diesel,yes,,,5000,"GM Powered Solutions, max engine speed"
+Chevrolet,Suburban,2015,2026,5.3 L V8,5.3,,,,,5800,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+Chevrolet,Suburban,2019,2026,6.2 L V8,6.2,,,,,6000,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+Chevrolet,Tahoe,2021,2026,3.0 L I6 Duramax,3.0,Diesel,yes,,,5000,"GM Powered Solutions, max engine speed"
+Chevrolet,Tahoe,2015,2026,5.3 L V8,5.3,,,,,5800,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+Chevrolet,Tahoe,2018,2026,6.2 L V8,6.2,,,,,6000,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+Chevrolet,Trailblazer,2002,2009,4.2 L I6,4.2,,,,,6300,Wikipedia: GM Atlas engine
+Chevrolet,Traverse,2018,2019,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+Chrysler,300,2006,2006,2.7 L V6,2.7,,,,,6600,"Stellantis spec sheets (2006), max engine speed"
+Chrysler,300,2006,2006,3.5 L V6,3.5,,,,,6800,"Stellantis spec sheets (2006), max engine speed"
+Chrysler,300,2012,2023,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2012-2015, 2023), max engine speed"
+Chrysler,300,2006,2023,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2006, 2012-2015, 2023), max engine speed"
+Chrysler,300,2007,2007,6.1 L HEMI V8,6.1,,,,,6400,"Stellantis spec sheets (2007), max engine speed"
+Chrysler,Aspen,2007,2007,4.7 L V8,4.7,,,,,6000,"Stellantis spec sheets (2007), max engine speed"
+Chrysler,Aspen,2007,2007,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2007), max engine speed"
+Chrysler,Pacifica,2004,2004,3.5 L V6,3.5,,,,,6800,"Stellantis spec sheets (2004), max engine speed"
+Chrysler,Pacifica,2020,2025,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2020, 2021, 2023-2025), max engine speed"
+Chrysler,PT Cruiser,2006,2009,2.4 L 4-cyl,2.4,,,,,6240,"Stellantis spec sheets (2006, 2007, 2009), max engine speed"
+Chrysler,Sebring,2007,2009,2.4 L 4-cyl,2.4,,,,,6500,"Stellantis spec sheets (2007-2009), max engine speed"
+Chrysler,Sebring,2007,2008,2.7 L V6,2.7,,,,,6464,"Stellantis spec sheets (2007, 2008), max engine speed"
+Chrysler,Sebring,2007,2009,3.5 L V6,3.5,,,,,6800,"Stellantis spec sheets (2007-2009), max engine speed"
+Chrysler,Town and Country,2016,2016,3.6 L V6,3.6,,,,,6800,"Stellantis spec sheets (2016), max engine speed"
+Dodge,Avenger,2013,2014,2.4 L 4-cyl,2.4,,,,,6500,"Stellantis spec sheets (2013, 2014), max engine speed"
+Dodge,Avenger,2013,2014,3.6 L V6,3.6,,,,,6800,"Stellantis spec sheets (2013, 2014), max engine speed"
+Dodge,Challenger,2013,2019,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2013, 2015, 2019), max engine speed"
+Dodge,Challenger,2013,2019,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2013, 2015, 2019), max engine speed"
+Dodge,Challenger,2019,2019,6.2 L HEMI V8 supercharged,6.2,,yes,,Hellcat (717 hp),6200,"Stellantis spec sheets (2019), max engine speed"
+Dodge,Challenger,2019,2019,6.2 L HEMI V8 supercharged,6.2,,yes,,High Output (797 hp),6500,"Stellantis spec sheets (2019), max engine speed"
+Dodge,Challenger,2015,2019,6.4 L HEMI V8,6.4,,,,,6400,"Stellantis spec sheets (2015, 2019), max engine speed"
+Dodge,Charger,2006,2006,3.5 L V6,3.5,,,,,6800,"Stellantis spec sheets (2006), max engine speed"
+Dodge,Charger,2012,2021,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2012, 2013, 2015, 2017, 2018, 2020, 2021), max engine speed"
+Dodge,Charger,2006,2021,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2006, 2012, 2013, 2015, 2017, 2018, 2020, 2021), max engine speed"
+Dodge,Charger,2015,2021,6.2 L HEMI V8 supercharged,6.2,,yes,,Hellcat (707 or 717 hp),6200,"Stellantis spec sheets (2015, 2017, 2018, 2020, 2021), max engine speed"
+Dodge,Charger,2021,2021,6.2 L HEMI V8 supercharged,6.2,,yes,,High Output (797 hp),6500,"Stellantis spec sheets (2021), max engine speed"
+Dodge,Charger,2014,2021,6.4 L HEMI V8,6.4,,,,,6400,"Stellantis spec sheets (2014, 2015, 2017, 2018, 2020, 2021), max engine speed"
+Dodge,Dakota,2006,2010,3.7 L V6,3.7,,,,,6000,"Stellantis spec sheets (2006, 2010), max engine speed"
+Dodge,Dakota,2006,2010,4.7 L V8,4.7,,,,,5750,"Stellantis spec sheets (2006, 2010), max engine speed"
+Dodge,Dart,2014,2016,1.4 L 4-cyl turbo,1.4,,yes,,,6500,"Stellantis spec sheets (2014, 2016), max engine speed"
+Dodge,Dart,2014,2016,2.0 L 4-cyl,2.0,,,,,6750,"Stellantis spec sheets (2014, 2016), max engine speed"
+Dodge,Dart,2014,2016,2.4 L 4-cyl,2.4,,,,,6500,"Stellantis spec sheets (2014, 2016), max engine speed"
+Dodge,Durango,2013,2024,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2013-2015, 2018-2020, 2024), max engine speed"
+Dodge,Durango,2004,2006,3.7 L V6,3.7,,,,,5800,"Stellantis spec sheets (2004, 2006), max engine speed"
+Dodge,Durango,2004,2006,4.7 L V8,4.7,,,,,6000,"Stellantis spec sheets (2004, 2006), max engine speed"
+Dodge,Durango,2004,2009,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2004, 2006, 2013), max engine speed"
+Dodge,Durango,2011,2024,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2006, 2013-2015, 2018-2020, 2024), max engine speed"
+Dodge,Durango,2024,2024,6.2 L HEMI V8 supercharged,6.2,,yes,,,6100,"Stellantis spec sheets (2024), max engine speed"
+Dodge,Durango,2018,2024,6.4 L HEMI V8,6.4,,,,,6400,"Stellantis spec sheets (2018-2020, 2024), max engine speed"
+Dodge,Grand Caravan,2016,2016,3.6 L V6,3.6,,,,,6800,"Stellantis spec sheets (2016), max engine speed"
+Dodge,Journey,2014,2019,2.4 L 4-cyl,2.4,,,,,6500,"Stellantis spec sheets (2014, 2019), max engine speed"
+Dodge,Journey,2014,2019,3.6 L V6,3.6,,,,,6800,"Stellantis spec sheets (2014, 2019), max engine speed"
+Dodge,Magnum,2008,2008,2.7 L V6,2.7,,,,,6600,"Stellantis spec sheets (2008), max engine speed"
+Dodge,Magnum,2008,2008,3.5 L V6,3.5,,,,,6800,"Stellantis spec sheets (2008), max engine speed"
+Dodge,Magnum,2008,2008,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2008), max engine speed"
+Dodge,Nitro,2007,2007,3.7 L V6,3.7,,,,,6000,"Stellantis spec sheets (2007), max engine speed"
+Dodge,Nitro,2007,2007,4.0 L V6,4.0,,,,,6000,"Stellantis spec sheets (2007), max engine speed"
+Dodge,Ram,2005,2009,3.7 L V6,3.7,,,,,6000,"Stellantis spec sheets (2005, 2008, 2009), max engine speed"
+Dodge,Ram,2005,2010,4.7 L V8,4.7,,,,,6000,"Stellantis spec sheets (2005, 2008, 2009, 2013), max engine speed"
+Dodge,Ram,2005,2010,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2005, 2007-2009, 2013), max engine speed"
+Ford,Mustang,2011,2011,5.0 L V8,5.0,,,,,7000,Wikipedia: Ford Modular engine
+Ford,Mustang,2012,2013,5.0 L V8,5.0,,,,Boss 302,7500,Wikipedia: Ford Modular engine
+Ford,Mustang,2012,2013,5.0 L V8,5.0,,,,GT,7000,Wikipedia: Ford Modular engine
+Ford,Mustang,2014,2014,5.0 L V8,5.0,,,,,7000,Wikipedia: Ford Modular engine
+Ford,Mustang,2015,2020,5.2 L V8,5.2,,no,,Shelby GT350,8250,Wikipedia: Ford Modular engine
+GMC,Acadia,2017,2021,2.5 L 4-cyl,2.5,,no,,,7000,Wikipedia: GM Ecotec engine
+GMC,Canyon,2015,2022,2.5 L 4-cyl,2.5,,no,,,7000,Wikipedia: GM Ecotec engine
+GMC,Canyon,2023,2026,2.7 L 4-cyl turbo,2.7,,yes,,,6100,Wikipedia: GM L3B engine
+GMC,Canyon,2004,2006,2.8 L 4-cyl,2.8,,,,,6300,Wikipedia: GM Atlas engine
+GMC,Canyon,2007,2012,2.9 L 4-cyl,2.9,,,,,6300,Wikipedia: GM Atlas engine
+GMC,Canyon,2004,2006,3.5 L 5-cyl,3.5,,,,,6300,Wikipedia: GM Atlas engine
+GMC,Canyon,2007,2012,3.7 L 5-cyl,3.7,,,,,6300,Wikipedia: GM Atlas engine
+GMC,Envoy,2002,2009,4.2 L I6,4.2,,,,,6300,Wikipedia: GM Atlas engine
+GMC,Sierra,2019,2026,2.7 L 4-cyl turbo,2.7,,yes,,,6100,Wikipedia: GM L3B engine
+GMC,Sierra,2020,2026,3.0 L I6 Duramax,3.0,Diesel,yes,,,5000,"GM Powered Solutions, max engine speed"
+GMC,Sierra,2014,2021,4.3 L V6,4.3,,,,,5800,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+GMC,Sierra,2014,2026,5.3 L V8,5.3,,,,,5800,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+GMC,Sierra,2014,2026,6.2 L V8,6.2,,,,,6000,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+GMC,Sierra HD,2020,2026,6.6 L V8,6.6,,,,,5600,"GM Powered Solutions, max engine speed"
+GMC,Terrain,2018,2020,2.0 L 4-cyl turbo,2.0,,yes,,,7000,Wikipedia: GM Ecotec engine
+GMC,Terrain,2012,2017,2.4 L 4-cyl,2.4,,no,,,7000,Wikipedia: GM Ecotec engine
+GMC,Yukon,2021,2026,3.0 L I6 Duramax,3.0,Diesel,yes,,,5000,"GM Powered Solutions, max engine speed"
+GMC,Yukon,2015,2026,5.3 L V8,5.3,,,,,5800,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+GMC,Yukon,2015,2026,6.2 L V8,6.2,,,,,6000,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+GMC,Yukon XL,2021,2026,3.0 L I6 Duramax,3.0,Diesel,yes,,,5000,"GM Powered Solutions, max engine speed"
+GMC,Yukon XL,2015,2026,5.3 L V8,5.3,,,,,5800,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+GMC,Yukon XL,2015,2026,6.2 L V8,6.2,,,,,6000,"GM 2014 Silverado spec sheet and GM Powered Solutions, max engine speed (same engine)"
+Honda,Accord,2018,2018,1.5 L 4-cyl turbo,1.5,,yes,,,6500,"Honda spec sheets (2018), redline"
+Honda,Accord,2022,2022,1.5 L 4-cyl turbo,1.5,,yes,,,6600,"Honda spec sheets (2022), redline"
+Honda,Accord,2023,2023,1.5 L 4-cyl turbo,1.5,,yes,,,6500,"Honda spec sheets (2023), redline"
+Honda,Accord,2025,2025,1.5 L 4-cyl turbo,1.5,,yes,,,6600,"Honda spec sheets (2025), redline"
+Honda,Accord,2018,2022,2.0 L 4-cyl turbo,2.0,,yes,,,6800,"Honda spec sheets (2018, 2022), redline"
+Honda,Accord,2022,2022,2.0 L 4-cyl hybrid,2.0,,no,,,6400,"Honda spec sheets (2022), redline"
+Honda,Accord,2023,2025,2.0 L 4-cyl hybrid,2.0,,no,,,6100,"Honda spec sheets (2023, 2025), redline"
+Honda,Accord,2014,2014,2.4 L 4-cyl,2.4,,,,,6800,"Honda spec sheets (2014), redline"
+Honda,Accord,2014,2015,3.5 L V6,3.5,,,,,6800,"Honda spec sheets (2014, 2015), redline"
+Honda,Civic,2016,2021,1.5 L 4-cyl turbo,1.5,,yes,,,6500,"Honda spec sheets (2016, 2021), redline"
+Honda,Civic,2022,2024,1.5 L 4-cyl turbo,1.5,,yes,,,6600,"Honda spec sheets (2022, 2024), redline"
+Honda,Civic,2014,2014,1.8 L 4-cyl,1.8,,,,,6700,"Honda spec sheets (2014), redline"
+Honda,Civic,2016,2021,2.0 L 4-cyl,2.0,,no,,,6700,"Honda spec sheets (2016, 2021), redline"
+Honda,Civic,2022,2024,2.0 L 4-cyl,2.0,,no,,,6800,"Honda spec sheets (2022, 2024), redline"
+Honda,Civic,2025,2027,2.0 L 4-cyl hybrid,2.0,,no,,,6250,"Honda spec sheets (2025, 2027), redline"
+Honda,Civic,2025,2027,2.0 L 4-cyl,2.0,,no,,gas only,6700,"Honda spec sheets (2025, 2027), redline"
+Honda,CR-V,2023,2027,1.5 L 4-cyl turbo,1.5,,yes,,,6600,"Honda spec sheets (2023, 2026, 2027), redline"
+Honda,CR-V,2023,2023,2.0 L 4-cyl hybrid,2.0,,no,,,6100,"Honda spec sheets (2023), redline"
+Honda,CR-V,2026,2027,2.0 L 4-cyl hybrid,2.0,,no,,,6250,"Honda spec sheets (2026, 2027), redline"
+Honda,Fit,2018,2018,1.5 L 4-cyl,1.5,,,,,6800,"Honda spec sheets (2018), redline"
+Honda,Odyssey,2011,2016,3.5 L V6,3.5,,,,,6300,"Honda spec sheets (2011, 2013, 2016), redline"
+Honda,Odyssey,2018,2018,3.5 L V6,3.5,,,,,6800,"Honda spec sheets (2018), redline"
+Honda,Odyssey,2024,2024,3.5 L V6,3.5,,,,,6900,"Honda spec sheets (2024), redline"
+Honda,Pilot,2015,2015,3.5 L V6,3.5,,,,,6300,"Honda spec sheets (2015), redline"
+Honda,Pilot,2027,2027,3.5 L V6,3.5,,,,,6500,"Honda spec sheets (2027), redline"
+Honda,Ridgeline,2021,2022,3.5 L V6,3.5,,,,,6900,"Honda spec sheets (2021, 2022), redline"
+Honda,Ridgeline,2024,2026,3.5 L V6,3.5,,,,,6800,"Honda spec sheets (2024, 2026), redline"
+Hummer,H3,2006,2006,3.5 L 5-cyl,3.5,,,,,6300,Wikipedia: GM Atlas engine
+Hummer,H3,2007,2010,3.7 L 5-cyl,3.7,,,,,6300,Wikipedia: GM Atlas engine
+Infiniti,EX35,2008,2012,3.5 L V6,3.5,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,FX35,2009,2012,3.5 L V6,3.5,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,FX37,2013,2013,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,G25,2011,2012,2.5 L V6,2.5,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,G35,2008,2008,3.5 L V6,3.5,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,G37,2008,2013,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,M35,2009,2010,3.5 L V6,3.5,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,M37,2011,2013,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,Q40,2015,2015,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,Q50,2014,2015,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,Q60,2014,2015,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,Q70,2014,2019,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,QX50,2014,2017,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Infiniti,QX70,2014,2017,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Isuzu,Ascender,2003,2008,4.2 L I6,4.2,,,,,6300,Wikipedia: GM Atlas engine
+Isuzu,i-280,2006,2006,2.8 L 4-cyl,2.8,,,,,6300,Wikipedia: GM Atlas engine
+Isuzu,i-290,2007,2008,2.9 L 4-cyl,2.9,,,,,6300,Wikipedia: GM Atlas engine
+Isuzu,i-350,2006,2006,3.5 L 5-cyl,3.5,,,,,6300,Wikipedia: GM Atlas engine
+Isuzu,i-370,2007,2008,3.7 L 5-cyl,3.7,,,,,6300,Wikipedia: GM Atlas engine
+Jeep,Cherokee,2019,2022,2.0 L 4-cyl turbo,2.0,,yes,,,5800,"Stellantis spec sheets (2019, 2020, 2022), max engine speed"
+Jeep,Cherokee,2014,2020,2.4 L 4-cyl,2.4,,,,,6500,"Stellantis spec sheets (2014, 2016, 2017, 2019, 2020), max engine speed"
+Jeep,Cherokee,2014,2022,3.2 L V6,3.2,,,,,6500,"Stellantis spec sheets (2014, 2016, 2017, 2019, 2020, 2022), max engine speed"
+Jeep,Commander,2008,2009,3.7 L V6,3.7,,,,,6000,"Stellantis spec sheets (2008, 2009), max engine speed"
+Jeep,Commander,2008,2009,4.7 L V8,4.7,,,,,5800,"Stellantis spec sheets (2008, 2009), max engine speed"
+Jeep,Commander,2009,2009,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2009), max engine speed"
+Jeep,Compass,2014,2017,2.0 L 4-cyl,2.0,,,,,6750,"Stellantis spec sheets (2014, 2017), max engine speed"
+Jeep,Compass,2025,2025,2.0 L 4-cyl turbo,2.0,,yes,,,5800,"Stellantis spec sheets (2025), max engine speed"
+Jeep,Compass,2014,2016,2.4 L 4-cyl,2.4,,,,,6500,"Stellantis spec sheets (2014, 2017), max engine speed"
+Jeep,Compass,2017,2017,2.4 L 4-cyl,2.4,,,,new body style,6400,"Stellantis spec sheets (2017), max engine speed"
+Jeep,Compass,2017,2017,2.4 L 4-cyl,2.4,,,,older body style,6500,"Stellantis spec sheets (2017), max engine speed"
+Jeep,Compass,2018,2022,2.4 L 4-cyl,2.4,,,,,6400,"Stellantis spec sheets (2017, 2020, 2022), max engine speed"
+Jeep,Gladiator,2022,2023,3.0 L V6 EcoDiesel,3.0,Diesel,yes,,,4600,"Stellantis spec sheets (2022, 2023), max engine speed"
+Jeep,Gladiator,2022,2023,3.6 L V6,3.6,,,,,6600,"Stellantis spec sheets (2022, 2023), max engine speed"
+Jeep,Grand Cherokee,2007,2007,3.0 L V6 diesel,3.0,Diesel,yes,,,4500,"Stellantis spec sheets (2007), max engine speed"
+Jeep,Grand Cherokee,2014,2019,3.0 L V6 EcoDiesel,3.0,Diesel,yes,,,4800,"Stellantis spec sheets (2014, 2019), max engine speed"
+Jeep,Grand Cherokee,2013,2021,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2013, 2014, 2019-2021), max engine speed"
+Jeep,Grand Cherokee,2005,2005,3.7 L V6,3.7,,,,,5800,"Stellantis spec sheets (2005), max engine speed"
+Jeep,Grand Cherokee,2007,2007,3.7 L V6,3.7,,,,,6000,"Stellantis spec sheets (2007), max engine speed"
+Jeep,Grand Cherokee,2005,2005,4.7 L V8,4.7,,,,,6000,"Stellantis spec sheets (2005), max engine speed"
+Jeep,Grand Cherokee,2007,2007,4.7 L V8,4.7,,,,,5800,"Stellantis spec sheets (2007), max engine speed"
+Jeep,Grand Cherokee,2005,2021,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2005, 2007, 2013, 2014, 2019-2021), max engine speed"
+Jeep,Grand Cherokee,2007,2007,6.1 L HEMI V8,6.1,,,,,6400,"Stellantis spec sheets (2007), max engine speed"
+Jeep,Grand Cherokee,2019,2021,6.2 L HEMI V8 supercharged,6.2,,yes,,,6200,"Stellantis spec sheets (2019-2021), max engine speed"
+Jeep,Grand Cherokee,2012,2021,6.4 L HEMI V8,6.4,,,,,6400,"Stellantis spec sheets (2012, 2019-2021), max engine speed"
+Jeep,Grand Cherokee L,2022,2022,3.6 L V6,3.6,,,,,6700,"Stellantis spec sheets (2022), max engine speed"
+Jeep,Grand Cherokee L,2022,2022,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2022), max engine speed"
+Jeep,Grand Wagoneer,2023,2024,3.0 L I6 Hurricane,3.0,,yes,,,6100,"Stellantis spec sheets (2023, 2024), max engine speed"
+Jeep,Grand Wagoneer,2022,2022,6.4 L HEMI V8,6.4,,,,,6400,"Stellantis spec sheets (2022), max engine speed"
+Jeep,Liberty,2006,2006,2.8 L 4-cyl diesel,2.8,Diesel,yes,,,4300,"Stellantis spec sheets (2006), max engine speed"
+Jeep,Liberty,2006,2012,3.7 L V6,3.7,,,,,6000,"Stellantis spec sheets (2006-2008, 2012), max engine speed"
+Jeep,Patriot,2013,2017,2.0 L 4-cyl,2.0,,,,,6750,"Stellantis spec sheets (2013, 2014, 2017), max engine speed"
+Jeep,Patriot,2013,2017,2.4 L 4-cyl,2.4,,,,,6500,"Stellantis spec sheets (2013, 2014, 2017), max engine speed"
+Jeep,Renegade,2020,2020,1.3 L 4-cyl turbo,1.3,,yes,,,6500,"Stellantis spec sheets (2020), max engine speed"
+Jeep,Renegade,2016,2016,1.4 L 4-cyl turbo,1.4,,yes,,,6500,"Stellantis spec sheets (2016), max engine speed"
+Jeep,Renegade,2016,2020,2.4 L 4-cyl,2.4,,,,,6400,"Stellantis spec sheets (2016, 2020), max engine speed"
+Jeep,Wagoneer,2023,2024,3.0 L I6 Hurricane,3.0,,yes,,,5800,"Stellantis spec sheets (2023, 2024), max engine speed"
+Jeep,Wagoneer,2022,2023,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2022, 2023), max engine speed"
+Jeep,Wrangler,2019,2024,2.0 L 4-cyl turbo,2.0,,yes,,,5800,"Stellantis spec sheets (2019, 2020, 2024), max engine speed"
+Jeep,Wrangler,2020,2020,3.0 L V6 EcoDiesel,3.0,Diesel,yes,,,4600,"Stellantis spec sheets (2020), max engine speed"
+Jeep,Wrangler,2012,2024,3.6 L V6,3.6,,,,,6600,"Stellantis spec sheets (2012, 2014, 2016, 2017, 2019, 2020, 2024), max engine speed"
+Jeep,Wrangler,2024,2024,6.4 L HEMI V8,6.4,,,,,6400,"Stellantis spec sheets (2024), max engine speed"
+Mazda,CX-5,2014,2014,2.0 L 4-cyl,2.0,,,,,6800,"Mazda spec sheets (2014), redline"
+Mazda,CX-5,2014,2014,2.5 L 4-cyl,2.5,,,,,6500,"Mazda spec sheets (2014), redline"
+Mazda,CX-5,2024,2024,2.5 L 4-cyl,2.5,,no,,,6500,"Mazda spec sheets (2024), redline"
+Mazda,CX-5,2024,2024,2.5 L 4-cyl turbo,2.5,,yes,,,6300,"Mazda spec sheets (2024), redline"
+Mazda,CX-50,2025,2025,2.5 L 4-cyl turbo,2.5,,yes,,,6300,"Mazda spec sheets (2025), redline"
+Mazda,CX-50,2025,2025,2.5 L 4-cyl hybrid,2.5,,no,,,5700,"Mazda spec sheets (2025), redline"
+Mazda,CX-50,2025,2025,2.5 L 4-cyl,2.5,,no,,gas only,6500,"Mazda spec sheets (2025), redline"
+Mazda,Mazda3,2013,2013,2.0 L 4-cyl,2.0,,,,,6500,"Mazda spec sheets (2013), redline"
+Mazda,Mazda3,2013,2013,2.3 L 4-cyl turbo,2.3,,yes,,,6700,"Mazda spec sheets (2013), redline"
+Mazda,Mazda3,2013,2013,2.5 L 4-cyl,2.5,,,,,6200,"Mazda spec sheets (2013), redline"
+Mazda,MX-5,2012,2012,2.0 L 4-cyl,2.0,,,,automatic,6700,"Mazda spec sheets (2012), redline"
+Mazda,MX-5,2012,2012,2.0 L 4-cyl,2.0,,,,manual,7200,"Mazda spec sheets (2012), redline"
+Mazda,MX-5,2019,2027,2.0 L 4-cyl,2.0,,,,,7500,"Mazda spec sheets (2019, 2027), redline"
+Nissan,350Z,2007,2008,3.5 L V6,3.5,,,,,7500,Wikipedia: Nissan VQ engine
+Nissan,370Z,2009,2020,3.7 L V6,3.7,,,,,7500,Wikipedia: Nissan VQ engine
+Oldsmobile,Bravada,2002,2004,4.2 L I6,4.2,,,,,6300,Wikipedia: GM Atlas engine
+Pontiac,G8,2008,2009,6.0 L V8,6.0,,,,,6000,Wikipedia: General Motors LS-based small-block engine
+Pontiac,Solstice,2007,2009,2.0 L 4-cyl turbo,2.0,,yes,,,6300,Wikipedia: GM Ecotec engine
+Ram,1500,2015,2017,3.0 L V6 EcoDiesel,3.0,Diesel,yes,,,4800,"Stellantis spec sheets (2015, 2017), max engine speed"
+Ram,1500,2025,2027,3.0 L I6 Hurricane,3.0,,yes,,High Output (540 hp),6100,"Stellantis spec sheets (2025, 2027), max engine speed"
+Ram,1500,2025,2027,3.0 L I6 Hurricane,3.0,,yes,,standard output (420 hp),5800,"Stellantis spec sheets (2025, 2027), max engine speed"
+Ram,1500,2013,2027,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2013, 2015, 2017, 2019, 2020, 2025, 2027), max engine speed"
+Ram,1500,2011,2013,4.7 L V8,4.7,,,,,6000,"Stellantis spec sheets (2009, 2013), max engine speed"
+Ram,1500,2011,2024,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2009, 2013, 2015, 2017, 2019, 2020, 2027), max engine speed"
+Ram,1500,2026,2027,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2020, 2027), max engine speed"
+Ram,1500,2027,2027,6.2 L HEMI V8 supercharged,6.2,,yes,,,6500,"Stellantis spec sheets (2027), max engine speed"
+Ram,1500,2027,2027,6.4 L HEMI V8,6.4,,,,,6400,"Stellantis spec sheets (2027), max engine speed"
+Ram,2500,2013,2015,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2013, 2015), max engine speed"
+Ram,2500,2020,2020,6.4 L HEMI V8,6.4,,,,,5800,"Stellantis spec sheets (2020), max engine speed"
+Ram,3500,2013,2015,5.7 L HEMI V8,5.7,,,,,5800,"Stellantis spec sheets (2013, 2015), max engine speed"
+Ram,3500,2015,2020,6.4 L HEMI V8,6.4,,,,,5800,"Stellantis spec sheets (2015, 2018, 2020), max engine speed"
+Ram,3500,2015,2018,6.4 L HEMI V8,6.4,,,,chassis cab with the Aisin automatic,4800,"Stellantis spec sheets (2015, 2018), max engine speed"
+Ram,ProMaster 1500,2020,2020,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2020), max engine speed"
+Ram,ProMaster 2500,2020,2020,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2020), max engine speed"
+Ram,ProMaster 3500,2020,2020,3.6 L V6,3.6,,,,,6400,"Stellantis spec sheets (2020), max engine speed"
+Saturn,Ion,2004,2007,2.0 L 4-cyl supercharged,2.0,,yes,,,6450,Wikipedia: GM Ecotec engine
+Saturn,Sky,2007,2009,2.0 L 4-cyl turbo,2.0,,yes,,,6300,Wikipedia: GM Ecotec engine
+Subaru,WRX,2015,2021,2.0 L 4-cyl turbo,2.0,,yes,,,6700,Wikipedia: Subaru FA engine
+Subaru,WRX,2019,2021,2.5 L 4-cyl turbo,2.5,,yes,,,6700,Wikipedia: Subaru EJ engine

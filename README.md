@@ -22,6 +22,7 @@ and commits any changes to `data/`:
 | `curb` | Transport Canada's Canadian Vehicle Specifications, via [NHTSA vPIC](https://vpic.nhtsa.dot.gov/api/), curb weight (kg → lb) |
 | `specs` | Typed by hand in [`manual/specs.csv`](manual/specs.csv): fuel tank (gal), GVWR (lb) and fuel (`Gas`/`Diesel`/`Electric`) |
 | `oil` | Typed by hand in [`manual/oil.csv`](manual/oil.csv), mostly from the makers' own charts: engine oil grade and capacity per engine |
+| `redline` | Typed by hand in [`manual/redline.csv`](manual/redline.csv), mostly from the makers' spec sheets: redline (or maximum engine speed) per engine |
 | `failures` | Typed by hand in [`manual/failures.csv`](manual/failures.csv) from web searches: known common part failures, most common first |
 | `complaints` | NHTSA owner complaints ([`FLAT_CMPL.zip`](https://static.nhtsa.gov/odi/ffdd/cmpl/CMPL.txt)): the 5 parts with the most complaints per model and year (3 or more each) |
 
@@ -53,6 +54,21 @@ file republishes the data within a couple of minutes.
 Sources so far: GM TechLink's yearly oil capacity charts (2019-2026), Ford's Motorcraft oil chart version 18
 (2014-2023), Toyota and Lexus oil bulletins filed with NHTSA (2010-2015), and a few single-year lookups.
 The build stops on a line that looks wrong.
+
+## Adding a redline
+
+`manual/redline.csv` has the redline in rpm, one line per engine. The app's RPM bubble flashes red at it:
+
+    make,model,year_from,year_to,engine,liters,fuel,turbo,drive,variant,rpm,source
+
+- Use the maker's redline or maximum engine speed, never the rpm of peak power.
+- A year range may span years between two spec sheets that give the same figure for the same engine. Don't stretch it past them.
+- `turbo` is `yes` for a supercharged engine too. `variant` tells apart versions of one engine with a different redline.
+- Leave a line out if the source isn't clear. The app then asks the driver to read it off the tachometer.
+
+Sources so far: Stellantis (Chrysler, Dodge, Jeep, Ram), Honda, Acura and Mazda spec sheets, a 2014 Silverado spec sheet
+and GM Powered Solutions for GM trucks, and Wikipedia's engine pages for other GM, BMW, Nissan, Infiniti, Ford and Subaru
+engines. The source of each line is in the file. The build stops on a line that looks wrong.
 
 ## Adding known failures
 
