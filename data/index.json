@@ -5,6 +5,7 @@
   "mpg": "US EPA / DOE fueleconomy.gov vehicles.csv (comb08; fuel from fuelType1; class from VClass), public domain",
   "curb": "Transport Canada Canadian Vehicle Specifications via NHTSA vPIC (CW, kg to lb)",
   "specs": "Hand-entered in manual/specs.csv",
+  "oil": "Hand-entered in manual/oil.csv, mostly from the makers' own charts (source listed per line)",
   "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
   "complaints": "NHTSA Office of Defects Investigation owner complaints flat file, public domain"
  },
@@ -30,19 +31,19 @@
   {
    "make": "Buick",
    "file": "buick.json",
-   "bytes": 133198,
+   "bytes": 142092,
    "years": 47
   },
   {
    "make": "Cadillac",
    "file": "cadillac.json",
-   "bytes": 145216,
+   "bytes": 167940,
    "years": 47
   },
   {
    "make": "Chevrolet",
    "file": "chevrolet.json",
-   "bytes": 811443,
+   "bytes": 863383,
    "years": 47
   },
   {
@@ -54,19 +55,19 @@
   {
    "make": "Dodge",
    "file": "dodge.json",
-   "bytes": 410945,
+   "bytes": 411065,
    "years": 47
   },
   {
    "make": "Ford",
    "file": "ford.json",
-   "bytes": 762650,
+   "bytes": 841351,
    "years": 47
   },
   {
    "make": "GMC",
    "file": "gmc.json",
-   "bytes": 500411,
+   "bytes": 536373,
    "years": 44
   },
   {
@@ -78,7 +79,7 @@
   {
    "make": "Honda",
    "file": "honda.json",
-   "bytes": 229261,
+   "bytes": 229382,
    "years": 47
   },
   {
@@ -114,7 +115,7 @@
   {
    "make": "Jeep",
    "file": "jeep.json",
-   "bytes": 215924,
+   "bytes": 216285,
    "years": 47
   },
   {
@@ -132,13 +133,13 @@
   {
    "make": "Lexus",
    "file": "lexus.json",
-   "bytes": 139451,
+   "bytes": 150699,
    "years": 38
   },
   {
    "make": "Lincoln",
    "file": "lincoln.json",
-   "bytes": 91957,
+   "bytes": 108791,
    "years": 47
   },
   {
@@ -168,7 +169,7 @@
   {
    "make": "Nissan",
    "file": "nissan.json",
-   "bytes": 322637,
+   "bytes": 322757,
    "years": 44
   },
   {
@@ -192,7 +193,7 @@
   {
    "make": "Ram",
    "file": "ram.json",
-   "bytes": 71040,
+   "bytes": 71161,
    "years": 19
   },
   {
@@ -234,7 +235,7 @@
   {
    "make": "Toyota",
    "file": "toyota.json",
-   "bytes": 459763,
+   "bytes": 485230,
    "years": 47
   },
   {
