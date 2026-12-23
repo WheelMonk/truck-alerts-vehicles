@@ -7,6 +7,7 @@
   "specs": "Hand-entered in manual/specs.csv",
   "oil": "Hand-entered in manual/oil.csv, mostly from the makers' own charts (source listed per line)",
   "redline": "Hand-entered in manual/redline.csv, mostly from makers' spec sheets (source listed per line)",
+  "tires": "Hand-entered in manual/tires.csv, mostly from makers' spec sheets and brochures (source listed per line)",
   "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
   "complaints": "NHTSA Office of Defects Investigation owner complaints flat file, public domain"
  },
@@ -20,7 +21,7 @@
   {
    "make": "Audi",
    "file": "audi.json",
-   "bytes": 222708,
+   "bytes": 245291,
    "years": 47
   },
   {
@@ -62,7 +63,7 @@
   {
    "make": "Ford",
    "file": "ford.json",
-   "bytes": 843049,
+   "bytes": 852525,
    "years": 47
   },
   {
@@ -80,7 +81,7 @@
   {
    "make": "Honda",
    "file": "honda.json",
-   "bytes": 237983,
+   "bytes": 246901,
    "years": 47
   },
   {
@@ -92,7 +93,7 @@
   {
    "make": "Hyundai",
    "file": "hyundai.json",
-   "bytes": 207721,
+   "bytes": 207952,
    "years": 44
   },
   {
@@ -116,13 +117,13 @@
   {
    "make": "Jeep",
    "file": "jeep.json",
-   "bytes": 238908,
+   "bytes": 239914,
    "years": 47
   },
   {
    "make": "Kia",
    "file": "kia.json",
-   "bytes": 171535,
+   "bytes": 172214,
    "years": 35
   },
   {
@@ -146,7 +147,7 @@
   {
    "make": "Mazda",
    "file": "mazda.json",
-   "bytes": 190919,
+   "bytes": 192985,
    "years": 47
   },
   {
@@ -170,7 +171,7 @@
   {
    "make": "Nissan",
    "file": "nissan.json",
-   "bytes": 324325,
+   "bytes": 325752,
    "years": 44
   },
   {
@@ -194,7 +195,7 @@
   {
    "make": "Ram",
    "file": "ram.json",
-   "bytes": 81311,
+   "bytes": 82188,
    "years": 19
   },
   {
@@ -218,7 +219,7 @@
   {
    "make": "Subaru",
    "file": "subaru.json",
-   "bytes": 171762,
+   "bytes": 175338,
    "years": 47
   },
   {
@@ -236,13 +237,13 @@
   {
    "make": "Toyota",
    "file": "toyota.json",
-   "bytes": 485230,
+   "bytes": 493730,
    "years": 47
   },
   {
    "make": "Volkswagen",
    "file": "volkswagen.json",
-   "bytes": 216280,
+   "bytes": 218723,
    "years": 47
   },
   {
