@@ -23,6 +23,7 @@ and commits any changes to `data/`:
 | `specs` | Typed by hand in [`manual/specs.csv`](manual/specs.csv): fuel tank (gal), GVWR (lb) and fuel (`Gas`/`Diesel`/`Electric`) |
 | `oil` | Typed by hand in [`manual/oil.csv`](manual/oil.csv), mostly from the makers' own charts: engine oil grade and capacity per engine |
 | `redline` | Typed by hand in [`manual/redline.csv`](manual/redline.csv), mostly from the makers' spec sheets: redline (or maximum engine speed) per engine |
+| `tires` | Typed by hand in [`manual/tires.csv`](manual/tires.csv), mostly from the makers' spec sheets and brochures: factory tire sizes per trim |
 | `failures` | Typed by hand in [`manual/failures.csv`](manual/failures.csv) from web searches: known common part failures, most common first |
 | `complaints` | NHTSA owner complaints ([`FLAT_CMPL.zip`](https://static.nhtsa.gov/odi/ffdd/cmpl/CMPL.txt)): the 5 parts with the most complaints per model and year (3 or more each) |
 
@@ -69,6 +70,25 @@ The build stops on a line that looks wrong.
 Sources so far: Stellantis (Chrysler, Dodge, Jeep, Ram), Honda, Acura and Mazda spec sheets, a 2014 Silverado spec sheet
 and GM Powered Solutions for GM trucks, and Wikipedia's engine pages for other GM, BMW, Nissan, Infiniti, Ford and Subaru
 engines. The source of each line is in the file. The build stops on a line that looks wrong.
+
+## Adding a factory tire size
+
+`manual/tires.csv` has the tire sizes a vehicle left the factory with, one line per size. The app fills in "Original (OEM) size" from it:
+
+    make,model,year_from,year_to,trims,drive,variant,size,optional,source
+    Toyota,Tacoma,2021,2023,TRD Sport,,,265/65R17,,Toyota Tacoma brochures (2021 and 2023)
+
+- `trims` is a list with semicolons, spelled as the maker does (`EX; EX-L`). Leave it blank if the source doesn't say which trims get the size.
+- `drive` is `2WD` or `4WD` when only that version gets it. `optional` is `yes` for a size that cost extra.
+- `variant` is for anything else that decides it, like `Crew Cab` or `Sedan`. **The app never fills in a standard size that has a variant by itself**; it lets the driver pick. So also use it when the source covers only one body style.
+- Enter every size the source lists for the model. When only one is there, the app takes it as the size every trim has.
+- `size` has no `P` in front and no load or speed rating: `265/70R16`, not `P265/70R16 111T`. Keep `LT`.
+- Leave out cars with different sizes front and rear.
+- A year range may span years between two sheets that agree. Don't stretch it past them.
+
+Sources so far: spec sheets, brochures and press kits from Toyota, Honda, Ford, Subaru, Mazda, Nissan, Kia and Ram, and Audi and
+Volkswagen charts filed with NHTSA. Tire sellers' lookup sites aren't used in bulk, because their terms don't allow copying (iSeeCars, for one).
+The build stops on a line that looks wrong.
 
 ## Adding known failures
 

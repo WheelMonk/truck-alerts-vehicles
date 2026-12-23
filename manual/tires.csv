@@ -1,0 +1,498 @@
+make,model,year_from,year_to,trims,drive,variant,size,optional,source
+Audi,A3,2015,2015,,,,225/45R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A3,2015,2015,,,,225/40R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A3,2015,2015,,,,235/35R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A3,2018,2018,,,,225/45R17,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A3,2018,2018,,,,225/40R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A3,2018,2018,,,,235/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A3,2019,2019,,,,225/45R17,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A3,2019,2019,,,,225/40R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A3,2019,2019,,,,235/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A3,2020,2020,,,,225/45R17,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A3,2020,2020,,,,225/40R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A3,2020,2020,,,,235/35R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A4,2015,2015,,,,225/55R16,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A4,2015,2015,,,,225/50R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A4,2015,2015,,,,245/45R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A4,2015,2015,,,,245/40R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A4,2015,2015,,,,255/35R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A4,2018,2018,,,,225/50R17,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A4,2018,2018,,,,245/40R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A4,2018,2018,,,,245/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A4,2019,2019,,,,225/50R17,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A4,2019,2019,,,,245/40R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A4,2019,2019,,,,245/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A4,2020,2020,,,,225/50R17,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A4,2020,2020,,,,245/40R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A4,2020,2020,,,,245/35R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A4 allroad,2018,2018,,,,225/55R17,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A4 allroad,2018,2018,,,,245/45R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A4 allroad,2018,2018,,,,245/40R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A4 allroad,2019,2019,,,,225/55R17,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A4 allroad,2019,2019,,,,245/45R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A4 allroad,2019,2019,,,,245/40R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A4 allroad,2020,2020,,,,225/55R17,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A4 allroad,2020,2020,,,,245/45R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A4 allroad,2020,2020,,,,245/40R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A5,2015,2015,,,,225/50R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A5,2015,2015,,,,245/45R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A5,2015,2015,,,,245/40R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A5,2015,2015,,,,255/35R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A5,2018,2018,,,,245/40R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A5,2018,2018,,,,255/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A5,2018,2018,,,,265/30R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A5,2019,2019,,,,245/40R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A5,2019,2019,,,,255/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A5,2019,2019,,,,265/30R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A5,2020,2020,,,,225/50R17,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A5,2020,2020,,,,245/40R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A5,2020,2020,,,,255/35R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A5,2020,2020,,,,265/30R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A6,2015,2015,,,,225/55R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A6,2015,2015,,,,245/45R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A6,2015,2015,,,,255/40R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A6,2015,2015,,,,255/35R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A6,2018,2018,,,,225/55R17,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A6,2018,2018,,,,245/45R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A6,2018,2018,,,,255/40R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A6,2018,2018,,,,255/35R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A6,2019,2019,,,,245/45R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A6,2019,2019,,,,255/40R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A6,2019,2019,,,,255/35R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A6,2020,2020,,,,245/45R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A6,2020,2020,,,,255/40R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A6,2020,2020,,,,255/35R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A7,2015,2015,,,,235/55R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A7,2015,2015,,,,255/45R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A7,2015,2015,,,,255/40R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A7,2015,2015,,,,265/35R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A7,2018,2018,,,,235/55R17,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A7,2018,2018,,,,255/45R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A7,2018,2018,,,,255/40R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A7,2018,2018,,,,265/35R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A7,2018,2018,,,,275/30R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A7,2019,2019,,,,245/45R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A7,2019,2019,,,,255/40R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A7,2019,2019,,,,255/35R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A7,2020,2020,,,,245/45R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A7,2020,2020,,,,255/40R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A7,2020,2020,,,,255/35R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A8,2015,2015,,,,235/55R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A8,2015,2015,,,,255/45R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A8,2015,2015,,,,265/40R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A8,2015,2015,,,,275/35R21,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,A8,2018,2018,,,,235/55R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A8,2018,2018,,,,255/45R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A8,2018,2018,,,,265/40R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A8,2018,2018,,,,265/35R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A8,2018,2018,,,,275/35R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,A8,2019,2019,,,,255/45R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A8,2019,2019,,,,265/40R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A8,2019,2019,,,,275/35R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,A8,2020,2020,,,,255/45R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A8,2020,2020,,,,265/40R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,A8,2020,2020,,,,275/35R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,allroad,2015,2015,,,,225/55R17,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,allroad,2015,2015,,,,245/45R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,allroad,2015,2015,,,,245/40R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,e-tron,2020,2020,,,,255/55R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,e-tron,2020,2020,,,,255/50R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,e-tron,2020,2020,,,,265/45R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q3,2018,2018,,,,235/50R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q3,2018,2018,,,,255/40R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q3,2018,2018,,,,255/35R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q3,2019,2019,,,,235/50R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q3,2019,2019,,,,255/40R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q3,2019,2019,,,,255/35R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q3,2020,2020,,,,215/65R17,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q3,2020,2020,,,,235/55R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q3,2020,2020,,,,235/50R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q3,2020,2020,,,,255/45R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q3,2020,2020,,,,255/40R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q5,2015,2015,,,,235/60R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,Q5,2015,2015,,,,235/55R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,Q5,2015,2015,,,,255/45R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,Q5,2018,2018,,,,235/60R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q5,2018,2018,,,,235/55R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q5,2018,2018,,,,255/45R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q5,2018,2018,,,,255/40R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q5,2019,2019,,,,235/60R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q5,2019,2019,,,,235/55R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q5,2019,2019,,,,255/45R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q5,2019,2019,,,,255/40R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q5,2020,2020,,,,235/60R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q5,2020,2020,,,,235/55R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q5,2020,2020,,,,255/45R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q5,2020,2020,,,,255/40R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q7,2015,2015,,,,255/55R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,Q7,2015,2015,,,,265/50R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,Q7,2015,2015,,,,275/45R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,Q7,2015,2015,,,,295/35R21,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,Q7,2018,2018,,,,255/60R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q7,2018,2018,,,,255/55R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q7,2018,2018,,,,285/45R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q7,2018,2018,,,,285/40R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q7,2018,2018,,,,285/35R22,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,Q7,2019,2019,,,,255/60R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q7,2019,2019,,,,255/55R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q7,2019,2019,,,,285/45R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q7,2019,2019,,,,285/40R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q7,2019,2019,,,,285/35R22,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q7,2020,2020,,,,255/60R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q7,2020,2020,,,,255/55R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q7,2020,2020,,,,285/45R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q7,2020,2020,,,,285/40R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q8,2019,2019,,,,275/50R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q8,2019,2019,,,,285/45R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q8,2019,2019,,,,285/40R22,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,Q8,2020,2020,,,,275/50R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q8,2020,2020,,,,285/45R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,Q8,2020,2020,,,,285/40R22,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,RS5,2015,2015,,,,265/35R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,RS5,2015,2015,,,,275/30R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,RS5,2018,2018,,,,265/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,RS5,2018,2018,,,,275/30R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,RS5,2019,2019,,,,265/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,RS5,2019,2019,,,,275/30R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,RS7,2015,2015,,,,275/35R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,RS7,2015,2015,,,,275/30R21,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,RS7,2018,2018,,,,275/35R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,RS7,2018,2018,,,,275/30R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S3,2018,2018,,,,225/40R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S3,2018,2018,,,,235/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S3,2019,2019,,,,225/40R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S3,2019,2019,,,,235/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S3,2020,2020,,,,225/40R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S3,2020,2020,,,,235/35R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S4,2015,2015,,,,245/40R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S4,2015,2015,,,,255/35R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S4,2018,2018,,,,245/40R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S4,2018,2018,,,,245/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S4,2019,2019,,,,245/40R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S4,2019,2019,,,,245/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S4,2020,2020,,,,245/40R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S4,2020,2020,,,,255/35R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S5,2015,2015,,,,245/40R18,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S5,2015,2015,,,,255/35R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S5,2018,2018,,,,245/40R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S5,2018,2018,,,,255/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S5,2018,2018,,,,265/30R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S5,2019,2019,,,,245/40R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S5,2019,2019,,,,255/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S5,2019,2019,,,,265/30R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S5,2020,2020,,,,245/40R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S5,2020,2020,,,,255/35R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S5,2020,2020,,,,265/30R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S6,2015,2015,,,,255/40R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S6,2015,2015,,,,255/35R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S6,2018,2018,,,,255/40R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S6,2018,2018,,,,255/35R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S6,2019,2019,,,,255/40R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S6,2019,2019,,,,255/35R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S6,2020,2020,,,,255/40R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S6,2020,2020,,,,255/35R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S7,2015,2015,,,,255/40R19,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S7,2015,2015,,,,265/35R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S7,2018,2018,,,,255/40R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S7,2018,2018,,,,265/35R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S7,2018,2018,,,,275/30R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S7,2019,2019,,,,255/40R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S7,2019,2019,,,,255/35R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,S7,2020,2020,,,,255/40R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S7,2020,2020,,,,255/35R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S8,2015,2015,,,,265/40R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S8,2015,2015,,,,265/35R21,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S8,2015,2015,,,,275/35R21,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,S8,2018,2018,,,,265/40R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S8,2018,2018,,,,265/35R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S8,2018,2018,,,,275/35R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,S8,2020,2020,,,,265/40R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S8,2020,2020,,,,265/35R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,S8,2020,2020,,,,275/35R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,SQ5,2015,2015,,,,255/45R20,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,SQ5,2015,2015,,,,255/40R21,,Audi 2015 tire pressure table (NHTSA MC-10226691)
+Audi,SQ5,2018,2018,,,,255/45R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,SQ5,2018,2018,,,,255/40R21,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,SQ5,2019,2019,,,,255/45R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,SQ5,2019,2019,,,,255/40R21,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,SQ5,2020,2020,,,,255/45R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,SQ5,2020,2020,,,,255/40R21,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,TT,2018,2018,,,,245/45R17,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,TT,2018,2018,,,,245/40R18,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,TT,2018,2018,,,,245/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,TT,2018,2018,,,,255/30R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,TT,2019,2019,,,,245/45R17,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,TT,2019,2019,,,,245/40R18,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,TT,2019,2019,,,,245/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,TT,2019,2019,,,,255/30R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,TT,2020,2020,,,,245/45R17,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,TT,2020,2020,,,,245/40R18,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,TT,2020,2020,,,,245/35R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,TT,2020,2020,,,,255/30R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,TTS,2018,2018,,,,245/35R19,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,TTS,2018,2018,,,,255/30R20,,Audi 2018 tire pressure table (NHTSA MC-10153116)
+Audi,TTS,2019,2019,,,,245/35R19,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,TTS,2019,2019,,,,255/30R20,,Audi 2019 tire pressure table (NHTSA MC-10153608)
+Audi,TTS,2020,2020,,,,245/35R19,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Audi,TTS,2020,2020,,,,255/30R20,,Audi 2020 tire pressure table (NHTSA MC-10170625)
+Ford,Bronco,2025,2025,,,,255/70R16,,Ford 2025 Bronco technical specifications
+Ford,Bronco,2025,2025,,,,255/75R17,,Ford 2025 Bronco technical specifications
+Ford,Bronco,2025,2025,,,,255/70R18,,Ford 2025 Bronco technical specifications
+Ford,Bronco,2025,2025,,,,265/70R17,,Ford 2025 Bronco technical specifications
+Ford,Bronco,2025,2025,,,,285/70R17,,Ford 2025 Bronco technical specifications
+Ford,Bronco,2025,2025,,,,315/70R17,,Ford 2025 Bronco technical specifications
+Ford,Bronco,2025,2025,,,,37x12.50R17,,Ford 2025 Bronco technical specifications
+Ford,Bronco,2026,2026,Base,,,255/70R16,,Ford 2026 Bronco order guide
+Ford,Bronco,2026,2026,Big Bend,,,255/75R17,,Ford 2026 Bronco order guide
+Ford,Bronco,2026,2026,Outer Banks,,,255/70R18,,Ford 2026 Bronco order guide
+Ford,Bronco,2026,2026,Badlands,,,LT285/70R17,,Ford 2026 Bronco order guide
+Ford,Bronco,2026,2026,Raptor,,,37x12.5R17,,Ford 2026 Bronco order guide
+Ford,Bronco,2026,2026,Big Bend; Badlands; Outer Banks,,,LT265/70R17,yes,Ford 2026 Bronco order guide
+Ford,Bronco,2026,2026,Base; Big Bend; Badlands; Outer Banks,,,LT315/70R17,yes,Ford 2026 Bronco order guide
+Ford,Escape,2025,2025,Active,,,225/65R17,,Ford 2025 Escape technical specifications
+Ford,Escape,2025,2025,ST-Line; ST-Line Select; Plug-in Hybrid,,,225/60R18,,Ford 2025 Escape technical specifications
+Ford,Escape,2025,2025,ST-Line Select; ST-Line Elite; Platinum,,,225/55R19,,Ford 2025 Escape technical specifications
+Ford,Expedition,2024,2024,XL; STX,,,275/65R18,,Ford 2024 Expedition order guide
+Ford,Expedition,2024,2024,XLT,,,275/55R20,yes,Ford 2024 Expedition order guide
+Ford,Expedition,2024,2024,Limited,,,275/55R20,,Ford 2024 Expedition order guide
+Ford,Expedition,2024,2024,Limited,,,285/45R22,yes,Ford 2024 Expedition order guide
+Ford,Expedition,2024,2024,Timberline,,,265/70R18,,Ford 2024 Expedition order guide
+Ford,Expedition,2025,2025,Active,,,265/70R18,,Ford 2025 Expedition technical specifications
+Ford,Expedition,2025,2025,Active,,,275/60R20,yes,Ford 2025 Expedition technical specifications
+Ford,Expedition,2025,2025,Tremor,,,275/70R18,,Ford 2025 Expedition technical specifications
+Ford,Expedition,2025,2025,Platinum,,,275/60R20,,Ford 2025 Expedition technical specifications
+Ford,Expedition,2025,2025,Platinum,,,275/50R22,yes,Ford 2025 Expedition technical specifications
+Ford,Expedition,2025,2025,Platinum,,,285/40R24,yes,Ford 2025 Expedition technical specifications
+Ford,F-150,2021,2021,,,,245/70R17,,Ford 2021 F-150 technical specifications
+Ford,F-150,2021,2021,,,,LT265/70R17,,Ford 2021 F-150 technical specifications
+Ford,F-150,2021,2021,,,,265/60R18,,Ford 2021 F-150 technical specifications
+Ford,F-150,2021,2021,,,,275/65R18,,Ford 2021 F-150 technical specifications
+Ford,F-150,2021,2021,,,,LT265/70R18,,Ford 2021 F-150 technical specifications
+Ford,F-150,2021,2021,,,,275/60R20,,Ford 2021 F-150 technical specifications
+Ford,F-150,2021,2021,,,,275/50R22,,Ford 2021 F-150 technical specifications
+Ford,F-150,2021,2021,,,,275/70R18,,Ford 2021 F-150 technical specifications
+Ford,F-150,2024,2024,XL,2WD,,245/70R17,,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,XL,4WD,,265/70R17,,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,XL,,,LT265/70R17,yes,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,STX; Lariat,,,275/60R20,,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,XLT,2WD,,265/60R18,,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,XLT,4WD,,275/65R18,,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,XLT,4WD,,LT265/70R18,yes,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,Tremor,,,275/70R18,,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,Raptor,,,LT315/70R17,,Ford 2024 F-150 order guide
+Ford,F-150,2024,2024,Raptor,,,37x12.5R17,yes,Ford 2024 F-150 order guide
+Ford,F-150,2026,2026,XL,2WD,,245/70R17,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,XL,4WD,,265/70R17,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,XL,2WD,,265/70R17,yes,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,XLT,2WD,,245/70R17,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,XLT,2WD,,265/60R18,yes,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,XLT,4WD,,275/65R18,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,XLT,4WD,,265/70R18,yes,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,STX; Lariat,2WD,,265/60R18,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,STX; Lariat,4WD,,275/65R18,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,STX; Lariat,,,275/60R20,yes,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,King Ranch; Platinum,,,275/60R20,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,STX; King Ranch; Platinum,,,275/50R22,yes,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,Tremor,,,275/70R18,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,Raptor,,,LT315/70R17,,Ford 2026 F-150 technical specifications
+Ford,F-150,2026,2026,Raptor,,,37x12.5R17,yes,Ford 2026 F-150 technical specifications
+Ford,F-250,2026,2026,XL,,,LT245/75R17,,Ford 2026 Super Duty technical specifications
+Ford,F-250,2026,2026,XLT; Lariat,,,LT275/65R18,,Ford 2026 Super Duty technical specifications
+Ford,F-250,2026,2026,King Ranch; Platinum,,,LT275/65R20,,Ford 2026 Super Duty technical specifications
+Ford,F-250,2026,2026,,,FX4 package,LT275/70R18,yes,Ford 2026 Super Duty technical specifications
+Ford,F-250,2026,2026,,,Tremor package,LT285/75R18,yes,Ford 2026 Super Duty technical specifications
+Ford,F-350,2026,2026,XL,,Single rear wheels,LT245/75R17,,Ford 2026 Super Duty technical specifications
+Ford,F-350,2026,2026,XLT; Lariat,,Single rear wheels,LT275/65R18,,Ford 2026 Super Duty technical specifications
+Ford,F-350,2026,2026,King Ranch; Platinum,,Single rear wheels,LT275/65R20,,Ford 2026 Super Duty technical specifications
+Ford,F-350,2026,2026,,,Dual rear wheels,LT245/75R17,,Ford 2026 Super Duty technical specifications
+Ford,F-350,2026,2026,,,FX4 package,LT275/70R18,yes,Ford 2026 Super Duty technical specifications
+Ford,F-350,2026,2026,,,Tremor package,LT285/75R18,yes,Ford 2026 Super Duty technical specifications
+Ford,F-450,2026,2026,,,,225/70R19.5,,Ford 2026 Super Duty technical specifications
+Ford,Maverick,2022,2022,,,,225/65R17,,Ford 2022 Maverick technical specifications
+Ford,Maverick,2022,2022,,,,225/60R18,yes,Ford 2022 Maverick technical specifications
+Ford,Maverick,2022,2022,,,,235/65R17,yes,Ford 2022 Maverick technical specifications
+Ford,Ranger,2021,2021,,,,255/70R16,,Ford 2021 Ranger technical specifications
+Ford,Ranger,2021,2021,,,,255/65R17,yes,Ford 2021 Ranger technical specifications
+Ford,Ranger,2021,2021,,,,LT265/65R17,yes,Ford 2021 Ranger technical specifications
+Ford,Ranger,2021,2021,,,,LT265/70R17,yes,Ford 2021 Ranger technical specifications
+Ford,Ranger,2021,2021,,,,265/60R18,yes,Ford 2021 Ranger technical specifications
+Ford,Ranger,2025,2025,,,,255/70R17,,Ford 2025 Ranger technical specifications
+Ford,Ranger,2025,2025,,,,255/65R18,yes,Ford 2025 Ranger technical specifications
+Honda,Accord,2017,2017,LX,,Sedan,205/65R16,,Honda 2017 spec sheet
+Honda,Accord,2017,2017,Sport; Sport SE; Touring,,Sedan,235/40R19,,Honda 2017 spec sheet
+Honda,Accord,2017,2017,EX; EX-L; EX-L V-6,,Sedan,215/55R17,,Honda 2017 spec sheet
+Honda,Accord,2018,2018,LX; EX; EX-L; Hybrid; EX Hybrid; EX-L Hybrid; Touring Hybrid,,,225/50R17,,Honda 2018 spec sheet
+Honda,Accord,2018,2018,Sport; Touring,,,235/40R19,,Honda 2018 spec sheet
+Honda,Accord,2025,2025,LX; SE; EX-L,,,225/50R17,,Honda 2025 spec sheet
+Honda,Accord,2025,2025,Sport; Sport-L; Touring,,,235/40R19,,Honda 2025 spec sheet
+Honda,Accord,2026,2026,LX; EX-L,,,225/50R17,,Honda 2026 spec sheet
+Honda,Accord,2026,2026,SE; Sport; Sport-L; Touring,,,235/40R19,,Honda 2026 spec sheet
+Honda,Civic,2009,2009,DX; DX-VP; Hybrid,,Sedan,195/65R15,,Honda 2009 spec sheet
+Honda,Civic,2009,2009,LX; LX-S; EX; EX-L,,Sedan,205/55R16,,Honda 2009 spec sheet
+Honda,Civic,2009,2009,Si,,Sedan,215/45R17,,Honda 2009 spec sheet
+Honda,Civic,2013,2013,LX; HF,,Sedan,195/65R15,,Honda 2013 spec sheet
+Honda,Civic,2013,2013,EX; EX-L,,Sedan,205/55R16,,Honda 2013 spec sheet
+Honda,Civic,2015,2015,LX; HF; SE,,Sedan,195/65R15,,Honda 2015 spec sheet
+Honda,Civic,2015,2015,EX,,Sedan,205/55R16,,Honda 2015 spec sheet
+Honda,Civic,2015,2015,EX-L,,Sedan,215/45R17,,Honda 2015 spec sheet
+Honda,Civic,2019,2019,LX,,Sedan,215/55R16,,Honda 2019 spec sheet
+Honda,Civic,2019,2019,EX; EX-L,,Sedan,215/50R17,,Honda 2019 spec sheet
+Honda,Civic,2019,2019,Sport; Touring,,Sedan,235/40R18,,Honda 2019 spec sheet
+Honda,Civic,2022,2022,LX,,Sedan,215/55R16,,Honda 2022 spec sheet
+Honda,Civic,2022,2022,EX,,Sedan,215/50R17,,Honda 2022 spec sheet
+Honda,Civic,2022,2022,Sport; Touring,,Sedan,235/40R18,,Honda 2022 spec sheet
+Honda,CR-V,2018,2018,LX,,,235/65R17,,Honda 2018 spec sheet
+Honda,CR-V,2018,2018,EX; EX-L; Touring,,,235/60R18,,Honda 2018 spec sheet
+Honda,CR-V,2020,2020,LX; Hybrid LX,,,235/65R17,,Honda 2020 spec sheet
+Honda,CR-V,2020,2020,EX; EX-L; Hybrid EX; Hybrid EX-L,,,235/60R18,,Honda 2020 spec sheet
+Honda,CR-V,2020,2020,Touring; Hybrid Touring,,,235/55R19,,Honda 2020 spec sheet
+Honda,CR-V,2024,2026,LX,,,235/65R17,,"Honda spec sheets (2024, 2025, 2026)"
+Honda,CR-V,2024,2026,EX; EX-L; Sport; Sport-L,,,235/60R18,,"Honda spec sheets (2024, 2025, 2026)"
+Honda,CR-V,2024,2026,Sport Touring,,,235/55R19,,"Honda spec sheets (2024, 2025, 2026)"
+Honda,CR-V,2026,2026,TrailSport,,,235/60R18,,Honda 2026 spec sheet
+Honda,HR-V,2025,2025,LX; EX-L,,,215/60R17,,Honda 2025 spec sheet
+Honda,HR-V,2025,2025,Sport,,,225/55R18,,Honda 2025 spec sheet
+Honda,Odyssey,2009,2009,LX; EX; EX-L,,,235/65R16,,Honda 2009 spec sheet
+Honda,Odyssey,2009,2009,Touring,,,235/60R17,,Honda 2009 spec sheet
+Honda,Odyssey,2014,2017,LX; EX; SE; EX-L,,,235/65R17,,"Honda spec sheets (2014, 2017)"
+Honda,Odyssey,2014,2017,Touring; Touring Elite,,,235/60R18,,"Honda spec sheets (2014, 2017)"
+Honda,Odyssey,2018,2018,LX; EX; EX-L; Touring,,,235/60R18,,Honda 2018 spec sheet
+Honda,Odyssey,2018,2018,Elite,,,235/55R19,,Honda 2018 spec sheet
+Honda,Odyssey,2023,2023,EX; EX-L,,,235/60R18,,Honda 2023 spec sheet
+Honda,Odyssey,2023,2023,Sport; Touring; Elite,,,235/55R19,,Honda 2023 spec sheet
+Honda,Passport,2024,2024,EX-L; Black Edition,,,265/45R20,,Honda 2024 spec sheet
+Honda,Passport,2024,2024,TrailSport,,,245/60R18,,Honda 2024 spec sheet
+Honda,Pilot,2017,2017,LX; EX; EX-L,,,245/60R18,,Honda 2017 spec sheet
+Honda,Pilot,2017,2017,Touring; Elite,,,245/50R20,,Honda 2017 spec sheet
+Honda,Pilot,2023,2026,LX; EX-L,,,255/60R18,,"Honda spec sheets (2023, 2024, 2026)"
+Honda,Pilot,2023,2026,Sport; Touring; Elite; Black Edition,,,255/50R20,,"Honda spec sheets (2023, 2024, 2026)"
+Honda,Pilot,2023,2026,TrailSport,,,265/60R18,,"Honda spec sheets (2023, 2024, 2026)"
+Honda,Pilot,2027,2027,EX-L; EX-L Blackout,,,255/60R18,,Honda 2027 spec sheet
+Honda,Pilot,2027,2027,Sport; Touring; Touring Blackout; Elite; Black Edition,,,255/50R20,,Honda 2027 spec sheet
+Honda,Pilot,2027,2027,TrailSport; TrailSport Elite,,,265/60R18,,Honda 2027 spec sheet
+Honda,Ridgeline,2018,2025,,,,245/60R18,,"Honda spec sheets (2018, 2023, 2024, 2025)"
+Hyundai,Santa Fe,2022,2022,SE; SEL; XRT,,,235/60R18,,Hyundai 2022 Santa Fe product guide
+Hyundai,Santa Fe,2022,2022,Limited,,,235/55R19,,Hyundai 2022 Santa Fe product guide
+Jeep,Wrangler,2014,2014,,,,225/75R16,,Jeep 2014 Wrangler buyer's guide
+Jeep,Wrangler,2014,2014,,,,255/75R17,,Jeep 2014 Wrangler buyer's guide
+Jeep,Wrangler,2014,2014,,,,255/70R18,,Jeep 2014 Wrangler buyer's guide
+Jeep,Wrangler,2014,2014,,,,LT255/75R17,,Jeep 2014 Wrangler buyer's guide
+Jeep,Wrangler,2018,2018,Sport,,JK body,225/75R16,,Jeep 2018 Wrangler JK brochure
+Jeep,Wrangler,2018,2018,Sport S,,JK body,255/75R17,,Jeep 2018 Wrangler JK brochure
+Jeep,Wrangler,2018,2018,Sport S,,JK body,LT265/70R17,yes,Jeep 2018 Wrangler JK brochure
+Jeep,Wrangler,2018,2018,Sahara,,JK body,255/70R18,,Jeep 2018 Wrangler JK brochure
+Jeep,Wrangler,2018,2018,Willys Wheeler; Rubicon Recon,,JK body,255/75R17,,Jeep 2018 Wrangler JK brochure
+Kia,Sorento,2018,2018,L; LX,,,235/65R17,,Kia 2018 Sorento specifications
+Kia,Sorento,2018,2018,EX,,,235/60R18,,Kia 2018 Sorento specifications
+Kia,Sorento,2018,2018,SX; SX-Limited; SX Limited; SXL,,,235/55R19,,Kia 2018 Sorento specifications
+Kia,Telluride,2023,2023,LX; SX X-Pro; SXP X-Pro; SX Prestige X-Pro,,,245/60R18,,Kia 2023 Telluride specifications
+Kia,Telluride,2023,2023,S; EX; EX X-Line; SX; SX X-Line; SXP; SX Prestige; SXP X-Line; SX Prestige X-Line,,,245/50R20,,Kia 2023 Telluride specifications
+Mazda,CX-5,2014,2019,Sport; Touring,,,225/65R17,,"Mazda CX-5 spec sheets (2014, 2017, 2019)"
+Mazda,CX-5,2014,2019,Grand Touring,,,225/55R19,,"Mazda CX-5 spec sheets (2014, 2017, 2019)"
+Mazda,CX-5,2019,2019,Grand Touring Reserve; Signature,,,225/55R19,,"Mazda CX-5 spec sheets (2014, 2017, 2019)"
+Mazda,Mazda3,2015,2015,i SV; i Sport; i Touring; i Grand Touring,,,205/60R16,,Mazda 2015 Mazda3 specifications
+Mazda,Mazda3,2015,2015,s Touring; s Grand Touring,,,215/45R18,,Mazda 2015 Mazda3 specifications
+Mazda,Mazda3,2018,2018,Sport,,,205/60R16,,Mazda 2018 Mazda3 specifications
+Mazda,Mazda3,2018,2018,Touring; Grand Touring,,,215/45R18,,Mazda 2018 Mazda3 specifications
+Nissan,Frontier,2022,2022,S,,,265/70R16,,Nissan 2022 Frontier press kit
+Nissan,Frontier,2022,2022,SV,,Crew Cab,265/65R17,,Nissan 2022 Frontier press kit
+Nissan,Frontier,2022,2022,SV,,King Cab,265/70R17,,Nissan 2022 Frontier press kit
+Nissan,Frontier,2022,2022,PRO-X; PRO-4X,,,265/70R17,,Nissan 2022 Frontier press kit
+Nissan,Frontier,2024,2024,S; SV,,,265/70R16,,Nissan 2024 Frontier press kit
+Nissan,Frontier,2024,2024,SV,,,265/65R17,yes,Nissan 2024 Frontier press kit
+Nissan,Frontier,2024,2024,SV,,,265/70R17,yes,Nissan 2024 Frontier press kit
+Nissan,Frontier,2024,2024,SL,,,265/65R17,,Nissan 2024 Frontier press kit
+Nissan,Frontier,2024,2024,PRO-X; PRO-4X,,,265/70R17,,Nissan 2024 Frontier press kit
+Nissan,Titan,2023,2023,S; SV,,,265/70R18,,Nissan 2023 Titan press kit
+Nissan,Titan,2023,2023,SV,,Crew Cab,275/60R20,yes,Nissan 2023 Titan press kit
+Nissan,Titan,2023,2023,PRO-4X,,,275/70R18,,Nissan 2023 Titan press kit
+Nissan,Titan,2023,2023,Platinum Reserve,,,275/60R20,,Nissan 2023 Titan press kit
+Ram,1500,2015,2015,Tradesman; HFE; SLT,,,265/70R17,,Ram 2015 1500 catalog
+Ram,1500,2015,2015,Tradesman,,,LT265/70R17,yes,Ram 2015 1500 catalog
+Ram,1500,2015,2015,Outdoorsman,,,LT265/70R17,,Ram 2015 1500 catalog
+Ram,1500,2015,2015,Outdoorsman; SLT,,,275/60R20,yes,Ram 2015 1500 catalog
+Ram,1500,2015,2015,Express; Big Horn; Lone Star; Sport; Laramie; Longhorn; Laramie Longhorn; Limited; Laramie Limited,,,275/60R20,,Ram 2015 1500 catalog
+Ram,1500,2015,2015,Big Horn; Lone Star; Laramie,,,265/70R17,yes,Ram 2015 1500 catalog
+Ram,1500,2015,2015,Sport,2WD,R/T Regular Cab,285/45R22,,Ram 2015 1500 catalog
+Subaru,Ascent,2024,2024,Base; Premium,,,245/60R18,,Subaru 2024 Ascent trim comparison
+Subaru,Ascent,2024,2024,Onyx Edition; Onyx Edition Limited; Limited; Touring,,,245/50R20,,Subaru 2024 Ascent trim comparison
+Subaru,BRZ,2022,2024,Premium,,,215/45R17,,"Subaru BRZ trim comparisons (2022, 2024)"
+Subaru,BRZ,2022,2024,Limited,,,215/40R18,,"Subaru BRZ trim comparisons (2022, 2024)"
+Subaru,BRZ,2024,2024,tS,,,215/40R18,,Subaru 2024 BRZ trim comparison
+Subaru,Crosstrek,2024,2025,Base; Premium; Wilderness,,,225/60R17,,"Subaru Crosstrek trim comparisons (2024, 2025)"
+Subaru,Crosstrek,2024,2025,Sport; Limited,,,225/55R18,,"Subaru Crosstrek trim comparisons (2024, 2025)"
+Subaru,Forester,2024,2024,Base; Premium; Wilderness,,,225/60R17,,Subaru 2024 Forester trim comparison
+Subaru,Forester,2024,2024,Sport; Limited; Touring,,,225/55R18,,Subaru 2024 Forester trim comparison
+Subaru,Forester,2025,2025,Base; Premium; Wilderness,,,225/60R17,,Subaru 2025 Forester trim comparison
+Subaru,Forester,2025,2025,Premium Hybrid; Limited; Limited Hybrid,,,225/55R18,,Subaru 2025 Forester trim comparison
+Subaru,Forester,2025,2025,Sport; Sport Hybrid; Touring; Touring Hybrid,,,235/50R19,,Subaru 2025 Forester trim comparison
+Subaru,Impreza,2024,2025,Base,,,205/55R16,,"Subaru Impreza trim comparisons (2024, 2025)"
+Subaru,Impreza,2024,2025,Sport; RS,,,225/40R18,,"Subaru Impreza trim comparisons (2024, 2025)"
+Subaru,Legacy,2025,2025,Base; Premium,,,225/55R17,,Subaru 2025 Legacy trim comparison
+Subaru,Legacy,2025,2025,Limited; Sport; Touring XT,,,225/50R18,,Subaru 2025 Legacy trim comparison
+Subaru,Outback,2024,2025,Base; Premium; Wilderness,,,225/65R17,,"Subaru Outback trim comparisons (2024, 2025)"
+Subaru,Outback,2024,2025,Onyx Edition; Onyx Edition XT; Limited; Limited XT; Touring; Touring XT,,,225/60R18,,"Subaru Outback trim comparisons (2024, 2025)"
+Toyota,4Runner,2021,2021,Trail; Trail Special Edition; Venture; Venture Special Edition,,,265/70R17,,Toyota 2021 4Runner brochure
+Toyota,4Runner,2021,2021,Nightshade; Nightshade Special Edition,,,245/60R20,,Toyota 2021 4Runner brochure
+Toyota,4Runner,2021,2024,SR5; SR5 Premium; TRD Off-Road; TRD Off-Road Premium; TRD Pro,,,265/70R17,,"Toyota 4Runner brochures (2021, 2023, 2024)"
+Toyota,4Runner,2021,2024,Limited,,,245/60R20,,"Toyota 4Runner brochures (2021, 2023, 2024)"
+Toyota,4Runner,2023,2023,40th Anniversary Special Edition,,,265/70R17,,Toyota 2023 4Runner brochure
+Toyota,4Runner,2023,2024,TRD Sport,,,245/60R20,,"Toyota 4Runner brochures (2021, 2023, 2024)"
+Toyota,Highlander,2021,2023,L; LE; XLE; Hybrid LE; Hybrid XLE,,,235/65R18,,"Toyota Highlander brochures (2021, 2023)"
+Toyota,Highlander,2021,2023,XSE; Limited; Platinum; Hybrid Limited; Hybrid Platinum,,,235/55R20,,"Toyota Highlander brochures (2021, 2023)"
+Toyota,Highlander,2023,2023,Hybrid Bronze Edition; Bronze Edition,,,235/65R18,,Toyota 2023 Highlander brochure
+Toyota,Prius,2022,2022,,,,195/65R15,,Toyota 2022 Prius brochure
+Toyota,Prius,2022,2022,,,,215/45R17,,Toyota 2022 Prius brochure
+Toyota,Sequoia,2020,2020,SR5; TRD Pro,,,275/65R18,,Toyota 2020 Sequoia brochure
+Toyota,Sequoia,2020,2020,TRD Sport; Limited; Platinum,,,275/55R20,,Toyota 2020 Sequoia brochure
+Toyota,Tacoma,2006,2006,,2WD,Base 4x2,215/70R15,,Toyota Canada 2006 Tacoma specifications; tirepressure.com 2006 door label sizes
+Toyota,Tacoma,2006,2006,,,,245/75R16,,Toyota Canada 2006 Tacoma specifications; tirepressure.com 2006 door label sizes
+Toyota,Tacoma,2006,2006,,,,265/70R16,,Toyota Canada 2006 Tacoma specifications; tirepressure.com 2006 door label sizes
+Toyota,Tacoma,2006,2006,,,,265/65R17,,Toyota Canada 2006 Tacoma specifications; tirepressure.com 2006 door label sizes
+Toyota,Tacoma,2006,2006,X-Runner,2WD,,255/45R18,,Toyota Canada 2006 Tacoma specifications; tirepressure.com 2006 door label sizes
+Toyota,Tacoma,2021,2023,SR; SR5,,,245/75R16,,"Toyota Tacoma brochures (2021, 2023)"
+Toyota,Tacoma,2021,2023,SR5,,,265/70R16,yes,"Toyota Tacoma brochures (2021, 2023)"
+Toyota,Tacoma,2021,2023,SR5,,,265/60R18,yes,"Toyota Tacoma brochures (2021, 2023)"
+Toyota,Tacoma,2021,2023,TRD Off-Road; TRD Pro,,,265/70R16,,"Toyota Tacoma brochures (2021, 2023)"
+Toyota,Tacoma,2021,2023,TRD Sport,,,265/65R17,,"Toyota Tacoma brochures (2021, 2023)"
+Toyota,Tacoma,2021,2023,Limited,,,265/60R18,,"Toyota Tacoma brochures (2021, 2023)"
+Toyota,Tacoma,2023,2023,Trail; Trail Special Edition,,,265/70R16,,Toyota 2023 Tacoma brochure
+Toyota,Tacoma,2024,2024,SR; SR5,,,245/70R17,,Toyota 2024 Tacoma brochure
+Toyota,Tacoma,2024,2024,TRD PreRunner; TRD Off-Road,,,265/70R17,,Toyota 2024 Tacoma brochure
+Toyota,Tacoma,2024,2024,TRD Off-Road,,,265/70R18,yes,Toyota 2024 Tacoma brochure
+Toyota,Tacoma,2024,2024,TRD Sport; Limited,,,265/65R18,,Toyota 2024 Tacoma brochure
+Toyota,Tundra,2021,2021,SR; SR5,,,255/70R18,,Toyota 2021 Tundra brochure
+Toyota,Tundra,2021,2021,SR5; Limited; 1794 Edition,,,275/65R18,yes,Toyota 2021 Tundra brochure
+Toyota,Tundra,2021,2021,SR5,,,275/55R20,yes,Toyota 2021 Tundra brochure
+Toyota,Tundra,2021,2021,Limited; Platinum; 1794 Edition,,,275/55R20,,Toyota 2021 Tundra brochure
+Toyota,Tundra,2021,2021,TRD Pro,,,275/65R18,,Toyota 2021 Tundra brochure
+Toyota,Tundra,2023,2024,SR,,,245/75R18,,"Toyota Tundra brochures (2023, 2024)"
+Toyota,Tundra,2023,2024,SR5,,,265/70R18,,"Toyota Tundra brochures (2023, 2024)"
+Toyota,Tundra,2023,2024,SR5,,,265/60R20,yes,"Toyota Tundra brochures (2023, 2024)"
+Toyota,Tundra,2023,2024,Limited; Platinum; 1794 Edition,,,265/60R20,,"Toyota Tundra brochures (2023, 2024)"
+Toyota,Tundra,2023,2024,TRD Pro,,,285/65R18,,"Toyota Tundra brochures (2023, 2024)"
+Toyota,Tundra,2023,2024,Capstone,,,265/50R22,,"Toyota Tundra brochures (2023, 2024)"
+Volkswagen,Beetle,2015,2015,,,,215/60R16,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Beetle,2015,2015,,,,215/55R17,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Beetle,2015,2015,,,,235/45R18,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Beetle,2015,2015,,,,235/40R19,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Golf,2015,2015,,,,195/65R15,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Golf,2015,2015,,,,205/55R16,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Golf,2015,2015,,,,225/45R17,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Golf,2015,2015,,,,225/40R18,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,GTI,2015,2015,,,,225/45R17,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,GTI,2015,2015,,,,225/40R18,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Jetta,2015,2015,,,,195/65R15,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Jetta,2015,2015,,,,205/55R16,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Jetta,2015,2015,,,,225/45R17,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Jetta,2015,2015,,,,225/40R18,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Passat,2015,2015,,,,215/60R16,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Passat,2015,2015,,,,215/55R17,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Passat,2015,2015,,,,235/45R18,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Tiguan,2015,2015,,,,215/65R16,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Tiguan,2015,2015,,,,235/55R17,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Tiguan,2015,2015,,,,235/50R18,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Tiguan,2015,2015,,,,255/40R19,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Touareg,2015,2015,,,,255/55R18,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Touareg,2015,2015,,,,265/50R19,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)
+Volkswagen,Touareg,2015,2015,,,,275/45R20,,Volkswagen 2015 tire chain table (NHTSA MC-10120178)

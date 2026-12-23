@@ -2,7 +2,7 @@ name: Vehicle data
 
 # Rebuilds data/<make>.json once a month from EPA fueleconomy.gov (mpg, fuel type), Transport Canada's
 # vehicle specs via NHTSA vPIC (curb weight), NHTSA owner complaints (complaint counts per part),
-# manual/specs.csv (tank size, GVWR), manual/oil.csv (engine oil), manual/redline.csv (redline) and manual/failures.csv (known failures), then builds the
+# manual/specs.csv (tank size, GVWR), manual/oil.csv (engine oil), manual/redline.csv (redline), manual/tires.csv (factory tire sizes) and manual/failures.csv (known failures), then builds the
 # chatbot fact sheets in facts/ from that data plus manual/facts.csv and manual/general.md, and
 # commits the result to main. The app reads the files from
 #   https://raw.githubusercontent.com/<repo>/main/data/<make>.json
@@ -18,11 +18,11 @@ on:
       makes:
         description: "Makes to rebuild (blank = all), e.g. Toyota,Ford"
         default: ""
-  # Hand edits to tank sizes, GVWR, engine oil, redlines, known failures or fact sheets publish right away
+  # Hand edits to tank sizes, GVWR, engine oil, redlines, tire sizes, known failures or fact sheets publish right away
   # (no new downloads needed).
   push:
     branches: [main]
-    paths: [manual/specs.csv, manual/oil.csv, manual/redline.csv, manual/failures.csv, manual/facts.csv, manual/aliases.csv, manual/general.md]
+    paths: [manual/specs.csv, manual/oil.csv, manual/redline.csv, manual/tires.csv, manual/failures.csv, manual/facts.csv, manual/aliases.csv, manual/general.md]
 
 permissions:
   contents: write
