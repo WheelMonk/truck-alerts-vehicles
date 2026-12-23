@@ -18,6 +18,7 @@ and commits any changes to `data/`:
 |---|---|
 | `mpg` | US EPA / DOE [fueleconomy.gov](https://www.fueleconomy.gov/feg/download.shtml) `vehicles.csv`, combined mpg (`comb08`) |
 | `fuel` (in each `mpg` version) | Same EPA file, primary fuel (`fuelType1`): `Gas`, `Diesel` or `Electric`. Flex-fuel and plug-in hybrids are `Gas`; natural gas and hydrogen versions have no `fuel` |
+| `class` (in each `mpg` version) | Same EPA file, size class (`VClass`) as EPA writes it, such as `Small Pickup Trucks 4WD`. The app uses it to tell cars, trucks, SUVs and vans apart |
 | `curb` | Transport Canada's Canadian Vehicle Specifications, via [NHTSA vPIC](https://vpic.nhtsa.dot.gov/api/), curb weight (kg → lb) |
 | `specs` | Typed by hand in [`manual/specs.csv`](manual/specs.csv): fuel tank (gal), GVWR (lb) and fuel (`Gas`/`Diesel`/`Electric`) |
 | `failures` | Typed by hand in [`manual/failures.csv`](manual/failures.csv) from web searches: known common part failures, most common first |
