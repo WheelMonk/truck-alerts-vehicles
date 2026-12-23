@@ -155,7 +155,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.0 L: 24; Auto 6-spd, 4 cyl, 2.4 L: 27; Auto (AM6), 4 cyl, 2.4 L: 37.
 - Curb weight: 3,252-3,549 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 319; Electrical system 141; Exterior lighting 107.
+- Most-reported owner complaints (NHTSA): Engine 319; Electrical system 142; Exterior lighting 107.
 
 ### 2015 Hyundai Sonata
 - Fuel: Gas.
@@ -197,13 +197,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 1.6 L: 30; Auto (S8), 4 cyl, 2.5 L: 31-32; Auto (AM-S6), 4 cyl, 2.0 L: 47-52.
 - Curb weight: 3,366-3,585 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 55; Electrical system 42; Power train 29.
+- Most-reported owner complaints (NHTSA): Engine 55; Electrical system 42; Power train 30.
 
 ### 2022 Hyundai Sonata
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 1.6 L: 31; Auto (S8), 4 cyl, 2.5 L: 31-32; Auto (AM-S6), 4 cyl, 2.0 L: 47-52.
 - Curb weight: 3,366-3,585 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 28; Fuel/propulsion system 27; Engine 25.
+- Most-reported owner complaints (NHTSA): Electrical system 29; Fuel/propulsion system 27; Engine 25.
 
 ### 2023 Hyundai Sonata
 - Fuel: Gas.
@@ -215,7 +215,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 2.5 L: 28-29; Auto (AM-S6), 4 cyl, 2.0 L: 47.
 - Curb weight: 3,305-3,534 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 18; Exterior lighting 8; Power train 6.
+- Most-reported owner complaints (NHTSA): Electrical system 21; Exterior lighting 8; Power train 6.
 
 ### 2025 Hyundai Sonata
 - Fuel: Gas.

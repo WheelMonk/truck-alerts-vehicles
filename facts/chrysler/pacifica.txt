@@ -38,13 +38,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 22; Auto (variable gear ratios), 6 cyl, 3.6 L, Regular Gas and Electricity: 32.
 - Curb weight: 4,330-4,943 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 546; Power train 488; Electrical system 429.
+- Most-reported owner complaints (NHTSA): Engine 546; Power train 489; Electrical system 430.
 
 ### 2018 Chrysler Pacifica
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 22; Auto (variable gear ratios), 6 cyl, 3.6 L, Regular Gas and Electricity: 32.
 - Curb weight: 4,330-4,943 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 449; Electrical system 372; Power train 200.
+- Most-reported owner complaints (NHTSA): Engine 449; Electrical system 374; Power train 201.
 
 ### 2019 Chrysler Pacifica
 - Fuel: Gas.
@@ -56,7 +56,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-22; Auto (variable gear ratios), 6 cyl, 3.6 L, Regular Gas and Electricity: 30.
 - Curb weight: 4,330-4,943 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 95; Engine 78; Power train 56.
+- Most-reported owner complaints (NHTSA): Electrical system 96; Engine 79; Power train 56.
 
 ### 2021 Chrysler Pacifica
 - Fuel: Gas.
@@ -68,7 +68,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-22; Auto (variable gear ratios), 6 cyl, 3.6 L, Regular Gas and Electricity: 30.
 - Curb weight: 4,522-4,943 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 131; Engine 123; Electrical system 107.
+- Most-reported owner complaints (NHTSA): Power train 131; Engine 123; Electrical system 108.
 
 ### 2023 Chrysler Pacifica
 - Fuel: Gas.

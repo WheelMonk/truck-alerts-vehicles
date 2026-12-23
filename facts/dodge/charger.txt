@@ -157,6 +157,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 19-20; Auto (A1), Electricity: 72-95.
 - Curb weight: 4,826-5,840 lb (Transport Canada, across cab, bed and drive versions).
+- Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2027 Dodge Charger
 - Fuel: Electric.

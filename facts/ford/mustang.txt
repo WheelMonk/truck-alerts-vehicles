@@ -215,7 +215,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto (S6), 8 cyl, 5.0 L: 18; Auto (S6), 6 cyl, 3.7 L: 21; Man 6-spd, 6 cyl, 3.7 L: 21; Auto (S6), 4 cyl, 2.3 L: 23-24; Man 6-spd, 4 cyl, 2.3 L: 23-24.
 - Curb weight: 3,543-3,891 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Back over prevention 48; Body (structure) 39; Electrical system 33.
+- Most-reported owner complaints (NHTSA): Back over prevention 49; Body (structure) 39; Electrical system 33.
 
 ### 2018 Ford Mustang
 - Fuel: Gas.
@@ -263,7 +263,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.0 L: 17-19; Man 6-spd, 8 cyl, 5.0 L: 17-18; Auto 10-spd, 4 cyl, 2.3 L: 26.
 - Curb weight: 3,587-3,990 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 6; Exterior lighting 5.
+- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 6; Exterior lighting 5.
 
 ### 2026 Ford Mustang
 - Fuel: Gas.

@@ -346,7 +346,7 @@ A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the or
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 18; Auto (S6), 4 cyl, 2.7 L: 20-21; Auto (S6), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,295-4,480 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 21.1 gal, GVWR 5,600 lb.
-- Most-reported owner complaints (NHTSA): Power train 14; Engine 12; Service brakes 12.
+- Most-reported owner complaints (NHTSA): Power train 14; Engine 13; Service brakes 12.
 
 ### 2022 Toyota Tacoma
 - Fuel: Gas.
@@ -360,7 +360,7 @@ A: Factory door-label pressure: 30 to 35 psi front and rear, depending on the or
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 3.5 L: 18; Auto (S6), 4 cyl, 2.7 L: 20-21; Auto (S6), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,295-4,480 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 21.1 gal, GVWR 5,600 lb.
-- Most-reported owner complaints (NHTSA): Electrical system 13; Engine 10; Steering 9.
+- Most-reported owner complaints (NHTSA): Electrical system 13; Engine 11; Steering 9.
 
 ### 2024 Toyota Tacoma
 - Fuel: Gas.

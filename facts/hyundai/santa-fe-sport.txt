@@ -20,7 +20,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 20-22; Auto (S6), 4 cyl, 2.4 L: 21-23.
 - Curb weight: 3,459-3,616 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 42; Service brakes, hydraulic 15; Electrical system 9.
+- Most-reported owner complaints (NHTSA): Engine 42; Service brakes, hydraulic 15; Electrical system 10.
 
 ### 2016 Hyundai Santa Fe Sport
 - Fuel: Gas.

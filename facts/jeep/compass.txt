@@ -74,7 +74,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 4 cyl, 2.4 L: 25; Auto 9-spd, 4 cyl, 2.4 L: 25; Man 6-spd, 4 cyl, 2.4 L: 25-26.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 480; Electrical system 378; Power train 153.
+- Most-reported owner complaints (NHTSA): Engine 481; Electrical system 379; Power train 153.
 
 ### 2019 Jeep Compass
 - Fuel: Gas.
@@ -110,7 +110,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 27.
 - Curb weight: 3,183-3,633 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 19; Electrical system 19; Warnings (forward collision avoidance) 15.
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 20; Electrical system 19; Warnings (forward collision avoidance) 16.
 
 ### 2025 Jeep Compass
 - Fuel: Gas.

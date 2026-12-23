@@ -14,7 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 24; Auto 6-spd, 4 cyl, 1.3 L, Regular Gas and Electricity: 29.
 - Curb weight: 3,527-4,134 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 29; Service brakes 20; Engine 16.
+- Most-reported owner complaints (NHTSA): Electrical system 30; Service brakes 20; Engine 16.
 
 ### 2025 Dodge Hornet
 - Fuel: Gas.

@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 70.
 - Curb weight: 7,147 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Suspension 19; Electrical system 10; Adaptive cruise control (forward collision avoidance) 9.
+- Most-reported owner complaints (NHTSA): Suspension 18; Electrical system 10; Adaptive cruise control (forward collision avoidance) 9.
 
 ### 2023 Rivian R1T
 - Fuel: Electric.

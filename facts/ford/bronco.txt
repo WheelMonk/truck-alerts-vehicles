@@ -159,7 +159,7 @@ A: Factory door-label pressure: 39 psi front and rear. Use the label on your dri
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 15; Man 7-spd, 4 cyl, 2.3 L: 17-19; Auto (S10), 4 cyl, 2.3 L: 18-20; Auto (S10), 6 cyl, 2.7 L: 18-20.
 - Curb weight: 4,288-5,732 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 16.9 gal, GVWR 5,540 lb.
-- Most-reported owner complaints (NHTSA): Electrical system 19; Engine 9; Service brakes 9.
+- Most-reported owner complaints (NHTSA): Electrical system 20; Engine 10; Service brakes 9.
 
 ### 2026 Ford Bronco
 - Fuel: Gas.

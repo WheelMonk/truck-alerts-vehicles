@@ -309,6 +309,7 @@ A: Factory door-label pressure: 33 psi front and rear. Use the label on your dri
 - Fuel economy, EPA combined mpg: Auto (S5), 6 cyl, 4.0 L: 17.
 - Curb weight: 4,654-4,806 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,100 lb.
+- Most-reported owner complaints (NHTSA): Electrical system 3.
 
 ### 2025 Toyota 4Runner
 - Fuel: Gas.
@@ -320,4 +321,4 @@ A: Factory door-label pressure: 33 psi front and rear. Use the label on your dri
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 21-23.
 - Curb weight: 4,870-5,410 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 4; Wheels 3.
+- Most-reported owner complaints (NHTSA): Power train 5; Service brakes 3; Wheels 3.

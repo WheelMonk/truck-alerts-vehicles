@@ -218,7 +218,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 44-46; Auto (A1), Electricity: 112-127.
 - Curb weight: 4,266-5,038 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 4; Electrical system 3.
+- Most-reported owner complaints (NHTSA): Air bags 4; Electrical system 3; Warnings (forward collision avoidance) 3.
 
 ### 2027 Lexus ES
 - Fuel: Gas or Electric, by version.

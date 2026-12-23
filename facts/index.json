@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-23",
  "general": "general.txt",
  "makes": [
   {
@@ -314,7 +314,7 @@
     {
      "model": "A8",
      "file": "audi/a8.txt",
-     "bytes": 5084,
+     "bytes": 5085,
      "years": [
       1997,
       2027
@@ -1919,7 +1919,7 @@
     {
      "model": "X1",
      "file": "bmw/x1.txt",
-     "bytes": 4145,
+     "bytes": 4164,
      "years": [
       2012,
       2027
@@ -1959,7 +1959,7 @@
     {
      "model": "X5",
      "file": "bmw/x5.txt",
-     "bytes": 10140,
+     "bytes": 10141,
      "years": [
       2000,
       2027
@@ -1979,7 +1979,7 @@
     {
      "model": "X7",
      "file": "bmw/x7.txt",
-     "bytes": 2829,
+     "bytes": 2794,
      "years": [
       2019,
       2027
@@ -2704,7 +2704,7 @@
     {
      "model": "Bolt EV",
      "file": "chevrolet/bolt-ev.txt",
-     "bytes": 2238,
+     "bytes": 2284,
      "years": [
       2017,
       2027
@@ -2814,7 +2814,7 @@
     {
      "model": "Colorado",
      "file": "chevrolet/colorado.txt",
-     "bytes": 10639,
+     "bytes": 10637,
      "years": [
       2004,
       2027
@@ -2884,7 +2884,7 @@
     {
      "model": "Equinox",
      "file": "chevrolet/equinox.txt",
-     "bytes": 8242,
+     "bytes": 8283,
      "years": [
       2005,
       2027
@@ -2924,7 +2924,7 @@
     {
      "model": "Impala",
      "file": "chevrolet/impala.txt",
-     "bytes": 9389,
+     "bytes": 9397,
      "years": [
       1981,
       2020
@@ -3164,7 +3164,7 @@
     {
      "model": "Traverse",
      "file": "chevrolet/traverse.txt",
-     "bytes": 5610,
+     "bytes": 5662,
      "years": [
       2009,
       2027
@@ -3184,7 +3184,7 @@
     {
      "model": "Trax",
      "file": "chevrolet/trax.txt",
-     "bytes": 3758,
+     "bytes": 3759,
      "years": [
       2013,
       2026
@@ -3624,7 +3624,7 @@
     {
      "model": "Charger",
      "file": "dodge/charger.txt",
-     "bytes": 9805,
+     "bytes": 9868,
      "years": [
       1981,
       2027
@@ -4019,7 +4019,7 @@
     {
      "model": "Bronco",
      "file": "ford/bronco.txt",
-     "bytes": 11481,
+     "bytes": 11482,
      "years": [
       1984,
       2026
@@ -4039,7 +4039,7 @@
     {
      "model": "Bronco Sport",
      "file": "ford/bronco-sport.txt",
-     "bytes": 2209,
+     "bytes": 2211,
      "years": [
       2021,
       2027
@@ -4049,7 +4049,7 @@
     {
      "model": "C-Max",
      "file": "ford/c-max.txt",
-     "bytes": 2334,
+     "bytes": 2335,
      "years": [
       2013,
       2018
@@ -4109,10 +4109,10 @@
     {
      "model": "E-350",
      "file": "ford/e-350.txt",
-     "bytes": 7196,
+     "bytes": 7269,
      "years": [
       1984,
-      2024
+      2025
      ],
      "specs": 0
     },
@@ -4229,7 +4229,7 @@
     {
      "model": "F-150",
      "file": "ford/f-150.txt",
-     "bytes": 28988,
+     "bytes": 28977,
      "years": [
       1984,
       2027
@@ -4459,7 +4459,7 @@
     {
      "model": "Ranger",
      "file": "ford/ranger.txt",
-     "bytes": 22163,
+     "bytes": 22184,
      "years": [
       1983,
       2026
@@ -4819,7 +4819,7 @@
     {
      "model": "Yukon XL",
      "file": "gmc/yukon-xl.txt",
-     "bytes": 9309,
+     "bytes": 9324,
      "years": [
       2000,
       2027
@@ -4854,7 +4854,7 @@
     {
      "model": "Civic",
      "file": "honda/civic.txt",
-     "bytes": 19332,
+     "bytes": 19327,
      "years": [
       1981,
       2027
@@ -4894,7 +4894,7 @@
     {
      "model": "CR-V",
      "file": "honda/cr-v.txt",
-     "bytes": 10212,
+     "bytes": 10228,
      "years": [
       1997,
       2027
@@ -5354,7 +5354,7 @@
     {
      "model": "Santa Fe Sport",
      "file": "hyundai/santa-fe-sport.txt",
-     "bytes": 2281,
+     "bytes": 2282,
      "years": [
       2013,
       2018
@@ -6009,7 +6009,7 @@
     {
      "model": "Cherokee",
      "file": "jeep/cherokee.txt",
-     "bytes": 12378,
+     "bytes": 12384,
      "years": [
       1981,
       2027
@@ -6099,7 +6099,7 @@
     {
      "model": "Grand Cherokee L",
      "file": "jeep/grand-cherokee-l.txt",
-     "bytes": 2568,
+     "bytes": 2569,
      "years": [
       1993,
       2027
@@ -6109,7 +6109,7 @@
     {
      "model": "Grand Wagoneer",
      "file": "jeep/grand-wagoneer.txt",
-     "bytes": 3694,
+     "bytes": 3695,
      "years": [
       1983,
       2027
@@ -6274,7 +6274,7 @@
     {
      "model": "Carnival",
      "file": "kia/carnival.txt",
-     "bytes": 1846,
+     "bytes": 1910,
      "years": [
       2022,
       2027
@@ -6414,7 +6414,7 @@
     {
      "model": "Seltos",
      "file": "kia/seltos.txt",
-     "bytes": 2261,
+     "bytes": 2253,
      "years": [
       2021,
       2027
@@ -6434,7 +6434,7 @@
     {
      "model": "Sorento",
      "file": "kia/sorento.txt",
-     "bytes": 8343,
+     "bytes": 8364,
      "years": [
       2003,
       2027
@@ -6464,7 +6464,7 @@
     {
      "model": "Sportage",
      "file": "kia/sportage.txt",
-     "bytes": 10661,
+     "bytes": 10655,
      "years": [
       1995,
       2027
@@ -6634,7 +6634,7 @@
     {
      "model": "ES",
      "file": "lexus/es.txt",
-     "bytes": 11203,
+     "bytes": 11245,
      "years": [
       1990,
       2027
@@ -6774,7 +6774,7 @@
     {
      "model": "TX",
      "file": "lexus/tx.txt",
-     "bytes": 1320,
+     "bytes": 1341,
      "years": [
       2024,
       2027
@@ -6909,7 +6909,7 @@
     {
      "model": "MKX",
      "file": "lincoln/mkx.txt",
-     "bytes": 3674,
+     "bytes": 3666,
      "years": [
       2007,
       2018
@@ -7044,7 +7044,7 @@
     {
      "model": "CX-5",
      "file": "mazda/cx-5.txt",
-     "bytes": 4790,
+     "bytes": 4801,
      "years": [
       2013,
       2027
@@ -7499,7 +7499,7 @@
     {
      "model": "EQE-Class Sedan",
      "file": "mercedes-benz/eqe-class-sedan.txt",
-     "bytes": 1280,
+     "bytes": 1291,
      "years": [
       2023,
       2026
@@ -8019,7 +8019,7 @@
     {
      "model": "Mirage",
      "file": "mitsubishi/mirage.txt",
-     "bytes": 8417,
+     "bytes": 8471,
      "years": [
       1985,
       2025
@@ -8334,7 +8334,7 @@
     {
      "model": "Leaf",
      "file": "nissan/leaf.txt",
-     "bytes": 4722,
+     "bytes": 4747,
      "years": [
       2011,
       2027
@@ -9349,7 +9349,7 @@
     {
      "model": "R1S",
      "file": "rivian/r1s.txt",
-     "bytes": 1666,
+     "bytes": 1667,
      "years": [
       2022,
       2027
@@ -9369,7 +9369,7 @@
     {
      "model": "R2",
      "file": "rivian/r2.txt",
-     "bytes": 622,
+     "bytes": 647,
      "years": [
       2025,
       2027
@@ -10099,7 +10099,7 @@
     {
      "model": "Model Y",
      "file": "tesla/model-y.txt",
-     "bytes": 2967,
+     "bytes": 2994,
      "years": [
       2020,
       2027
@@ -10114,7 +10114,7 @@
     {
      "model": "4Runner",
      "file": "toyota/4runner.txt",
-     "bytes": 17189,
+     "bytes": 17270,
      "years": [
       1984,
       2026
@@ -10184,7 +10184,7 @@
     {
      "model": "Camry",
      "file": "toyota/camry.txt",
-     "bytes": 16553,
+     "bytes": 16542,
      "years": [
       1983,
       2027
@@ -10234,7 +10234,7 @@
     {
      "model": "Corolla Cross",
      "file": "toyota/corolla-cross.txt",
-     "bytes": 2050,
+     "bytes": 2051,
      "years": [
       2022,
       2027
@@ -10544,7 +10544,7 @@
     {
      "model": "Tundra",
      "file": "toyota/tundra.txt",
-     "bytes": 15153,
+     "bytes": 15154,
      "years": [
       2000,
       2027
@@ -10789,7 +10789,7 @@
     {
      "model": "GTI",
      "file": "volkswagen/gti.txt",
-     "bytes": 9024,
+     "bytes": 8988,
      "years": [
       1985,
       2026

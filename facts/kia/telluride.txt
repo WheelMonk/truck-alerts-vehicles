@@ -8,19 +8,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-23.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Exterior lighting 179; Engine 162; Visibility/wiper 138.
+- Most-reported owner complaints (NHTSA): Exterior lighting 179; Engine 164; Visibility/wiper 138.
 
 ### 2021 Kia Telluride
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-23.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 70; Visibility/wiper 65; Electrical system 44.
+- Most-reported owner complaints (NHTSA): Engine 71; Visibility/wiper 65; Electrical system 44.
 
 ### 2022 Kia Telluride
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.8 L: 21-23.
 - Curb weight: 4,343 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Visibility/wiper 76; Electrical system 66; Engine 37.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 76; Electrical system 66; Engine 38.
 
 ### 2023 Kia Telluride
 - Fuel: Gas.

@@ -169,7 +169,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.6 L: 25; Auto (AM7), 4 cyl, 1.6 L: 29; Man 6-spd, 4 cyl, 2.0 L: 29; Auto (S6), 4 cyl, 2.0 L: 32-33; Auto (AM7), 4 cyl, 1.4 L: 35.
 - Curb weight: 2,822 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 137; Exterior lighting 55; Electrical system 36.
+- Most-reported owner complaints (NHTSA): Engine 138; Exterior lighting 55; Electrical system 36.
 
 ### 2020 Hyundai Elantra
 - Fuel: Gas.

@@ -38,7 +38,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17-18.
 - Curb weight: 5,959-6,191 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 127; Engine 57; Service brakes 39.
+- Most-reported owner complaints (NHTSA): Electrical system 128; Engine 57; Service brakes 39.
 
 ### 2023 Jeep Wagoneer
 - Fuel: Gas.

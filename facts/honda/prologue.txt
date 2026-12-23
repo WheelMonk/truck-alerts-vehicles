@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 92-99.
 - Curb weight: 4,932-5,207 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 273; Suspension 224; Electrical system 171.
+- Most-reported owner complaints (NHTSA): Steering 273; Suspension 224; Electrical system 174.
 
 ### 2025 Honda Prologue
 - Fuel: Electric.

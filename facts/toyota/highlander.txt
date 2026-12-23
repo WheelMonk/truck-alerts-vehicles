@@ -104,19 +104,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.7 L: 22; Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (AV-S6), 6 cyl, 3.5 L: 28-29.
 - Curb weight: 4,332-4,894 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 79; Engine 47; Electrical system 46.
+- Most-reported owner complaints (NHTSA): Power train 80; Engine 47; Electrical system 46.
 
 ### 2018 Toyota Highlander
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.7 L: 22; Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (AV-S6), 6 cyl, 3.5 L: 28-29.
 - Curb weight: 4,332-4,894 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 77; Service brakes 53; Engine 37.
+- Most-reported owner complaints (NHTSA): Power train 78; Service brakes 53; Engine 37.
 
 ### 2019 Toyota Highlander
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.7 L: 22; Auto (S8), 6 cyl, 3.5 L: 22-23; Auto (AV-S6), 6 cyl, 3.5 L: 28-29.
 - Curb weight: 4,332-4,894 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 227; Fuel/propulsion system 90; Engine 72.
+- Most-reported owner complaints (NHTSA): Power train 229; Fuel/propulsion system 90; Engine 72.
 
 ### 2020 Toyota Highlander
 - Fuel: Gas.
@@ -128,13 +128,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 23-24; Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,123-4,553 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 245; Service brakes 67; Air bags 50.
+- Most-reported owner complaints (NHTSA): Power train 247; Service brakes 67; Air bags 50.
 
 ### 2022 Toyota Highlander
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 23-24; Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,123-4,553 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 60; Service brakes 38; Air bags 33.
+- Most-reported owner complaints (NHTSA): Power train 62; Service brakes 38; Air bags 33.
 
 ### 2023 Toyota Highlander
 - Fuel: Gas.

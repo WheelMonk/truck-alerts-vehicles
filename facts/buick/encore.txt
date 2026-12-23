@@ -44,7 +44,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.4 L: 26-28.
 - Curb weight: 3,236-3,358 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 34; Fuel/propulsion system 12; Air bags 10.
+- Most-reported owner complaints (NHTSA): Engine 35; Fuel/propulsion system 12; Air bags 10.
 
 ### 2020 Buick Encore
 - Fuel: Gas.

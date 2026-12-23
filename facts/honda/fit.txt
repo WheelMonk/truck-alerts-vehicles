@@ -79,7 +79,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.5 L: 31; Auto (AV-S7), 4 cyl, 1.5 L: 33; Auto (variable gear ratios), 4 cyl, 1.5 L: 36.
 - Curb weight: 2,493-2,579 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 46; Fuel/propulsion system 41; Engine 16.
+- Most-reported owner complaints (NHTSA): Electrical system 47; Fuel/propulsion system 41; Engine 16.
 
 ### 2020 Honda Fit
 - Fuel: Gas.

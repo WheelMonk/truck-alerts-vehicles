@@ -256,7 +256,7 @@ A: Factory door-label pressure: 32 to 41 psi front, 35 to 41 psi rear, depending
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 4.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L: 15-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 17; Auto 8-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 4 cyl, 2.7 L: 19-21.
 - Curb weight: 4,619-8,014 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 28 gal, GVWR 7,200 lb.
-- Most-reported owner complaints (NHTSA): Engine 334; Power train 141; Service brakes 124.
+- Most-reported owner complaints (NHTSA): Engine 335; Power train 141; Service brakes 124.
 
 ### 2020 GMC Sierra
 - Fuel: Gas or Diesel, by version.
@@ -270,42 +270,42 @@ A: Factory door-label pressure: 32 to 41 psi front, 35 to 41 psi rear, depending
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 14-17; Auto 6-spd, 6 cyl, 4.3 L: 15-17; Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 16; Auto 8-spd, 8 cyl, 5.3 L: 16-19; Auto 10-spd, 8 cyl, 5.3 L: 17-19; Auto 8-spd, 4 cyl, 2.7 L: 19-21; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 24-26.
 - Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 28 gal, GVWR 7,200 lb.
-- Most-reported owner complaints (NHTSA): Engine 349; Power train 171; Electrical system 85.
+- Most-reported owner complaints (NHTSA): Engine 352; Power train 174; Electrical system 85.
 
 ### 2022 GMC Sierra
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 14-17; Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 15-16; Auto 8-spd, 8 cyl, 5.3 L: 15-18; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 21-26.
 - Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 28 gal, GVWR 7,200 lb.
-- Most-reported owner complaints (NHTSA): Engine 261; Power train 138; Body (structure) 110.
+- Most-reported owner complaints (NHTSA): Engine 261; Power train 139; Body (structure) 115.
 
 ### 2023 GMC Sierra
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 15-17; Auto 10-spd, 8 cyl, 5.3 L: 16-18; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-26.
 - Curb weight: 4,409-7,172 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 28 gal, GVWR 7,200 lb.
-- Most-reported owner complaints (NHTSA): Engine 230; Power train 138; Body (structure) 94.
+- Most-reported owner complaints (NHTSA): Engine 231; Power train 138; Body (structure) 94.
 
 ### 2024 GMC Sierra
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-16; Auto 8-spd, 4 cyl, 2.7 L: 16-20; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17-18; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 19-25.
 - Curb weight: 4,409-8,640 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 28 gal, GVWR 7,200 lb.
-- Most-reported owner complaints (NHTSA): Engine 217; Power train 114; Electrical system 85.
+- Most-reported owner complaints (NHTSA): Engine 217; Power train 114; Electrical system 86.
 
 ### 2025 GMC Sierra
 - Fuel: Gas or Diesel or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-16; Auto 8-spd, 4 cyl, 2.7 L: 16-19; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 19-26; Auto (A1), Electricity: 64.
 - Curb weight: 4,409-8,640 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 28 gal, GVWR 7,200 lb.
-- Most-reported owner complaints (NHTSA): Engine 74; Electrical system 39; Power train 33.
+- Most-reported owner complaints (NHTSA): Engine 75; Electrical system 40; Power train 34.
 
 ### 2026 GMC Sierra
 - Fuel: Gas or Diesel or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 15-18; Auto 10-spd, 8 cyl, 6.2 L: 15-16; Auto 10-spd, 8 cyl, 5.3 L, Gasoline or E85: 17; Auto 8-spd, 4 cyl, 2.7 L: 17-20; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 19-25; Auto (A1), Electricity: 64-68.
 - Curb weight: 4,409-8,640 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 28 gal, GVWR 7,200 lb.
-- Most-reported owner complaints (NHTSA): Engine 118; Power train 41; Electrical system 30.
+- Most-reported owner complaints (NHTSA): Engine 119; Power train 41; Electrical system 31.
 
 ### 2027 GMC Sierra
 - Fuel: Gas or Diesel or Electric, by version.

@@ -81,7 +81,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-24; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 25.
 - Curb weight: 6,063 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 86; Electrical system 55; Body (structure) 21.
+- Most-reported owner complaints (NHTSA): Engine 86; Electrical system 56; Body (structure) 22.
 
 ### 2017 Volvo XC90
 - Fuel: Gas.

@@ -12,7 +12,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2006 Buick LaCrosse
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.8 L: 21.
-- Most-reported owner complaints (NHTSA): Exterior lighting 146; Electrical system 79; Air bags 28.
+- Most-reported owner complaints (NHTSA): Exterior lighting 147; Electrical system 80; Air bags 28.
 
 ### 2007 Buick LaCrosse
 - Fuel: Gas.

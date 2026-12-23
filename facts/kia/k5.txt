@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 27; Auto (S8), 4 cyl, 1.6 L: 29-32.
 - Curb weight: 3,320-3,571 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Fuel/propulsion system 47; Electrical system 46; Engine 31.
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 48; Electrical system 47; Engine 32.
 
 ### 2022 Kia K5
 - Fuel: Gas.

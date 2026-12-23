@@ -110,7 +110,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 26-29; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 35; Auto (AM-S6), 4 cyl, 1.6 L: 37-38.
 - Curb weight: 3,340-4,187 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 158; Fuel/propulsion system 151; Power train 96.
+- Most-reported owner complaints (NHTSA): Engine 158; Fuel/propulsion system 152; Power train 96.
 
 ### 2023 Hyundai Tucson
 - Fuel: Gas.
@@ -134,4 +134,4 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 26-28; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 35; Auto (AM-S6), 4 cyl, 1.6 L: 36-38.
 - Curb weight: 3,340-4,187 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 23; Warnings (forward collision avoidance) 23; Automatic emergency braking (forward collision avoidance) 19.
+- Most-reported owner complaints (NHTSA): Electrical system 25; Warnings (forward collision avoidance) 23; Automatic emergency braking (forward collision avoidance) 20.

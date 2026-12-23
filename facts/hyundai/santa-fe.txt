@@ -99,7 +99,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2017 Hyundai Santa Fe
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21.
-- Most-reported owner complaints (NHTSA): Engine 657; Power train 168; Electrical system 65.
+- Most-reported owner complaints (NHTSA): Engine 657; Power train 169; Electrical system 65.
 
 ### 2018 Hyundai Santa Fe
 - Fuel: Gas.
@@ -116,13 +116,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 22-23; Auto (S8), 4 cyl, 2.4 L: 24-25.
 - Curb weight: 3,591-4,063 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 87; Power train 29; Electrical system 25.
+- Most-reported owner complaints (NHTSA): Engine 89; Power train 29; Electrical system 25.
 
 ### 2021 Hyundai Santa Fe
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 24-25; Auto (S8), 4 cyl, 2.5 L: 24-26; Auto (AM-S6), 4 cyl, 1.6 L: 32-34.
 - Curb weight: 3,662-3,812 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 61; Engine 47; Electrical system 32.
+- Most-reported owner complaints (NHTSA): Power train 62; Engine 47; Electrical system 32.
 
 ### 2022 Hyundai Santa Fe
 - Fuel: Gas.
@@ -140,13 +140,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 22-24; Auto (AM-S6), 4 cyl, 1.6 L: 34-36.
 - Curb weight: 4,343-4,486 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 58; Electrical system 46; Engine 22.
+- Most-reported owner complaints (NHTSA): Power train 59; Electrical system 46; Engine 22.
 
 ### 2025 Hyundai Santa Fe
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 22-24; Auto (AM-S6), 4 cyl, 1.6 L: 34-36.
 - Curb weight: 4,343-4,486 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 69; Power train 55; Engine 49.
+- Most-reported owner complaints (NHTSA): Electrical system 70; Power train 57; Engine 51.
 
 ### 2026 Hyundai Santa Fe
 - Fuel: Gas.

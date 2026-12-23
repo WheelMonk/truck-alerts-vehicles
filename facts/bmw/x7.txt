@@ -26,7 +26,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.4 L: 17; Auto (S8), 6 cyl, 3.0 L: 21.
 - Curb weight: 5,379-5,672 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 5; Steering 4; Rearview system braking (back over prevention) 3.
+- Most-reported owner complaints (NHTSA): Electrical system 5; Steering 4; Power train 3.
 
 ### 2023 BMW X7
 - Fuel: Gas.

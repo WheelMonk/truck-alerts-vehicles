@@ -32,7 +32,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 102-113.
 - Curb weight: 4,339-4,828 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 19; Vehicle speed control 7; Warnings (back over prevention) 5.
+- Most-reported owner complaints (NHTSA): Electrical system 20; Vehicle speed control 7; Warnings (back over prevention) 5.
 
 ### 2026 Volkswagen ID.4
 - Fuel: Electric.

@@ -124,13 +124,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.2 L: 20-22; Auto 9-spd, 4 cyl, 2.4 L: 22-25.
 - Curb weight: 3,774-4,105 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 1458; Engine 517; Electrical system 437.
+- Most-reported owner complaints (NHTSA): Power train 1458; Engine 518; Electrical system 439.
 
 ### 2015 Jeep Cherokee
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.2 L: 21-24; Auto 9-spd, 4 cyl, 2.4 L: 22-25; Auto 9-spd, 4 cyl, 2.4 L, Gasoline or E85: 23-25.
 - Curb weight: 3,680-3,942 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 1000; Engine 364; Electrical system 320.
+- Most-reported owner complaints (NHTSA): Power train 1002; Engine 364; Electrical system 320.
 
 ### 2016 Jeep Cherokee
 - Fuel: Gas.
@@ -148,25 +148,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.2 L: 21-24; Auto 9-spd, 4 cyl, 2.4 L: 22-25; Auto 9-spd, 4 cyl, 2.4 L, Gasoline or E85: 23-25.
 - Curb weight: 3,680-3,942 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 299; Electrical system 189; Engine 155.
+- Most-reported owner complaints (NHTSA): Power train 300; Electrical system 189; Engine 155.
 
 ### 2019 Jeep Cherokee
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.2 L: 21-23; Auto 9-spd, 4 cyl, 2.0 L: 22-26; Auto 9-spd, 4 cyl, 2.4 L: 24-25.
 - Curb weight: 3,662-4,054 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 851; Engine 464; Electrical system 341.
+- Most-reported owner complaints (NHTSA): Power train 854; Engine 464; Electrical system 342.
 
 ### 2020 Jeep Cherokee
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.2 L: 21-23; Auto 9-spd, 4 cyl, 2.0 L: 22-26; Auto 9-spd, 4 cyl, 2.4 L: 24-25.
 - Curb weight: 3,662-4,054 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 212; Engine 49; Electrical system 37.
+- Most-reported owner complaints (NHTSA): Power train 214; Engine 50; Electrical system 38.
 
 ### 2021 Jeep Cherokee
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.2 L: 21-23; Auto 9-spd, 4 cyl, 2.0 L: 23-26; Auto 9-spd, 4 cyl, 2.4 L: 24-25.
 - Curb weight: 3,662-4,054 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 118; Engine 31; Electrical system 23.
+- Most-reported owner complaints (NHTSA): Power train 122; Engine 31; Electrical system 23.
 
 ### 2022 Jeep Cherokee
 - Fuel: Gas.
@@ -189,7 +189,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.6 L: 37.
 - Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Fuel/propulsion system 5; Engine 3; Power train 3.
+- Most-reported owner complaints (NHTSA): Fuel/propulsion system 6; Engine 4; Electrical system 3.
 
 ### 2027 Jeep Cherokee
 - Curb weight: 4,295 lb (Transport Canada, across cab, bed and drive versions).

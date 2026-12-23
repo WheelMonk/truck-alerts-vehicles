@@ -20,7 +20,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 8 cyl, 6.2 L: 15; Auto (S10), 8 cyl, 6.2 L: 16; Auto (S10), 6 cyl, 3.0 L: 21-22; Auto (S10), 4 cyl, 2.0 L: 25-27.
 - Curb weight: 3,660-4,145 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Body (structure) 3.
+- Most-reported owner complaints (NHTSA): Body (structure) 4.
 
 ### 2023 Cadillac CT5
 - Fuel: Gas.

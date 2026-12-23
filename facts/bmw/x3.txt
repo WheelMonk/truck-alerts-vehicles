@@ -98,7 +98,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25-26.
 - Curb weight: 4,151-4,228 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 45; Engine 37; Body (structure) 20.
+- Most-reported owner complaints (NHTSA): Electrical system 46; Engine 38; Body (structure) 20.
 
 ### 2020 BMW X3
 - Fuel: Gas.
@@ -122,19 +122,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24-25.
 - Curb weight: 4,151-4,630 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 5; Body (structure) 3.
+- Most-reported owner complaints (NHTSA): Electrical system 7; Engine 5; Body (structure) 3.
 
 ### 2024 BMW X3
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 17-23; Auto (S8), 4 cyl, 2.0 L: 24-25.
 - Curb weight: 4,151-4,630 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 15; Engine 8; Rearview system braking (back over prevention) 5.
+- Most-reported owner complaints (NHTSA): Electrical system 16; Engine 8; Rearview system braking (back over prevention) 5.
 
 ### 2025 BMW X3
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 3.0 L: 27; Auto (S8), 4 cyl, 2.0 L: 29.
 - Curb weight: 4,535 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 15; Steering 8; Automatic emergency braking (forward collision avoidance) 6.
+- Most-reported owner complaints (NHTSA): Electrical system 16; Steering 8; Automatic emergency braking (forward collision avoidance) 6.
 
 ### 2026 BMW X3
 - Fuel: Gas.

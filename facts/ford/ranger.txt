@@ -272,7 +272,7 @@ A: Factory door-label pressure: 30 to 39 psi front and rear, depending on the or
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.3 L: 18-23.
 - Curb weight: 4,352-4,440 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 18 gal.
-- Most-reported owner complaints (NHTSA): Power train 89; Electrical system 39; Engine 28.
+- Most-reported owner complaints (NHTSA): Power train 90; Electrical system 39; Engine 28.
 
 ### 2020 Ford Ranger
 - Fuel: Gas.
@@ -286,7 +286,7 @@ A: Factory door-label pressure: 30 to 39 psi front and rear, depending on the or
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.3 L: 18-23.
 - Curb weight: 4,352-4,440 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 18 gal.
-- Most-reported owner complaints (NHTSA): Power train 63; Service brakes 14; Engine 13.
+- Most-reported owner complaints (NHTSA): Power train 64; Service brakes 14; Engine 13.
 
 ### 2022 Ford Ranger
 - Fuel: Gas.
@@ -307,18 +307,18 @@ A: Factory door-label pressure: 30 to 39 psi front and rear, depending on the or
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 17; Auto (S10), 6 cyl, 2.7 L: 20; Auto (S10), 4 cyl, 2.3 L: 22.
 - Curb weight: 4,414-5,324 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 18.7 gal, GVWR 6,050 lb.
-- Most-reported owner complaints (NHTSA): Power train 41; Electrical system 32; Engine 10.
+- Most-reported owner complaints (NHTSA): Power train 41; Electrical system 33; Engine 10.
 
 ### 2025 Ford Ranger
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 17; Auto (S10), 6 cyl, 2.7 L: 20; Auto (S10), 4 cyl, 2.3 L: 22-23.
 - Curb weight: 4,414-5,324 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 18.7 gal, GVWR 6,050 lb.
-- Most-reported owner complaints (NHTSA): Power train 19; Engine 13; Electrical system 12.
+- Most-reported owner complaints (NHTSA): Power train 19; Electrical system 13; Engine 13.
 
 ### 2026 Ford Ranger
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 17; Auto (S10), 6 cyl, 2.7 L: 20; Auto (S10), 4 cyl, 2.3 L: 21-23.
 - Curb weight: 4,414-5,324 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 18.7 gal, GVWR 6,050 lb.
-- Most-reported owner complaints (NHTSA): Power train 3.
+- Most-reported owner complaints (NHTSA): Electrical system 3; Power train 3.

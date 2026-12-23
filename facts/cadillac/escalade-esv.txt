@@ -104,15 +104,15 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2023 Cadillac Escalade ESV
 - Curb weight: 5,869-6,111 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 73; Power train 22; Fuel/propulsion system 13.
+- Most-reported owner complaints (NHTSA): Engine 74; Power train 23; Fuel/propulsion system 13.
 
 ### 2024 Cadillac Escalade ESV
 - Curb weight: 5,869-6,111 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 15; Power train 5; Engine and engine cooling 3.
+- Most-reported owner complaints (NHTSA): Engine 16; Power train 6; Engine and engine cooling 3.
 
 ### 2025 Cadillac Escalade ESV
 - Curb weight: 5,869-6,111 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 9; Power train 5; Electrical system 3.
+- Most-reported owner complaints (NHTSA): Engine 9; Power train 6; Electrical system 3.
 
 ### 2026 Cadillac Escalade ESV
 - Curb weight: 5,869-6,111 lb (Transport Canada, across cab, bed and drive versions).

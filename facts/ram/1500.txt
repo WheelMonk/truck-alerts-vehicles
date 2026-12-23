@@ -71,13 +71,13 @@ A: Factory door-label pressure: 32 to 55 psi front, 32 to 45 psi rear, depending
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.7 L: 15-16; Auto 6-spd, 8 cyl, 4.7 L, Gasoline or E85: 16; Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 8-spd, 6 cyl, 3.6 L: 20-21.
 - Curb weight: 4,526-5,185 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 641; Electrical system 222; Engine 123.
+- Most-reported owner complaints (NHTSA): Steering 642; Electrical system 222; Engine 123.
 
 ### 2014 Ram 1500
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.7 L: 15-16; Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 19-21; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 4,731-5,364 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 506; Engine 305; Electrical system 236.
+- Most-reported owner complaints (NHTSA): Steering 508; Engine 306; Electrical system 237.
 
 ### 2015 Ram 1500
 - Fuel: Gas or Diesel, by version.
@@ -89,33 +89,33 @@ A: Factory door-label pressure: 32 to 55 psi front, 32 to 45 psi rear, depending
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.7 L: 15-16; Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 8-spd, 6 cyl, 3.6 L: 21; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 22-24.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 320; Engine 299; Service brakes 255.
+- Most-reported owner complaints (NHTSA): Steering 322; Engine 299; Service brakes 255.
 
 ### 2017 Ram 1500
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.7 L: 15; Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 227; Engine 157; Electrical system 107.
+- Most-reported owner complaints (NHTSA): Steering 228; Engine 157; Electrical system 107.
 
 ### 2018 Ram 1500
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.7 L: 14; Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 155; Engine 112; Steering 89.
+- Most-reported owner complaints (NHTSA): Electrical system 155; Engine 112; Steering 90.
 
 ### 2019 Ram 1500
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17-19; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 8-spd, 6 cyl, 3.6 L: 21-23; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,875 lb.
-- Most-reported owner complaints (NHTSA): Electrical system 377; Steering 342; Engine 236.
+- Most-reported owner complaints (NHTSA): Electrical system 378; Steering 342; Engine 237.
 
 ### 2020 Ram 1500
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17-19; Auto 8-spd, 6 cyl, 3.6 L: 19-23; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24-26.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,875 lb.
-- Most-reported owner complaints (NHTSA): Electrical system 165; Engine 160; Steering 66.
+- Most-reported owner complaints (NHTSA): Electrical system 166; Engine 160; Steering 66.
 
 ### 2021 Ram 1500
 - Fuel: Gas or Diesel, by version.
@@ -129,35 +129,35 @@ A: Factory door-label pressure: 32 to 55 psi front, 32 to 45 psi rear, depending
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 12; Auto 8-spd, 8 cyl, 5.7 L: 17-20; Auto 8-spd, 6 cyl, 3.6 L: 19-23; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24-26.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,875 lb.
-- Most-reported owner complaints (NHTSA): Engine 262; Electrical system 213; Power train 111.
+- Most-reported owner complaints (NHTSA): Engine 263; Electrical system 214; Power train 111.
 
 ### 2023 Ram 1500
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 12; Auto 8-spd, 8 cyl, 5.7 L: 17-20; Auto 8-spd, 6 cyl, 3.6 L: 19-23; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,875 lb.
-- Most-reported owner complaints (NHTSA): Electrical system 71; Engine 47; Service brakes 35.
+- Most-reported owner complaints (NHTSA): Electrical system 72; Engine 47; Service brakes 35.
 
 ### 2024 Ram 1500
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 12; Auto 8-spd, 8 cyl, 5.7 L: 17-20; Auto 8-spd, 6 cyl, 3.6 L: 19-23.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,875 lb.
-- Most-reported owner complaints (NHTSA): Electrical system 30; Engine 25; Power train 16.
+- Most-reported owner complaints (NHTSA): Electrical system 31; Engine 26; Power train 18.
 
 ### 2025 Ram 1500
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.0 L: 15-21; Auto 8-spd, 6 cyl, 3.6 L: 21-23.
 - Curb weight: 4,511-5,386 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,875 lb.
-- Most-reported owner complaints (NHTSA): Electrical system 205; Engine 81; Exterior lighting 60.
+- Most-reported owner complaints (NHTSA): Electrical system 207; Engine 83; Exterior lighting 61.
 
 ### 2026 Ram 1500
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 12; Auto 8-spd, 6 cyl, 3.0 L: 15-21; Auto 8-spd, 6 cyl, 3.6 L: 17-22; Auto 8-spd, 8 cyl, 5.7 L: 18-19.
 - Curb weight: 4,799-5,232 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,875 lb.
-- Most-reported owner complaints (NHTSA): Electrical system 62; Engine 17; Power train 14.
+- Most-reported owner complaints (NHTSA): Electrical system 65; Engine 17; Power train 15.
 
 ### 2027 Ram 1500
 - Fuel: Gas.

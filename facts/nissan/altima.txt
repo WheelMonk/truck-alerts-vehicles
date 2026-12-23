@@ -170,7 +170,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 29; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
 - Curb weight: 3,406 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 41; Engine 40; Warnings (forward collision avoidance) 21.
+- Most-reported owner complaints (NHTSA): Electrical system 41; Engine 41; Warnings (forward collision avoidance) 21.
 
 ### 2021 Nissan Altima
 - Fuel: Gas.

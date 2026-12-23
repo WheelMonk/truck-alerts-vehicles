@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L, Premium and Electricity: 25; Auto (S8), 6 cyl, 3.3 L: 25.
 - Curb weight: 4,786-5,176 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 239; Engine 88; Electrical system 74.
+- Most-reported owner complaints (NHTSA): Steering 240; Engine 88; Electrical system 74.
 
 ### 2025 Mazda CX-90
 - Fuel: Gas.

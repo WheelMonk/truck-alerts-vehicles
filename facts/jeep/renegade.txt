@@ -20,7 +20,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.4 L: 24; Auto 9-spd, 4 cyl, 2.4 L, Gasoline or E85: 25; Man 6-spd, 4 cyl, 1.4 L: 26.
 - Curb weight: 3,025-3,490 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 270; Electrical system 147; Fuel/propulsion system 120.
+- Most-reported owner complaints (NHTSA): Engine 271; Electrical system 147; Fuel/propulsion system 120.
 
 ### 2018 Jeep Renegade
 - Fuel: Gas.

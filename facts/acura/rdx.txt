@@ -80,7 +80,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 4,034 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Visibility/wiper 98; Engine 91; Electrical system 38.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 98; Engine 92; Electrical system 38.
 
 ### 2020 Acura RDX
 - Fuel: Gas.

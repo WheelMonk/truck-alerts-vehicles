@@ -24,7 +24,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 71-115.
 - Curb weight: 3,968-4,464 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 236; Fuel/propulsion system 69; Power train 58.
+- Most-reported owner complaints (NHTSA): Electrical system 237; Fuel/propulsion system 69; Power train 58.
 
 ### 2026 Hyundai Ioniq 5
 - Fuel: Electric.

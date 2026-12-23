@@ -128,13 +128,13 @@ A: Factory door-label pressure: 35 psi front and rear. Use the label on your dri
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.7 L: 16-20.
 - Curb weight: 4,716-5,298 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 20; Automatic emergency braking (forward collision avoidance) 13; Engine 10.
+- Most-reported owner complaints (NHTSA): Electrical system 21; Automatic emergency braking (forward collision avoidance) 13; Engine 11.
 
 ### 2024 GMC Canyon
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.7 L: 16-20.
 - Curb weight: 4,716-5,298 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Exterior lighting 159; Electrical system 27; Engine 15.
+- Most-reported owner complaints (NHTSA): Exterior lighting 160; Electrical system 27; Engine 15.
 
 ### 2025 GMC Canyon
 - Fuel: Gas.

@@ -26,7 +26,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23-27.
 - Curb weight: 3,759-3,869 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 4; Service brakes 3.
+- Most-reported owner complaints (NHTSA): Engine 5; Service brakes 3.
 
 ### 2024 Mercedes-Benz GLB-Class
 - Fuel: Gas.

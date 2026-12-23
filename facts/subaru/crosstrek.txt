@@ -31,7 +31,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (AV-S7), 4 cyl, 2.0 L: 29; Auto (variable gear ratios), 4 cyl, 2.0 L, Regular Gas and Electricity: 35.
 - Curb weight: 3,190-3,307 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Visibility/wiper 113; Electrical system 54; Engine 34.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 113; Electrical system 55; Engine 34.
 
 ### 2020 Subaru Crosstrek
 - Fuel: Gas.

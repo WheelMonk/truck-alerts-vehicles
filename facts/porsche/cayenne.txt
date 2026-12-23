@@ -100,7 +100,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 4.0 L: 17; Auto (S8), 6 cyl, 2.9 L: 20; Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 6 cyl, 3.0 L, Premium Gas or Electricity: 21.
 - Curb weight: 4,376-5,060 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 10; Engine 7.
+- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 10; Engine 8.
 
 ### 2020 Porsche Cayenne
 - Fuel: Gas.

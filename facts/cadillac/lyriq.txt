@@ -14,7 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 88-89.
 - Curb weight: 5,611 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 39; Automatic emergency braking (forward collision avoidance) 30; Service brakes 25.
+- Most-reported owner complaints (NHTSA): Electrical system 39; Automatic emergency braking (forward collision avoidance) 31; Service brakes 26.
 
 ### 2025 Cadillac Lyriq
 - Fuel: Electric.

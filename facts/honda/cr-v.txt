@@ -116,7 +116,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 28-29.
 - Curb weight: 3,375-3,497 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 243; Power train 150; Electrical system 80.
+- Most-reported owner complaints (NHTSA): Engine 243; Power train 151; Electrical system 80.
 
 ### 2016 Honda CR-V
 - Fuel: Gas.
@@ -128,13 +128,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 27-28; Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30.
 - Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 535; Electrical system 398; Fuel/propulsion system 351.
+- Most-reported owner complaints (NHTSA): Engine 536; Electrical system 398; Fuel/propulsion system 353.
 
 ### 2018 Honda CR-V
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.4 L: 27-28; Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30.
 - Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 533; Fuel/propulsion system 382; Steering 333.
+- Most-reported owner complaints (NHTSA): Engine 534; Fuel/propulsion system 384; Steering 333.
 
 ### 2019 Honda CR-V
 - Fuel: Gas.
@@ -152,7 +152,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 38.
 - Curb weight: 3,311-3,483 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 120; Automatic emergency braking (forward collision avoidance) 91; Engine 73.
+- Most-reported owner complaints (NHTSA): Steering 121; Automatic emergency braking (forward collision avoidance) 92; Engine 74.
 
 ### 2022 Honda CR-V
 - Fuel: Gas.
@@ -164,25 +164,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 37-40.
 - Curb weight: 3,525-3,635 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 399; Electrical system 36; Service brakes 31.
+- Most-reported owner complaints (NHTSA): Steering 399; Electrical system 37; Service brakes 31.
 
 ### 2024 Honda CR-V
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 37-40.
 - Curb weight: 3,525-3,635 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 153; Visibility/wiper 50; Engine 45.
+- Most-reported owner complaints (NHTSA): Steering 154; Visibility/wiper 50; Fuel/propulsion system 45.
 
 ### 2025 Honda CR-V
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 37-40; Auto (A1), Electricity and Hydrogen: 39.
 - Curb weight: 3,525-3,635 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 75; Visibility/wiper 42; Service brakes 34.
+- Most-reported owner complaints (NHTSA): Steering 76; Visibility/wiper 42; Service brakes 34.
 
 ### 2026 Honda CR-V
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 29-30; Auto (variable gear ratios), 4 cyl, 2.0 L: 35-40; Auto (A1), Electricity and Hydrogen: 39.
 - Curb weight: 3,525-3,635 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 40; Visibility/wiper 35; Steering 27.
+- Most-reported owner complaints (NHTSA): Electrical system 41; Visibility/wiper 35; Steering 29.
 
 ### 2027 Honda CR-V
 - Fuel: Gas.

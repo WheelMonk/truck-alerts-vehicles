@@ -62,7 +62,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S7), 4 cyl, 2.0 L: 25.
 - Curb weight: 4,045 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 75; Engine 32; Suspension 25.
+- Most-reported owner complaints (NHTSA): Electrical system 76; Engine 32; Suspension 25.
 
 ### 2019 Audi Q5
 - Fuel: Gas.
@@ -86,7 +86,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25; Auto (AM7), 4 cyl, 2.0 L: 25; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 26.
 - Curb weight: 3,913-4,694 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 14; Service brakes 5.
+- Most-reported owner complaints (NHTSA): Engine 15; Electrical system 14; Service brakes 5.
 
 ### 2023 Audi Q5
 - Fuel: Gas.
@@ -104,13 +104,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 25-26; Auto (AM-S7), 4 cyl, 2.0 L, Premium and Electricity: 26.
 - Curb weight: 3,913-4,694 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 25; Automatic emergency braking (forward collision avoidance) 14; Adaptive cruise control (forward collision avoidance) 13.
+- Most-reported owner complaints (NHTSA): Electrical system 26; Automatic emergency braking (forward collision avoidance) 15; Adaptive cruise control (forward collision avoidance) 13.
 
 ### 2026 Audi Q5
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 24.
 - Curb weight: 4,343-4,376 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 3.
+- Most-reported owner complaints (NHTSA): Electrical system 4.
 
 ### 2027 Audi Q5
 - Fuel: Gas.

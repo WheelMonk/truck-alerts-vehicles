@@ -59,7 +59,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 2.7 L: 20-21; Auto (S6), 6 cyl, 3.5 L: 20-21; Auto (S6), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,911-4,059 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 196; Power train 106; Service brakes 77.
+- Most-reported owner complaints (NHTSA): Engine 197; Power train 107; Service brakes 77.
 
 ### 2016 Ford Edge
 - Fuel: Gas.
@@ -71,19 +71,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20; Auto (S6), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,911-4,059 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 726; Engine and engine cooling 260; Power train 142.
+- Most-reported owner complaints (NHTSA): Engine 728; Engine and engine cooling 260; Power train 142.
 
 ### 2018 Ford Edge
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20; Auto (S6), 4 cyl, 2.0 L: 23-24.
 - Curb weight: 3,911-4,059 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 487; Engine and engine cooling 181; Power train 80.
+- Most-reported owner complaints (NHTSA): Engine 488; Engine and engine cooling 181; Power train 80.
 
 ### 2019 Ford Edge
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.7 L: 21; Auto (S8), 4 cyl, 2.0 L: 23-25.
 - Curb weight: 3,968-4,486 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 449; Engine 159; Fuel/propulsion system 32.
+- Most-reported owner complaints (NHTSA): Power train 450; Engine 159; Fuel/propulsion system 32.
 
 ### 2020 Ford Edge
 - Fuel: Gas.

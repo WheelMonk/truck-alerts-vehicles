@@ -23,7 +23,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 26.
 - Curb weight: 3,726-3,891 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 31; Air bags 29; Engine 21.
+- Most-reported owner complaints (NHTSA): Electrical system 32; Air bags 29; Engine and engine cooling 22.
 
 ### 2016 BMW X1
 - Fuel: Gas.

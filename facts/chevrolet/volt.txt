@@ -38,19 +38,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L, Regular Gas or Electricity: 42.
 - Curb weight: 3,543 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 75; Fuel/propulsion system 64; Power train 50.
+- Most-reported owner complaints (NHTSA): Electrical system 76; Fuel/propulsion system 65; Power train 50.
 
 ### 2017 Chevrolet Volt
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L, Regular Gas or Electricity: 42.
 - Curb weight: 3,543 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 303; Fuel/propulsion system 237; Power train 215.
+- Most-reported owner complaints (NHTSA): Electrical system 305; Fuel/propulsion system 238; Power train 215.
 
 ### 2018 Chevrolet Volt
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L, Regular Gas or Electricity: 42.
 - Curb weight: 3,543 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 91; Power train 80; Fuel/propulsion system 79.
+- Most-reported owner complaints (NHTSA): Electrical system 92; Fuel/propulsion system 80; Power train 80.
 
 ### 2019 Chevrolet Volt
 - Fuel: Gas.

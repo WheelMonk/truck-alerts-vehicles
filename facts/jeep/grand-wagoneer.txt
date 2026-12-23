@@ -57,7 +57,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 6 cyl, 3.0 L: 17.
 - Curb weight: 6,340 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 22; Steering 12; Engine 9.
+- Most-reported owner complaints (NHTSA): Electrical system 23; Steering 12; Engine 10.
 
 ### 2023 Jeep Grand Wagoneer
 - Fuel: Gas.

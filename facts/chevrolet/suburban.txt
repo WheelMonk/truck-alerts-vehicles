@@ -170,7 +170,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 6.0 L: 12; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 17.
 - Curb weight: 5,686-6,446 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 25; Body (structure) 21; Engine 12.
+- Most-reported owner complaints (NHTSA): Air bags 26; Body (structure) 21; Engine 12.
 
 ### 2013 Chevrolet Suburban
 - Fuel: Gas.
@@ -188,7 +188,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 18; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18.
 - Curb weight: 5,536-5,776 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 150; Steering 60; Electrical system 57.
+- Most-reported owner complaints (NHTSA): Service brakes 151; Steering 60; Electrical system 57.
 
 ### 2016 Chevrolet Suburban
 - Fuel: Gas.
@@ -224,31 +224,31 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-18; Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 5,474-5,684 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 95; Power train 41; Fuel/propulsion system 22.
+- Most-reported owner complaints (NHTSA): Engine 96; Power train 43; Fuel/propulsion system 22.
 
 ### 2022 Chevrolet Suburban
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 5,474-5,684 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 65; Power train 33; Electrical system 20.
+- Most-reported owner complaints (NHTSA): Engine 66; Power train 35; Electrical system 20.
 
 ### 2023 Chevrolet Suburban
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 5,474-5,684 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 82; Power train 26; Electrical system 17.
+- Most-reported owner complaints (NHTSA): Engine 83; Power train 26; Electrical system 17.
 
 ### 2024 Chevrolet Suburban
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 5,474-5,684 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 28; Power train 8; Engine and engine cooling 7.
+- Most-reported owner complaints (NHTSA): Engine 29; Power train 8; Engine and engine cooling 7.
 
 ### 2025 Chevrolet Suburban
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 5.3 L: 16-17; Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 5,474-5,684 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 16; Power train 6; Electrical system 5.
+- Most-reported owner complaints (NHTSA): Engine 17; Power train 7; Electrical system 5.
 
 ### 2026 Chevrolet Suburban
 - Fuel: Gas or Diesel, by version.

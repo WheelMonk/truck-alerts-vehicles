@@ -20,7 +20,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 23; Auto (S6), 4 cyl, 2.4 L: 27.
 - Curb weight: 4,630-4,949 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Body (structure) 4.
+- Most-reported owner complaints (NHTSA): Body (structure) 4; Electrical system 3.
 
 ### 2027 Lexus TX
 - Fuel: Gas.

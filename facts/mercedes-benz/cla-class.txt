@@ -50,7 +50,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM8), 4 cyl, 2.0 L: 23; Auto (AM7), 4 cyl, 2.0 L: 25-28.
 - Curb weight: 4,597-4,729 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 8; Engine 5; Back over prevention 3.
+- Most-reported owner complaints (NHTSA): Electrical system 9; Engine 5; Back over prevention 3.
 
 ### 2021 Mercedes-Benz CLA-Class
 - Fuel: Gas.

@@ -8,25 +8,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 3 cyl, 1.5 L: 26.
 - Curb weight: 3,457-3,713 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 230; Electrical system 213; Power train 197.
+- Most-reported owner complaints (NHTSA): Engine 237; Electrical system 214; Power train 198.
 
 ### 2022 Ford Bronco Sport
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 3 cyl, 1.5 L: 26.
 - Curb weight: 3,457-3,713 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 149; Fuel/propulsion system 92; Electrical system 90.
+- Most-reported owner complaints (NHTSA): Engine 156; Fuel/propulsion system 98; Electrical system 92.
 
 ### 2023 Ford Bronco Sport
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 3 cyl, 1.5 L: 26.
 - Curb weight: 3,457-3,713 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 96; Fuel/propulsion system 62; Electrical system 38.
+- Most-reported owner complaints (NHTSA): Engine 100; Fuel/propulsion system 65; Electrical system 39.
 
 ### 2024 Ford Bronco Sport
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 23; Auto 8-spd, 3 cyl, 1.5 L: 26.
 - Curb weight: 3,457-3,713 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 93; Fuel/propulsion system 48; Electrical system 37.
+- Most-reported owner complaints (NHTSA): Engine 104; Fuel/propulsion system 52; Electrical system 37.
 
 ### 2025 Ford Bronco Sport
 - Fuel: Gas.

@@ -76,7 +76,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 16; Auto (S8), 6 cyl, 3.0 L: 19; Auto (S8), 6 cyl, 3.0 L, Diesel: 24.
 - Curb weight: 5,487-5,710 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 22; Suspension 13; Engine 8.
+- Most-reported owner complaints (NHTSA): Steering 23; Suspension 14; Engine 8.
 
 ### 2018 Land Rover Range Rover Sport
 - Fuel: Gas or Diesel, by version.
@@ -94,7 +94,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 16-19; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 19; Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 6 cyl, 3.0 L, Diesel: 24.
 - Curb weight: 4,753-5,430 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 22; Engine 10; Service brakes 7.
+- Most-reported owner complaints (NHTSA): Electrical system 24; Engine 10; Service brakes 7.
 
 ### 2021 Land Rover Range Rover Sport
 - Fuel: Gas or Diesel, by version.
@@ -106,7 +106,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 16-19; Auto (S8), 4 cyl, 2.0 L, Premium and Electricity: 19; Auto (S8), 6 cyl, 3.0 L: 21.
 - Curb weight: 4,753-5,430 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 10; Engine 6; Power train 4.
+- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 6; Power train 4.
 
 ### 2023 Land Rover Range Rover Sport
 - Curb weight: 5,090-5,860 lb (Transport Canada, across cab, bed and drive versions).

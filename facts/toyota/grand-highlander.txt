@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 22-24; Auto (S6), 4 cyl, 2.4 L: 27; Auto (AV-S6), 4 cyl, 2.5 L: 34-36.
 - Curb weight: 4,464-4,905 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 56; Engine 41; Fuel/propulsion system 36.
+- Most-reported owner complaints (NHTSA): Power train 58; Engine 41; Fuel/propulsion system 36.
 
 ### 2025 Toyota Grand Highlander
 - Fuel: Gas.

@@ -65,13 +65,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 21; Auto (S8), 4 cyl, 2.0 L: 22.
 - Curb weight: 4,938 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Exterior lighting 135; Engine 62; Electrical system 54.
+- Most-reported owner complaints (NHTSA): Exterior lighting 135; Engine 63; Electrical system 55.
 
 ### 2018 Audi Q7
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 21; Auto (S8), 6 cyl, 3.0 L: 21.
 - Curb weight: 4,696-4,938 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 40; Exterior lighting 21; Suspension 17.
+- Most-reported owner complaints (NHTSA): Engine 41; Exterior lighting 21; Suspension 17.
 
 ### 2019 Audi Q7
 - Fuel: Gas.

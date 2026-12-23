@@ -25,13 +25,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 111-123.
 - Curb weight: 3,924-4,416 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 311; Automatic emergency braking (forward collision avoidance) 237; Steering 227.
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 311; Automatic emergency braking (forward collision avoidance) 237; Steering 229.
 
 ### 2024 Tesla Model Y
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 105-120.
 - Curb weight: 3,924-4,416 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 79; Automatic emergency braking (forward collision avoidance) 64; Electrical system 59.
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 79; Automatic emergency braking (forward collision avoidance) 65; Electrical system 60.
 
 ### 2025 Tesla Model Y
 - Fuel: Electric.
@@ -43,9 +43,9 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 105-138.
 - Curb weight: 4,363 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 83; Automatic emergency braking (forward collision avoidance) 71; Steering 63.
+- Most-reported owner complaints (NHTSA): Adaptive cruise control (forward collision avoidance) 83; Automatic emergency braking (forward collision avoidance) 72; Steering 66.
 
 ### 2027 Tesla Model Y
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 105-137.
-- Most-reported owner complaints (NHTSA): Wheels 3.
+- Most-reported owner complaints (NHTSA): Assist (lane departure) 3; Wheels 3.

@@ -149,7 +149,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.3 L: 18-19; Auto 6-spd, 8 cyl, 5.3 L, Gasoline or E85: 18-19.
 - Curb weight: 5,309-5,545 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 53; Service brakes 42; Engine 27.
+- Most-reported owner complaints (NHTSA): Power train 54; Service brakes 42; Engine 28.
 
 ### 2018 Chevrolet Tahoe
 - Fuel: Gas.

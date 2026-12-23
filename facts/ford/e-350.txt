@@ -137,4 +137,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Most-reported owner complaints (NHTSA): Engine 4.
 
 ### 2024 Ford E-350
+- Most-reported owner complaints (NHTSA): Engine 4.
+
+### 2025 Ford E-350
 - Most-reported owner complaints (NHTSA): Engine 3.

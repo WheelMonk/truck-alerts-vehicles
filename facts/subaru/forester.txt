@@ -140,7 +140,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 4 cyl, 2.5 L: 29.
 - Curb weight: 3,459-3,549 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Visibility/wiper 252; Electrical system 102; Engine 83.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 252; Electrical system 103; Engine 85.
 
 ### 2021 Subaru Forester
 - Fuel: Gas.

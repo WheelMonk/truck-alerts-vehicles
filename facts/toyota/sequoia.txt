@@ -138,7 +138,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.4 L: 20-22.
 - Curb weight: 5,730 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Body (structure) 6; Bumpers (structure) 6; Service brakes 5.
+- Most-reported owner complaints (NHTSA): Body (structure) 7; Bumpers (structure) 6; Service brakes 5.
 
 ### 2025 Toyota Sequoia
 - Fuel: Gas.

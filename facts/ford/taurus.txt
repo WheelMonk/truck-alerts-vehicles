@@ -181,13 +181,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 20-23; Auto (S6), 6 cyl, 3.5 L, Gasoline or E85: 21-23; Auto (S6), 4 cyl, 2.0 L: 26.
 - Curb weight: 4,017-4,228 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Back over prevention 71; Fuel/propulsion system 54; Steering 50.
+- Most-reported owner complaints (NHTSA): Back over prevention 72; Fuel/propulsion system 54; Steering 50.
 
 ### 2016 Ford Taurus
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21; Auto (S6), 6 cyl, 3.5 L, Gasoline or E85: 19-21; Auto (S6), 4 cyl, 2.0 L: 23.
 - Curb weight: 4,017-4,228 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Back over prevention 29; Engine 12; Steering 9.
+- Most-reported owner complaints (NHTSA): Back over prevention 29; Engine 13; Steering 9.
 
 ### 2017 Ford Taurus
 - Fuel: Gas.

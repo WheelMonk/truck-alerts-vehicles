@@ -150,7 +150,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (AM-S6), 6 cyl, 3.6 L: 23; Auto (S6), 5 cyl, 2.5 L: 25; Man 5-spd, 5 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 1.8 L: 28; Man 5-spd, 4 cyl, 1.8 L: 28; Auto (AM-S6), 4 cyl, 2.0 L, Diesel: 34.
 - Curb weight: 3,214-3,446 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 346; Engine 77; Electrical system 73.
+- Most-reported owner complaints (NHTSA): Air bags 347; Engine 77; Electrical system 73.
 
 ### 2015 Volkswagen Passat
 - Fuel: Gas or Diesel, by version.

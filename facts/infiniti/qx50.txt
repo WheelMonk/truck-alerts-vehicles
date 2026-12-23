@@ -33,7 +33,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.0 L: 26-27.
 - Curb weight: 4,173 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 60; Engine and engine cooling 33; Power train 18.
+- Most-reported owner complaints (NHTSA): Engine 60; Engine and engine cooling 34; Power train 18.
 
 ### 2020 Infiniti QX50
 - Fuel: Gas.

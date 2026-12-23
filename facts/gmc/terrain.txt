@@ -92,7 +92,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 1.5 L: 25-26.
 - Curb weight: 3,448-3,801 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 22; Engine 11; Fuel/propulsion system 10.
+- Most-reported owner complaints (NHTSA): Power train 23; Engine 12; Fuel/propulsion system 11.
 
 ### 2025 GMC Terrain
 - Fuel: Gas.

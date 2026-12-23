@@ -14,7 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM6), 4 cyl, 1.6 L: 43-50; Auto (AM6), 4 cyl, 1.6 L, Regular Gas and Electricity: 46.
 - Curb weight: 3,166 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 25; Engine 23; Electrical system 18.
+- Most-reported owner complaints (NHTSA): Power train 25; Engine 24; Electrical system 18.
 
 ### 2019 Kia Niro
 - Fuel: Gas or Electric, by version.

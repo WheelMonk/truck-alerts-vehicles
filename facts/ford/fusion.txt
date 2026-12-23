@@ -44,13 +44,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 19-21; Auto (S6), 6 cyl, 3.0 L, Gasoline or E85: 20-23; Auto (S6), 4 cyl, 2.5 L: 24; Man 6-spd, 4 cyl, 2.5 L: 24-25; Auto 6-spd, 4 cyl, 2.5 L: 26; Auto (variable gear ratios), 4 cyl, 2.5 L: 38.
 - Curb weight: 3,285-3,638 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 1486; Air bags 437; Electrical system 174.
+- Most-reported owner complaints (NHTSA): Steering 1486; Air bags 437; Electrical system 175.
 
 ### 2013 Ford Fusion
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25-26; Auto (S6), 4 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 1.6 L: 27-28; Man 6-spd, 4 cyl, 1.6 L: 29; Auto (variable gear ratios), 4 cyl, 2.0 L, Regular Gas and Electricity: 38; Auto (variable gear ratios), 4 cyl, 2.0 L: 41.
 - Curb weight: 3,426-3,913 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 411; Engine 398; Power train 306.
+- Most-reported owner complaints (NHTSA): Steering 412; Engine 398; Power train 306.
 
 ### 2014 Ford Fusion
 - Fuel: Gas.
@@ -62,7 +62,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 25-26; Auto (S6), 4 cyl, 2.5 L: 26; Auto (S6), 4 cyl, 1.5 L: 28-29; Auto (variable gear ratios), 4 cyl, 2.0 L, Regular Gas and Electricity: 38; Auto (variable gear ratios), 4 cyl, 2.0 L: 41.
 - Curb weight: 3,426-3,931 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 280; Steering 178; Power train 153.
+- Most-reported owner complaints (NHTSA): Engine 280; Steering 179; Power train 153.
 
 ### 2016 Ford Fusion
 - Fuel: Gas.

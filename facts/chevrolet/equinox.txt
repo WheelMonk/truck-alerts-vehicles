@@ -98,7 +98,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 24-25; Auto 6-spd, 4 cyl, 1.5 L: 27-28.
 - Curb weight: 3,274-3,609 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 104; Engine 95; Fuel/propulsion system 52.
+- Most-reported owner complaints (NHTSA): Service brakes 104; Engine 95; Fuel/propulsion system 53.
 
 ### 2021 Chevrolet Equinox
 - Fuel: Gas.
@@ -128,7 +128,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 1.5 L: 26; Auto (variable gear ratios), 4 cyl, 1.5 L: 27; Auto (A1), Electricity: 96-109.
 - Curb weight: 3,428-4,802 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Visibility/wiper 109; Electrical system 104; Service brakes 52.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 109; Electrical system 106; Service brakes 52.
 
 ### 2026 Chevrolet Equinox
 - Fuel: Gas or Electric, by version.
@@ -139,4 +139,4 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2027 Chevrolet Equinox
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 1.5 L: 26-27; Auto (A1), Electricity: 103-108.
-- Most-reported owner complaints (NHTSA): Steering 3.
+- Most-reported owner complaints (NHTSA): Blind spot detection (lane departure) 5; Steering 3.

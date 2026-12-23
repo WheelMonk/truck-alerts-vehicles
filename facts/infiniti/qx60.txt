@@ -38,7 +38,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S7), 6 cyl, 3.5 L: 22.
 - Curb weight: 4,517 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 13; Engine 10; Electrical system 8.
+- Most-reported owner complaints (NHTSA): Power train 13; Engine 11; Electrical system 8.
 
 ### 2020 Infiniti QX60
 - Fuel: Gas.

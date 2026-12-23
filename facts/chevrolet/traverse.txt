@@ -68,7 +68,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 20-21; Auto 9-spd, 4 cyl, 2.0 L: 22.
 - Curb weight: 4,361-4,700 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 152; Electrical system 109; Engine 62.
+- Most-reported owner complaints (NHTSA): Power train 153; Electrical system 109; Engine 62.
 
 ### 2020 Chevrolet Traverse
 - Fuel: Gas.
@@ -104,13 +104,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-23.
 - Curb weight: 4,793 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 117; Electrical system 45; Warnings (forward collision avoidance) 38.
+- Most-reported owner complaints (NHTSA): Service brakes 117; Electrical system 45; Warnings (forward collision avoidance) 39.
 
 ### 2026 Chevrolet Traverse
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.5 L: 21-22.
 - Curb weight: 4,793 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 11; Service brakes 9; Engine 5.
+- Most-reported owner complaints (NHTSA): Electrical system 11; Service brakes 10; Automatic emergency braking (forward collision avoidance) 5.
 
 ### 2027 Chevrolet Traverse
 - Fuel: Gas.

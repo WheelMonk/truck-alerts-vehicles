@@ -62,7 +62,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 20-22; Auto 6-spd, 4 cyl, 2.4 L: 22-24; Man 6-spd, 4 cyl, 2.4 L: 22.
 - Curb weight: 3,796-4,050 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 503; Electrical system 114; Body (structure) 85.
+- Most-reported owner complaints (NHTSA): Engine 504; Electrical system 114; Body (structure) 85.
 
 ### 2014 Kia Sorento
 - Fuel: Gas.
@@ -80,7 +80,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.3 L: 19-21; Auto (S6), 4 cyl, 2.0 L: 21-23; Auto (S6), 4 cyl, 2.4 L: 22-24.
 - Curb weight: 3,704-4,101 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 702; Power train 124; Body (structure) 108.
+- Most-reported owner complaints (NHTSA): Engine 705; Power train 124; Body (structure) 108.
 
 ### 2017 Kia Sorento
 - Fuel: Gas.
@@ -98,7 +98,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.3 L: 21-22; Auto (S6), 4 cyl, 2.4 L: 23-25.
 - Curb weight: 3,810-4,101 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 163; Electrical system 70; Body (structure) 55.
+- Most-reported owner complaints (NHTSA): Engine 165; Electrical system 71; Body (structure) 55.
 
 ### 2020 Kia Sorento
 - Fuel: Gas.
@@ -122,7 +122,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 24-25; Auto (S8), 4 cyl, 2.5 L: 24-26; Auto (AM-S6), 4 cyl, 1.6 L: 34-37; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 34.
 - Curb weight: 3,825-4,120 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 53; Engine 51; Power train 33.
+- Most-reported owner complaints (NHTSA): Electrical system 54; Engine 51; Power train 33.
 
 ### 2024 Kia Sorento
 - Fuel: Gas.
@@ -134,13 +134,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.5 L: 25-26; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 33; Auto (AM-S6), 4 cyl, 1.6 L: 34-36.
 - Curb weight: 3,825-4,120 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 55; Power train 48; Electrical system 40.
+- Most-reported owner complaints (NHTSA): Engine 58; Power train 49; Electrical system 42.
 
 ### 2026 Kia Sorento
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 23; Auto (S8), 4 cyl, 2.5 L: 25-26; Auto (AM-S6), 4 cyl, 1.6 L, Regular Gas and Electricity: 33; Auto (AM-S6), 4 cyl, 1.6 L: 34-37.
 - Curb weight: 3,825-4,120 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 5.
+- Most-reported owner complaints (NHTSA): Engine 5; Electrical system 3.
 
 ### 2027 Kia Sorento
 - Fuel: Gas.

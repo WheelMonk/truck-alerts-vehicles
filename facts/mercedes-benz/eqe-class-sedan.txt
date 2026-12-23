@@ -6,7 +6,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2023 Mercedes-Benz EQE-Class Sedan
 - Curb weight: 5,192-5,567 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 4; Vehicle speed control 3.
+- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 4; Electrical system 3; Power train 3.
 
 ### 2024 Mercedes-Benz EQE-Class Sedan
 - Fuel: Electric.

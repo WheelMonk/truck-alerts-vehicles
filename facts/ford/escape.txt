@@ -68,7 +68,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.0 L, Gasoline or E85: 20-21; Auto 6-spd, 4 cyl, 2.5 L: 22-23; Man 5-spd, 4 cyl, 2.5 L: 25; Auto (variable gear ratios), 4 cyl, 2.5 L: 29-32.
 - Curb weight: 3,395-3,794 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 427; Power train 268; Fuel/propulsion system 253.
+- Most-reported owner complaints (NHTSA): Steering 428; Power train 268; Fuel/propulsion system 253.
 
 ### 2012 Ford Escape
 - Fuel: Gas.
@@ -92,25 +92,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (S6), 4 cyl, 1.6 L: 25-26; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,605-3,777 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 272; Engine 240; Back over prevention 178.
+- Most-reported owner complaints (NHTSA): Power train 272; Engine 240; Back over prevention 180.
 
 ### 2016 Ford Escape
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (S6), 4 cyl, 1.6 L: 25-26; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,605-3,777 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 311; Back over prevention 256; Engine 203.
+- Most-reported owner complaints (NHTSA): Power train 311; Back over prevention 259; Engine 203.
 
 ### 2017 Ford Escape
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-25; Auto (S6), 4 cyl, 1.5 L: 24-26; Auto (S6), 4 cyl, 2.5 L: 24; Auto (S6), 4 cyl, 2.5 L, Gasoline or E85: 24.
 - Curb weight: 3,552-3,677 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 1603; Engine and engine cooling 496; Power train 380.
+- Most-reported owner complaints (NHTSA): Engine 1604; Engine and engine cooling 496; Power train 380.
 
 ### 2018 Ford Escape
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.0 L: 23-24; Auto (S6), 4 cyl, 1.5 L: 24-26; Auto (S6), 4 cyl, 2.5 L: 24; Auto (S6), 4 cyl, 2.5 L, Gasoline or E85: 24.
 - Curb weight: 3,552-3,677 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 1188; Engine and engine cooling 338; Power train 269.
+- Most-reported owner complaints (NHTSA): Engine 1189; Engine and engine cooling 338; Power train 269.
 
 ### 2019 Ford Escape
 - Fuel: Gas.
@@ -122,37 +122,37 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 40-41; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 41.
 - Curb weight: 3,298-3,885 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Body (structure) 579; Power train 265; Engine 219.
+- Most-reported owner complaints (NHTSA): Body (structure) 579; Power train 265; Engine 220.
 
 ### 2021 Ford Escape
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 40-41; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
 - Curb weight: 3,298-3,885 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 107; Body (structure) 91; Power train 62.
+- Most-reported owner complaints (NHTSA): Engine 108; Body (structure) 91; Power train 66.
 
 ### 2022 Ford Escape
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 40-41; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
 - Curb weight: 3,298-3,885 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 115; Fuel system, gasoline 65; Power train 50.
+- Most-reported owner complaints (NHTSA): Engine 116; Fuel system, gasoline 65; Power train 50.
 
 ### 2023 Ford Escape
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 39; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
 - Curb weight: 3,283-3,904 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 60; Engine 33; Power train 25.
+- Most-reported owner complaints (NHTSA): Electrical system 60; Engine 34; Power train 25.
 
 ### 2024 Ford Escape
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 39.
 - Curb weight: 3,283-3,904 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 36; Blind spot detection (lane departure) 17; Engine 17.
+- Most-reported owner complaints (NHTSA): Electrical system 37; Engine 19; Blind spot detection (lane departure) 17.
 
 ### 2025 Ford Escape
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 26; Auto 8-spd, 3 cyl, 1.5 L: 28-30; Auto (variable gear ratios), 4 cyl, 2.5 L: 39; Auto (variable gear ratios), 4 cyl, 2.5 L, Regular Gas and Electricity: 40.
 - Curb weight: 3,283-3,904 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 11; Engine 6; Engine and engine cooling 4.
+- Most-reported owner complaints (NHTSA): Electrical system 12; Engine 6; Engine and engine cooling 4.
 
 ### 2026 Ford Escape
 - Fuel: Gas.

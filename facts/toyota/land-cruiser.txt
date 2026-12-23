@@ -181,7 +181,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.4 L: 23.
 - Curb weight: 5,038 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 16; Power train 8; Electrical system 6.
+- Most-reported owner complaints (NHTSA): Service brakes 16; Power train 8; Electrical system 7.
 
 ### 2025 Toyota Land Cruiser
 - Fuel: Gas.

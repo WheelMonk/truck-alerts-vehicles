@@ -14,7 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 8 cyl, 5.0 L: 18-19; Auto (S8), 6 cyl, 3.3 L: 20; Auto (S8), 6 cyl, 3.8 L: 20-22.
 - Curb weight: 4,295-4,687 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 23; Steering 16; Engine 15.
+- Most-reported owner complaints (NHTSA): Electrical system 24; Steering 16; Engine 15.
 
 ### 2019 Genesis G80
 - Fuel: Gas.

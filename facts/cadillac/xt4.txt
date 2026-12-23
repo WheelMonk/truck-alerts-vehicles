@@ -8,13 +8,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-26.
 - Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 12; Power train 6; Electrical system 5.
+- Most-reported owner complaints (NHTSA): Engine 12; Electrical system 6; Power train 6.
 
 ### 2020 Cadillac XT4
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 4 cyl, 2.0 L: 24-26.
 - Curb weight: 3,660-3,896 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 4; Service brakes 3.
+- Most-reported owner complaints (NHTSA): Engine 4; Service brakes 4.
 
 ### 2021 Cadillac XT4
 - Fuel: Gas.

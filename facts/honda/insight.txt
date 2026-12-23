@@ -92,4 +92,4 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.5 L: 48-52.
 - Curb weight: 3,047 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Automatic emergency braking (forward collision avoidance) 11; Electrical system 11; Service brakes 5.
+- Most-reported owner complaints (NHTSA): Electrical system 12; Automatic emergency braking (forward collision avoidance) 11; Service brakes 6.

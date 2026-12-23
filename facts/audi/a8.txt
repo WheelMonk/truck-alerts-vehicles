@@ -115,7 +115,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2019 Audi A8
 - Curb weight: 4,398 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 9; Engine 4.
+- Most-reported owner complaints (NHTSA): Electrical system 10; Engine 4.
 
 ### 2024 Audi A8
 - Fuel: Gas.

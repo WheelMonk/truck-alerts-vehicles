@@ -140,7 +140,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2020 Ford F-350
 - Curb weight: 5,908-7,379 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 52; Steering 34; Fuel system, diesel 33.
+- Most-reported owner complaints (NHTSA): Power train 53; Steering 34; Fuel system, diesel 33.
 
 ### 2021 Ford F-350
 - Curb weight: 5,908-7,379 lb (Transport Canada, across cab, bed and drive versions).

@@ -14,7 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 30-32; Auto (AV-S6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,097-3,263 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 104; Electrical system 69; Steering 44.
+- Most-reported owner complaints (NHTSA): Engine 105; Electrical system 70; Steering 44.
 
 ### 2024 Toyota Corolla Cross
 - Fuel: Gas.
@@ -32,7 +32,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S10), 4 cyl, 2.0 L: 30-32; Auto (AV-S6), 4 cyl, 2.0 L: 42.
 - Curb weight: 3,097-3,329 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Hybrid propulsion system 6; Power train 6; Visibility/wiper 4.
+- Most-reported owner complaints (NHTSA): Power train 7; Hybrid propulsion system 6; Electrical system 4.
 
 ### 2027 Toyota Corolla Cross
 - Fuel: Gas.

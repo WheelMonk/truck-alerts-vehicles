@@ -144,7 +144,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 21; Auto 9-spd, 4 cyl, 2.0 L: 23-24; Auto 9-spd, 4 cyl, 2.5 L: 23.
 - Curb weight: 3,781-4,211 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 79; Power train 77; Engine 75.
+- Most-reported owner complaints (NHTSA): Electrical system 79; Power train 77; Engine 76.
 
 ### 2021 Chevrolet Blazer
 - Fuel: Gas.
@@ -174,7 +174,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 6 cyl, 3.6 L: 21-22; Auto 9-spd, 4 cyl, 2.0 L: 24-25; Auto (A1), Electricity: 85-104.
 - Curb weight: 3,781-5,730 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 17; Service brakes 12; Automatic emergency braking (forward collision avoidance) 7.
+- Most-reported owner complaints (NHTSA): Electrical system 18; Service brakes 12; Automatic emergency braking (forward collision avoidance) 7.
 
 ### 2026 Chevrolet Blazer
 - Fuel: Gas or Electric, by version.

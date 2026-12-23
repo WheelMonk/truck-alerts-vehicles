@@ -161,7 +161,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2016 Ford F-250
 - Curb weight: 5,941-6,942 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 118; Suspension 110; Air bags 35.
+- Most-reported owner complaints (NHTSA): Steering 118; Suspension 110; Air bags 36.
 
 ### 2017 Ford F-250
 - Curb weight: 5,684-6,695 lb (Transport Canada, across cab, bed and drive versions).

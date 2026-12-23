@@ -295,35 +295,35 @@ A: Factory door-label pressure: 35 to 48 psi front and rear, depending on the or
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 6.2 L: 13-15; Auto (S6), 8 cyl, 5.0 L, Gasoline or E85: 16-17; Auto 6-spd, 8 cyl, 5.0 L, Gasoline or E85: 16-17; Auto (S6), 6 cyl, 3.5 L: 17-18; Auto 6-spd, 6 cyl, 3.5 L: 17-18; Auto (S6), 6 cyl, 3.7 L, Gasoline or E85: 18-19; Auto 6-spd, 6 cyl, 3.7 L, Gasoline or E85: 18-19.
 - Curb weight: 4,791-6,199 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 429; Service brakes 292; Engine 184.
+- Most-reported owner complaints (NHTSA): Power train 430; Service brakes 292; Engine 184.
 
 ### 2015 Ford F-150
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.0 L, Gasoline or E85: 17-18; Auto (S6), 6 cyl, 3.5 L: 19-20; Auto 6-spd, 6 cyl, 3.5 L, Gasoline or E85: 19-20; Auto (S6), 6 cyl, 2.7 L: 20-22.
 - Curb weight: 4,050-4,930 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,070 lb.
-- Most-reported owner complaints (NHTSA): Power train 442; Service brakes 299; Engine 267.
+- Most-reported owner complaints (NHTSA): Power train 444; Service brakes 299; Engine 267.
 
 ### 2016 Ford F-150
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 8 cyl, 5.0 L, Gasoline or E85: 16-18; Auto (S6), 6 cyl, 3.5 L: 17-20; Auto (S6), 6 cyl, 2.7 L: 19-21; Auto 6-spd, 6 cyl, 3.5 L, Gasoline or E85: 19-20.
 - Curb weight: 4,050-4,930 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,070 lb.
-- Most-reported owner complaints (NHTSA): Power train 651; Engine 324; Service brakes 305.
+- Most-reported owner complaints (NHTSA): Power train 652; Engine 325; Service brakes 305.
 
 ### 2017 Ford F-150
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 16-21; Auto (S6), 8 cyl, 5.0 L, Gasoline or E85: 16-18; Auto (S6), 6 cyl, 2.7 L: 19-22; Auto 6-spd, 6 cyl, 3.5 L, Gasoline or E85: 19-20.
 - Curb weight: 4,050-5,697 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,070 lb.
-- Most-reported owner complaints (NHTSA): Power train 569; Engine 318; Electrical system 133.
+- Most-reported owner complaints (NHTSA): Power train 572; Engine 318; Electrical system 133.
 
 ### 2018 Ford F-150
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 16-21; Auto (S10), 8 cyl, 5.0 L: 17-19; Auto (S10), 8 cyl, 5.0 L, Gasoline or E85: 17-19; Auto (S6), 6 cyl, 3.3 L: 19-22; Auto (S6), 6 cyl, 3.3 L, Gasoline or E85: 19-22; Auto (S10), 6 cyl, 2.7 L: 20-22; Auto (S10), 6 cyl, 3.0 L, Diesel: 22-25.
 - Curb weight: 4,050-5,697 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,070 lb.
-- Most-reported owner complaints (NHTSA): Power train 1021; Engine 517; Body (structure) 175.
+- Most-reported owner complaints (NHTSA): Power train 1025; Engine 518; Body (structure) 175.
 
 ### 2019 Ford F-150
 - Fuel: Gas or Diesel, by version.
@@ -337,7 +337,7 @@ A: Factory door-label pressure: 35 to 48 psi front and rear, depending on the or
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 16-19; Auto (S10), 8 cyl, 5.0 L, Gasoline or E85: 17-19; Auto (S10), 6 cyl, 2.7 L: 20-22; Auto (S6), 6 cyl, 3.3 L, Gasoline or E85: 20-22; Auto (S10), 6 cyl, 3.0 L, Diesel: 22-24.
 - Curb weight: 4,050-5,697 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,070 lb.
-- Most-reported owner complaints (NHTSA): Power train 363; Engine 132; Electrical system 86.
+- Most-reported owner complaints (NHTSA): Power train 366; Engine 132; Electrical system 87.
 
 ### 2021 Ford F-150
 - Fuel: Gas or Diesel, by version.
@@ -351,35 +351,35 @@ A: Factory door-label pressure: 35 to 48 psi front and rear, depending on the or
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 15-25; Auto (S10), 8 cyl, 5.0 L, Gasoline or E85: 18-20; Auto (S10), 6 cyl, 2.7 L: 20-22; Auto (S10), 6 cyl, 3.3 L, Gasoline or E85: 20-21; Auto (A1), Electricity: 66-70.
 - Curb weight: 4,019-6,900 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,480 lb.
-- Most-reported owner complaints (NHTSA): Power train 259; Electrical system 219; Exterior lighting 101.
+- Most-reported owner complaints (NHTSA): Power train 260; Electrical system 221; Exterior lighting 102.
 
 ### 2023 Ford F-150
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.2 L: 12; Auto (S10), 6 cyl, 3.5 L: 15-25; Auto (S10), 8 cyl, 5.0 L, Gasoline or E85: 17-20; Auto (S10), 6 cyl, 2.7 L: 20-22; Auto (S10), 6 cyl, 3.3 L, Gasoline or E85: 20-21; Auto (A1), Electricity: 66-70.
 - Curb weight: 4,019-6,900 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,480 lb.
-- Most-reported owner complaints (NHTSA): Power train 209; Electrical system 180; Service brakes 67.
+- Most-reported owner complaints (NHTSA): Power train 210; Electrical system 181; Service brakes 67.
 
 ### 2024 Ford F-150
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.2 L: 12; Auto (S10), 6 cyl, 3.5 L: 16-23; Auto (S10), 8 cyl, 5.0 L: 17-19; Auto (S10), 6 cyl, 2.7 L: 20-21; Auto (A1), Electricity: 66-70.
 - Curb weight: 4,220-6,900 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,480 lb.
-- Most-reported owner complaints (NHTSA): Power train 81; Electrical system 64; Exterior lighting 51.
+- Most-reported owner complaints (NHTSA): Power train 82; Electrical system 64; Exterior lighting 51.
 
 ### 2025 Ford F-150
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.2 L: 12; Auto (S10), 6 cyl, 3.5 L: 16-23; Auto (S10), 8 cyl, 5.0 L: 17-19; Auto (S10), 6 cyl, 2.7 L: 20-21; Auto (A1), Electricity: 66-72.
 - Curb weight: 4,220-6,900 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,480 lb.
-- Most-reported owner complaints (NHTSA): Power train 33; Electrical system 32; Service brakes 30.
+- Most-reported owner complaints (NHTSA): Power train 33; Electrical system 32; Service brakes 31.
 
 ### 2026 Ford F-150
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 5.2 L: 12; Auto (S10), 6 cyl, 3.5 L: 16-24; Auto (S10), 8 cyl, 5.0 L: 17-19; Auto (S10), 6 cyl, 2.7 L: 20-21.
 - Curb weight: 4,220-6,900 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 23 gal, GVWR 6,480 lb.
-- Most-reported owner complaints (NHTSA): Service brakes 8; Automatic emergency braking (forward collision avoidance) 3; Electrical system 3.
+- Most-reported owner complaints (NHTSA): Service brakes 8; Engine 6; Automatic emergency braking (forward collision avoidance) 4.
 
 ### 2027 Ford F-150
 - Fuel: Gas.

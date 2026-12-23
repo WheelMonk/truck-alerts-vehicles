@@ -158,7 +158,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 23-25; Auto (AV-S8), 4 cyl, 2.5 L: 28.
 - Curb weight: 3,651-3,931 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Visibility/wiper 22; Electrical system 18; Automatic emergency braking (forward collision avoidance) 12.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 22; Electrical system 19; Automatic emergency braking (forward collision avoidance) 12.
 
 ### 2025 Subaru Outback
 - Fuel: Gas.
@@ -170,7 +170,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S8), 4 cyl, 2.4 L: 23-24; Auto (AV-S8), 4 cyl, 2.5 L: 27.
 - Curb weight: 3,772-3,966 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 7; Automatic emergency braking (forward collision avoidance) 4; Steering 4.
+- Most-reported owner complaints (NHTSA): Electrical system 7; Steering 5; Automatic emergency braking (forward collision avoidance) 4.
 
 ### 2027 Subaru Outback
 - Fuel: Gas.

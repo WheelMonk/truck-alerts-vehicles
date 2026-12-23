@@ -31,7 +31,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2017 Ram 3500
 - Curb weight: 6,023-7,414 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 145; Service brakes, hydraulic 43; Electrical system 30.
+- Most-reported owner complaints (NHTSA): Service brakes 145; Service brakes, hydraulic 44; Electrical system 30.
 
 ### 2018 Ram 3500
 - Curb weight: 6,023-7,414 lb (Transport Canada, across cab, bed and drive versions).

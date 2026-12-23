@@ -134,19 +134,19 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 19-20.
 - Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 156; Engine 101; Electrical system 32.
+- Most-reported owner complaints (NHTSA): Power train 156; Engine 102; Electrical system 32.
 
 ### 2019 Ford Expedition
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 19-20.
 - Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 223; Seat belts 119; Engine 108.
+- Most-reported owner complaints (NHTSA): Power train 224; Seat belts 119; Engine 108.
 
 ### 2020 Ford Expedition
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 19.
 - Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 277; Engine 54; Seat belts 43.
+- Most-reported owner complaints (NHTSA): Power train 278; Engine 55; Seat belts 43.
 
 ### 2021 Ford Expedition
 - Fuel: Gas.
@@ -158,7 +158,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 17-19.
 - Curb weight: 5,624 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 20; Power train 17; Adaptive cruise control (forward collision avoidance) 12.
+- Most-reported owner complaints (NHTSA): Electrical system 20; Power train 18; Adaptive cruise control (forward collision avoidance) 12.
 
 ### 2023 Ford Expedition
 - Fuel: Gas.

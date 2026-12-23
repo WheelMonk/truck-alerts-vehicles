@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 82-101.
 - Curb weight: 4,394-4,588 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 150; Warnings (forward collision avoidance) 83; Adaptive cruise control (forward collision avoidance) 71.
+- Most-reported owner complaints (NHTSA): Electrical system 151; Warnings (forward collision avoidance) 83; Adaptive cruise control (forward collision avoidance) 71.
 
 ### 2022 Ford Mustang Mach-E
 - Fuel: Electric.
@@ -32,7 +32,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 86-110.
 - Curb weight: 4,394-4,588 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 7; Service brakes 4; Power train 3.
+- Most-reported owner complaints (NHTSA): Electrical system 8; Service brakes 4; Power train 3.
 
 ### 2026 Ford Mustang Mach-E
 - Fuel: Electric.

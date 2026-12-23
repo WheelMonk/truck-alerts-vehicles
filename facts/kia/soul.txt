@@ -44,13 +44,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 26; Auto (S6), 4 cyl, 2.0 L: 26-27; Man 6-spd, 4 cyl, 1.6 L: 26; Auto (A1), Electricity: 105.
 - Curb weight: 2,714-3,289 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 573; Fuel/propulsion system 87; Engine and engine cooling 68.
+- Most-reported owner complaints (NHTSA): Engine 573; Fuel/propulsion system 87; Engine and engine cooling 69.
 
 ### 2017 Kia Soul
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 1.6 L: 27; Auto (S6), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 1.6 L: 27; Auto (AM7), 4 cyl, 1.6 L: 28; Auto (A1), Electricity: 105.
 - Curb weight: 2,714-3,289 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 193; Electrical system 30; Power train 19.
+- Most-reported owner complaints (NHTSA): Engine 194; Electrical system 30; Power train 19.
 
 ### 2018 Kia Soul
 - Fuel: Gas or Electric, by version.
@@ -74,13 +74,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 27; Auto (AM-S7), 4 cyl, 1.6 L: 29; Auto (variable gear ratios), 4 cyl, 2.0 L: 30-31.
 - Curb weight: 2,844-3,715 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 148; Engine and engine cooling 50; Power train 27.
+- Most-reported owner complaints (NHTSA): Engine 149; Engine and engine cooling 50; Power train 27.
 
 ### 2022 Kia Soul
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.6 L: 29; Auto (variable gear ratios), 4 cyl, 2.0 L: 30-31.
 - Curb weight: 2,844-3,715 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 56; Engine and engine cooling 24; Power train 12.
+- Most-reported owner complaints (NHTSA): Engine 57; Engine and engine cooling 24; Power train 12.
 
 ### 2023 Kia Soul
 - Fuel: Gas.

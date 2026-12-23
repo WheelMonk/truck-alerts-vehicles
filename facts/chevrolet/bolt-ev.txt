@@ -7,7 +7,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2017 Chevrolet Bolt EV
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 119.
-- Most-reported owner complaints (NHTSA): Steering 126; Electrical system 107; Fuel/propulsion system 71.
+- Most-reported owner complaints (NHTSA): Steering 126; Electrical system 108; Fuel/propulsion system 71.
 
 ### 2018 Chevrolet Bolt EV
 - Fuel: Electric.
@@ -45,4 +45,4 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Curb weight: 3,589 lb (Transport Canada, across cab, bed and drive versions).
 
 ### 2027 Chevrolet Bolt EV
-- Most-reported owner complaints (NHTSA): Service brakes 4; Adaptive cruise control (forward collision avoidance) 3; Power train 3.
+- Most-reported owner complaints (NHTSA): Service brakes 4; Adaptive cruise control (forward collision avoidance) 3; Automatic emergency braking (forward collision avoidance) 3.

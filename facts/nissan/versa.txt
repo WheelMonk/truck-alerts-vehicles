@@ -60,7 +60,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2016 Nissan Versa
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.6 L: 29; Man 5-spd, 4 cyl, 1.6 L: 30; Auto (variable gear ratios), 4 cyl, 1.6 L: 34.
-- Most-reported owner complaints (NHTSA): Air bags 21; Power train 19; Engine 10.
+- Most-reported owner complaints (NHTSA): Air bags 21; Power train 20; Engine 10.
 
 ### 2017 Nissan Versa
 - Fuel: Gas.

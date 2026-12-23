@@ -199,7 +199,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 4-spd, 4 cyl, 1.8 L: 30; Auto (AV-S7), 4 cyl, 1.8 L: 31; Man 6-spd, 4 cyl, 1.8 L: 31; Auto (variable gear ratios), 4 cyl, 1.8 L: 32-34.
 - Curb weight: 2,789 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 55; Body (structure) 31; Power train 30.
+- Most-reported owner complaints (NHTSA): Air bags 56; Body (structure) 31; Power train 30.
 
 ### 2016 Toyota Corolla
 - Fuel: Gas.
@@ -223,7 +223,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 1.8 L: 30; Auto (AV-S7), 4 cyl, 1.8 L: 31; Man 6-spd, 4 cyl, 2.0 L: 31; Auto (variable gear ratios), 4 cyl, 1.8 L: 32-34; Auto (AV-S10), 4 cyl, 2.0 L: 33-36.
 - Curb weight: 2,789-3,060 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 55; Engine 39; Air bags 33.
+- Most-reported owner complaints (NHTSA): Power train 56; Engine 40; Air bags 33.
 
 ### 2020 Toyota Corolla
 - Fuel: Gas.

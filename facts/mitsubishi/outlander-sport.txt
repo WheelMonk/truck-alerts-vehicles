@@ -42,7 +42,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2018 Mitsubishi Outlander Sport
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.4 L: 25; Man 5-spd, 4 cyl, 2.0 L: 25; Auto (AV-S6), 4 cyl, 2.0 L: 26-27.
-- Most-reported owner complaints (NHTSA): Electrical system 8; Air bags 5; Power train 5.
+- Most-reported owner complaints (NHTSA): Electrical system 8; Air bags 6; Power train 5.
 
 ### 2019 Mitsubishi Outlander Sport
 - Fuel: Gas.

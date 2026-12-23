@@ -13,7 +13,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 25; Auto (S8), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,545-3,986 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 3.
+- Most-reported owner complaints (NHTSA): Engine 4.
 
 ### 2019 BMW 230i
 - Fuel: Gas.

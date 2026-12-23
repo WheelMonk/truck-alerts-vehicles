@@ -82,7 +82,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 20; Auto 4-spd, 6 cyl, 3.5 L: 22; Auto 4-spd, 6 cyl, 3.5 L, Gasoline or E85: 23; Auto 4-spd, 4 cyl, 2.4 L: 25-29; Auto (S6), 4 cyl, 2.4 L: 26.
 - Curb weight: 3,455-3,459 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 771; Electrical system 364; Electronic stability control (esc) 261.
+- Most-reported owner complaints (NHTSA): Steering 772; Electrical system 364; Electronic stability control (esc) 261.
 
 ### 2010 Chevrolet Malibu
 - Fuel: Gas.
@@ -160,7 +160,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 4 cyl, 2.0 L: 26; Auto (variable gear ratios), 4 cyl, 1.5 L: 32.
 - Curb weight: 3,126-3,223 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 36; Engine 32; Power train 25.
+- Most-reported owner complaints (NHTSA): Electrical system 37; Engine 33; Power train 25.
 
 ### 2023 Chevrolet Malibu
 - Fuel: Gas.

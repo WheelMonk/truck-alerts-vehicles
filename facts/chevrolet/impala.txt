@@ -125,7 +125,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L, Gasoline or natural gas: 20; Auto (S6), 6 cyl, 3.6 L: 21; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,662-3,785 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 94; Steering 44; Blind spot detection (lane departure) 39.
+- Most-reported owner complaints (NHTSA): Electrical system 95; Steering 44; Blind spot detection (lane departure) 39.
 
 ### 2016 Chevrolet Impala
 - Fuel: Gas.
@@ -143,7 +143,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.6 L: 22; Auto (S6), 6 cyl, 3.6 L, Gasoline or E85: 22; Auto (S6), 4 cyl, 2.5 L: 25.
 - Curb weight: 3,662-3,785 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 11; Power train 11; Engine 7.
+- Most-reported owner complaints (NHTSA): Electrical system 11; Power train 11; Service brakes 8.
 
 ### 2019 Chevrolet Impala
 - Fuel: Gas.

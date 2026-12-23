@@ -125,7 +125,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 19; Auto (S6), 6 cyl, 3.7 L: 19-20; Auto (S6), 6 cyl, 2.7 L: 20-21.
 - Curb weight: 4,224 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Body (structure) 14; Electrical system 14; Latches/locks/linkages 11.
+- Most-reported owner complaints (NHTSA): Body (structure) 15; Electrical system 14; Latches/locks/linkages 11.
 
 ### 2018 Lincoln Continental
 - Fuel: Gas.

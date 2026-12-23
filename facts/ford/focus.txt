@@ -116,4 +116,4 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.3 L: 22; Man 6-spd, 4 cyl, 2.0 L: 25; Auto (AM-S6), 4 cyl, 2.0 L: 28; Man 5-spd, 4 cyl, 2.0 L: 28; Auto (AM6), 4 cyl, 2.0 L: 31; Auto (S6), 3 cyl, 1.0 L: 31; Man 6-spd, 3 cyl, 1.0 L: 34; Auto (A1), Electricity: 107.
 - Curb weight: 2,926-3,673 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 296; Engine 235; Fuel/propulsion system 133.
+- Most-reported owner complaints (NHTSA): Power train 296; Engine 236; Fuel/propulsion system 133.

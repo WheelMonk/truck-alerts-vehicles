@@ -146,7 +146,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,621-4,740 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 88; Air bags 29; Seats 23.
+- Most-reported owner complaints (NHTSA): Service brakes 89; Air bags 29; Seats 23.
 
 ### 2022 Toyota Sienna
 - Fuel: Gas.
@@ -170,7 +170,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 35-36.
 - Curb weight: 4,621-4,740 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Seats 216; Body (structure) 14; Exterior (visibility) 10.
+- Most-reported owner complaints (NHTSA): Seats 220; Body (structure) 14; Exterior (visibility) 10.
 
 ### 2026 Toyota Sienna
 - Fuel: Gas.

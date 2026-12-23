@@ -139,7 +139,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 24-26; Auto (AV-S6), 4 cyl, 2.5 L: 32.
 - Curb weight: 3,428-3,891 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 129; Engine 33; Service brakes 28.
+- Most-reported owner complaints (NHTSA): Electrical system 130; Engine 34; Service brakes 28.
 
 ### 2019 Toyota RAV4
 - Fuel: Gas.
@@ -151,7 +151,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 2.5 L: 27-30; Auto (AV-S6), 4 cyl, 2.5 L: 40.
 - Curb weight: 3,369-3,754 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 182; Electrical system 119; Fuel/propulsion system 91.
+- Most-reported owner complaints (NHTSA): Engine 182; Electrical system 120; Fuel/propulsion system 91.
 
 ### 2021 Toyota RAV4
 - Fuel: Gas.
@@ -187,7 +187,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 38-43; Auto (variable gear ratios), 4 cyl, 2.5 L: 41.
 - Curb weight: 3,746-3,885 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 20; Automatic emergency braking (forward collision avoidance) 14; Air bags 10.
+- Most-reported owner complaints (NHTSA): Electrical system 22; Automatic emergency braking (forward collision avoidance) 14; Air bags 10.
 
 ### 2027 Toyota RAV4
 - Curb weight: 3,746-3,885 lb (Transport Canada, across cab, bed and drive versions).

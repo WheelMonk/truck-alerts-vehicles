@@ -26,13 +26,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 20; Auto (S8), 4 cyl, 2.5 L: 22-24.
 - Curb weight: 4,167-4,519 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 14; Automatic emergency braking (forward collision avoidance) 11; Engine 10.
+- Most-reported owner complaints (NHTSA): Electrical system 14; Automatic emergency braking (forward collision avoidance) 12; Engine 10.
 
 ### 2026 Genesis GV70
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 21; Auto (S8), 4 cyl, 2.5 L: 22-23.
 - Curb weight: 4,167-4,519 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 6; Fuel/propulsion system 5.
+- Most-reported owner complaints (NHTSA): Electrical system 15; Engine 6; Fuel/propulsion system 5.
 
 ### 2027 Genesis GV70
 - Fuel: Gas.

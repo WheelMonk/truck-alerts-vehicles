@@ -161,13 +161,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18-20; Auto (S6), 6 cyl, 3.5 L, Gasoline or E85: 19-20; Auto (S6), 4 cyl, 2.3 L: 21-22.
 - Curb weight: 4,557-4,731 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 507; Engine 387; Structure 378.
+- Most-reported owner complaints (NHTSA): Steering 507; Engine 387; Structure 379.
 
 ### 2017 Ford Explorer
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.5 L: 18-20; Auto (S6), 6 cyl, 3.5 L, Gasoline or E85: 19-20; Auto (S6), 4 cyl, 2.3 L: 21-22.
 - Curb weight: 4,557-4,731 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Structure 381; Body (structure) 271; Engine 243.
+- Most-reported owner complaints (NHTSA): Structure 382; Body (structure) 272; Engine 243.
 
 ### 2018 Ford Explorer
 - Fuel: Gas.
@@ -185,13 +185,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.3 L, Gasoline or E85: 19; Auto (S10), 6 cyl, 3.0 L: 20; Auto (S10), 4 cyl, 2.3 L: 23-24; Auto (S10), 6 cyl, 3.3 L: 25-28.
 - Curb weight: 4,458-4,969 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 506; Electrical system 188; Engine 121.
+- Most-reported owner complaints (NHTSA): Power train 510; Electrical system 189; Engine 121.
 
 ### 2021 Ford Explorer
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.3 L, Gasoline or E85: 19; Auto (S10), 6 cyl, 3.0 L: 20-21; Auto (S10), 4 cyl, 2.3 L: 21-24; Auto 10-spd, 4 cyl, 2.3 L: 23-24; Auto (S10), 6 cyl, 3.3 L: 25-27.
 - Curb weight: 4,458-4,969 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 127; Engine 56; Electrical system 50.
+- Most-reported owner complaints (NHTSA): Power train 128; Engine 56; Electrical system 50.
 
 ### 2022 Ford Explorer
 - Fuel: Gas.
@@ -215,13 +215,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 20-21; Auto 10-spd, 6 cyl, 3.0 L: 21; Auto 10-spd, 4 cyl, 2.3 L: 23-24.
 - Curb weight: 4,458-4,969 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 26; Service brakes 20; Power train 16.
+- Most-reported owner complaints (NHTSA): Electrical system 27; Service brakes 22; Power train 16.
 
 ### 2026 Ford Explorer
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 19-21; Auto (S10), 4 cyl, 2.3 L: 21; Auto 10-spd, 4 cyl, 2.3 L: 23-24.
 - Curb weight: 4,458-4,969 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 12; Seats 9; Engine 8.
+- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 9; Seats 9.
 
 ### 2027 Ford Explorer
 - Fuel: Gas.

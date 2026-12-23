@@ -190,7 +190,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 ### 2024 Volkswagen GTI
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 2.0 L: 27; Man 6-spd, 4 cyl, 2.0 L: 27.
-- Most-reported owner complaints (NHTSA): Service brakes 7; Power train 6; Adaptive cruise control (forward collision avoidance) 3.
+- Most-reported owner complaints (NHTSA): Service brakes 7; Power train 6; Electrical system 4.
 
 ### 2025 Volkswagen GTI
 - Fuel: Gas.

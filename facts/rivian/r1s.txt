@@ -13,7 +13,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 63-78.
 - Curb weight: 7,068 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 29; Electrical system 17; Seats 12.
+- Most-reported owner complaints (NHTSA): Air bags 29; Electrical system 18; Seats 12.
 
 ### 2024 Rivian R1S
 - Fuel: Electric.
@@ -25,7 +25,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 68-85.
 - Curb weight: 7,068 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 10; Exterior lighting 9; Vehicle speed control 8.
+- Most-reported owner complaints (NHTSA): Electrical system 10; Exterior lighting 10; Vehicle speed control 8.
 
 ### 2026 Rivian R1S
 - Fuel: Electric.

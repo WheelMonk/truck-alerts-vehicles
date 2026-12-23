@@ -86,7 +86,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 8 cyl, 5.7 L: 15-16; Auto 5-spd, 6 cyl, 3.6 L, Gasoline or E85: 19.
 - Curb weight: 4,987-5,331 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 340; Engine 141; Fuel/propulsion system 89.
+- Most-reported owner complaints (NHTSA): Electrical system 341; Engine 142; Fuel/propulsion system 90.
 
 ### 2013 Dodge Durango
 - Fuel: Gas.
@@ -110,7 +110,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,987-5,331 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Exterior lighting 51; Electrical system 39; Power train 30.
+- Most-reported owner complaints (NHTSA): Exterior lighting 52; Electrical system 39; Power train 30.
 
 ### 2017 Dodge Durango
 - Fuel: Gas.
@@ -128,7 +128,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,987-5,331 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Exterior lighting 41; Electrical system 40; Engine 25.
+- Most-reported owner complaints (NHTSA): Electrical system 41; Exterior lighting 41; Engine 25.
 
 ### 2020 Dodge Durango
 - Fuel: Gas.
@@ -140,7 +140,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 13; Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,987-5,331 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Exterior lighting 97; Electrical system 44; Engine 22.
+- Most-reported owner complaints (NHTSA): Exterior lighting 99; Electrical system 44; Engine 22.
 
 ### 2022 Dodge Durango
 - Fuel: Gas.
@@ -152,7 +152,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 13; Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 21.
 - Curb weight: 4,987-5,331 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Exterior lighting 14; Power train 9; Electrical system 7.
+- Most-reported owner complaints (NHTSA): Exterior lighting 16; Power train 9; Electrical system 7.
 
 ### 2024 Dodge Durango
 - Fuel: Gas.
@@ -170,7 +170,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.2 L: 13; Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 8 cyl, 5.7 L: 16; Auto 8-spd, 6 cyl, 3.6 L: 20.
 - Curb weight: 4,987-5,331 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 4; Power train 4; Electrical system 3.
+- Most-reported owner complaints (NHTSA): Engine 5; Power train 4; Electrical system 3.
 
 ### 2027 Dodge Durango
 - Fuel: Gas.

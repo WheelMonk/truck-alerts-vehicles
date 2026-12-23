@@ -11,7 +11,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.0 L: 23; Man 6-spd, 4 cyl, 2.0 L: 25.
 - Curb weight: 3,020 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 6; Power train 4; Engine 3.
+- Most-reported owner complaints (NHTSA): Electrical system 7; Power train 4; Engine 3.
 
 ### 2023 Hyundai Elantra N
 - Fuel: Gas.

@@ -170,7 +170,7 @@ A: Factory door-label pressure: 35 to 38 psi front and rear, depending on the or
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.7 L: 16-21.
 - Curb weight: 4,716-5,298 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 5; Service brakes 4; Steering 4.
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 4; Service brakes 4.
 
 ### 2027 Chevrolet Colorado
 - Fuel: Gas.

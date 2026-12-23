@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 105-117.
 - Curb weight: 4,017-4,546 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 212; Fuel/propulsion system 43; Power train 41.
+- Most-reported owner complaints (NHTSA): Electrical system 214; Fuel/propulsion system 43; Power train 41.
 
 ### 2023 Kia EV6
 - Fuel: Electric.
@@ -26,7 +26,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 83-115.
 - Curb weight: 4,131-4,639 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 41; Power train 13; Fuel/propulsion system 11.
+- Most-reported owner complaints (NHTSA): Electrical system 42; Power train 13; Fuel/propulsion system 12.
 
 ### 2026 Kia EV6
 - Fuel: Electric.

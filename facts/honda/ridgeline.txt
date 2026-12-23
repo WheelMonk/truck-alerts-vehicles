@@ -68,7 +68,7 @@ A: About 7.8 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2020 Ridg
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 6 cyl, 3.5 L: 17.
 - Curb weight: 4,504 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 14; Body (structure) 3.
+- Most-reported owner complaints (NHTSA): Air bags 14; Body (structure) 4.
 
 ### 2013 Honda Ridgeline
 - Fuel: Gas.
@@ -136,18 +136,18 @@ A: About 7.8 qt. Brake fluid is DOT 3. [Source: AMSOIL vehicle lookup, 2020 Ridg
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 19.5 gal.
-- Most-reported owner complaints (NHTSA): Electrical system 35; Engine 30; Exterior lighting 13.
+- Most-reported owner complaints (NHTSA): Electrical system 36; Engine 30; Exterior lighting 13.
 
 ### 2025 Honda Ridgeline
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 19.5 gal.
-- Most-reported owner complaints (NHTSA): Electrical system 40; Engine 40; Exterior lighting 27.
+- Most-reported owner complaints (NHTSA): Engine 43; Electrical system 42; Exterior lighting 27.
 
 ### 2026 Honda Ridgeline
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 20-21.
 - Curb weight: 4,442 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 19.5 gal.
-- Most-reported owner complaints (NHTSA): Exterior lighting 7; Warnings (forward collision avoidance) 3.
+- Most-reported owner complaints (NHTSA): Exterior lighting 8; Warnings (forward collision avoidance) 3.

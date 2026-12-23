@@ -86,13 +86,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22; Auto (S9), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 4,103-4,255 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 800; Electrical system 576; Power train 205.
+- Most-reported owner complaints (NHTSA): Engine 805; Electrical system 576; Power train 205.
 
 ### 2017 Honda Pilot
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22; Auto (S9), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 4,103-4,255 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 485; Electrical system 256; Fuel/propulsion system 123.
+- Most-reported owner complaints (NHTSA): Engine 486; Electrical system 256; Fuel/propulsion system 123.
 
 ### 2018 Honda Pilot
 - Fuel: Gas.
@@ -104,7 +104,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 6-spd, 6 cyl, 3.5 L: 21-22; Auto (S9), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 4,259 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 268; Engine 250; Fuel/propulsion system 124.
+- Most-reported owner complaints (NHTSA): Electrical system 270; Engine 250; Fuel/propulsion system 124.
 
 ### 2020 Honda Pilot
 - Fuel: Gas.
@@ -116,7 +116,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 22-23.
 - Curb weight: 4,259 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 144; Engine 121; Automatic emergency braking (forward collision avoidance) 63.
+- Most-reported owner complaints (NHTSA): Electrical system 146; Engine 122; Automatic emergency braking (forward collision avoidance) 64.
 
 ### 2022 Honda Pilot
 - Fuel: Gas.
@@ -128,7 +128,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 20-22.
 - Curb weight: 4,522-4,696 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Seat belts 42; Electrical system 33; Steering 19.
+- Most-reported owner complaints (NHTSA): Seat belts 43; Electrical system 33; Steering 20.
 
 ### 2024 Honda Pilot
 - Fuel: Gas.
@@ -140,7 +140,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.5 L: 20-22.
 - Curb weight: 4,522-4,696 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Steering 54; Electrical system 46; Automatic emergency braking (forward collision avoidance) 38.
+- Most-reported owner complaints (NHTSA): Steering 56; Electrical system 46; Automatic emergency braking (forward collision avoidance) 38.
 
 ### 2026 Honda Pilot
 - Fuel: Gas.

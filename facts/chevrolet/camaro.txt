@@ -176,7 +176,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 8 cyl, 6.2 L: 15; Man 6-spd, 8 cyl, 6.2 L: 16-19; Auto (S8), 8 cyl, 6.2 L: 20; Man 6-spd, 6 cyl, 3.6 L: 20; Auto (S8), 6 cyl, 3.6 L: 23; Man 6-spd, 4 cyl, 2.0 L: 23; Auto (S8), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,373-3,955 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 20; Steering 18; Power train 17.
+- Most-reported owner complaints (NHTSA): Electrical system 20; Power train 18; Steering 18.
 
 ### 2019 Chevrolet Camaro
 - Fuel: Gas.

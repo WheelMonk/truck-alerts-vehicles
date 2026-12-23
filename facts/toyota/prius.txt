@@ -62,13 +62,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 50.
 - Curb weight: 3,042 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes, hydraulic 751; Service brakes 596; Service brakes, electric 502.
+- Most-reported owner complaints (NHTSA): Service brakes, hydraulic 751; Service brakes 598; Service brakes, electric 502.
 
 ### 2011 Toyota Prius
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 48.
 - Curb weight: 3,042 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 265; Electrical system 61; Exterior lighting 48.
+- Most-reported owner complaints (NHTSA): Service brakes 266; Electrical system 61; Exterior lighting 48.
 
 ### 2012 Toyota Prius
 - Fuel: Gas.
@@ -80,7 +80,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 48; Auto (variable gear ratios), 4 cyl, 1.8 L, Regular Gas and Electricity: 50.
 - Curb weight: 3,042-3,164 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 241; Electrical system 53; Engine 37.
+- Most-reported owner complaints (NHTSA): Service brakes 242; Electrical system 53; Engine 37.
 
 ### 2014 Toyota Prius
 - Fuel: Gas.

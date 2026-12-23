@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.6 L: 27; Auto (AV-S8), 4 cyl, 2.0 L: 29-31.
 - Curb weight: 2,892-3,318 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 251; Power train 67; Engine and engine cooling 48.
+- Most-reported owner complaints (NHTSA): Engine 254; Power train 68; Electrical system 49.
 
 ### 2022 Kia Seltos
 - Fuel: Gas.

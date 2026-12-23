@@ -20,7 +20,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AM-S8), 4 cyl, 2.5 L: 22; Auto (S8), 4 cyl, 2.5 L: 23.
 - Curb weight: 4,101 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 11; Engine 7; Fuel/propulsion system 4.
+- Most-reported owner complaints (NHTSA): Power train 12; Engine 7; Fuel/propulsion system 4.
 
 ### 2025 Hyundai Santa Cruz
 - Fuel: Gas.

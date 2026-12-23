@@ -14,7 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (AM7), 4 cyl, 1.6 L: 27-30; Auto (S6), 4 cyl, 2.0 L: 27-30; Auto (A1), Electricity: 120.
 - Curb weight: 2,890-3,715 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 148; Electrical system 57; Power train 23.
+- Most-reported owner complaints (NHTSA): Engine 149; Electrical system 57; Power train 24.
 
 ### 2020 Hyundai Kona
 - Fuel: Gas or Electric, by version.
@@ -32,7 +32,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Electric, by version.
 - Fuel economy, EPA combined mpg: Auto (AM-S7), 4 cyl, 1.6 L: 29-32; Auto (AV-S1), 4 cyl, 2.0 L: 30-32; Auto (A1), Electricity: 120.
 - Curb weight: 2,899-3,715 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 34; Engine 33; Power train 19.
+- Most-reported owner complaints (NHTSA): Electrical system 35; Engine 33; Power train 19.
 
 ### 2023 Hyundai Kona
 - Fuel: Gas or Electric, by version.

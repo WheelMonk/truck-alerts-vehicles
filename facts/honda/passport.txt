@@ -83,13 +83,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21.
 - Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 9; Engine 8; Electrical system 6.
+- Most-reported owner complaints (NHTSA): Engine 9; Service brakes 9; Electrical system 6.
 
 ### 2025 Honda Passport
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S9), 6 cyl, 3.5 L: 21.
 - Curb weight: 4,167 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 29; Electrical system 26; Power train 8.
+- Most-reported owner complaints (NHTSA): Engine 30; Electrical system 27; Power train 8.
 
 ### 2026 Honda Passport
 - Fuel: Gas.

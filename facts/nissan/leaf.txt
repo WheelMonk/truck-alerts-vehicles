@@ -49,7 +49,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 112.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 19; Service brakes 19; Fuel/propulsion system 14.
+- Most-reported owner complaints (NHTSA): Electrical system 20; Service brakes 19; Fuel/propulsion system 15.
 
 ### 2019 Nissan Leaf
 - Fuel: Electric.
@@ -61,7 +61,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 104-111.
 - Curb weight: 3,439 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 122; Fuel/propulsion system 36; Power train 14.
+- Most-reported owner complaints (NHTSA): Electrical system 123; Fuel/propulsion system 37; Power train 14.
 
 ### 2021 Nissan Leaf
 - Fuel: Electric.
@@ -96,7 +96,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Electric.
 - Fuel economy, EPA combined mpg: Auto (A1), Electricity: 103-121.
 - Curb weight: 4,213 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 3.
+- Most-reported owner complaints (NHTSA): Electrical system 3; Vehicle speed control 3.
 
 ### 2027 Nissan Leaf
 - Curb weight: 4,213 lb (Transport Canada, across cab, bed and drive versions).

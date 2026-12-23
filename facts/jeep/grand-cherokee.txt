@@ -124,7 +124,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 5-spd, 8 cyl, 6.4 L: 14; Auto 6-spd, 8 cyl, 5.7 L: 15-16; Auto 5-spd, 6 cyl, 3.6 L, Gasoline or E85: 19.
 - Curb weight: 4,661-5,150 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 805; Engine 286; Service brakes 278.
+- Most-reported owner complaints (NHTSA): Electrical system 806; Engine 286; Service brakes 278.
 
 ### 2013 Jeep Grand Cherokee
 - Fuel: Gas.
@@ -142,7 +142,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 6.4 L: 15; Auto 8-spd, 8 cyl, 5.7 L: 16-17; Auto 8-spd, 6 cyl, 3.6 L, Gasoline or E85: 19-20; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24-25.
 - Curb weight: 4,676-5,150 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 349; Seats 290; Engine 205.
+- Most-reported owner complaints (NHTSA): Power train 349; Seats 291; Engine 205.
 
 ### 2016 Jeep Grand Cherokee
 - Fuel: Gas or Diesel, by version.
@@ -190,25 +190,25 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 8 cyl, 5.7 L: 17; Auto 8-spd, 6 cyl, 3.6 L: 22; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 23.
 - Curb weight: 4,451-5,483 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 231; Engine 112; Suspension 76.
+- Most-reported owner complaints (NHTSA): Electrical system 232; Engine 112; Suspension 78.
 
 ### 2024 Jeep Grand Cherokee
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 22; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 23.
 - Curb weight: 4,451-5,483 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 139; Engine 129; Fuel/propulsion system 52.
+- Most-reported owner complaints (NHTSA): Electrical system 142; Engine 131; Fuel/propulsion system 53.
 
 ### 2025 Jeep Grand Cherokee
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 22; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 23.
 - Curb weight: 4,451-5,483 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 34; Engine 24; Power train 16.
+- Most-reported owner complaints (NHTSA): Electrical system 34; Engine 25; Power train 16.
 
 ### 2026 Jeep Grand Cherokee
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 4 cyl, 2.0 L: 22-23; Auto 8-spd, 6 cyl, 3.6 L: 22; Auto 8-spd, 4 cyl, 2.0 L, Regular Gas and Electricity: 23.
 - Curb weight: 4,451-5,483 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 31; Power train 19; Electrical system 11.
+- Most-reported owner complaints (NHTSA): Engine 32; Power train 20; Electrical system 12.
 
 ### 2027 Jeep Grand Cherokee
 - Fuel: Gas.

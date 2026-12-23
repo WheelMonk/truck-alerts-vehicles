@@ -182,7 +182,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 16-17; Auto 10-spd, 8 cyl, 5.3 L: 17-18; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 5,377-5,703 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 201; Power train 60; Fuel/propulsion system 46.
+- Most-reported owner complaints (NHTSA): Engine 204; Power train 62; Fuel/propulsion system 46.
 
 ### 2022 GMC Yukon
 - Fuel: Gas or Diesel, by version.
@@ -200,7 +200,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 10-spd, 8 cyl, 6.2 L: 16; Auto 10-spd, 8 cyl, 5.3 L: 17; Auto 10-spd, 6 cyl, 3.0 L, Diesel: 22-23.
 - Curb weight: 5,377-5,703 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 77; Electrical system 18; Power train 13.
+- Most-reported owner complaints (NHTSA): Engine 79; Electrical system 19; Power train 13.
 
 ### 2025 GMC Yukon
 - Fuel: Gas or Diesel, by version.

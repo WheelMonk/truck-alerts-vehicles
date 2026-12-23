@@ -222,7 +222,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 4 cyl, 1.4 L: 34; Man 6-spd, 4 cyl, 1.4 L: 34.
 - Curb weight: 2,976 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 162; Electrical system 151; Engine 150.
+- Most-reported owner complaints (NHTSA): Power train 162; Electrical system 152; Engine 150.
 
 ### 2020 Volkswagen Jetta
 - Fuel: Gas.

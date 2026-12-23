@@ -14,7 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 2.7 L: 21; Auto (S8), 4 cyl, 2.0 L: 22-23.
 - Curb weight: 4,306-4,566 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 17; Engine 5; Electrical system 3.
+- Most-reported owner complaints (NHTSA): Power train 18; Engine 5; Electrical system 3.
 
 ### 2021 Lincoln Nautilus
 - Fuel: Gas.

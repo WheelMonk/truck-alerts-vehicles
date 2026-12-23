@@ -37,7 +37,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 6 cyl, 4.0 L: 16; Auto 5-spd, 6 cyl, 4.0 L: 18-19.
 - Curb weight: 4,328 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Body (structure) 11; Steering 9; Seat belts 5.
+- Most-reported owner complaints (NHTSA): Body (structure) 12; Steering 9; Seat belts 5.
 
 ### 2013 Toyota FJ Cruiser
 - Fuel: Gas.

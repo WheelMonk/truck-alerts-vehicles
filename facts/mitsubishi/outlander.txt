@@ -56,7 +56,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 21-22; Auto (AV-S6), 4 cyl, 2.4 L: 24-25.
 - Curb weight: 3,384-3,770 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 19; Electrical system 9; Visibility/wiper 8.
+- Most-reported owner complaints (NHTSA): Engine 19; Electrical system 9; Visibility/wiper 9.
 
 ### 2012 Mitsubishi Outlander
 - Fuel: Gas.
@@ -98,7 +98,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 6 cyl, 3.0 L: 22; Auto (A1), 4 cyl, 2.0 L, Regular Gas and Electricity: 25; Auto (AV-S6), 4 cyl, 2.4 L: 26-27.
 - Curb weight: 3,406-4,178 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 12; Air bags 10.
+- Most-reported owner complaints (NHTSA): Electrical system 15; Engine 12; Air bags 10.
 
 ### 2019 Mitsubishi Outlander
 - Fuel: Gas.

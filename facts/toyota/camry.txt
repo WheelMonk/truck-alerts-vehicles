@@ -214,7 +214,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 26; Auto (S8), 4 cyl, 2.5 L: 32-34; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
 - Curb weight: 3,241-3,549 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 211; Service brakes 143; Engine 140.
+- Most-reported owner complaints (NHTSA): Power train 213; Service brakes 143; Engine 140.
 
 ### 2019 Toyota Camry
 - Fuel: Gas.
@@ -238,7 +238,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.5 L: 25-26; Auto (S8), 4 cyl, 2.5 L: 28-32; Auto (AV-S6), 4 cyl, 2.5 L: 46-52.
 - Curb weight: 3,296-3,549 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Air bags 12; Electrical system 11; Power train 10.
+- Most-reported owner complaints (NHTSA): Air bags 13; Electrical system 11; Power train 10.
 
 ### 2023 Toyota Camry
 - Fuel: Gas.
@@ -256,13 +256,13 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 44-51.
 - Curb weight: 3,494-3,627 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 26; Body (structure) 25; Visibility/wiper 21.
+- Most-reported owner complaints (NHTSA): Electrical system 26; Body (structure) 25; Seats 21.
 
 ### 2026 Toyota Camry
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (AV-S6), 4 cyl, 2.5 L: 43-51.
 - Curb weight: 3,494-3,627 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Hybrid propulsion system 42; Power train 21; Seats 19.
+- Most-reported owner complaints (NHTSA): Hybrid propulsion system 42; Power train 22; Seats 19.
 
 ### 2027 Toyota Camry
 - Fuel: Gas.

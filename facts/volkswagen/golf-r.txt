@@ -52,7 +52,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Man 6-spd, 4 cyl, 2.0 L: 23; Auto (AM-S7), 4 cyl, 2.0 L: 25.
 - Curb weight: 3,430 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 6; Power train 4; Electrical system 3.
+- Most-reported owner complaints (NHTSA): Service brakes 6; Electrical system 4; Power train 4.
 
 ### 2025 Volkswagen Golf R
 - Fuel: Gas.

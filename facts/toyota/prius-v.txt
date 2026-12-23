@@ -14,7 +14,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 1.8 L: 41.
 - Curb weight: 3,274 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 64; Electrical system 15; Engine 15.
+- Most-reported owner complaints (NHTSA): Service brakes 65; Electrical system 15; Engine 15.
 
 ### 2014 Toyota Prius V
 - Fuel: Gas.

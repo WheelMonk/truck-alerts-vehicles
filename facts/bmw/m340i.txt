@@ -11,7 +11,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S8), 6 cyl, 3.0 L: 25.
 - Curb weight: 3,825 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 42; Electrical system 6; Engine and engine cooling 3.
+- Most-reported owner complaints (NHTSA): Engine 42; Electrical system 7; Engine and engine cooling 3.
 
 ### 2021 BMW M340i
 - Fuel: Gas.

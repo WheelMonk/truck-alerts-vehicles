@@ -50,14 +50,14 @@ A: Factory door-label pressure: 36 to 38 psi front and rear, depending on the or
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 19; Man 6-spd, 6 cyl, 3.6 L: 19; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24.
 - Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 22 gal.
-- Most-reported owner complaints (NHTSA): Steering 92; Power train 69; Engine 53.
+- Most-reported owner complaints (NHTSA): Steering 93; Power train 69; Engine 53.
 
 ### 2022 Jeep Gladiator
 - Fuel: Gas or Diesel, by version.
 - Fuel economy, EPA combined mpg: Auto 8-spd, 6 cyl, 3.6 L: 19; Man 6-spd, 6 cyl, 3.6 L: 19; Auto 8-spd, 6 cyl, 3.0 L, Diesel: 24.
 - Curb weight: 4,683-5,082 lb (Transport Canada, across cab, bed and drive versions).
 - Size: fuel tank 22 gal.
-- Most-reported owner complaints (NHTSA): Steering 39; Electrical system 32; Power train 22.
+- Most-reported owner complaints (NHTSA): Steering 39; Electrical system 33; Power train 24.
 
 ### 2023 Jeep Gladiator
 - Fuel: Gas or Diesel, by version.

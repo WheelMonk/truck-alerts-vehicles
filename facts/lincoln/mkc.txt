@@ -32,4 +32,4 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.3 L: 20; Auto (S6), 4 cyl, 2.0 L: 21-23.
 - Curb weight: 3,960 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Engine 93; Electrical system 12; Engine and engine cooling 7.
+- Most-reported owner complaints (NHTSA): Engine 94; Electrical system 12; Engine and engine cooling 7.

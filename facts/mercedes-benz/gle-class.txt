@@ -68,7 +68,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto 9-spd, 8 cyl, 4.0 L: 17-18; Auto 9-spd, 6 cyl, 3.0 L: 20-21; Auto 9-spd, 4 cyl, 2.0 L: 22-23.
 - Curb weight: 5,038-5,838 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 3; Engine 3.
+- Most-reported owner complaints (NHTSA): Electrical system 6; Engine 3.
 
 ### 2027 Mercedes-Benz GLE-Class
 - Fuel: Gas.

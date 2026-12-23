@@ -50,7 +50,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S10), 6 cyl, 3.0 L: 21; Auto (S10), 4 cyl, 2.0 L: 24-25.
 - Curb weight: 3,708-3,926 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Power train 19; Electrical system 5; Steering 4.
+- Most-reported owner complaints (NHTSA): Power train 19; Electrical system 5; Steering 5.
 
 ### 2023 Acura TLX
 - Fuel: Gas.

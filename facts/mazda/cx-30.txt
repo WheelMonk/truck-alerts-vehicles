@@ -8,7 +8,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 26-28.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Service brakes 7; Engine 6; Electrical system 5.
+- Most-reported owner complaints (NHTSA): Engine 7; Service brakes 7; Electrical system 5.
 
 ### 2021 Mazda CX-30
 - Fuel: Gas.
@@ -38,7 +38,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (S6), 4 cyl, 2.5 L: 25-29.
 - Curb weight: 3,146-3,342 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 5; Fuel/propulsion system 5.
+- Most-reported owner complaints (NHTSA): Electrical system 14; Engine 6; Fuel/propulsion system 5.
 
 ### 2026 Mazda CX-30
 - Fuel: Gas.

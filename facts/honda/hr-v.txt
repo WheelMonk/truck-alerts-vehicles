@@ -50,7 +50,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 - Fuel: Gas.
 - Fuel economy, EPA combined mpg: Auto (variable gear ratios), 4 cyl, 2.0 L: 27-28.
 - Curb weight: 3,197-3,311 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Visibility/wiper 320; Steering 80; Body (structure) 33.
+- Most-reported owner complaints (NHTSA): Visibility/wiper 321; Steering 80; Body (structure) 33.
 
 ### 2024 Honda HR-V
 - Fuel: Gas.

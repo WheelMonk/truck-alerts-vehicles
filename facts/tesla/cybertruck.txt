@@ -6,7 +6,7 @@ Facts only, gathered from public data and owner's manual specification tables. W
 
 ### 2024 Tesla Cybertruck
 - Curb weight: 6,603-6,843 lb (Transport Canada, across cab, bed and drive versions).
-- Most-reported owner complaints (NHTSA): Electrical system 52; Body (structure) 26; Visibility/wiper 17.
+- Most-reported owner complaints (NHTSA): Electrical system 53; Body (structure) 26; Visibility/wiper 17.
 
 ### 2025 Tesla Cybertruck
 - Fuel: Electric.
