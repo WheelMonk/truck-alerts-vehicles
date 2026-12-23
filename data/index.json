@@ -15,7 +15,7 @@
   {
    "make": "Acura",
    "file": "acura.json",
-   "bytes": 81405,
+   "bytes": 83141,
    "years": 42
   },
   {
@@ -63,7 +63,7 @@
   {
    "make": "Ford",
    "file": "ford.json",
-   "bytes": 852525,
+   "bytes": 856708,
    "years": 47
   },
   {
@@ -81,7 +81,7 @@
   {
    "make": "Honda",
    "file": "honda.json",
-   "bytes": 246901,
+   "bytes": 252368,
    "years": 47
   },
   {
@@ -147,7 +147,7 @@
   {
    "make": "Mazda",
    "file": "mazda.json",
-   "bytes": 192985,
+   "bytes": 195287,
    "years": 47
   },
   {
@@ -171,7 +171,7 @@
   {
    "make": "Nissan",
    "file": "nissan.json",
-   "bytes": 325752,
+   "bytes": 331507,
    "years": 44
   },
   {
@@ -195,7 +195,7 @@
   {
    "make": "Ram",
    "file": "ram.json",
-   "bytes": 82188,
+   "bytes": 82804,
    "years": 19
   },
   {
@@ -219,7 +219,7 @@
   {
    "make": "Subaru",
    "file": "subaru.json",
-   "bytes": 175338,
+   "bytes": 178199,
    "years": 47
   },
   {
@@ -237,7 +237,7 @@
   {
    "make": "Toyota",
    "file": "toyota.json",
-   "bytes": 493730,
+   "bytes": 494251,
    "years": 47
   },
   {
