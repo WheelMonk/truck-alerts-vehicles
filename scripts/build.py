@@ -9,6 +9,7 @@ Sources (all public domain or government open data):
   * manual/failures.csv in this repo: known common part failures, typed in by hand from web searches.
   * manual/oil.csv in this repo: engine oil grade and capacity per engine, from the makers' own charts.
   * manual/redline.csv in this repo: redline (maximum engine speed) per engine, mostly from makers' spec sheets.
+  * manual/tires.csv in this repo: factory tire sizes per trim, mostly from makers' spec sheets and brochures.
   * NHTSA's owner complaints flat file (FLAT_CMPL.zip): complaint counts per component, the
     fallback for vehicles without hand-entered failures.
 
@@ -453,6 +454,55 @@ def load_redline():
     return out
 
 
+TIRE_SIZE = re.compile(r"^(?:(?:LT)?\d{3}/\d{2}R\d{2}(?:\.5)?|\d{2}x\d{1,2}(?:\.\d{1,2})?R\d{2})$")
+
+
+def load_tires():
+    """{(make_lower, year): [{model, size, trims?, drive?, variant?, optional?, source}]} from manual/tires.csv.
+    A wrong size skews the app's speed and mileage, so an odd-looking line stops the build."""
+    out = {}
+    path = os.path.join(ROOT, "manual", "tires.csv")
+    if not os.path.exists(path):
+        return out
+    seen = set()
+    with open(path, newline="", encoding="utf-8") as f:
+        for n, row in enumerate(csv.DictReader(f), start=2):
+            row = {k: (v or "").strip() for k, v in row.items()}
+
+            def bad(why):
+                sys.exit(f"manual/tires.csv line {n}: {why}")
+            try:
+                y0, y1 = int(row["year_from"]), int(row["year_to"] or row["year_from"])
+            except ValueError:
+                bad("year_from and year_to must be years")
+            if not (row["make"] and row["model"] and row["source"]):
+                bad("make, model and source are all needed")
+            if y1 < y0:
+                bad("year_to is before year_from")
+            if not TIRE_SIZE.match(row["size"]):
+                bad("size must look like 265/70R16, LT265/70R17 or 37x12.5R17")
+            if row["drive"] not in ("", "2WD", "4WD") or row["optional"] not in ("", "yes"):
+                bad("drive is blank, 2WD or 4WD; optional is blank or yes")
+            trims = [t.strip() for t in row["trims"].split(";") if t.strip()]
+            item = {"model": row["model"], "size": row["size"]}
+            if trims:
+                item["trims"] = trims
+            for k in ("drive", "variant"):
+                if row[k]:
+                    item[k] = row[k]
+            if row["optional"]:
+                item["optional"] = True
+            item["source"] = row["source"]
+            for y in range(y0, y1 + 1):
+                for t in trims or [""]:
+                    key = (row["make"].lower(), row["model"].lower(), y, t.lower(), row["drive"], row["variant"], row["size"])
+                    if key in seen:
+                        bad(f"{y} {t} is already covered by another line with the same size")
+                    seen.add(key)
+                out.setdefault((row["make"].lower(), y), []).append(item)
+    return out
+
+
 # ---------- assemble ----------
 
 def previous(make):
@@ -494,6 +544,7 @@ def main():
     failures = load_failures()
     oil = load_oil()
     redline = load_redline()
+    tires = load_tires()
     complaints, complaints_ok = {}, False
     if not a.skip_complaints:
         try:
@@ -535,6 +586,9 @@ def main():
             redlines = redline.get((make.lower(), year))
             if redlines:
                 entry["redline"] = redlines
+            tire_sizes = tires.get((make.lower(), year))
+            if tire_sizes:
+                entry["tires"] = tire_sizes
             fails = failures.get((make.lower(), year))
             if fails:
                 entry["failures"] = fails
@@ -576,6 +630,7 @@ def main():
                 "specs": "Hand-entered in manual/specs.csv",
                 "oil": "Hand-entered in manual/oil.csv, mostly from the makers' own charts (source listed per line)",
                 "redline": "Hand-entered in manual/redline.csv, mostly from makers' spec sheets (source listed per line)",
+                "tires": "Hand-entered in manual/tires.csv, mostly from makers' spec sheets and brochures (source listed per line)",
                 "failures": "Hand-entered in manual/failures.csv from web searches (sources listed per line)",
                 "complaints": "NHTSA Office of Defects Investigation owner complaints flat file, public domain",
             },
